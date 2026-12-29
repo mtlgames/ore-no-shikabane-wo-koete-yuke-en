@@ -240,7 +240,7 @@
   "jp": "敵を蹴散らした∥{end}",
   "max": 12,
   "kind": "text",
-  "en": "Enemies scattered!!",
+  "en": "Enemies routed!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000124"
@@ -3674,7 +3674,7 @@
   "jp": "{color:0D}{c06}後列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "{color:0D}{c06}Go to Back",
+  "en": "{color:0D}{c06}Go to Back Row",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000DA4"
@@ -3687,7 +3687,7 @@
   "jp": "{color:0D}{c06}前列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "{color:0D}{c06}Go to Front",
+  "en": "{color:0D}{c06}Go to Front Row",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000DB4"
@@ -4387,7 +4387,7 @@
   "jp": "の 剣が踊る{end}",
   "max": 8,
   "kind": "text",
-  "en": "dances with a sword",
+  "en": "makes a sword dance",
   "status": "done",
   "notes": "",
   "same": "DMAP1_001398"
@@ -5054,7 +5054,7 @@
   "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "<s> casts '<s>' in unison: caster No. <n:0>!!",
+  "en": "<s> joins the unison casting of '<s>' as caster No. <n:0>!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0017D0"

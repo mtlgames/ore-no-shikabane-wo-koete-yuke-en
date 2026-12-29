@@ -27,7 +27,11 @@
 - [ ] Remaining kana in the compact alphabet on screen (rows with no `en`): they now draw as small letters.
 - [ ] Look through every warp of the English build (`work/states/` proof shots) for garbled or cut text. Seen on
   2026-12-29, each to fix:
-  - dungeon location box: long names run off to the left, leaving `lope`, `ol`, `ace`, `ream`, `d`, `nce`;
+  - (fixed, all ten dungeon warps seen) dungeon location box: it was sized by `strlen` of the stub, or by the
+    Japanese byte count in the code (`insert.MEASURED`, `insert.relabel`, `bank.asm`'s `measure`). The same measure
+    now sizes the pop-ups at MAIN `800E98F8`, TITLE `800C35E0`, MAIN2 `800C75A4`: no warp shows those yet;
+  - other windows may carry a Japanese byte count in the code the same way (look for `addiu a1, zero, N` before a
+    window call);
   - god list: the heading shows only `ment`; `氏神７`, `氏神４` entries are Japanese;
   - storehouse and travel bag: item names overlap in the three columns;
   - settings: the sound value `モノラル`; status: `素質`, `状態` headings and a clipped line (`le`) above the class;

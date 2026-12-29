@@ -43,7 +43,7 @@
   "jp": "{clear}{pause:E0}次は{narrow}すろっと２{wide}を {narrow}ろーど{wide}いたします{br}{narrow}めもりーかーど{wide}に お手を触れぬよう{br}もう少しだけ お待ちください{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "Next, I shall load Slot 2. Please keep your hands off the Memory Card and wait just a little longer",
+  "en": "Next, I shall load Slot 2. Please refrain from touching the Memory Card and wait just a little longer",
   "status": "done",
   "notes": ""
  },
@@ -485,7 +485,7 @@
   "jp": "{clear}{pause:E0}{c14}様{sj}… おやめください∥{br}当主様が 養子に行かれるなんて{br}世間体が 悪いですよ{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "<s>-sama... Please don't!! The clan leader, going off to be adopted? Think how that would look!",
+  "en": "<s>-sama... Please don't!! The Clan Leader, going off to be adopted? Think how that would look!",
   "status": "done",
   "notes": ""
  },
@@ -557,7 +557,7 @@
   "jp": "{clear}{pause:E0}だって{kata}ズル{hira}する人{narrow}、多{wide}い{kata}ン{hira}だもん{sj}…{br}てことで{kata}ェ{narrow}、趣旨{hira}{wide}をご理解のうえ{br}ご了承くださいませ{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "But so many people cheat, you know... Sooo, we humbly ask for your understanding and cooperation.",
+  "en": "But, but... so many people cheat! Sooo, we humbly ask for your understanding and cooperation.",
   "status": "done",
   "notes": ""
  },
@@ -581,7 +581,7 @@
   "jp": "{clear}{pause:E0}残念ながら 現在{c14}様の{br}屋敷には 養子を受け入れる{br}部屋の余裕が ございません{sj}…{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "I'm sorry to say <s>-sama's residence has no room to spare right now to take in an adoptee...",
+  "en": "I'm sorry to say <s>-sama's residence has no room for an adoptee right now...",
   "status": "done",
   "notes": ""
  },
@@ -761,7 +761,7 @@
   "jp": "{clear}{pause:E0}やおよろずの神の 厚いご加護を賜り{narrow}、{br}本日{wide}の式典が とどこおりなく{br}進みましたことに 感謝いたします{wait}{end}",
   "max": 68,
   "kind": "text",
-  "en": "Blessed with the generous protection of the eight million gods, today's ceremony has gone off without a hitch, and we give thanks",
+  "en": "We thank the eight million gods for their generous protection and for seeing today's ceremony through without a hitch",
   "status": "done",
   "notes": ""
  },

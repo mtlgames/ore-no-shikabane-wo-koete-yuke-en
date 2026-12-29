@@ -7550,7 +7550,7 @@
   "jp": "お蛇仏{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "Serpent Buddha",
+  "en": "Rest in Python",
   "status": "done",
   "notes": ""
  },
@@ -10000,7 +10000,7 @@
   "jp": "{clear}{pause:10}{kata}ボク{hira}を倒すために {c1C:0E}{pause:0E}もうひとり{br}朱点童子を 造るなんて大{kata}バクチ{narrow}、{br}{c1C:31}{pause:0F}{hira}{wide}よくも打つ気になったと 思わない？{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "Just to beat me, |they risked it all on creating another Shuten Doji! |Can you believe they had the nerve?",
+  "en": "Just to beat me, |they bet the house on creating another Shuten Doji! |Can you believe they had the nerve?",
   "status": "done",
   "notes": ""
  },
@@ -10048,7 +10048,7 @@
   "jp": "{clear}{pause:0B}朱点童子を {c1C:0C}{pause:0C}殺すためだけに{br}{c1C:19}{pause:0F}生まれた もうひとりの朱点童子{narrow}、{br}{c1C:3B}{pause:0E}{wide}それが 君たちの{c1C:48}{pause:0C}始祖の正体{kata}サ∥{wait}{end}",
   "max": 85,
   "kind": "text",
-  "en": "Another Shuten Doji, |born for one thing only: |to kill Shuten Doji. |That's what the founder |of your clan really was!!",
+  "en": "To kill Shuten Doji, |and for that alone, |another Shuten Doji was born. |That's who the founder |of your clan really was!!",
   "status": "done",
   "notes": ""
  },
@@ -10252,7 +10252,7 @@
   "jp": "{clear}{pause:10}飽きた人形が ふたつそろったら{narrow}、{br}{c1C:1A}{pause:0E}捨{wide}てる前に 人形同士ぶつけて{br}{c1C:2E}{pause:0C}戦わせて遊ぶの{kata}サ{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "When you've got two dolls you're tired of, |you bash them together before you throw them out, |and have fun making them fight.",
+  "en": "When you've got two dolls you're tired of, |you pit them against each other before you throw them out, |and have fun watching them fight.",
   "status": "done",
   "notes": ""
  },
@@ -10396,7 +10396,7 @@
   "jp": "{clear}{pause:0E}勝手に神の子に 奉り上げられたあげく{br}{c1C:1D}{pause:0E}人間の恨みまでかって {c1C:34}{pause:10}おまけに{br}目の前で {c1C:41}{pause:0A}親を殺された赤{kata}ン坊{sj}…{wait}{end}",
   "max": 83,
   "kind": "text",
-  "en": "A baby proclaimed a child of the gods without a say in it, |hated by humans for it, |and to top it off, |made to watch a parent get killed...",
+  "en": "A baby proclaimed a child of the gods without a say in it, |hated by humans for it, |and to top it off, |it saw a parent get killed right in front of it...",
   "status": "done",
   "notes": ""
  },
@@ -10588,7 +10588,7 @@
   "jp": "{clear}{pause:11}彼らは 気の遠くなるような{br}時間を費やし {c1C:19}{pause:15}とうとう{br}{c1C:25}{pause:0D}永遠の命を得ることに 成功した{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "They spent a mind-numbing stretch of time on it, |and at last |they managed to get eternal life.",
+  "en": "It took them a mind-numbing stretch of time, |but at last |they managed to win eternal life.",
   "status": "done",
   "notes": ""
  },
@@ -10612,7 +10612,7 @@
   "jp": "{clear}{pause:0D}まるで 神々がお作りくださった{br}人間の歴史{sj}…{narrow}、{c1C:32}{pause:0A}{wide}あるいは{br}{c1C:3B}{pause:0A}ご本人たちの歴史{narrow}、{c1C:52}{pause:0A}{wide}そのままにね{wait}{end}",
   "max": 75,
   "kind": "text",
-  "en": "Just like the history of mankind the gods so kindly made for us... |or maybe |like their own history. |The spitting image of it.",
+  "en": "Just like the history of mankind the gods so kindly made for us... |or maybe |like their own history, |all over again.",
   "status": "done",
   "notes": ""
  },
@@ -10768,7 +10768,7 @@
   "jp": "{clear}{pause:14}{kata}ボク{hira}をあの鬼から 出したこと{narrow}、{br}{c1C:14}{pause:15}{wide}まだ 悔やんでるとしたら{br}{c1C:21}{pause:0E}そりゃ お門違いだ{kata}ゼ{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "If you're still kicking yourselves |for letting me out of that oni, |you're barking up the wrong tree.",
+  "en": "If you're still kicking yourselves |for letting me out of that oni, |you're blaming the wrong people.",
   "status": "done",
   "notes": ""
  },
@@ -11344,7 +11344,7 @@
   "jp": "{clear}{pause:10}母さんが 眠っ{c1C:0B}{pause:15}ている{kata}ボク{hira}の{sj}…{br}{c1C:12}{pause:0D}首を絞めたときより{c1C:24}{pause:0D} 優しくね{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "Gentler than |Mother was... |when she tried to strangle me |in my sleep.",
+  "en": "Gentler than Mother was |as I lay sleeping... |when she tried to |strangle me.",
   "status": "done",
   "notes": ""
  },
@@ -11428,7 +11428,7 @@
   "jp": "{clear}{pause:11}それ以来 出るらしいよ{narrow}、{br}{c1C:14}{pause:0E}{kata}{wide}キツネ{hira}みたいな 女の{c1C:24}{pause:09}鬼がね{wait}{end}",
   "max": 47,
   "kind": "text",
-  "en": "Ever since, they say, something walks here. |A woman oni |who looks a lot like a fox.",
+  "en": "Ever since, they say, something walks here. |A woman who looks like a fox... |An oni.",
   "status": "done",
   "notes": ""
  },
@@ -11932,7 +11932,7 @@
   "jp": "{clear}{c1C:02}{pause:0B}{kata}アハハハハハハ{sj}… {c1C:1A}{pause:0E}{hira}そうすりゃ{narrow}、{br}{c1C:26}{pause:0F}半狂乱{wide}になって {c1C:32}{pause:0D}君たちのお相手にも{br}ずーっ{c1C:46}{pause:0E}と 身が入るはずだ{pause:5A}！{wait}{end}",
   "max": 84,
   "kind": "text",
-  "en": "Ahahahaha... |Then |she'll go half out of her mind, |and she'll put her heart into playing with you |soooo much more!",
+  "en": "Ahahahaha... |That'll |drive her half mad, |and she'll put soooo |much more heart into playing with you!",
   "status": "done",
   "notes": ""
  },
@@ -12040,7 +12040,7 @@
   "jp": "{clear}{pause:0C}昔{sj}… {c1C:0A}{pause:15}天女のくせに {c1C:12}{pause:0F}地上の男に{br}恋した女がいた{sj}… {c1C:2A}{pause:14}よせばいいのに{br}そいつの 子供まで産んだんだ{wait}{end}",
   "max": 76,
   "kind": "text",
-  "en": "Once upon a time... |a heavenly maiden, of all people, |fell for a man on earth... |Silly thing, she even went and had a child by him.",
+  "en": "Once upon a time... |a heavenly maiden, of all people, |fell for a man on earth... |Silly thing, she even went and started a family with him.",
   "status": "done",
   "notes": ""
  },
@@ -12424,7 +12424,7 @@
   "jp": "{clear}{pause:15}ここにもいるけど{narrow}、{c1C:0C}{pause:0F}洞窟{wide}や迷宮の{br}深くまで潜れば{narrow}、{br}{c1C:21}{pause:0D}必{wide}ず大将の 鬼がいる{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "There's one here, too, but |go deep enough into any cave or labyrinth |and you'll always find an oni boss.",
+  "en": "There's one here, too, you know. |Go deep enough into any cave or labyrinth |and you'll always find an oni boss.",
   "status": "done",
   "notes": ""
  },
@@ -12808,7 +12808,7 @@
   "jp": "{clear}{pause:10}鬼を倒すと 戦利品やお金の他に{br}{c1C:14}{pause:10}手に入るのが{c1C:1E}{pause:0D}“戦勝点”{narrow}、{c1C:2C}{pause:0F}仲間{wide}の数で{br}頭割りして {c1C:3C}{pause:11}個人の経験になる{wait}{end}",
   "max": 92,
   "kind": "text",
-  "en": "Besides loot and money, beating oni |gets you \"Glory.\" |It's split evenly |among everyone in the party |and becomes each one's experience.",
+  "en": "Besides loot and money, beating oni |gets you something called |\"Glory.\" |Split it evenly among everyone in the party |and there's your experience!",
   "status": "done",
   "notes": ""
  },
@@ -12856,7 +12856,7 @@
   "jp": "{clear}{pause:15}{kata}ヘヘ{sj}… {c1C:08}{pause:0C}早{hira}い話が{c1C:0F}{pause:17}ただの{br}つかいっぱしり！ {c1C:1D}{pause:1C}{sj}…って{kata}ヤツ{hira}かも？{br}{c1C:2A}{pause:10}{kata}アハハハ{sj}… {c1C:33}{pause:1C}{hira}ひとつよろしく！{wait}{end}",
   "max": 79,
   "kind": "text",
-  "en": "Hehe... |In short, |just an errand boy! |...I guess you could say? |Ahaha... |Nice to meet you!",
+  "en": "Hehe... |In short, |I'm just an errand boy! |...Something like that, anyway! |Ahaha... |Let's be friends, okay?",
   "status": "done",
   "notes": ""
  },

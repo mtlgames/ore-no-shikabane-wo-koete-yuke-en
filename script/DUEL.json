@@ -234,7 +234,7 @@
   "jp": "敵を蹴散らした∥{end}",
   "max": 12,
   "kind": "text",
-  "en": "Enemies scattered!!",
+  "en": "Enemies routed!!",
   "status": "done",
   "notes": ""
  },
@@ -3073,7 +3073,7 @@
   "jp": "{color:0D}{c06}後列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "{color:0D}{c06}Go to Back",
+  "en": "{color:0D}{c06}Go to Back Row",
   "status": "done",
   "notes": ""
  },
@@ -3085,7 +3085,7 @@
   "jp": "{color:0D}{c06}前列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "{color:0D}{c06}Go to Front",
+  "en": "{color:0D}{c06}Go to Front Row",
   "status": "done",
   "notes": ""
  },
@@ -3899,7 +3899,7 @@
   "jp": "の 剣が踊る{end}",
   "max": 8,
   "kind": "text",
-  "en": "dances with a sword",
+  "en": "makes a sword dance",
   "status": "done",
   "notes": ""
  },
@@ -4476,7 +4476,7 @@
   "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "<s> casts '<s>' in unison: caster No. <n:0>!!",
+  "en": "<s> joins the unison casting of '<s>' as caster No. <n:0>!!",
   "status": "done",
   "notes": ""
  },
@@ -6325,7 +6325,7 @@
   "jp": "{color:01}★{color:0F}が３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{wait}{end}",
   "max": 29,
   "kind": "text",
-  "en": "Three {color:01}★{color:0F} in a row, Glory x<n:0>!!",
+  "en": "Three {color:01}★{color:0F}! Glory x<n:0>!!",
   "status": "done",
   "notes": ""
  },
@@ -9299,7 +9299,7 @@
   "jp": "けんゆうかいげ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Uzumasa D",
+  "en": "Ken'yukai D",
   "status": "done",
   "notes": ""
  },
@@ -9323,7 +9323,7 @@
   "jp": "けんゆうかいぐ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Uzumasa C",
+  "en": "Ken'yukai C",
   "status": "done",
   "notes": ""
  },
@@ -9347,7 +9347,7 @@
   "jp": "けんゆうかいぎ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Uzumasa B",
+  "en": "Ken'yukai B",
   "status": "done",
   "notes": ""
  },
@@ -9371,7 +9371,7 @@
   "jp": "けんゆうかいが{end}",
   "max": 7,
   "kind": "text",
-  "en": "Uzumasa A",
+  "en": "Ken'yukai A",
   "status": "done",
   "notes": ""
  },
@@ -9612,7 +9612,7 @@
   "jp": "けっきたいぐ{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mukomachi C",
+  "en": "Kekkitai C",
   "status": "done",
   "notes": ""
  },
@@ -9636,7 +9636,7 @@
   "jp": "けっきたいぎ{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mukomachi B",
+  "en": "Kekkitai B",
   "status": "done",
   "notes": ""
  },
@@ -9660,7 +9660,7 @@
   "jp": "けっきたいが{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mukomachi A",
+  "en": "Kekkitai A",
   "status": "done",
   "notes": ""
  },

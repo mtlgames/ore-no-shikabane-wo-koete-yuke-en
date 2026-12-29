@@ -79,7 +79,7 @@
   "jp": "ありがと！ やっと会えたね∥{end}",
   "max": 27,
   "kind": "sjis",
-  "en": "Thanks! At last, we meet!!",
+  "en": "Thanks! We finally get to meet!!",
   "status": "done",
   "notes": ""
  },
@@ -247,7 +247,7 @@
   "jp": "ボクは君たちを 断じて許さないッ！{lf}生まれ育った都を 焼き払い！{end}",
   "max": 61,
   "kind": "sjis",
-  "en": "I'll never, ever forgive you! The ones who burned the city I grew up in...",
+  "en": "I'll never, ever forgive you! The ones who burned the city where I was born and raised...",
   "status": "done",
   "notes": ""
  },
@@ -319,7 +319,7 @@
   "jp": "また会おうゼ､兄弟∥{end}",
   "max": 19,
   "kind": "sjis",
-  "en": "See you around, brothers and sisters!!",
+  "en": "See ya around, brother!!",
   "status": "done",
   "notes": ""
  },
@@ -403,7 +403,7 @@
   "jp": "じゃ､こっちは勝手に 戦闘準備を{lf}させてもらうゼ､ハハハ…{end}",
   "max": 54,
   "kind": "sjis",
-  "en": "Then I'll just go ahead and get ready for battle. Hahaha...",
+  "en": "Then I'm gonna go ahead and gear up for a fight! Hahaha...",
   "status": "done",
   "notes": ""
  },
@@ -691,7 +691,7 @@
   "jp": "そりゃ､血を分けたおまえたちの{lf}行く末を ずっと見ていたいけど…{end}",
   "max": 61,
   "kind": "sjis",
-  "en": "Sure, I'd love to keep watching where you go from here, my own flesh and blood...",
+  "en": "You're my own flesh and blood. Sure, I'd love to stick around and see how your lives turn out...",
   "status": "done",
   "notes": ""
  },

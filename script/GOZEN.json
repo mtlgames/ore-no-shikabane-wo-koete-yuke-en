@@ -231,7 +231,7 @@
   "jp": "敵を蹴散らした∥{end}",
   "max": 12,
   "kind": "text",
-  "en": "Enemies scattered!!",
+  "en": "Enemies routed!!",
   "status": "done",
   "notes": ""
  },
@@ -3039,7 +3039,7 @@
   "jp": "{color:0D}{c06}後列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "{color:0D}{c06}Go to Back",
+  "en": "{color:0D}{c06}Go to Back Row",
   "status": "done",
   "notes": ""
  },
@@ -3051,7 +3051,7 @@
   "jp": "{color:0D}{c06}前列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "{color:0D}{c06}Go to Front",
+  "en": "{color:0D}{c06}Go to Front Row",
   "status": "done",
   "notes": ""
  },
@@ -3697,7 +3697,7 @@
   "jp": "の 剣が踊る{end}",
   "max": 8,
   "kind": "text",
-  "en": "dances with a sword",
+  "en": "makes a sword dance",
   "status": "done",
   "notes": ""
  },
@@ -4313,7 +4313,7 @@
   "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "<s> casts '<s>' in unison: caster No. <n:0>!!",
+  "en": "<s> joins the unison casting of '<s>' as caster No. <n:0>!!",
   "status": "done",
   "notes": ""
  },
@@ -8500,7 +8500,7 @@
   "jp": "{clear}{pause:E0}ついては「{name:80}一族」には{br}支度金と３位入賞の賞品を 遣わすぞ{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "Accordingly, We grant the \"<clan> Clan\" funds for the journey, and the prize for third place.",
+  "en": "Accordingly, We grant the \"<clan> Clan\" funds for the journey and the prize for third place.",
   "status": "done",
   "notes": ""
  },
@@ -8918,7 +8918,7 @@
   "jp": "{clear}{pause:E0}なに？ 「賞品はもういらぬ」とな{narrow}、{br}本心{wide}から 申しておるのじゃな？{br}{c14}{end}",
   "max": 45,
   "kind": "text",
-  "en": "What? \"No more prizes for us\", you say? Do you truly mean that? <s>",
+  "en": "What? You \"want no more prizes\", you say? Do you truly mean that? <s>",
   "status": "done",
   "notes": ""
  },

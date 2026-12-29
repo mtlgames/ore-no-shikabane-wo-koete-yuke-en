@@ -1486,7 +1486,7 @@
   "jp": "あなたの名前：{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "Your name:",
+  "en": "Your given name:",
   "status": "done",
   "notes": ""
  },
@@ -1848,7 +1848,7 @@
   "jp": "予想{kata}クリア時間　１００時間～{br} オジサン（３９歳）{hira}が若かった時分の{br} ＲＰＧの{kata}バランス{hira}を 再現してみました{br} 辛くて懐かしくて 涙{kata}モン{hira}の充実感{br} {kata}ゲームデザイナー{hira}の {kata}イチ押{hira}し{kata}モード！{end}",
   "max": 121,
   "kind": "text",
-  "en": "Expected time: 100+ hours\\n I tuned it like the RPGs\\n this old guy (39) grew up\\n on. So tough you'll cry for\\n joy! The designer's pick!",
+  "en": "Expected time: 100+ hours\\n I tuned it like the RPGs\\n this old guy (39) grew up on.\\n So tough, so nostalgic, you'll\\n cry for joy! The designer's pick!",
   "status": "done",
   "notes": ""
  },
@@ -20095,7 +20095,7 @@
   "jp": "{clear}{pause:0A}続いて {c1C:09}{pause:0F}あなたの名前です{br}{c1C:1E}{pause:0E}{kata}イイ加減{hira}な名前や {c1C:2D}{pause:0E}他人の名前では{br}{c1C:3B}{pause:0E}最後の感動が 半減しますよ{wait}{end}",
   "max": 82,
   "kind": "text",
-  "en": "Next, |your name. |Pick a silly one |or use somebody else's |and the ending won't hit half as hard!",
+  "en": "Next, |your given name. |Pick a silly one |or use somebody else's |and the ending won't hit half as hard!",
   "status": "done",
   "notes": ""
  },
@@ -20143,7 +20143,7 @@
   "jp": "{clear}今度は{narrow}すろっと１{wide}に {narrow}めもりーかーど{wide}が{br}ちゃ～んと 差してありますか？{br}{c14}{end}",
   "max": 44,
   "kind": "text",
-  "en": "Is the memory card in Slot 1 this time? Is it pushed aaall the way in? <s>",
+  "en": "Is the Memory Card in Slot 1 this time? Is it pushed aaall the way in? <s>",
   "status": "done",
   "notes": ""
  },
@@ -20167,7 +20167,7 @@
   "jp": "{clear}お気をしっかりもって 正しく{br}{narrow}めもりーかーど{wide}を 差してくださいませ{br}{c14}{end}",
   "max": 41,
   "kind": "text",
-  "en": "Stay calm, be strong, and please insert the Memory Card properly\\n<s>",
+  "en": "Stay calm, be strong, and please insert the Memory Card properly.\\n<s>",
   "status": "done",
   "notes": ""
  },

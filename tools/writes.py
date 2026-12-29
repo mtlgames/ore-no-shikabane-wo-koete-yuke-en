@@ -58,6 +58,10 @@ def main():
             out = [(at, gfx.decode(data, at)[3] - at) for at, _ in pictures.get(name, [])]
             if key in script.banks:
                 out += [(at, room) for at, room, _ in script.strings(key)]
+            out += [(at - textbank.BASE, 4) for module, at in insert.MEASURED if module == key]
+            if key and key.startswith("DMAP"):
+                sized = insert.jal(insert.LABEL_SIZED).to_bytes(4, "little")
+                out += [(at, 4) for at in range(0, len(data), 4) if data[at:at + 4] == sized]
             return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]
 
         exe = DISC / "SCPS_100.74"

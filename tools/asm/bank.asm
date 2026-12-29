@@ -35,6 +35,98 @@ bank_base:
 table:
     .fill 24 * 12, 0            ; per module: source, bytes, destination (written by textbank.py)
 
+; Stands in for strlen where the game sizes a window by it (insert.MEASURED; keep it first, the address is used).
+; a0 = string -> v0 = its drawn width in 8 px cells. strlen would see only a stub's few bytes.
+measure:                        ; a1 pointer, a2 pixels, a3 narrow offset, v1 where to resume after a stub
+    move t9, ra
+    move a1, a0
+    move a2, zero
+    move a3, zero
+    move v1, zero
+@@next:
+    lbu t0, 0(a1)
+    addiu a1, a1, 1
+    beqz t0, @@end
+    sltiu t2, t0, 0x20
+    bnez t2, @@control
+    sltiu t2, t0, 0x7F
+    beqz t2, @@wide
+    addiu t0, t0, -0x20
+    addu t0, t0, a3
+    sll t0, t0, 4
+    li t2, 0x80048F48           ; the font; byte 15 of a glyph is its advance
+    addu t2, t2, t0
+    lbu t2, 15(t2)
+    j @@next
+    addu a2, a2, t2
+@@wide:                         ; t0 = byte - 0x20: A0-DF are one byte (half-width kana, blank)
+    addiu t2, t0, -0x80
+    sltiu t2, t2, 0x40
+    bnez t2, @@next
+    addiu a2, a2, 16
+    j @@next
+    addiu a1, a1, 1
+@@control:
+    li t2, 0x1A
+    beq t0, t2, @@bank
+    li t2, 0x1B
+    beq t0, t2, @@far
+    li t2, 0x04
+    beq t0, t2, @@next
+    li a3, 0x60                 ; {narrow}; no window measured here switches back
+    li t2, 0x1137D580           ; codes with one argument: 07 08 0C 0E 10 11 13 15 17 18 1C
+    srlv t2, t2, t0
+    andi t2, t2, 1
+    j @@next
+    addu a1, a1, t2
+@@bank:
+    lbu t0, 0(a1)
+    lbu t1, 1(a1)
+    jal resolve
+    addiu v1, a1, 2             ; on the stub's 00, or what was appended after x y
+    j @@next
+    move a1, v0
+@@far:
+    addiu v1, a1, 3
+    jal far_address
+    nop
+    j @@next
+    move a1, v0
+@@end:
+    beqz v1, @@done
+    move a1, v1
+    j @@next
+    move v1, zero
+@@done:
+    addiu v0, a2, 7
+    jr t9
+    srl v0, v0, 3
+
+far_address:                    ; a1 -> three digits; v0 = 80000000 + their value
+    lbu t0, 0(a1)
+    lbu t1, 1(a1)
+    lbu t2, 2(a1)
+    addiu t3, zero, 254
+    sltiu t4, t0, 0x25          ; digit = byte + (byte < 25) - 2
+    addu t0, t0, t4
+    addiu t0, t0, -2
+    sltiu t4, t1, 0x25
+    addu t1, t1, t4
+    addiu t1, t1, -2
+    sltiu t4, t2, 0x25
+    addu t2, t2, t4
+    addiu t2, t2, -2
+    multu t0, t3
+    mflo t0
+    addu t0, t0, t1
+    nop
+    multu t0, t3
+    mflo t0
+    lui v0, 0x8000
+    addu v0, v0, t2
+    jr ra
+    addu v0, v0, t0
+
 stub_code:
     lui v0, hi(CURSOR)
     lw v1, lo(CURSOR)(v0)
@@ -51,32 +143,13 @@ stub_code:
 
 far_code:                       ; three digits: a resident address - 80000000
     lui v0, hi(CURSOR)
-    lw v1, lo(CURSOR)(v0)
-    addiu t3, zero, 254
-    lbu t0, 0(v1)
-    lbu t1, 1(v1)
-    lbu t2, 2(v1)
-    addiu v1, v1, 3
-    sw v1, lo(CURSOR)(v0)
-    sltiu t4, t0, 0x25          ; digit = byte + (byte < 25) - 2
-    addu t0, t0, t4
-    addiu t0, t0, -2
-    sltiu t4, t1, 0x25
-    addu t1, t1, t4
-    addiu t1, t1, -2
-    sltiu t4, t2, 0x25
-    addu t2, t2, t4
-    addiu t2, t2, -2
-    multu t0, t3
-    mflo t0
-    addu t0, t0, t1
+    lw a1, lo(CURSOR)(v0)
     nop
-    multu t0, t3
-    mflo t0
-    lui a0, 0x8000
-    addu a0, a0, t2
+    addiu v1, a1, 3
+    jal far_address
+    sw v1, lo(CURSOR)(v0)
     jal PUSH
-    addu a0, a0, t0
+    move a0, v0
     j DONE
     li v0, 5
 
@@ -103,29 +176,12 @@ sprintf_hook:                   ; a1 = format
     li t1, 0x1B
     bne t0, t1, @@bank
     li t1, 0x1A
-    addiu t3, zero, 254
-    lbu t0, 1(a1)
-    lbu t1, 2(a1)
-    lbu t2, 3(a1)
-    sltiu t4, t0, 0x25
-    addu t0, t0, t4
-    addiu t0, t0, -2
-    sltiu t4, t1, 0x25
-    addu t1, t1, t4
-    addiu t1, t1, -2
-    sltiu t4, t2, 0x25
-    addu t2, t2, t4
-    addiu t2, t2, -2
-    multu t0, t3
-    mflo t0
-    addu t0, t0, t1
-    nop
-    multu t0, t3
-    mflo t0
-    lui a1, 0x8000
-    addu a1, a1, t2
+    move t9, ra
+    jal far_address
+    addiu a1, a1, 1
+    move a1, v0
     j @@plain
-    addu a1, a1, t0
+    move ra, t9
 @@bank:
     bne t0, t1, @@plain
     move t9, ra

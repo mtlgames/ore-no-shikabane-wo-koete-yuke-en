@@ -46,7 +46,10 @@ a long string leaves a stub in its own place, and the interpreter follows it as 
 - `1A x y 00`: it lies in the module's **bank**, appended to the module file, copied after the load to the top of the
   module's data heap (`0x801E0000` down; `0x801D0000` for `END`, which keeps a second heap there). `InitHeap_dat` is
   hooked to end the heap under it. The archives are laid out again (`oredat.repack`); the game finds files by name.
-- `sprintf` follows a stubbed format string. `strcpy` and `strcat` just carry the stub. `strlen` sees 3 or 4 bytes.
+- `sprintf` follows a stubbed format string. `strcpy` and `strcat` just carry the stub. `strlen` sees 3 or 4 bytes, so
+  where the game sizes a window by it the call is redirected to `measure` (drawn width in 8 px cells,
+  `insert.MEASURED`). Some dungeon labels had the Japanese byte count in the code instead (`insert.relabel`).
+  The BIOS string calls are A0 stubs: `strlen` is `0x800418EC` (`tools/sym.py --retail` names them one slot off).
 - Hooks and the module table lie over the 35 small kanji of the 16x16 font (`0x80049E6C`), printed no more.
 - EXE strings from file offset `0xA81F0` up are stale copies under the modules, and `DEVMOD` is developer code: both
   stay Japanese.

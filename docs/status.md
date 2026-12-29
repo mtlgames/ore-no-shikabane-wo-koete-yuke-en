@@ -16,10 +16,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   for each survey row. One reading per staff member: `gfx/staff.tsv`. `tools/phase6_check.py` proves all of it.
 - **Recon and tools:** index `docs/re/README.md`. Warps and string viewer: `docs/re/debug.md` (56 scenes). Extraction:
   29 banks, 27,188 rows (`docs/re/extraction.md`). Marker disc: 56 measured windows (`docs/boxes.tsv`, `docs/re/marker.md`).
-- **Next:** the faults seen on screen (last box in `docs/phase7.md`: location box first), names and the name entry,
-  then the other layouts. Do the `polish.md` findings in one go. After changing a movie caption run
-  `tools/captions.py pace`. All 56 warps and a save then load pass on the English disc; `tools/writes.py` is clean.
-  A passing warp only says the scene was reached: look at the proof shots.
+- **Done in phase 7 so far:** the dungeon location boxes show their full names (`bank.asm`'s `measure`,
+  `insert.MEASURED` and `relabel`); the story-review polish was applied and every chapter reviewed again (phase 6's
+  check passes on the present text).
+- **Next:** the other faults seen on screen (last box in `docs/phase7.md`: god list heading `ment` and the status
+  screen's `le` are probably a Japanese byte count in the code), names and the name entry, then the other layouts.
+  All 56 warps and a save then load pass on the English disc; `tools/writes.py` is clean. A passing warp only says
+  the scene was reached: look at the proof shots.
+- **Polish:** the last review rounds left 69 unticked Minor lines in `docs/polish.md`. Settle them once, near the end of
+  phase 7: turn down matters of taste, because each changed line costs another review round, which adds new ones.
+  Ticking without a text change ends the loop. After changing a movie caption run `tools/captions.py pace`.
 - **Traps:** a boot crash at `pc 80000098` came from writing English over an EXE word that is a variable
   (`textbank.NOT_TEXT`). `tools/debug/heap.lua` measures the room a bank has. Emulator runs can starve (exit 124)
   when other agents load the machine: rerun with `--timeout 1500`.

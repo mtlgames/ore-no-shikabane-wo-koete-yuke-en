@@ -737,7 +737,7 @@
   "jp": "{clear}{pause:09}太照天昼子{pause:7A}{narrow}、{c1C:12}{pause:0A}実{wide}は{c1C:17}{pause:11}{kata}カマトト{hira}で{br}{c1C:1D}{pause:0C}大嘘つきかも{sj}… {c1C:30}{pause:10}それでも信じますか？{end}",
   "max": 67,
   "kind": "text",
-  "en": "Taishoten Hiruko, |you know, |might just be playing innocent. |She could be a big fat liar... |Do you trust her even so?",
+  "en": "Taishoten Hiruko, |you know, |might just be playing innocent. |She could be a big fat liar... |Do you still trust her?",
   "status": "done",
   "notes": ""
  },
@@ -797,7 +797,7 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:13}風邪を引かないだけが{br}{c1C:18}{pause:11}取り柄らしいですよ{pause:7A}{narrow}、{c1C:2B}{pause:10}{wide}いい{kata}ン{hira}ですか{pause:7A}？{end}",
   "max": 64,
   "kind": "text",
-  "en": "Hiruko-sama's |one good point, they say, |is that she never catches a cold. You know what they say about fools... |Still sure?",
+  "en": "Hiruko-sama's |one good point, they say, |is that she never catches a cold. Of course, they say that about fools, too... |Still sure?",
   "status": "done",
   "notes": ""
  },
@@ -905,7 +905,7 @@
   "jp": "{clear}{pause:0B}神と人間でも {c1C:0D}{pause:0D}しょせんは男と女です{br}{c1C:24}{pause:12}だいたいは そんな感じで{br}{c1C:33}{pause:13}うまくいきますって{narrow}、{c1C:40}{pause:0E}{wide}はい{pause:5A}{narrow}、{c1C:44}{pause:0A}大丈夫{wide}！{wait}{end}",
   "max": 87,
   "kind": "text",
-  "en": "One's a god and one's human, |but they're still a man and a woman. |Things like that |usually work themselves out, you know. |Yep, |you'll be fine!",
+  "en": "One's a god and one's human, |but they're still a man and a woman. |That's mostly all it takes |for it to work out, you know. |Yep, |you'll be fine!",
   "status": "done",
   "notes": ""
  },
