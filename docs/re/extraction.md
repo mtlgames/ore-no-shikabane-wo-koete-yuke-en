@@ -9,7 +9,7 @@ The `dump` command writes a new script. It refuses to overwrite the existing fil
 
 ## Verified layout
 
-The 29 banks hold 27,188 rows and 531,147 bytes of strings. Counting all nine occurrences of BTLMOD
+The 29 banks hold 27,190 rows and 531,265 bytes of strings. Counting all nine occurrences of BTLMOD
 and four of CMDMOD gives 33,464 physical strings. The ledger uses hexadecimal half-open file offsets.
 For every span, text bytes (including NUL), numeric or resource data, RAM pointer words and padding
 sum to its length. Its digest pins the ordered IDs, capacities and kinds. See `tools/textrefs.py`
@@ -25,6 +25,8 @@ and fixed fields. Code, font maps, pixels and audio lie outside the script.
   in MAIN and TITLE. Keep the cell boundaries when replacing the keyboard.
 - Two additional MAIN menu labels at 0xB308C and 0xB3098 have MIPS references near 0x373B4.
   YOSHI has adoption messages at 0x4D86C and 0x4D8C4. They sit beyond the initial read-only strings.
+  So does one courtesan line, INFO 0x3BDDC (shown from code at 0x403C when a woman heads the clan) with a copy at
+  MAIN2 0x65484. A sweep of every pointer and `lui` pair of the original files (2026-12-30) found no other.
 - The battle overlays contain short numeric tables that resemble formatting commands. For example
   DMAP1 0x33F4 and 0x33FC are separate eight-byte records. The next string starts at 0x3404.
   The similar data at 0x34B4 ends just before a printf template at 0x34C4.

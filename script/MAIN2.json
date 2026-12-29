@@ -11850,5 +11850,15 @@
   "en": "",
   "status": "data",
   "notes": ""
+ },
+ {
+  "id": "MAIN2_065484",
+  "ptr": [],
+  "jp": "京へ来るとき{br}私と瓜ふたつの{br}女侍に会った！{br}名前を聞いたら{br}{name:81}！ 私の{br}本名も{name:81}{sj}…{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "Coming to the capital, I met a samurai woman, my spitting image! I asked her name... <name:81>! And my real name is <name:81>, too...",
+  "status": "done",
+  "notes": ""
  }
 ]

@@ -345,3 +345,7 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] CMDMOD_0004DC - Loyalty stat - “Loy” breaks the full-term ruling and differs from the other status panels - suggested EN: <s>{x:0F}Loyalty <n:3>
 - [x] CMDMOD_0003F8 - Discard an item - “Throw it away” differs from the command being confirmed - suggested EN: Discard
 - [x] DUEL_0624B4 - Vigor stat - “Vig” violates the glossary's full-name ruling. - suggested EN: `<s>{x:0F}Vigor <n:3>`
+- [x] INFO_000204 - Points - "pts" conflicts with the glossary's rule against abbreviations - suggested EN: %6d points
+- [x] INFO_03BDDC - Meeting a lookalike on the way to the capital - "On the road here" obscures the parallel with the other version of the encounter in INFO_000804 - suggested EN: On my way to the capital I met a samurai woman who was my spitting image! I asked her name... <name:81>! And my real name is <name:81>, too...
+- [x] INFO_000204 - Points scored - "pts" violates the glossary's full-word rule - suggested EN: %6d points
+- [x] INFO_000A50 - Her tear moles multiply whenever she cries - "Beauty mark" loses the wordplay on 泣きボクロ - suggested EN: I hate those 'tear moles' on my right cheek. Every time I cry, I get another one. Now I always turn to the right.

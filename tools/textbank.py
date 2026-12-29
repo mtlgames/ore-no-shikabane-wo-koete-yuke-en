@@ -277,6 +277,7 @@ def install(exe, modules):
     for path, data in modules.items():
         key = path.stem
         # code modules only: DUEL, GOZEN and OPEN also have a data file of the same name (pictures), not a text bank
+        # DEVMOD's strings are packed: eventtext.py
         if path.suffix != ".BIN" or key not in script.banks or key == "DEVMOD":
             continue
         if key not in done:

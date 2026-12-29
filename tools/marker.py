@@ -121,7 +121,7 @@ def stage(exe, dat):
                 raise ValueError(f"layout or copy mismatch: {target}")
             target.write_bytes(result)
             hashes[target.name] = hashlib.sha256(result).digest()
-    if len(ledger) - 1 + sum(excluded.values()) != 27188:
+    if len(ledger) - 1 + sum(excluded.values()) != 27190:
         raise ValueError("source inventory changed, reconcile with the extraction ledger")
     QA.mkdir(parents=True, exist_ok=True)
     for name, lines in (("ids", ledger), ("text", exported), ("excluded", omissions)):

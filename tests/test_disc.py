@@ -56,6 +56,71 @@ def test_a_second_occurrence_of_an_exempt_phrase_fails():
                                                "'俺の屍を越えてゆけ'"]
 
 
-def test_the_short_pass_reports_only_what_text_looks_like():
-    assert writes.common_japanese("桝田".encode("cp932")) and writes.common_japanese("よしこ".encode("cp932"))
-    assert not writes.common_japanese("瑳晢".encode("cp932"))  # second-level kanji: data
+BASE = 0x800B79F0
+MAIN = ROOT / "work/dat/ORE2/MAIN.BIN"
+
+
+def scan(tmp_path, data, name="ORE2/X.BIN"):
+    """What the verifier's own scan reports for one program file, as {offset: text}."""
+    path = tmp_path / Path(name).name
+    path.write_bytes(data)
+    return {at: text for _, at, _, text in writes.japanese_runs({name: path})}
+
+
+def module(*strings, pointers=()):
+    """A program file: strings at offsets, and pointer words from 0x800 on."""
+    data = bytearray(0x1000)
+    for at, raw in strings:
+        data[at:at + len(raw)] = raw
+    for i, target in enumerate(pointers):
+        data[0x800 + 4 * i:0x804 + 4 * i] = (BASE + target).to_bytes(4, "little")
+    return data
+
+
+def test_the_scan_reads_the_file_it_is_given(tmp_path):
+    name, title = "桝田".encode("cp932") + b"\0", "俺の屍を越えてゆけ".encode("cp932") + b"\0"
+    assert scan(tmp_path, module((0x100, title))) == {0x100: "俺の屍を越えてゆけ"}  # prose needs no pointer
+    assert scan(tmp_path, module((0x100, name))) == {}
+    assert scan(tmp_path, module((0x100, name), pointers=[0x100])) == {0x100: "桝田"}
+    # a lui / addiu pair is a pointer too: lui a0,0x800B; addiu a0,a0,0x7AF0
+    code = (0x3C04800B).to_bytes(4, "little") + (0x24847AF0).to_bytes(4, "little")
+    assert scan(tmp_path, module((0x100, name), (0x400, code))) == {0x100: "桝田"}
+    table = "一乙七丁九了二人入八刀力十又下三" * 60  # kanji only, longer than any line
+    raw = table.encode("cp932") + b"\0"
+    long = bytearray(raw.rjust(0x1000 + len(raw), b"\0")) + bytes(4 - len(raw) % 4) + (BASE + 0x1000).to_bytes(4, "little")
+    assert scan(tmp_path, long)[0x1000].startswith("一乙七丁")
+    # second-level kanji are data that happens to decode
+    assert scan(tmp_path, module((0x100, "瑳晢".encode("cp932") + b"\0"), pointers=[0x100])) == {}
+
+
+def test_the_scan_sees_text_mixed_with_codes(tmp_path):
+    mixed = b"%d" + "発見".encode("cp932") + b"\n(" + "行動".encode("cp932") + b" %d)\0"
+    assert scan(tmp_path, module((0x100, mixed), pointers=[0x100])) == {0x102: "発見", 0x108: "行動"}
+    # the game's own encoding: one byte a kana, codes in between
+    line = b"\x0a\x0c\x0a" + "忘レタヨ".translate(str.maketrans("レタヨ", "ﾚﾀﾖ")).encode("cp932") + b"\x04" \
+        + "ﾓｳﾋﾄﾘ".encode("cp932") + b"\x09\0"
+    found = scan(tmp_path, module((0x100, line), pointers=[0x100]))
+    assert list(found) == [0x103] and "ﾓｳﾋﾄﾘ" in found[0x103]
+
+
+def test_the_scan_passes_over_english_and_its_codes(tmp_path):
+    english = b"\x0a\x0c\x1bSomebody,\xa0\x1c\x09\x0c\x15please!\x09\0"
+    name = b"\x1d\x93\xfa\x96\x7b\0"  # a coded name whose units would decode as kanji
+    stub = b"\x1a\x93\xfa\0"
+    assert scan(tmp_path, module((0x100, english), (0x140, name), (0x180, stub), pointers=[0x100, 0x140, 0x180])) == {}
+
+
+@pytest.mark.skipif(not MAIN.exists(), reason="needs the extracted disc (work/)")
+def test_text_only_the_build_adds_is_found(tmp_path):
+    """In a real module: a second copy of a reviewed phrase, a name, and a pointer to kanji that were there already."""
+    data = MAIN.read_bytes()
+    before = scan(tmp_path, data, "ORE2/MAIN.BIN")
+    title = data[0x193DC:0x193DC + 18]
+    assert title.decode("cp932") == "俺の屍を越えてゆけ" and 0x446FD not in before
+    for added, text in ((title, "俺の屍を越えてゆけ"), ("桝田".encode("cp932"), "桝田")):
+        at = len(data) + 3 & ~3
+        built = data.ljust(at, b"\0") + (added + b"\0").ljust(20, b"\0") + (BASE + at).to_bytes(4, "little")
+        after = scan(tmp_path, built, "ORE2/MAIN.BIN")
+        assert after.pop(at) == text and after == before
+    raw = data.ljust(len(data) + 3 & ~3, b"\0") + (BASE + 0x446FD).to_bytes(4, "little")
+    assert set(scan(tmp_path, raw, "ORE2/MAIN.BIN")) - set(before) == {0x446FD}

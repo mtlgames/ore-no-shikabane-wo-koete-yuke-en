@@ -19,6 +19,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from struct import unpack_from
 
@@ -26,16 +27,19 @@ import numpy as np
 
 import creditroll
 import engtext
+import eventtext
 import gfx
 import gfx_faces
 import insert
 import journal
+import leftover
 import marsmovie
 import namecode
 import nameentry
 import oredat
 import pilot
 import textbank
+import textrefs
 import vwf
 from skill import SKILL
 from textrefs import BASE, EXE
@@ -46,7 +50,7 @@ DISC, DAT = ROOT / "work/disc", ROOT / "work/dat"
 DUMP = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe"
 # code and tables the hooks replace, as addresses: tools/asm/vwf.asm and tools/asm/bank.asm
 EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB94, 8), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x8001B5E8, 4),
-            (0x80017B30, 4), (0x8001DD34, 4), (0x8002ACF0, 8), (0x80049E6C, 35 * 32), (0x80011994 + 4 * 0x1D, 4),
+            (0x80017B30, 4), (0x8001DD34, 4), (0x8002ACF0, 8), (0x8002CFCC, 4), (0x80049E6C, 35 * 32), (0x80011994 + 4 * 0x1D, 4),
             (textbank.CARD_NAME, textbank.VARIANTS * 32), (textbank.GLYPHS + vwf.BASE, textbank.VARIANTS * 2),
             (0x80049B4C, 0x80049E6C - 0x80049B4C),  # reel_full, panel_wrap and their neighbours, over kanji glyphs
             (textbank.GLYPHS + vwf.BASE - 2 * textbank.STORY_FIRST, 2 * textbank.STORY),
@@ -67,7 +71,11 @@ def places(script, pictures, name, data):
     if exe:
         out["font"] = exe_spans() + [(vwf.FONT, 192 * 16)] + [(vwf.DISPATCH + 4 * b, 4) for b in range(32, 127)]
     bank = out["text bank"] = exe_spans() if exe else []
-    if key in script.banks:
+    if exe:
+        out["event text"] = [(eventtext.DISPATCH, 4)]
+    if key == eventtext.KEY:
+        out["event text"] = [(at, room) for at, room, _ in script.strings(key)]
+    elif key in script.banks:
         bank += [(at, room) for at, room, _ in script.strings(key)]
     if key:
         bank += [(m.start(), 8) for m in re.finditer(re.escape(textbank.CARD_COPY), data)]
@@ -117,10 +125,12 @@ def check_journal(log, originals, script, sizes):
     owner = {name: {} for name in originals}  # byte -> the writer that last changed it
     for writer, name, start, end, _, new in log.writes:
         before = len(originals[name])
-        if start >= before:  # growth: only the text bank, once, exactly the bank and its alignment
+        if start >= before:  # growth: only a module's text, once, exactly the bank and its alignment
             key = Path(name).stem
-            want = (before + 3 & ~3) - before + sizes.get(key, -1 << 30)
-            if writer != "text bank" or start != before or end - start != want:
+            grower, want = "text bank", (before + 3 & ~3) - before + sizes.get(key, -1 << 30)
+            if key == eventtext.KEY:
+                grower, want = "event text", eventtext.REGION - before
+            if writer != grower or start != before or end - start != want:
                 bad.append(f"{name}: {writer} grew the file by {end - start} bytes at {start:#x}")
             continue
         inside = np.zeros(end - start, bool)
@@ -229,11 +239,18 @@ def check_strings(leaf, exe, log):
     textbank.hooks(bytearray((DISC / "SCPS_100.74").read_bytes()))
     later = {}  # bytes a later step rewrote on purpose (name rows' columns)
     for writer, name, start, end, *_ in log.writes:
-        if writer not in ("font", "pictures", "text bank"):
+        if writer not in ("font", "pictures", "text bank", "event text"):
             later.setdefault(name, []).append((start, end))
     files = {path.stem: f"{path.parent.name}/{path.name}" for path in DAT.glob("*/*.BIN")
              if path.stem in script.banks}
-    bad, followed = [], 0
+    bad, followed, checked = [], 0, {eventtext.KEY}
+    events = leaf(files[eventtext.KEY])
+    for at, room, raw in script.strings(eventtext.KEY):
+        followed += 1
+        if eventtext.unpack(events, at) != raw:
+            bad.append(f"{eventtext.KEY}_{at:06X} does not unpack to its English")
+    if unpack_from("<I", exe, eventtext.DISPATCH)[0] != BASE + eventtext.END or len(events) != eventtext.REGION:
+        bad.append("code 1E does not lead to the routine behind DEVMOD")
     for i, module in enumerate(textbank.MODULES):
         source, size, _ = unpack_from("<III", exe, textbank.TABLE + 12 * i)
         if module not in files:
@@ -242,6 +259,7 @@ def check_strings(leaf, exe, log):
         bank = own[source - BASE:source - BASE + size] if size else b""
         keys = [EXE, *textbank.UNDER.get(module, textbank.OVERLAYS.get(module, ())), module]
         for key in keys:
+            checked.add(key)
             name = EXE if key == EXE else files[key]
             data = exe if key == EXE else leaf(name)
             base = vwf.BASE if key == EXE else BASE
@@ -261,6 +279,8 @@ def check_strings(leaf, exe, log):
                     got = None
                 if got != raw:
                     bad.append(f"{module}: {key}_{at:06X} does not reach its English")
+    bad += [f"{key}: its translated strings are in no module's text" for key in sorted(set(script.banks) - checked)
+            if script.strings(key)]
     for key in textbank.POOLS:
         data = leaf(files[key])
         original = (DAT / files[key]).read_bytes()
@@ -278,11 +298,11 @@ def check_strings(leaf, exe, log):
     return bad
 
 
-def jp_left(path, original, *extra):
-    """[(offset, what, text)] of the skill's jp_left.py: `what` is the run's size ("12B") or "spaced"."""
-    run = subprocess.run([sys.executable, "-X", "utf8", SCRIPTS / "jp_left.py", path, "--orig", original, "--sjis",
-                          "--limit", "0", *extra], capture_output=True, text=True, encoding="utf8",
-                         stdin=subprocess.DEVNULL)
+def jp_left(path):
+    """[(offset, what, text)] of the skill's jp_left.py: `what` is the run's size ("12B") or "spaced". Every run of the
+    file counts, changed by the build or not."""
+    run = subprocess.run([sys.executable, "-X", "utf8", SCRIPTS / "jp_left.py", path, "--sjis", "--limit", "0"],
+                         capture_output=True, text=True, encoding="utf8", stdin=subprocess.DEVNULL)
     lines = run.stdout.strip().splitlines()
     if not lines or "Japanese runs" not in lines[-1]:
         raise ValueError(f"jp_left.py {path}: {run.stdout}{run.stderr}")
@@ -295,33 +315,32 @@ def jp_left(path, original, *extra):
     return out
 
 
-def common_japanese(raw):
-    """Only kana and the first level of the kanji: what game text is written in. Data that happens to decode mostly
-    lands on rare kanji."""
-    codes = [raw[i] << 8 | raw[i + 1] for i in range(0, len(raw), 2)]
-    return all(0x829F <= c <= 0x8396 or 0x889F <= c <= 0x9872 for c in codes)
-
-
-def short_runs(name, path, original, slots):
-    """The second pass: kana-free and short runs (names, labels), where the game can show them: the run starts where a
-    pointer word of the file or a script row does, ends at a control byte and is written in common characters. The
-    EXE from textbank.HI on lies under the modules and is never shown."""
-    data = original.read_bytes()
+def reached(name, data, addresses):
+    """leftover.py's pass: what `addresses`, read from the built files, and the script's rows lead to in `data`. The EXE
+    from textbank.HI on lies under the modules and is never shown."""
     exe = name == "SCPS_100.74"
-    base = vwf.BASE if exe else BASE
-    starts = {unpack_from("<I", data, at)[0] - base for at in range(0, len(data) - 3, 4)}
-    script = ROOT / f"script/{textbank.EXE if exe else Path(name).stem}.json"
-    if script.exists():
-        starts |= {int(r["id"].rsplit("_", 1)[1], 16) for r in json.loads(script.read_text(encoding="utf8"))}
-    slots.write_text("".join(f"0 {at:X}\n" for at in starts if 0 <= at < len(data)))
-    out = []
-    for at, what, text in jp_left(path, original, "--kanji-runs", "--min", "2", "--slots", slots):
-        if what == "spaced" or at not in starts or exe and at >= textbank.HI:
-            continue
-        size = int(what[:-1])
-        if data[at + size] < 0x20 and common_japanese(data[at:at + size]):
-            out.append((at, what, text))
-    return out
+    key = textbank.EXE if exe else Path(name).stem
+    starts = {address - textrefs.base(key) for address in addresses}
+    starts |= {at for at in rows(key) if not leftover.in_name(data, at)}  # the name pools were laid out again
+    return leftover.found(data, {at for at in starts if not exe or at < textbank.HI})
+
+
+def rows(key):
+    """Where the script's strings began in the original file."""
+    script = ROOT / f"script/{key}.json"
+    if not script.exists():
+        return set()
+    return {int(r["id"].rsplit("_", 1)[1], 16) for r in json.loads(script.read_text(encoding="utf8"))}
+
+
+def packed(name, data):
+    """[(start, end)] of the event text in a built DEVMOD: codes, not characters. check_strings unpacks every line."""
+    pieces = []
+    if Path(name).stem == eventtext.KEY and len(data) == eventtext.REGION:
+        for at in rows(eventtext.KEY):
+            if data[at] == eventtext.CODE:
+                eventtext.unpack(data, at, pieces)
+    return pieces
 
 
 def reviewed_runs():
@@ -343,17 +362,25 @@ def unreviewed(found, reviewed):
                for name, at, what, text in sorted(set(reviewed) - keys)])
 
 
-def japanese_runs(paths, originals, tmp):
-    found = []
-    for name, path in paths.items():
-        runs = jp_left(path, originals[name]) + short_runs(name, path, originals[name], tmp / "slots.txt")
-        found += [(name, *run) for run in runs]
-    return sorted(set(found))
+def japanese_runs(paths):
+    """Every run in the files {name: path} as they are; nothing is looked up in the original disc. Any program may
+    point into the EXE, so its strings are reached from all of them."""
+    data = {name: path.read_bytes() for name, path in paths.items()}
+    targets = {name: leftover.targets(raw) for name, raw in data.items()}
+    everything = set().union(*targets.values())
+    with ThreadPoolExecutor(8) as pool:
+        prose = dict(zip(paths, pool.map(jp_left, paths.values())))
+    found = set()
+    for name, raw in data.items():
+        runs = prose[name] + reached(name, raw, everything if name == "SCPS_100.74" else targets[name])
+        codes = packed(name, raw)
+        found |= {(name, *run) for run in runs if not any(start <= run[0] < end for start, end in codes)}
+    return sorted(found)
 
 
-def check_japanese(paths, originals, tmp):
-    """Japanese left unchanged in a program file, against the reviewed list."""
-    found = japanese_runs(paths, originals, tmp)
+def check_japanese(paths):
+    """Japanese in a built program file, against the reviewed list."""
+    found = japanese_runs(paths)
     print(f"{len(paths)} program files scanned, {len(found)} Japanese runs")
     return unreviewed(found, reviewed_runs())
 
@@ -430,8 +457,7 @@ def check_disc(cue, tmp, log, disc, dat):
     bad += check_strings(lambda name: exe if name == textbank.EXE else leaf(name), exe, log)
     programs = {name: out / "dat" / name for name in leaves if name.endswith(".BIN")}
     programs["SCPS_100.74"] = out / "disc/SCPS_100.74"
-    originals = {name: DISC / name if name == "SCPS_100.74" else DAT / name for name in programs}
-    bad += check_japanese(programs, originals, tmp)
+    bad += check_japanese(programs)
     return bad
 
 
@@ -445,7 +471,7 @@ def main():
         bad += check_boxes(tmp)
         if disc_path:
             bad += check_disc(disc_path.resolve(), tmp, log, disc, dat)
-    print("\n".join(bad[:60]))
+    print("\n".join(bad))
     print(f"{len(bad)} problems")
     return 1 if bad else 0
 

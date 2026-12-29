@@ -8,6 +8,8 @@
 --                            home dialogue box, one page per circle press (FILE:OFFSET under work/dat or work/disc)
 --   --var "POKE='80062144:1D8A93,...'"  bytes written to RAM as the scene is entered (ADDRESS:HEX, a NUL added):
 --                            long names for width checks (tools/debug/longnames.py)
+--   --var "EVENT=0xA7DC"     with a dungeon scene: plays this event once the floor has faded in (the file
+--                            offset of its function in DEVMOD.BIN; which dungeon starts which: tools/debug/events.tsv)
 --   scene_states.py also passes SCENE_FLAG/SCENE_VAL: the dispatcher byte the scene must end in.
 local ffi = require("ffi")
 
@@ -173,10 +175,37 @@ local SKIP = { 0x800BD914, 0x800BD944 }
 local RECORD_PTR, RECORD = 0x8016A3A8, 0x800C9928
 local VIEW_BUF = 0x801BA000 -- above the home heap's peak and below the English build's text bank (docs/re/english.md)
 
+-- DMAPn.BIN, the same in all nine: the field loop calls the function at +0x50 of the object TOUCHED points to. The
+-- code here goes over the menu opener's and plays the event as the game's own callers do: stop the field, load DEVMOD
+-- and call the function (RUN_EVENT), start the field again.
+local OPEN_MENU, OPEN_WORD, TOUCHED, MODULE = 0x8012AFD8, 0x27BDFFE0, 0x8013F354, 0x800B79F0
+local function play_event(offset, arg)
+  local fn = MODULE + offset
+  local function jal(a) return 0x0C000000 + (a % 0x10000000) / 4 end
+  local code = { 0x27BDFFE8, 0xAFBF0010, jal(0x80130FE4), 0, jal(0x8002D174), 0,
+                 0x3C040000 + math.floor(fn / 0x10000), 0x34840000 + fn % 0x10000, 0x34050000 + (arg or 0),
+                 jal(0x8012DD64), 0x34060001, jal(0x8002D1A8), 0, jal(0x80019A84), 0x24040002, jal(0x80131010), 0,
+                 jal(0x8011F364), 0 }
+  for i, w in ipairs(code) do word(OPEN_MENU + 4 * (i - 1))[0] = w end
+  local slot = OPEN_MENU + 4 * #code
+  word(slot)[0] = OPEN_MENU
+  word(TOUCHED)[0] = slot - 0x50
+  PCSX.invalidateCache()
+end
+
 if driving then press("4500 -;6 start") end
 
 local patched, warped, viewing, last, ok_last = false, not driving, false, nil, nil
+local event_set, event_at = false, nil
 L.on_frame(function(n)
+  if EVENT and warped and not event_set and word(OPEN_MENU)[0] == OPEN_WORD and word(OPEN_MENU + 4)[0] == 0x24040001 then
+    event_at = event_at or n + 700 -- the floor has faded in
+  end
+  if event_at and n == event_at then
+    play_event(EVENT, EVENT_ARG)
+    event_set = true
+    L.log(string.format("EVENT %x frame %d", EVENT, n))
+  end
   if want and not patched and word(MENU_CALL)[0] == MENU_JAL and word(MODE_LI)[0] == MODE_LI_OLD then
     word(MENU_CALL)[0] = QUICK_JUMP
     word(MENU_CALL + 4)[0] = 0

@@ -274,6 +274,9 @@ empty:
 .org 0x8001DD34                 ; sprintf: a stubbed format string (the delay slot keeps sw a2,8(sp))
     j sprintf_hook
 
+.org 0x8002CFCC                 ; the voiced-line player's scratch allocation
+    jal speak_text
+
 .org 0x8002ACF0                 ; InitHeap_dat
     j heap_hook
     nop
@@ -477,7 +480,7 @@ heap_hook:                      ; a0 = start, a1 = size
     j 0x8002ACF8
     sw s0, 0x10(sp)
 
-name_code:                      ; 1D u.. 00: spell the name out and print it as a sub-string, or in two tiny rows
+name_code:                     ; 1D u.. 00: spell the name out and print it as a sub-string, or in two tiny rows
     lui v0, hi(CURSOR)
     jal name_decode
     lw a1, lo(CURSOR)(v0)
@@ -1247,5 +1250,30 @@ tiny_draw:                      ; v0 = the width tiny_fit returned: print its sl
     lw s1, 0x14(sp)
     jr ra
     addiu sp, sp, 0x20
+
+; The voiced-line player (8002CF98) copies the line first and reads its codes: it takes the wait 09 out, to ask for
+; the button only after the voice has ended. From a stub it would copy the stub, whose digits may be 09, and never see
+; the wait. Stands in for the player's scratch allocation: s0 = the line. The interpreter's step (print_line_one)
+; follows a stub or unpacks a 1E line (tools/asm/event.asm) and leaves the cursor on the text; every print starts by
+; resetting the sub-string level this adds to. None of the codes' routines changes t9.
+speak_text:
+    lbu t3, 0(s0)
+    li t4, 0x1A
+    beq t3, t4, @@follow
+    li t4, 0x1B
+    beq t3, t4, @@follow
+    li t4, 0x1E
+    bne t3, t4, @@go
+@@follow:
+    lui t0, hi(CURSOR)
+    move t9, ra
+    jal 0x8001E884
+    sw s0, lo(CURSOR)(t0)
+    lui t0, hi(CURSOR)
+    lw s0, lo(CURSOR)(t0)
+    move ra, t9
+@@go:
+    j 0x8002BAFC
+    li a0, 0x100
 .endarea
 .close

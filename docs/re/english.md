@@ -57,11 +57,25 @@ a long string leaves a stub in its own place, and the interpreter follows it as 
   `insert.MEASURED`). Some dungeon labels had the Japanese byte count in the code instead (`insert.relabel`).
   The BIOS string calls are A0 stubs: `strlen` is `0x800418EC` (`tools/sym.py --retail` names them one slot off).
 - Hooks and the module table lie over the 35 small kanji of the 16x16 font (`0x80049E6C`), printed no more.
-- EXE strings from file offset `0xA81F0` up are stale copies under the modules, and `DEVMOD` is developer code: both
-  stay Japanese.
+- EXE strings from file offset `0xA81F0` up are stale copies under the modules and stay Japanese.
+- The voiced-line player (`0x8002CF98`) copies a line into a 256-byte scratch buffer first and reads its codes: it takes
+  the wait `09` out and asks for the button after the voice has ended. It must never see a stub (whose digits may be
+  `09`) or packed text, so its scratch allocation is hooked (`speak_text`) to follow them first. `tests/test_voiced.py`
+  runs it over every voiced line.
 - Room above the data heap was measured with a first-month family (`tools/debug/heap.lua`, under `--debugger`):
   dungeons 45 KB (banks of 38 KB), `MAIN` 166 KB (132 KB), `TITLE` 60 KB (35 KB), others far more. Late-game
   families load more faces: phase 8's stress saves have to run the probe again.
+
+## Dungeon events (`tools/eventtext.py`, `tools/asm/event.asm`; verified on screen)
+
+`DEVMOD` is the dungeon **ev**ent module, not developer code: Kitsuto's talks, the bosses, the story in the dungeons
+(525 lines). A dungeon loads one of three modules over the first 180,224 bytes of its own: `BTLMOD`, `CMDMOD` or
+`DEVMOD` (table at `0x80136980`, loader `0x80120C28`; `0x8012DD64` loads `DEVMOD` and calls the event function in `a0`).
+The English needs 53 KB where the Japanese had 34; the region has 2.8 KB behind the module and the dungeons' banks are
+full. So the lines are packed by byte pairs: code `1E`, then codes the text never uses, each standing for two others.
+A packed line fills its own place and goes on, after a link code and a two-byte place, in what other lines left over.
+The routine and its pair table lie behind the module and unpack a line into one of four 192-byte buffers there. If the
+event text grows past the room, `tools/eventtext.py` stops the build ("does not fit, even packed").
 
 ## Names (`tools/namecode.py`, `bank.asm`; verified in a new game, save and load)
 

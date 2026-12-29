@@ -1,45 +1,128 @@
 file	offset	size	text	why it stays
 ORE1/BTLMOD.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/BTLMOD.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/BTLMOD.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/BTLMOD.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/BTLMOD.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/BTLMOD.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/BTLMOD.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/BTLMOD.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
-ORE1/DEVMOD.BIN	EE08	8B	瑳晢動ベ	binary data read as Shift-JIS; DEVMOD is the developer module
-ORE1/DEVMOD.BIN	15CB2	8B	袋邁逑お	binary data read as Shift-JIS; DEVMOD is the developer module
+ORE1/BTLMOD.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (by the dungeon and GOZEN modules this overlay serves)
+ORE1/DEVMOD.BIN	EE08	8B	瑳晢動ベ	packed binary data read as Shift-JIS
+ORE1/DEVMOD.BIN	15CB2	8B	袋邁逑お	packed binary data read as Shift-JIS
 ORE1/DMAP1.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP1.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP1.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP1.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP1.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP1.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP1.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP1.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP1.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP2.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP2.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP2.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP2.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP2.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP2.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP2.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP2.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP2.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP2.BIN	8888F	12B	ひき死んでる	developer diagnostic (kappa bookkeeping), printed to the console only
 ORE1/DMAP2.BIN	888B0	14B	でない河童番号	developer diagnostic (kappa bookkeeping), printed to the console only
 ORE1/DMAP3.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP3.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP3.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP3.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP3.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP3.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP3.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP3.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP3.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP4.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP4.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP4.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP4.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP4.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP4.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP4.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP4.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP4.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP4.BIN	45532	10B	ｿｯ ｲｯ ｰｯ	a run of image bytes; the word that equals its address is image data too
 ORE1/DMAP5.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP5.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP5.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP5.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP5.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP5.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP5.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP5.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP5.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP6.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP6.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP6.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP6.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP6.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP6.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP6.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP6.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP6.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP7.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP7.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP7.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP7.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP7.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP7.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP7.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP7.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP7.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP8.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP8.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP8.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP8.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP8.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP8.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP8.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP8.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP8.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP9.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP9.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP9.BIN	463	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP9.BIN	490	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP9.BIN	49C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE1/DMAP9.BIN	1DF4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE1/DMAP9.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE1/DMAP9.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP9.BIN	3768	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE2/BTLMOD2.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE2/BTLMOD2.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE2/BTLMOD2.BIN	1E7	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE2/BTLMOD2.BIN	214	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE2/BTLMOD2.BIN	220	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE2/BTLMOD2.BIN	1B78	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE2/BTLMOD2.BIN	2B69	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE2/BTLMOD2.BIN	2C79	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE2/BTLMOD2.BIN	34EC	10B	技の火比較	developer diagnostic, printed to the console only (by the dungeon and GOZEN modules this overlay serves)
+ORE2/BTLMOD2.BIN	9B09	4B	奪憲	MIPS code reached by a jump table, read as text
+ORE2/BTLMOD2.BIN	9B21	4B	奪功	MIPS code reached by a jump table, read as text
+ORE2/BTLMOD2.BIN	9B39	4B	奪月	MIPS code reached by a jump table, read as text
+ORE2/FIELD.BIN	28740	10B	ﾐﾐI|.ﾀﾐ,Zﾁ	image or packed data read as text
+ORE2/FIELD.BIN	38F1D	8B	じ瑶璞鉚	image or packed data read as text
+ORE2/FIELD.BIN	48AE0	8B	ち洙亂喙	image or packed data read as text
+ORE2/FIELD.BIN	4C8DD	8B	麹詩撃テ	image or packed data read as text
 ORE2/FIELD.BIN	C0E58	8B	瑳晢動ベ	binary data read as Shift-JIS, not text
 ORE2/GOZEN.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE2/GOZEN.BIN	E8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE2/GOZEN.BIN	1E7	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE2/GOZEN.BIN	214	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE2/GOZEN.BIN	220	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE2/GOZEN.BIN	1B78	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE2/GOZEN.BIN	2B69	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE2/GOZEN.BIN	2C79	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE2/GOZEN.BIN	34EC	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
+ORE2/GOZEN.BIN	9B09	4B	奪憲	MIPS code reached by a jump table, read as text
+ORE2/GOZEN.BIN	9B21	4B	奪功	MIPS code reached by a jump table, read as text
+ORE2/GOZEN.BIN	9B39	4B	奪月	MIPS code reached by a jump table, read as text
 ORE2/GOZEN.BIN	70F5F	8B	ら檎褐陌	binary data (picture bytes) read as Shift-JIS
 ORE2/GOZEN.BIN	71687	8B	仭頑撃ら	binary data (picture bytes) read as Shift-JIS
 ORE2/GOZEN.BIN	72B61	8B	娚リ嫡じ	binary data (picture bytes) read as Shift-JIS
@@ -51,47 +134,114 @@ ORE2/GOZEN.BIN	75CC2	8B	ぱ鄙謖橿	binary data (picture bytes) read as Shift-J
 ORE2/GOZEN.BIN	763FA	8B	ヲ韓窒中	binary data (picture bytes) read as Shift-JIS
 ORE2/GOZEN.BIN	77D2E	8B	じ繁履寨	binary data (picture bytes) read as Shift-JIS
 ORE2/GOZEN.BIN	7AB4A	8B	窒跳ぱ韜	binary data (picture bytes) read as Shift-JIS
+ORE2/MAIN.BIN	891B	12B	の健康度回復	developer diagnostic, printed to the console only (each caller checked)
+ORE2/MAIN.BIN	F4F8	134B	ﾏh音読ﾐn探ｼﾃｸkｻｲ   ｱ ｲ ｳ ｴ ｵ  ｶ ｷ ｸ ｹ ｺ   ｻ	the kanji search's prompt and list of first sounds; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	F97C	10B	麻 (ｱｻｶﾝﾑﾘ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	F9AC	8B	鬼 (ｷﾆｮｳ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	F9F4	9B	革 (ｶｸﾉｶﾜ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	FA60	9B	酉 (ﾋﾖﾐﾄﾘ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	FA6C	9B	辰 (ｼﾝﾉﾀﾂ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	FA9C	9B	走 (ｿｳﾆｮｳ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	FB58	8B	舛 (ﾏｲｱｼ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	FBB4	8B	而 (ｼｶｼﾃ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	FC6C	8B	用 (ﾓﾁｲﾙ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	FC78	8B	生 (ｳﾏﾚﾙ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE2/MAIN.BIN	FF98	8B	士 (ｻﾑﾗｲ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
 ORE2/MAIN.BIN	193DC	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE2/MAIN.BIN	5302E	10B	ｾｧｾ{ｱｦ:ｳｳﾜ	image or packed data read as text
 ORE2/MAIN.BIN	893B9	8B	行霞狎も	binary data read as Shift-JIS, not text
+ORE2/MAIN.BIN	ABCDC	96B	アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤヰユヱヨ	the Japanese kana board's characters; the letter entry has its own board (tools/nameentry.py)
+ORE2/MAIN.BIN	ABD40	58B	ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポャュョッ	the Japanese kana board's characters; the letter entry has its own board (tools/nameentry.py)
+ORE2/MAIN.BIN	ABE40	5930B	亜唖娃阿哀愛挨姶逢葵茜穐悪握渥旭葦芦鯵梓圧斡扱宛姐虻飴絢綾鮎或粟袷安庵按暗案闇鞍	the kanji search's character table; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
 ORE2/MAIN.BIN	AD6E8	5930B	一乙七丁乃九了二人入八刀力十卜又下三丈万与上丸之久及也乞亡凡刃勺千叉口土士夕大女	the kanji search's character table; the Latin entry replaces that search, nothing reads it
 ORE2/MAIN.BIN	AEEE4	6756B	一七丁下三丈万与上不丑世丙丘且丞並旦平再而百吏両更画歪爾中串弗丸之丹主刃以永良乃	the kanji search's character table; the Latin entry replaces that search, nothing reads it
 ORE2/MAIN.BIN	B1A1C	42B	漢字かなカナ外戻る進む全消終了委任決定削除	the kana board's command string; the Latin entry's rail reads 123/ABC/abc/Auto/Delete/Clear/Done (seen)
 ORE2/MAIN.BIN	B33E0	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE2/MAIN.BIN	B35C1	4B	邑荘	image or packed data read as text
 ORE2/MAIN2.BIN	CD74A	8B	ョ訣獄陶	binary data read as Shift-JIS, not text
 ORE2/MAIN2.BIN	CEE62	8B	ョ訣獄陶	binary data read as Shift-JIS, not text
 ORE2/MAIN2.BIN	E1B09	8B	ペ申懽汾	binary data read as Shift-JIS, not text
 ORE3/BTL.BIN	1C433	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE3/BTL.BIN	1C4D8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE3/BTL.BIN	1C853	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE3/BTL.BIN	1C880	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE3/BTL.BIN	1C88C	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE3/BTL.BIN	1E1E4	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE3/BTL.BIN	1F1D5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE3/BTL.BIN	1F2E5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE3/BTL.BIN	1FB58	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
 ORE3/DUEL.BIN	33	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE3/DUEL.BIN	D8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	1D7	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	204	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	210	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	721	4B	敵リ	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	72B	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	735	4B	優先	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	73A	4B	敵リ	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	744	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	F65	10B	奥義健康度	developer diagnostic, printed to the console only (each caller checked)
+ORE3/DUEL.BIN	1C44	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE3/DUEL.BIN	2B2D	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE3/DUEL.BIN	2C31	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
 ORE3/DUEL.BIN	6246C	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
 ORE3/DUEL.BIN	6B4F0	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
 ORE3/END.BIN	69C	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/END.BIN	44A10	4B	天迭	image or packed data read as text
 ORE3/END.BIN	484F4	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/END.BIN	486D5	4B	邑荘	image or packed data read as text
 ORE3/INFO.BIN	44EB	8B	ペ民碍趨	binary data read as Shift-JIS, not text
 ORE3/OPEN.BIN	21A53	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE3/OPEN.BIN	21AF8	4B	行動	developer diagnostic, printed to the console only (each caller checked)
+ORE3/OPEN.BIN	21E73	4B	ン目	developer diagnostic, printed to the console only (each caller checked)
+ORE3/OPEN.BIN	21EA0	6B	ティリ	developer diagnostic, printed to the console only (each caller checked)
+ORE3/OPEN.BIN	21EAC	4B	発見	developer diagnostic, printed to the console only (each caller checked)
+ORE3/OPEN.BIN	23804	12B	タ番号未定義	developer diagnostic, printed to the console only (each caller checked)
 ORE3/OPEN.BIN	247F5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
 ORE3/OPEN.BIN	24905	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE3/OPEN.BIN	25178	10B	技の火比較	developer diagnostic, printed to the console only (each caller checked)
+ORE3/TITLE.BIN	304C	134B	ﾏh音読ﾐn探ｼﾃｸkｻｲ   ｱ ｲ ｳ ｴ ｵ  ｶ ｷ ｸ ｹ ｺ   ｻ	the kanji search's prompt and list of first sounds; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	34D0	10B	麻 (ｱｻｶﾝﾑﾘ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	3500	8B	鬼 (ｷﾆｮｳ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	3548	9B	革 (ｶｸﾉｶﾜ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	35B4	9B	酉 (ﾋﾖﾐﾄﾘ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	35C0	9B	辰 (ｼﾝﾉﾀﾂ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	35F0	9B	走 (ｿｳﾆｮｳ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	36AC	8B	舛 (ﾏｲｱｼ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	3708	8B	而 (ｼｶｼﾃ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	37C0	8B	用 (ﾓﾁｲﾙ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	37CC	8B	生 (ｳﾏﾚﾙ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
+ORE3/TITLE.BIN	3AEC	8B	士 (ｻﾑﾗｲ	a kanji search entry, a character and its reading; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
 ORE3/TITLE.BIN	4D60	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
 ORE3/TITLE.BIN	47212	8B	掫が匍梧	binary data read as Shift-JIS, not text
+ORE3/TITLE.BIN	81400	96B	アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤヰユヱヨ	the Japanese kana board's characters; the letter entry has its own board (tools/nameentry.py)
+ORE3/TITLE.BIN	81464	58B	ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポャュョッ	the Japanese kana board's characters; the letter entry has its own board (tools/nameentry.py)
+ORE3/TITLE.BIN	81564	5930B	亜唖娃阿哀愛挨姶逢葵茜穐悪握渥旭葦芦鯵梓圧斡扱宛姐虻飴絢綾鮎或粟袷安庵按暗案闇鞍	the kanji search's character table; the letter entry replaces that search (tools/nameentry.py), nothing reaches it
 ORE3/TITLE.BIN	82E0C	5930B	一乙七丁乃九了二人入八刀力十卜又下三丈万与上丸之久及也乞亡凡刃勺千叉口土士夕大女	the kanji search's character table; the Latin entry replaces that search, nothing reads it
 ORE3/TITLE.BIN	84608	6756B	一七丁下三丈万与上不丑世丙丘且丞並旦平再而百吏両更画歪爾中串弗丸之丹主刃以永良乃	the kanji search's character table; the Latin entry replaces that search, nothing reads it
 ORE3/TITLE.BIN	87140	42B	漢字かなカナ外戻る進む全消終了委任決定削除	the kana board's command string; the Latin entry's rail reads 123/ABC/abc/Auto/Delete/Clear/Done (seen)
 ORE3/TITLE.BIN	875A4	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/TITLE.BIN	87785	4B	邑荘	image or packed data read as text
 ORE3/TITLE.BIN	A6F03	8B	軽レ椙染	binary data read as Shift-JIS, not text
 ORE3/YOSHI.BIN	15D4	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/YOSHI.BIN	46638	14B	ｿ,<ﾁ <ﾀﾀｽ ﾃ+ﾗ	image or packed data read as text
 ORE3/YOSHI.BIN	4DA8C	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/YOSHI.BIN	4DC6D	4B	邑荘	image or packed data read as text
 SCPS_100.74	203C	12B	プリミティブ	developer diagnostic: the primitive heap overflow message
+SCPS_100.74	204E	6B	プがオ	developer diagnostic (primitive heap overrun), printed to the console only (the call at E010)
 SCPS_100.74	205A	8B	しました	developer diagnostic: the primitive heap overflow message
+SCPS_100.74	206F	4B	使用	developer diagnostic (primitive heap overrun), printed to the console only (the call at E010)
 SCPS_100.74	249A	spaced	がぐごじぜだづどびべぱぷぽ	the kana voicing table of the original kana board, data
 SCPS_100.74	249B	48B	ぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ	the kana voicing table of the original kana board, data
 SCPS_100.74	24DA	spaced	。、ぁぇゅーうかけしそつなねひほむやられん	the kana voicing table of the original kana board, data
 SCPS_100.74	24DC	spaced	「、をぃぇゃょーいえかくこしせたつとにねはふほみめやよりれわ	the kana voicing table of the original kana board, data
 SCPS_100.74	24DE	spaced	」をぅゃっいおくさせちとぬはへみもよるわ	the kana voicing table of the original kana board, data
 SCPS_100.74	24E6	spaced	ぁぅぉゅっあうおきけさすそちてなぬのひへまむもゆらるろん	the kana voicing table of the original kana board, data
+SCPS_100.74	25B6	6B	用のワ	developer diagnostic, printed to the console only (each caller checked)
 SCPS_100.74	25BE	14B	クが足りません	developer diagnostic: VRAM allocation failed
+SCPS_100.74	25DB	4B	エラ	developer diagnostic, printed to the console only (each caller checked)
+SCPS_100.74	25FA	4B	エラ	developer diagnostic, printed to the console only (each caller checked)
+SCPS_100.74	3A35E	7B	ｲｯ ｳｯﾀ	a glyph bitmap of the EXE's font read as text
 SCPS_100.74	A90F8	8B	女弓使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
 SCPS_100.74	A9104	8B	男弓使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
 SCPS_100.74	A9138	8B	女壊し屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)

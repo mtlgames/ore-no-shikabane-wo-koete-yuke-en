@@ -104,6 +104,10 @@ def pools(key):
         spans += parse("4883C-48888 " + SMALL)
     if key == "MAIN":
         spans += parse("B308C-B30A4")
+    if key == "INFO":  # portrait 14's other line, for a woman at the head of the family (code 0x403C)
+        spans += parse("3BDDC-3BE18")
+    if key == "MAIN2":  # its copy, which nothing points to
+        spans += parse("65484-654C0")
     return sorted(spans)
 
 

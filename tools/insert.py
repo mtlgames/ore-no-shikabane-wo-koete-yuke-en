@@ -2,6 +2,7 @@
 from struct import pack_into, unpack_from
 
 import creditroll
+import eventtext
 import gfx_faces
 import marsmovie
 import nameentry
@@ -537,8 +538,9 @@ def stage(exe, dat, journal=None):
     """Edit the disc tree in place. `journal` (journal.Journal) records every step's bytes for tools/writes.py."""
     spots = pilot.pictures()
     count = sum(map(len, spots.values()))
-    image = bytearray(exe.read_bytes())
-    paths = sorted(p for p in dat.glob("*/*") if p.is_file())
+    sources_exe = exe.read_bytes()
+    image = bytearray(sources_exe)
+    paths =sorted(p for p in dat.glob("*/*") if p.is_file())
     sources = {p: p.read_bytes() for p in paths if p.suffix == ".BIN" or f"{p.parent.name}/{p.name}" in spots}
     modules = {p: bytearray(data) for p, data in sources.items()}
     if journal:
@@ -560,6 +562,8 @@ def stage(exe, dat, journal=None):
     did("pictures")
     sizes = textbank.install(image, modules)
     did("text bank")
+    eventtext.install(image, modules, textbank.Script(sources_exe))
+    did("event text")
     for writer, step in (("window sizes", widen), ("dungeon labels", relabel), ("sound values", sound_values),
                          ("patches", patches), ("reel names", reel_names)):
         step(modules)

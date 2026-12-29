@@ -29,6 +29,13 @@ from `0x8016A3A8` in `MAIN.BIN`, over 80 of them) to copies of the strings at `0
 A `{wait}` (`09`) ends a message, so strings are split there. One circle press shows the next page; add presses with
 `--var "PRESS='6 circle;250 -;...'"`. `0x801E0000` and up is the game's heap.
 
+## Dungeon events (verified in dungeons 1-5)
+
+`--var "EVENT=0x9E24"` with a `dungeonN` scene plays one story event of `DEVMOD.BIN` 700 frames after the floor loads
+(its functions and the dungeons that start them: `tools/debug/events.tsv`; `EVENT_ARG` is the function's `a1`). The
+event waits until a button dismisses the floor's name card, so start `PRESS` with `6 circle`. An event played outside
+its own dungeon can miss its actors: use a dungeon from the table.
+
 ## The ending (verified)
 
 Scene `memorial` runs the whole ending: memorial cards, the epilogue words, the staff roll, the closing portrait, then

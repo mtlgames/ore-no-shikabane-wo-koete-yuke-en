@@ -3,6 +3,13 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator, not started. Phases 0-6 passed on 2026-12-29, phase 7 on 2026-12-30.
+- **Phase 7 third review (2026-12-30):** its finding is fixed: the Japanese scan reads only the built files, pointers
+  included (`tools/leftover.py`, `writes.check_japanese`), and each run left has its own reason in `docs/jp-left.tsv`.
+  It found real gaps, all fixed: `DEVMOD`, the dungeon story events (525 lines), was still Japanese and is now packed
+  English (`docs/re/english.md` §Dungeon events); one courtesan line had been missed (INFO 0x3BDDC, MAIN2 0x65484); the
+  voiced-line player broke three stubs and asked for the button too early in about 1,900 lines (`speak_text`).
+  Dungeon events play with `EVENT=` (`docs/re/debug.md`). For phase 8: events of dungeons 6-9 and the choices in events
+  are unseen, and so is that courtesan line.
 - **Phase 7 second review (2026-12-30):** its four findings are fixed: names up to 25 letters are typed, stored and
   shown whole (tiny two-row letters past a cell's width, D25; `docs/re/english.md` §Names), `tools/check.py` builds and
   verifies a fresh disc (~5 min), Japanese exceptions are per run, one divergent line made American. For phase 8: member
@@ -27,7 +34,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   goes in through stubs and per-module text banks (`docs/re/english.md` §Room, `tools/textbank.py`,
   `tools/asm/bank.asm`), with the font, the pictures and the credit roll (`tools/insert.py`).
 - **Recon and tools:** index `docs/re/README.md`. Warps and string viewer: `docs/re/debug.md` (56 scenes). Extraction:
-  29 banks, 27,188 rows (`docs/re/extraction.md`). Marker disc: 56 measured windows (`docs/boxes.tsv`,
+  29 banks, 27,190 rows (`docs/re/extraction.md`). Marker disc: 56 measured windows (`docs/boxes.tsv`,
   `docs/re/marker.md`). Every translated string was reviewed (`tools/phase6_check.py` proves it).
 - **Names:** family and member names are stored in the game's 6-byte fields (`docs/re/english.md` §Names). Warps show
   the developers' hard-coded family (桝田, 省治 ...): test names with a real new game (title, new game, up then circle
