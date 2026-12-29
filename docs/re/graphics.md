@@ -79,5 +79,6 @@ The title logo has no official English version for this game, so under D5 it sta
 - `ORECD/ORE1.STR`..`ORE5.STR`: voiced anime (1.7-3.4 min each), no burned-in text in one frame per 3 s (ORE1, ORE3,
   ORE5 checked). The game draws its own captions over them, translated with the script (`english.md`, Movies).
 - `ORE.XA`, `HANA.XA`: voice and music streams (guess: the lines timed by the `0C`/`1C` control codes).
-- `HI/KAZE/MIZU/TUCHI/HONOO.STR`: silent effect clips. `ALOGO.STR`, `MARS.STR`: logo stings.
+- `HI/KAZE/MIZU/TUCHI/HONOO.STR`: silent effect clips. `ALOGO.STR`, `MARS.STR`: logo stings. `MARS.STR` draws the Japanese design credit of the `title/mars` card in its
+  video (seen on a cold boot of the English build): open in `phase7.md`.
 - `tools/rawcut.py OUTDIR NAME.STR` copies raw sectors so `ffmpeg` can read them (the dumped files have no headers).

@@ -101,8 +101,10 @@ after the name entry. Its code is the same.
    the same string.
 4. **Values longer than their reserve** (a long item name in a sentence) can push a line past the window: wrap at run
    time, or check every filled combination.
-5. **Credits:** some strips of the roll are wider than the Japanese; their draw size and x position come from code in
-   `END.BIN`. Only the total has to fit, not each strip (`gfx.py check` compares the group).
+5. (done) **Credits** (`tools/creditroll.py`; watched on the `credits` warp): the roll is a script at `END.BIN` file
+   offset `0x489d0`, 722 rows of (u16 image, s8 command, palette), image = pack * 256 + entry, over two offset-table
+   packs at `0x49d04` and `0x779ac`. The game draws every strip at twice its width and places it by that (roles from
+   x 12 or 24, names right-aligned at 304), so the redraws are half width and wider ones need no code change.
 6. **Pictures** go back with `gfx.pack` at every offset in `gfx/manifest.tsv` (`copies` too), the prints with
    `gfx_faces.patched`. `tools/pilot.py` (`pictures`, `place`) does it for all but the credits and prints: in place, the
    palette stays where it was.

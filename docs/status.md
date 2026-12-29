@@ -6,8 +6,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   in `docs/phase7.md` and `docs/polish.md`; the check is `tools/phase7_check.py`.
 - **Build:** `tools/build.py` makes the English disc in `build/` (smoke passes; all 56 warps boot). The whole script
   goes in through stubs and per-module text banks (`docs/re/english.md` §Room, `tools/textbank.py`,
-  `tools/asm/bank.asm`), with the font and the pictures except credits (`tools/insert.py`). Most layouts and the
-  credits are still unfitted, so it is not ready to play.
+  `tools/asm/bank.asm`), with the font, the pictures and the credit roll (`tools/insert.py`). Most layouts are still
+  unfitted, so it is not ready to play.
 - **Done in phase 6:** 9,487 distinct entries translated (`tools/batches.py lint`: 0 problems). Codex reviewed all 27
   batches, and all 31 story chapters again after the last text change: in story order with speakers, the order read from the
   game's own flags (`docs/re/scenes.md`, tested in `tests/test_story.py`), each report tied to the hash of its chapter. Findings were applied, or ruled in
@@ -35,7 +35,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   through; `tools/check.py`, `tools/writes.py` and the build pass after it.
 - **Done on 2026-12-30:** movie captions (the two movie warps crashed), medicine list, item lists in two columns,
   shop buy list, equip report, load prompt, story review closed again (phase 6's check passes).
-- **Next:** the open boxes of `docs/phase7.md`: credits roll (the biggest), name widths (`KOSIN_00075C`, surnames in
+- **Credits (done on 2026-12-30):** the roll is in English and was watched to its end on the `credits` warp
+  (`tools/creditroll.py`, `docs/re/english.md` item 5).
+- **Found on 2026-12-30:** the boot's `MARS.STR` sting shows a Japanese credit (open box in `docs/phase7.md`).
+- **Next:** the open boxes of `docs/phase7.md`: name widths (`KOSIN_00075C`, surnames in
   `MAIN_017D94`), stat panels, wider cells, then the rest. `OPEN`'s movie after name entry has not been seen.
   A passing warp only says the scene was reached: look at the proof shots. `work/qa/p7/jp/` holds the Japanese
   disc's shots of the family, items, shop and restore menus to compare.
