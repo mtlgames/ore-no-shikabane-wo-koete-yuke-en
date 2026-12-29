@@ -23,7 +23,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DISC, DAT = ROOT / "work/disc", ROOT / "work/dat"
 # code and tables the hooks replace, as addresses: tools/asm/vwf.asm and tools/asm/bank.asm
 EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB98, 4), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x80017B30, 4),
-            (0x8001DD34, 4), (0x8002ACF0, 8), (0x80049E6C, 35 * 32)]
+            (0x8001DD34, 4), (0x8002ACF0, 8), (0x80049E6C, 35 * 32), (0x80011994 + 4 * 0x1D, 4),
+            (textbank.CARD_NAME, textbank.VARIANTS * 32), (textbank.GLYPHS + vwf.BASE, textbank.VARIANTS * 2)]
 
 
 def allowed_exe(data):
@@ -65,6 +66,13 @@ def main():
                 out += [(at, 4) for at in range(0, len(data), 4) if data[at:at + 4] == sized]
             if key:
                 out += [(m.start(), len(old)) for old, _ in insert.SOUND for m in re.finditer(re.escape(old), data)]
+            if key:
+                out += [(m.start(), 8) for m in re.finditer(re.escape(textbank.CARD_COPY), data)]
+            if key in textbank.POOLS:  # the name pools and the pointers into them
+                rows = [(int(r["id"].rsplit("_", 1)[1], 16), r["max"]) for r in script.banks[key] if textbank.is_name(r)]
+                pointers = {(textbank.BASE + at).to_bytes(4, "little") for at, _ in rows}
+                out += [(at, size + 4 & ~3) for at, size in rows]
+                out += [(at, 4) for at in range(0, len(data) - 3, 4) if data[at:at + 4] in pointers]
             return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]
 
         exe = DISC / "SCPS_100.74"

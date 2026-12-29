@@ -57,21 +57,27 @@ a long string leaves a stub in its own place, and the interpreter follows it as 
   dungeons 45 KB (banks of 38 KB), `MAIN` 166 KB (132 KB), `TITLE` 60 KB (35 KB), others far more. Late-game
   families load more faces: phase 8's stress saves have to run the probe again.
 
+## Names (`tools/namecode.py`, `bank.asm`; verified in a new game, save and load)
+
+A record keeps a name in 6 bytes and a NUL: family name at save+4, head at +0xC, members at +0x12 of their record.
+The game picks from the pointer tables in `MAIN` and `TITLE`, copies with `sprintf` and cuts at 6. Up to 6 letters are
+stored as letters; longer names as `1D` and up to 5 unit bytes `80-FF` (romaji syllables and a few chunks, frozen
+table), which the interpreter (code `1D`), `measure` and the card title routine spell out. A name ends at the first byte
+below `80`, so text appended to it survives ("<clan> Blood Forever!"). No resident table of names: a save is valid on
+any build with the same unit table. The decoder, table and `card_name` lie over 88 kanji variants of the 16x16 font
+that only the Japanese kanji search offered. `textbank.names` packs the pools' strings and repoints their tables.
+
+The memory card title is built by a converter copied in `MAIN`, `TITLE`, `END`, `YOSHI`, which wants Shift-JIS; all
+jump to `card_name` now, which writes the title's first word (the family name) in full-width, 11 characters at most.
+
 ## To do in phase 7
 
 1. (done, see above)
-2. **Family names** are now up to 14 letters (`Shichihonmatsu`, 70 px); the Japanese is at most 3 characters, 6 bytes.
-   Find the size of the name buffer at the start of the save structure (selector 80) and of the member name (selector
-   81/82, up to 54 px) before choosing how to store them: a preset index with a lookup is the way out if they are short.
-   The surname window and the family tree were measured at 48 and 40 px: widen them.
-   Read from the disassembly (not yet tried): in the save structure the family name is at +4 and the head's given name
-   at +0xC (member records: +0x12). The entry screen is `TITLE` `800C2F08(dest, random names, prompt)`; its random
-   pick (`800C4EA8`) `sprintf`s a name from a pointer table and cuts it at **6 bytes** (`sb zero, 6`). So a preset
-   can't be stored as letters. One way that fits: store the 5-byte stub `1B a b c 00`, pointing at a name table kept at
-   a fixed resident address in every build (a `1A` bank stub or a moving tail would break saves; `TITLE`'s surname rows
-   become `1A` stubs today, which is that bug). Check first that no code draws a name without the interpreter. Typed
-   names would then be at most 6 letters.
-3. **Name entry:** replace the kana pages and the kanji search with one Latin keyboard, upper and lower case. The
+2. (stored: §Names) **Name widths:** family names are up to 14 letters (`Shichihonmatsu`, 70 px), members 11; the
+   surname window and the family tree were measured at 48 and 40 px: widen them.
+3. **Name entry:** the entry screen is `TITLE` `800C2F08(dest, random names, prompt)`, its random pick `800C4EA8`;
+   `MAIN` has its own copy (births). Replace the kana pages and the kanji search with one Latin keyboard, upper and lower
+   case, writing `namecode.encode`'s forms. The
    kanji-search rows in `script/keep_jp.txt` disappear with it. One of its keys, へ, is "to" in the script, because the
    adoption and branch-shrine ceremonies print the same string.
 4. **Values longer than their reserve** (a long item name in a sentence) can push a line past the window: wrap at run

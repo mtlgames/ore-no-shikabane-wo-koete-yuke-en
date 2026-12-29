@@ -18,6 +18,9 @@ MODULE  equ 0x80061C90          ; module index << 4 | entry
 .org 0x80011994 + 0x1B * 4      ; code 1B was unused too
     .word far_code
 
+.org 0x80011994 + 0x1D * 4      ; code 1D was unused: a name (tools/namecode.py)
+    .word name_code
+
 .org 0x80017B30                 ; the dispatcher's module load
     jal load_hook
 
@@ -43,6 +46,7 @@ measure:                        ; a1 pointer, a2 pixels, a3 narrow offset, v1 wh
     move a2, zero
     move a3, zero
     move v1, zero
+    move t8, zero               ; where to resume after a name
 @@next:
     lbu t0, 0(a1)
     addiu a1, a1, 1
@@ -71,6 +75,8 @@ measure:                        ; a1 pointer, a2 pixels, a3 narrow offset, v1 wh
     beq t0, t2, @@bank
     li t2, 0x1B
     beq t0, t2, @@far
+    li t2, 0x1D
+    beq t0, t2, @@name
     li t2, 0x04
     beq t0, t2, @@next
     li a3, 0x60                 ; {narrow}; no window measured here switches back
@@ -92,7 +98,18 @@ measure:                        ; a1 pointer, a2 pixels, a3 narrow offset, v1 wh
     nop
     j @@next
     move a1, v0
+@@name:
+    jal name_decode
+    nop
+    move t8, a1
+    j @@next
+    move a1, v0
 @@end:
+    beqz t8, @@stub_end
+    move a1, t8
+    j @@next
+    move t8, zero
+@@stub_end:
     beqz v1, @@done
     move a1, v1
     j @@next
@@ -212,6 +229,17 @@ heap_hook:                      ; a0 = start, a1 = size
     j 0x8002ACF8
     sw s0, 0x10(sp)
 
+name_code:                      ; 1D u.. 00: spell the name out and print it as a sub-string
+    lui v0, hi(CURSOR)
+    jal name_decode
+    lw a1, lo(CURSOR)(v0)
+    lui t0, hi(CURSOR)
+    sw a1, lo(CURSOR)(t0)       ; on what follows the name
+    jal PUSH
+    move a0, v0
+    j DONE
+    li v0, 5
+
 load_hook:                      ; a0, a1 = prog_read's arguments
     addiu sp, sp, -0x18
     sw ra, 0x10(sp)
@@ -245,5 +273,133 @@ load_hook:                      ; a0, a1 = prog_read's arguments
     nop
     jr ra
     addiu sp, sp, 0x18
+.endarea
+
+; The name decoder lies over the kanji variants of the 16x16 font (entries 61-148 of its list), which only the
+; kanji search of the Japanese name entry offers. textbank.py takes them out of the list.
+.org 0x8004A2EC
+.area 88 * 32, 0
+; Stands in for the modules' copy of the campaign title into the memory card header (keep it first, textbank.py
+; jumps here). a0 = 24 bytes on the caller's stack, a1 = title -> v0 = a0, the family name in Shift-JIS. The title is
+; "<name> ..." in letters or a name code; a Japanese save's is Shift-JIS already.
+card_name:
+    move t9, ra
+    move a3, a0
+    li t8, 11                   ; characters that fit
+    lbu t0, 0(a1)
+    li t1, 0x1D
+    bne t0, t1, @@next
+    nop
+    jal name_decode
+    addiu a1, a1, 1
+    move a1, v0
+@@next:
+    lbu t0, 0(a1)
+    addiu a1, a1, 1
+    beqz t0, @@end
+    sltiu t1, t0, 0x80
+    beqz t1, @@wide
+    addiu t1, t0, -0x61
+    sltiu t1, t1, 26
+    bnez t1, @@put              ; a-z
+    addiu t2, t0, 0x8281 - 0x61
+    addiu t1, t0, -0x41
+    sltiu t1, t1, 26
+    bnez t1, @@put              ; A-Z
+    addiu t2, t0, 0x8260 - 0x41
+    addiu t1, t0, -0x30
+    sltiu t1, t1, 10
+    bnez t1, @@put              ; 0-9
+    addiu t2, t0, 0x824F - 0x30
+    li t1, 0x2D
+    beq t0, t1, @@put
+    li t2, 0x815D               ; -
+    li t1, 0x27
+    beq t0, t1, @@put
+    li t2, 0x8166               ; '
+    j @@end                     ; anything else ends the name
+    nop
+@@wide:
+    addiu t1, t0, -0xA0
+    sltiu t1, t1, 0x40
+    bnez t1, @@put              ; half-width kana: no such title, a mark
+    li t2, 0x81A6
+    lbu t1, 0(a1)
+    addiu a1, a1, 1
+    sll t0, t0, 8
+    or t2, t0, t1
+    li t1, 0x8140               ; past 32767: an immediate would sign-extend
+    sltu t1, t2, t1
+    bnez t1, @@bad
+    li t1, 0x989F
+    sltu t1, t2, t1
+    bnez t1, @@put
+    nop
+@@bad:
+    li t2, 0x81A6
+@@put:
+    beqz t8, @@end
+    srl t1, t2, 8
+    sb t1, 0(a3)
+    sb t2, 1(a3)
+    addiu a3, a3, 2
+    j @@next
+    addiu t8, t8, -1
+@@end:
+    sb zero, 0(a3)
+    jr t9
+    move v0, a0
+
+; a1 = the units after 1D -> v0 = the name (one of four buffers in turn), a1 = the byte after the units
+name_decode:
+    lui t0, hi(name_next)
+    lw t1, lo(name_next)(t0)
+    nop
+    addiu t2, t1, 1
+    andi t2, t2, 3
+    sw t2, lo(name_next)(t0)
+    sll t1, t1, 5
+    li v0, name_buffers
+    addu v0, v0, t1
+    move t3, v0
+@@unit:
+    lbu t0, 0(a1)
+    nop
+    sltiu t1, t0, 0x80          ; namecode.FIRST; anything below ends the name
+    bnez t1, @@done
+    addiu t0, t0, -0x80
+    addiu a1, a1, 1
+    sll t1, t0, 2
+    sll t0, t0, 1
+    addu t0, t0, t1             ; 6 bytes a unit
+    li t1, name_units
+    addu t1, t1, t0
+@@char:
+    lbu t2, 0(t1)
+    addiu t1, t1, 1
+    beqz t2, @@unit
+    nop
+    sb t2, 0(t3)
+    j @@char
+    addiu t3, t3, 1
+@@done:
+    sb zero, 0(t3)
+    lbu t0, 0(v0)
+    nop
+    addiu t1, t0, -0x61
+    sltiu t1, t1, 26
+    beqz t1, @@ret
+    addiu t0, t0, -0x20         ; a capital first letter
+    sb t0, 0(v0)
+@@ret:
+    jr ra
+    nop
+.align 4
+name_next:
+    .word 0
+name_buffers:
+    .fill 4 * 32, 0
+name_units:
+    .incbin "units.bin"
 .endarea
 .close

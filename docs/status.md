@@ -6,8 +6,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   in `docs/phase7.md` and `docs/polish.md`; the check is `tools/phase7_check.py`.
 - **Build:** `tools/build.py` makes the English disc in `build/` (smoke passes; all 56 warps boot). The whole script
   goes in through stubs and per-module text banks (`docs/re/english.md` §Room, `tools/textbank.py`,
-  `tools/asm/bank.asm`), with the font and the pictures except credits and prints (`tools/insert.py`). Names, the name
-  entry, most layouts and the credits are still unfitted, so it is not ready to play.
+  `tools/asm/bank.asm`), with the font and the pictures except credits (`tools/insert.py`). The name entry, most
+  layouts and the credits are still unfitted, so it is not ready to play.
 - **Done in phase 6:** 9,487 distinct entries translated (`tools/batches.py lint`: 0 problems). Codex reviewed all 27
   batches, and all 31 story chapters again after the last text change: in story order with speakers, the order read from the
   game's own flags (`docs/re/scenes.md`, tested in `tests/test_story.py`), each report tied to the hash of its chapter. Findings were applied, or ruled in
@@ -19,9 +19,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done in phase 7 so far:** the dungeon location boxes show their full names (`bank.asm`'s `measure`,
   `insert.MEASURED` and `relabel`); the story-review polish was applied and every chapter reviewed again (phase 6's
   check passes on the present text).
-- **Next:** the other faults seen on screen (last box in `docs/phase7.md`: storehouse columns, status screen, clan god
-  names, title scrolls, family tree banner), names and the name entry (a design to check in `docs/re/english.md` item 2),
-  then the other layouts. God list heading and the sound setting are fixed.
+- **Names (done):** family and member names are stored in the game's 6-byte fields (`docs/re/english.md` §Names), show
+  in English in a new game, survive save and load, and head the memory card title. Warps still show the developers'
+  hard-coded family (桝田, 省治 ...): test names with a real new game (route: title, new game, up then circle picks
+  "Done" on the entry screen).
+- **Next:** the Latin name entry (typed names are still kana), name widths, then the faults seen on screen (last box in
+  `docs/phase7.md`: storehouse columns, status screen, where a new game's status page shows a clipped `le` and no
+  name, clan god names, title scrolls, family tree banner) and the other layouts.
   All 56 warps and a save then load pass on the English disc; `tools/writes.py` is clean. A passing warp only says
   the scene was reached: look at the proof shots.
 - **Polish:** closed on 2026-12-29: real faults fixed, the rest ticked unchanged, all 31 chapters pass on the present

@@ -15,10 +15,12 @@ import json
 import subprocess
 import tempfile
 from pathlib import Path
-from struct import pack_into
+from struct import pack_into, unpack_from
 
 import engtext
+import namecode
 from jpcodec import Codec
+from marker_windows import groups
 from textrefs import BASE, EXE
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,7 +45,14 @@ UNDER = {"BTLMOD": (), "CMDMOD": ("BTLMOD",), "BTLMOD2": (), "CMDMOD2": ("BTLMOD
 ROOM = {"TITLE": 0xE000, "FIELD": 0x40000, "MAIN": 0x23000, "MAIN2": 0x20000, "DMAP": 0xA800}
 
 
-OVERLAY = 180224  # bytes of the swappable region at the start of a DMAP or GOZEN module
+POOLS = ("MAIN", "TITLE")  # the modules with the random name pools
+GLYPHS = 0x80048804 - 0x8000F800 + 2 * 61  # the 16x16 font's character list, from its first kanji variant
+VARIANTS = 88
+
+
+CARD_NAME = 0x8004A2EC  # bank.asm's card_name, and the start of the converter it replaces:
+CARD_COPY = bytes.fromhex("0000a2900000000018004010213880003f8109349e980834")
+OVERLAY = 180224# bytes of the swappable region at the start of a DMAP or GOZEN module
 
 
 def digits(n, count=2):
@@ -97,7 +106,8 @@ class Script:
         starts = [int(r["id"].rsplit("_", 1)[1], 16) for r in rows]
         for i, row in enumerate(rows):
             at = starts[i]
-            if row["status"] == "data" or row["id"] in NOT_TEXT | CARD or key == EXE and at >= HI or row["kind"] == "keyboard":
+            if row["status"] == "data" or row["id"] in NOT_TEXT | CARD or key == EXE and at >= HI or row["kind"] == "keyboard" \
+                    or is_name(row):  # names() writes those
                 continue
             source = self.by_id[row["same"]] if row.get("same") and not row["en"] else row
             if not source["en"]:
@@ -154,11 +164,72 @@ def hooks(exe):
     with tempfile.TemporaryDirectory(dir=ROOT / "work") as tmp:
         image = Path(tmp) / "exe.bin"
         image.write_bytes(exe)
+        (Path(tmp) / "units.bin").write_bytes(namecode.table())
         done = subprocess.run([armips, ROOT / "tools/asm/bank.asm", "-erroronwarning", "-strequ", "EXEFILE", "exe.bin",
                                "-root", tmp], capture_output=True, text=True)
         if done.returncode:
             raise ValueError(done.stdout + done.stderr)
         exe[:] = image.read_bytes()
+    for i in range(VARIANTS):  # the kanji variants' glyphs are code now: no character may select them
+        at = GLYPHS + 2 * i
+        if exe[at:at + 2] == b"\0\0":
+            raise ValueError("glyph list shorter than expected")
+        exe[at:at + 2] = b"\xff\xff"
+
+
+def is_name(row):
+    """A given name or surname of the random pools, which the game copies into the family's records."""
+    return row["id"].rsplit("_", 1)[0] in POOLS and bool({"member", "surname"} & set(groups(row)))
+
+
+def names(script, key, data):
+    """Write the name pools in their stored form (namecode), packed into the pools' own space."""
+    rows = script.banks[key]
+    starts = [int(r["id"].rsplit("_", 1)[1], 16) for r in rows]
+    pool, spans = {}, []
+    for i, row in enumerate(rows):
+        if not is_name(row):
+            continue
+        at = starts[i]
+        end = min(at + row["max"] + 4 & ~3, starts[i + 1] if i + 1 < len(starts) else len(data))
+        source = script.by_id[row["same"]] if row.get("same") and not row["en"] else row
+        pool[at] = namecode.encode(source["en"])
+        if spans and at <= spans[-1][1]:
+            spans[-1][1] = max(spans[-1][1], end)
+        else:
+            spans.append([at, end])
+    for at, end in spans:
+        data[at:end] = bytes(end - at)
+    where = {}
+    for name in sorted(set(pool.values()), key=lambda n: (-len(n), n)):
+        span = next((s for s in spans if s[1] - s[0] > len(name)), None)
+        if span is None:
+            raise ValueError(f"{key}: the name pool does not fit")
+        where[name] = span[0]
+        data[span[0]:span[0] + len(name)] = name
+        span[0] += len(name) + 1
+    moved = {BASE + at: BASE + where[name] for at, name in pool.items()}
+    seen = set()
+    for i in range(0, len(data) - 3, 4):
+        old = unpack_from("<I", data, i)[0]
+        if old in moved:
+            pack_into("<I", data, i, moved[old])
+            seen.add(old)
+    if len(seen) != len(moved):
+        raise ValueError(f"{key}: {len(moved) - len(seen)} names without a pointer")
+
+
+def card_titles(modules):
+    """Send every module's copy of the card title converter to bank.asm's card_name."""
+    count = 0
+    for data in modules:
+        at = data.find(CARD_COPY)
+        while at >= 0:
+            pack_into("<II", data, at, 0x08000000 | (CARD_NAME & 0x0FFFFFFF) >> 2, 0)
+            count += 1
+            at = data.find(CARD_COPY, at + 8)
+    if count != 4:  # MAIN, TITLE, END, YOSHI
+        raise ValueError(f"{count} card title converters instead of 4")
 
 
 def install(exe, modules):
@@ -181,6 +252,8 @@ def install(exe, modules):
         writes, blob = done[key]
         length = len(data)
         write(data, writes)
+        if key in POOLS:
+            names(script, key, data)
         if not blob:
             continue
         blob = blob.ljust(len(blob) + 15 & ~15, b"\0")
@@ -194,4 +267,5 @@ def install(exe, modules):
         sizes[key] = len(blob)
     bank = Bank(script)
     write(exe, bank.add(EXE))
+    card_titles([data for path, data in modules.items() if path.suffix == ".BIN"])
     return sizes

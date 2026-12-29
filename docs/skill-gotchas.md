@@ -2,6 +2,9 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `references/platform-ps1.md`: a name field too short for romaji can hold one byte per syllable behind a marker code; give the syllable bytes their own range (80-FF), because games append text straight to a name and the decoder must stop there.
+- `references/emulator-qa.md`: warps that skip name entry show the developers' hard-coded default names, so test names with a real new game.
+
 - `references/platform-ps1.md`: when most strings outgrow their slots, leave a call code in each slot (the interpreter already nests strings for name inserts) and put the text in a per-overlay bank taken off the top of the data heap; no pointer has to be found.
 - `references/pipeline.md` (Extract): a "string" every reference to which is a `lui` + load is a variable. One kana-looking halfword in small data passed roundtrip and coverage, and crashed the game once translated.
 - `references/emulator-qa.md`: a variant-build script that calls a `ProcessPoolExecutor` build needs a `__main__` guard on Windows, or each worker runs the whole build.
