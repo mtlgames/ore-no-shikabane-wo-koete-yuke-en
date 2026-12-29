@@ -61,7 +61,11 @@ album list 100, location 132, and the single lines of `docs/wider-cells.tsv`.
    the grids where a header row stands over number columns. The width check lets rows with `{x:}`/`{y:}` pass.
 8. **Wider cells:** every row of `docs/wider-cells.tsv` (line, pixels, what to do) and the three budgets above. The
    wording is final: make the room, don't shorten. `tests/test_story.py` fails on a row that is not needed.
-9. Look at these on screen: the button glyph space on the Status and Switch buttons, the tournament title (its five
+9. **Borders of the redraws:** `gfx.py check` tests palette, size and packing, not whether a redraw left Japanese strokes
+   behind or painted outside its text. Have every renderer hand over the regions it clears and draws, run the skill's
+   `rectcover.py --new` against them, and write down each exception for adjoining art (37 same-size redraws change pixels
+   outside the boxes of their table today, some on purpose, such as the subtitle halves in `gfx_dungeons.py`).
+10. Look at these on screen: the button glyph space on the Status and Switch buttons, the tournament title (its five
    lines may be separate sprites), the title-menu labels (columns 16 px wide, darker in the game than in the PNG).
 
 ## Movies
@@ -69,4 +73,5 @@ album list 100, location 132, and the single lines of `docs/wider-cells.tsv`.
 `OPEN.BIN` plays `ORE1.STR` and `ORE2.STR`, `DINTER.BIN` plays `ORE3-5.STR`, and both draw their own captions over
 them (110 entries, window `caption`), so the translated script is the subtitle track. The element clips (`HI`, `KAZE`,
 `MIZU`, `TUCHI`, `HONOO`) and the logo clips have no speech. Verified by the file names inside the modules and the
-caption strings, and all 110 captions were compared with frames and sound (`scenes.md`).
+caption strings, and all 110 captions were compared with frames and sound (`scenes.md`). A caption lasts until the next
+one: `tools/captions.py pace` lists those above 15 characters a second and fails above 17.5. Run it after any change to one.

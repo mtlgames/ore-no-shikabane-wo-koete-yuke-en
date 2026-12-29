@@ -5,9 +5,13 @@ Input: script/*.json, script/scenes.tsv (tools/scenes.py), script/speakers.tsv a
 A chapter is a heading and `scripts:` specs. BANK takes what no other spec of that bank takes, BANK:A-B the scenes whose
 first line has a string offset in A..B (hexadecimal, B exclusive), BANK@C-D the voiced scenes recorded on channels C..D.
 
+The specs of a chapter are explicit placements: their scenes follow each other in the order the specs are written. Within
+one spec everything voiced stands in recording order, then the unvoiced functions, then the lists.
+
 In a chapter, one scene is one print function of the game: its lines in the order they are recorded, or in code order
 without voice. Lines are named by their entry id (one per Japanese string), so a line used in five scenes shows in all
-five under one id. Tags before the speaker:
+five under one id. A list shows a line again when it stands beside one not shown before (a name and its reading).
+Tags before the speaker:
   [or ID]  the game shows this line or line ID, never both
   [pick]   the game picks the line by a number worked out at run time, at this point of the talk
 A scene is left out when all of its lines stand in another scene, as with the copies the game keeps in several modules.
@@ -23,7 +27,7 @@ import scenes
 ROOT = Path(__file__).resolve().parents[1]
 SPEAKERS = ROOT / "script/speakers.tsv"
 SHORT_RUN = 12  # more picked lines than this in a row are a list of their own (last words, births), not part of a talk
-SENTENCE = re.compile(r"[。！？…]|(?:です|ます|ました|ません|ですネ|で～す|ませ|さい[ナネ]?)(?:$|[\s　])|〆|∥")
+SENTENCE = re.compile(r"[。！？…]|(?:です|ます|ました|ません|ですネ|ですよ|で～す|ませ|さい[ナネ]?)(?:$|[\s　])|〆|∥")
 
 
 @cache
@@ -43,11 +47,13 @@ def speaker(rid, entry, voiced):
     return "unknown?" if voiced else f"window: {entry['box']}"
 
 
-def build(bank, places, entry_of):
-    """[(scene name, [(entry id, tag, speaker, row id, voice)])] of one module, each in playback order."""
+def build(bank, places, entry_of, called=frozenset()):
+    """[(scene name, [(entry id, tag, speaker, row id, voice, place in its list)])] of one module, each in playback order.
+    `called`: the (entry id, voice) of every recording some talk plays. A module that only lists one, because its copy of
+    the talk was cut, says nothing about its place."""
     grouped, tables = defaultdict(list), defaultdict(list)
     for rid, scene, order, alt, voice in places:
-        if rid in entry_of:
+        if rid in entry_of and not (scene[0] == "v" and (entry_of[rid]["id"], voice) in called):
             (grouped if scene[0] == "f" else tables)[scene].append((rid, order, alt, voice))
     lines = defaultdict(list)  # function -> [(sort key, row id, tag, voice)]
     for scene, spots in grouped.items():
@@ -62,12 +68,13 @@ def build(bank, places, entry_of):
     who = lambda rid: speaker(rid, entry_of[rid], True)
     alone, run, last = defaultdict(list), [], None
 
-    def close():
+    def close(following=None):
         if not run:
             return
         joins = last and len(run) <= SHORT_RUN and last[0][0] == run[0][0][0]
+        inside = last and len(run) <= SHORT_RUN and last[2] == following  # recorded in the middle of one talk
         for voice, rid, scene in run:
-            if joins and who(rid) == who(last[1]):
+            if inside or joins and who(rid) == who(last[1]):
                 lines[last[2]].append(((*voice[:2], 0), rid, "[pick] ", voice))
             else:
                 alone[f"{scene} from {run[0][1].rsplit('_', 1)[1]}"].append((voice, rid))
@@ -75,26 +82,37 @@ def build(bank, places, entry_of):
 
     for voice, rid, scene in voiced:
         if scene[0] == "f":
-            close()
+            close(scene)
             last = (voice, rid, scene)
         else:
             run.append((voice, rid, scene))
     close()
-    out = [(scene, [(rid, tag, voice) for _, rid, tag, voice in sorted(spots, key=lambda s: s[0])])
+    out = [(scene, [(rid, tag, voice, 0) for _, rid, tag, voice in sorted(spots, key=lambda s: s[0])])
            for scene, spots in lines.items()]
-    out += [(scene, [(rid, "", voice) for voice, rid in spots]) for scene, spots in alone.items()]
-    out += [(scene, [(rid, "", None) for rid, _, _, voice in spots if not voice]) for scene, spots in tables.items()]
+    out += [(scene, [(rid, "", voice, 0) for voice, rid in spots]) for scene, spots in alone.items()]
+    out += [(scene, [(rid, "", None, at) for rid, at, _, voice in spots if not voice]) for scene, spots in tables.items()]
     result = []
     for scene, spots in out:
         kept, seen = [], set()
-        for rid, tag, voice in spots:
+        for rid, tag, voice, at in spots:
             eid = entry_of[rid]["id"]
-            if eid not in seen:
+            if eid not in seen or scene[0] == "t":  # a list keeps its repeats until chapters() has looked at the pairs
                 seen.add(eid)
-                kept.append((eid, tag, speaker(rid, entry_of[rid], voice), rid, voice))
+                kept.append((eid, tag, speaker(rid, entry_of[rid], voice), rid, voice, at))
         if kept:
             result.append((scene, kept))
     return result
+
+
+def unshown(lines, done):
+    """The lines no earlier scene showed. In a list, the fields beside such a line come along, shown before or not: a name
+    and its reading are neighbours, and the reader can only judge one against the other."""
+    first, seen = [], set(done)
+    for line in lines:
+        first.append(line[0] not in seen)
+        seen.add(line[0])
+    beside = lambda n, k: 0 <= k < len(lines) and first[k] and 0 < abs(lines[k][5] - lines[n][5]) <= 4
+    return [line for n, line in enumerate(lines) if first[n] or beside(n, n - 1) or beside(n, n + 1)]
 
 
 def chapter_specs(synopsis):
@@ -133,8 +151,10 @@ def chapters(synopsis):
         return min(hits)[1:] if hits else (len(specs), 0)  # sorts last: fine for copies of scenes that have a chapter
 
     talks, loose = [], []
+    called = {(entry_of[rid]["id"], voice) for rows in table.values() for rid, scene, _, _, voice in rows
+              if scene[0] == "f" and voice and rid in entry_of}
     for bank in scenes.banks():
-        for scene, lines in build(bank, table.get(bank, []), entry_of):
+        for scene, lines in build(bank, table.get(bank, []), entry_of, called):
             if scene[0] == "f":
                 talks.append((chapter(lines[0][3], lines[0][4]), bank, scene, lines))
             else:
@@ -156,7 +176,7 @@ def chapters(synopsis):
     done = set(inside)
     # SCPS_100 lists every recording of the game once more: what is left there after the modules is its own
     for where, bank, scene, lines in sorted(loose, key=lambda t: (t[1] == "SCPS_100" and t[2][0] == "v", copied(t) > 0, *t[:3])):
-        if rest := [line for line in lines if line[0] not in done]:
+        if rest := unshown(lines, done):
             done |= {line[0] for line in rest}
             shown.append((where, bank, scene, rest))
     if nowhere := [(b, s, lines[0][3]) for where, b, s, lines in shown if where[0] == len(specs)]:
@@ -167,7 +187,8 @@ def chapters(synopsis):
     def when(talk):
         where, _, scene, lines = talk
         voice = next((line[4] for line in lines if line[4]), None)
-        return *where, scene[0] != "f", voice is None, voice or (0, 0, 0), scene
+        # everything recorded stands at its place on the channel, whether a talk or a line without a known call
+        return *where, 0 if voice else 1 if scene[0] == "f" else 2, voice or (0, 0, 0), scene
 
     out = [(heading, []) for heading, _ in specs]
     for talk in sorted(shown, key=when):
@@ -176,7 +197,7 @@ def chapters(synopsis):
 
 
 def title(bank, scene, lines):
-    what = {"f": "", "v": " - separate lines, one is picked at run time", "t": " - a list in the game's data",
+    what = {"f": "", "v": " - separate lines, at their place in the recording", "t": " - a list in the game's data",
             "n": " - where they are shown is not known, in file order"}[scene[0]]
     return f"### {bank} {scene}{what} ({len(lines)})"
 
@@ -192,7 +213,7 @@ def text(parts, entries):
     out = []
     for bank, scene, lines in parts:
         out.append(title(bank, scene, lines))
-        for eid, tag, who, _, _ in lines:
+        for eid, tag, who, *_ in lines:
             out += [f">> {eid} | {tag}{who} | {entries[eid]['jp']}", f"   {shown(entries[eid])}"]
     return "\n".join([*out, f"## END - {sum(len(lines) for _, _, lines in parts)} entries"]) + "\n"
 

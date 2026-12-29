@@ -55,10 +55,10 @@ MAIN	007CA8	01A800	Itsuka	house, voiced lines and portrait window
 MAIN	00BD90	00C21C	family chronicle	window, voice table
 MAIN	008598	00887C	newly adopted child	<s>と申します: introduces themself after Itsuka's MAIN_01316C
 MAIN	009E6C	009E6C	window: choice	the leader's answers to Itsuka
+MAIN	017AB8	017C44	clan member given a gift	thanks for the bestowed item after Itsuka reports their Loyalty (MAIN_017A94): お仕えいたします, <s> for themself
 MAIN2	000004	00A494	dying clan member	each line is another person
 MAIN2	00002C	000500	clan member offering their life	asks for the Rite of Soul Return: この命がお役に立つなら
-MAIN2	0041BC	0047BC	Itsuka	the succession and her condolences: イツ花ですけどォ, バーンとォ
-MAIN2	001124	001124	Itsuka	the raid's return
+MAIN2	0005EC	006CD4	Itsuka	copy of her lines in MAIN, the same recordings: every one of the 398 rows has its twin there
 MAIN2	00A498	00ABF0	Itsuka	photos and clan gods
 MAIN2	00ABF0	00B7BC	Itsuka	photo studio and portrait shop
 MAIN2	00B5A0	00B61C	print shop's notes	window, voice table

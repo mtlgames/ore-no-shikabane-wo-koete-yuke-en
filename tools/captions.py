@@ -1,7 +1,8 @@
 """The movies' captions against their pictures and sound. Needs work/str (tools/rawcut.py), work/dat and ffmpeg.
 
     python -X utf8 tools/captions.py list               id, movie, seconds, JP, English
-    python -X utf8 tools/captions.py frames             work/captions/ORE*.png: the frame each caption appears on
+    python -X utf8 tools/captions.py pace               captions shown too briefly to be read; exit 1 if one is far too fast
+    python -X utf8 tools/captions.py frames           work/captions/ORE*.png: the frame each caption appears on
     PY tools/captions.py hear [MODEL]                   work/captions/ORE*.tsv: what Whisper hears (PY needs faster-whisper)
 
 A caption is a wait for a movie frame (15 a second), then a call with the string's address, so the frame is the constant
@@ -16,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/captions"
 FPS = 15
+PACE, PACE_MAX = 15, 17.5  # characters a second: the aim, and the most that is let through
 MOVIES = {"OPEN": ["ORE1", "ORE2"], "DINTER": ["ORE3", "ORE4", "ORE5"]}
 WAIT = {"OPEN": 0x800B9614, "DINTER": 0x800B8CD8}  # wait until the movie reaches frame a0
 
@@ -41,6 +43,20 @@ def captions():
             out.append((rid, movies[movie], frame, rows[rid]["jp"].replace("{end}", "").replace("{lf}", " "), rows[rid]["en"]))
             start, last = function, frame
     return out
+
+
+def pace():
+    """Captions that are gone sooner than they can be read: 1 if one needs more than PACE_MAX characters a second."""
+    rows, bad = captions(), 0
+    for one, following in zip(rows, rows[1:]):
+        if one[1] != following[1] or following[2] <= one[2]:
+            continue  # the last caption of a movie stays until its end
+        speed = len(one[4]) * FPS / (following[2] - one[2])
+        if speed > PACE:
+            bad += speed > PACE_MAX
+            print(f"{'TOO FAST' if speed > PACE_MAX else 'fast    '} {one[0]} {speed:.1f}/s, {len(one[4])} characters: {one[4]}")
+    print(f"{len(rows)} captions, {bad} over {PACE_MAX} characters a second")
+    return int(bool(bad))
 
 
 def frames():
@@ -97,6 +113,8 @@ if __name__ == "__main__":
     if command == "list":
         for rid, name, frame, jp, en in captions():
             print(f"{rid}\t{name}\t{frame / FPS:.1f}\t{jp}\t{en}")
+    elif command == "pace":
+        sys.exit(pace())
     elif command == "frames":
         frames()
     elif command == "hear":

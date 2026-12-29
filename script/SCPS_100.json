@@ -38234,7 +38234,7 @@
   "jp": "{clear}{pause:0C}近ごろみんなに{br}{c1C:14}{pause:11}「人間が丸くなってきた」{c1C:26}{pause:15}って{br}言われてたから{sj}…{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "Everyone's been telling me lately |that I've \"mellowed.\" |That was a bad sign...",
+  "en": "Everyone's been telling me lately |how much I've \"mellowed,\" |so...",
   "status": "done",
   "notes": ""
  },
@@ -42963,7 +42963,7 @@
   "jp": "{clear}{pause:0A}新当主ご就任{narrow}、{c1C:0F}{pause:0E}{wide}ならびに{br}{c1C:17}{pause:12}{c13:00}代目「{name:80} {name:81}」襲名の儀{narrow}、{br}{c1C:2C}{pause:11}誠{wide}に おめでとうございます！{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "Today you become Clan Leader |and, |as head of Generation <n:0>, take the name \"<clan> <name:81>\". |My heartfelt congratulations!",
+  "en": "Today you become Clan Leader |and, |as head of Generation <n:0>, take the name \"<name:81> <clan>\". |My heartfelt congratulations!",
   "status": "done",
   "notes": ""
  },
@@ -42999,7 +42999,7 @@
   "jp": "{clear}{pause:09}新当主ご就任{narrow}、{c1C:10}{pause:11}{wide}ならびに{br}{c1C:16}{pause:12}{c13:00}代目「{name:80} {name:81}」襲名の儀{narrow}、{br}{c1C:2B}{pause:12}誠{wide}に おめでとうございます！{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "Today you become Clan Leader |and, |as head of Generation <n:0>, take the name \"<clan> <name:81>\". |My heartfelt congratulations!",
+  "en": "Today you become Clan Leader |and, |as head of Generation <n:0>, take the name \"<name:81> <clan>\". |My heartfelt congratulations!",
   "status": "done",
   "notes": ""
  },
@@ -43023,7 +43023,7 @@
   "jp": "{clear}{pause:09}新当主ご就任{narrow}、{c1C:10}{pause:0E}{wide}ならびに{br}{c1C:18}{pause:11}{c13:00}代目「{name:80} {name:81}」襲名の儀{narrow}、{br}{c1C:2F}{pause:11}誠{wide}に おめでとうございます！{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "Today you become Clan Leader |and, |as head of Generation <n:0>, take the name \"<clan> <name:81>\". |My heartfelt congratulations!",
+  "en": "Today you become Clan Leader |and, |as head of Generation <n:0>, take the name \"<name:81> <clan>\". |My heartfelt congratulations!",
   "status": "done",
   "notes": ""
  },
@@ -43047,7 +43047,7 @@
   "jp": "{clear}{pause:0A}また {c1C:08}{pause:0E}「{name:80} {name:81}」襲名の儀{narrow}、{br}{c1C:1E}{pause:13}{wide}おめでとうございます{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "And on |taking the name \"<clan> <name:81>\", |my congratulations as well.",
+  "en": "And on |taking the name \"<name:81> <clan>\", |my congratulations as well.",
   "status": "done",
   "notes": ""
  },
@@ -43083,7 +43083,7 @@
   "jp": "{clear}{pause:0E}しきたりに従い {c1C:0E}{pause:0C}{c14}様には{br}{c1C:1B}{pause:0D}{c13:00}代目「{name:80} {name:81}」{c1C:2C}{pause:0A}を{br}{c1C:31}{pause:11}ただ今より {c1C:38}{pause:13}お名乗りいただきます{wait}{end}",
   "max": 73,
   "kind": "text",
-  "en": "As custom demands, |<s>-sama, |as Generation <n:0> of the \"<clan> <name:81>\" line, |you shall bear that name |from this moment |on.",
+  "en": "As custom demands, |<s>-sama, |as Generation <n:0> of the \"<name:81> <clan>\" line, |you shall bear that name |from this moment |on.",
   "status": "done",
   "notes": ""
  },

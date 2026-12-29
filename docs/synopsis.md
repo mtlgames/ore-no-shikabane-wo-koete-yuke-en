@@ -58,6 +58,8 @@ raised in heaven by Taishoten Yuko, became its ruler and planned the clan as a w
 
 # Chapters for the story pass
 
+The specs of a chapter follow the story; the evidence for chapters 13 to 17 and 25 is in `docs/re/scenes.md`.
+
 ## 01 Prologue on Mt. Oe
 scripts: OPEN:748-C00
 ## 02 The movie: Shuten Doji and Orin
@@ -82,16 +84,16 @@ scripts: MAIN:12000-14800
 scripts: MAIN:14800-17600
 ## 12 News of the capital
 scripts: MAIN:17600-1A800 MAIN:B3000-B3100
-## 13 Kitsuto appears, his first talks, and Ogo
-scripts: DEVMOD@7-8 FIELD@7-8
-## 14 The two Goros, Manahime and Kitsuto's talks
-scripts: DEVMOD@9 FIELD@9
-## 15 Kori no Oji, Okon and Kitsuto's talks
-scripts: DEVMOD@A FIELD@A
-## 16 Sutemaru, Onatsu, the river of the dead and Kitsuto's last talks
-scripts: DEVMOD@B-C FIELD@B-C
-## 17 The ogre, the Hell Tour and the last battle
-scripts: DEVMOD@0-1 DEVMOD
+## 13 Kitsuto appears, his lessons, Ogo and the two Goros
+scripts: DEVMOD:34F4-4250 DEVMOD:2DEC-3000 DEVMOD:6FC8-6FD0 DEVMOD:6D70-6F70 DEVMOD:2B90-2CD0 DEVMOD:4BA8-4BB0 DEVMOD:29B0-2B90 DEVMOD:5100-5450 DEVMOD:4BCC-4C28
+## 14 Okon, Sutemaru, the ogre on Mt. Oe and Kitsuto's release
+scripts: DEVMOD:2190-2590 DEVMOD:47E0-4B80 DEVMOD:1CEC-2000 DEVMOD:59CC-5B10 DEVMOD:5498-54B0 DEVMOD:3024-34F4 DEVMOD:75E8-7610 DEVMOD:6FD8-75B0 DINTER:0-3FC
+## 15 After the release: Ogo, the Goros and Sutemaru again, then Manahime and Kori no Oji
+scripts: DEVMOD:2D08-2DEC DEVMOD:6A44-6D70 DEVMOD:4DA0-5100 DEVMOD:4C30-4DA0 DEVMOD:204C-2190 DEVMOD:1B48-1CEC DEVMOD:570C-5830 DEVMOD:5830-59CC DEVMOD:5588-570C DEVMOD:54B8-5588 DEVMOD:2778-29B0 DEVMOD:62C8-6A44 DEVMOD:25C0-2778 DEVMOD:5B40-62C8
+## 16 Onatsu, Agara Shinno and what Kitsuto tells the clan
+scripts: DEVMOD:18F0-1B48 DEVMOD:4294-46D0 DEVMOD:15E0-18F0 DEVMOD:46E8-47E0 DEVMOD:14-13F8
+## 17 The Sanzu River, the Hell Tour and the last battle
+scripts: DEVMOD:7724-7910 DEVMOD:13F8-15E0 DEVMOD:7620-7724 DEVMOD:794C-8660 DEVMOD
 ## 18 Deathbeds, first part
 scripts: MAIN2:0-7E00
 ## 19 Deathbeds, second part
@@ -107,7 +109,7 @@ scripts: GOZEN:65000-67000 DUEL:61F00-64000
 ## 24 Raids, commands and signs
 scripts: CMDMOD CMDMOD2 FIELD:0-700 TOWN DMAP1:87D00-89000 DMAP2 DMAP3 DMAP4 DMAP5 DMAP6 DMAP7 DMAP8 DMAP9
 ## 25 The last battle and the ending
-scripts: DINTER END:0-7E4
+scripts: DINTER:3FC-1000 END:0-4C8 END:768-7E4 END:4C8-768
 
 ## 26. Battle messages, enemies and duels
 scripts: BTL DUEL:0-61F00 DMAP1:0-87D00 FIELD:700-10000 OPEN:C00-100000 GOZEN

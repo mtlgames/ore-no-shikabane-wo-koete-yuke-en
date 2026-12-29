@@ -7533,7 +7533,7 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "Genzo",
+  "en": "Genta",
   "status": "done",
   "notes": ""
  },
@@ -9299,7 +9299,7 @@
   "jp": "けんゆうかいげ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Ken'yukai D",
+  "en": "Uzumasa D",
   "status": "done",
   "notes": ""
  },
@@ -9323,7 +9323,7 @@
   "jp": "けんゆうかいぐ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Ken'yukai C",
+  "en": "Uzumasa C",
   "status": "done",
   "notes": ""
  },
@@ -9347,7 +9347,7 @@
   "jp": "けんゆうかいぎ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Ken'yukai B",
+  "en": "Uzumasa B",
   "status": "done",
   "notes": ""
  },
@@ -9371,7 +9371,7 @@
   "jp": "けんゆうかいが{end}",
   "max": 7,
   "kind": "text",
-  "en": "Ken'yukai A",
+  "en": "Uzumasa A",
   "status": "done",
   "notes": ""
  },
@@ -9612,7 +9612,7 @@
   "jp": "けっきたいぐ{end}",
   "max": 6,
   "kind": "text",
-  "en": "Kekkitai C",
+  "en": "Mukomachi C",
   "status": "done",
   "notes": ""
  },
@@ -9636,7 +9636,7 @@
   "jp": "けっきたいぎ{end}",
   "max": 6,
   "kind": "text",
-  "en": "Kekkitai B",
+  "en": "Mukomachi B",
   "status": "done",
   "notes": ""
  },
@@ -9660,7 +9660,7 @@
   "jp": "けっきたいが{end}",
   "max": 6,
   "kind": "text",
-  "en": "Kekkitai A",
+  "en": "Mukomachi A",
   "status": "done",
   "notes": ""
  },

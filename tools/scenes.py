@@ -80,10 +80,22 @@ class Code:
             if table is None:
                 continue
             for j in (i + 1, *range(i - 1, max(-1, i - 12), -1)):
-                v = self.words[j]
-                if v >> 16 in (0x2404, 0x3404):  # addiu/ori a0, zero, N
-                    self.calls[table + (v & 0xFFFF) * 12 + 8].append(i)
+                if (index := self.first_argument(self.words[j])) is not None:
+                    if index >= 0:
+                        self.calls[table + index * 12 + 8].append(i)
                     break
+
+    @staticmethod
+    def first_argument(w):
+        """What an instruction puts in a0: the constant, -1 for a value known only at run time, None if it leaves a0 alone.
+        Index 0, which opens many talks, is not `addiu a0, zero, 0` but a move from the zero register."""
+        op = w >> 26
+        if w >> 16 in (0x2404, 0x3404):  # addiu/ori a0, zero, N
+            return w & 0xFFFF
+        if w in (0x00002021, 0x00002025):  # addu/or a0, zero, zero
+            return 0
+        written = w >> 11 & 31 if op == 0 else w >> 16 & 31 if 8 <= op <= 15 or 32 <= op <= 38 else None
+        return -1 if written == 4 else None
 
     def target(self, i):
         return (self.words[i] & 0x3FFFFFF) << 2 | 0x80000000

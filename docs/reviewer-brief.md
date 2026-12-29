@@ -9,7 +9,9 @@ Your final message is the report.
 Every translated entry is `>> id | JP` then `EN`, with context lines around it. Read ALL of them to the line
 `## END - N entries` and state N. Forms: ` / ` = the Japanese line break (English is wrapped by a tool: never a problem);
 `|` = a voice sync point that must stay in the same number and roughly at the same moment of speech; `\n` = a line break
-in a fixed menu; `<s> <n:3> <clan> <name:81> %d` = filled in by the game IN THIS ORDER, so English can't swap them.
+in a fixed menu; `<s> <n:3> %d` = filled in by the game IN THIS ORDER, so English can't swap two of them.
+`<clan>` (the surname) and `<name:81>` (a given name) are looked up by code and may stand anywhere: a full name is
+`<name:81> <clan>`, given name first.
 Many menu and list cells are narrow: a short wording there is deliberate; report it only when it misleads.
 The order is the file's: most modules store a scene last line first (the story pass reads them in playback order).
 

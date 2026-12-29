@@ -104,7 +104,7 @@
   "jp": "久しぶりに俺ンとこまで､たどり着き{lf}そうな 人間がいるって聞いたから､{end}",
   "max": 66,
   "kind": "sjis",
-  "en": "I hear there's finally a human who looks like he might make it all the way to me,",
+  "en": "Heard there's finally a human who might make it all the way to me,",
   "status": "done",
   "notes": ""
  },
@@ -116,7 +116,7 @@
   "jp": "ちィとは 骨のある奴かと{lf}思ったがねェ…{end}",
   "max": 38,
   "kind": "sjis",
-  "en": "so I figure he's gotta have a little backbone, but nah...",
+  "en": "so I figured he'd have a little backbone, but nah...",
   "status": "done",
   "notes": ""
  },
@@ -10636,7 +10636,7 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "Genzo",
+  "en": "Genta",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003704"

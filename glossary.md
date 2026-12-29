@@ -111,7 +111,7 @@ Unison (command) | 進言 proposal, advice | 蔵 storehouse | 術者 caster | �
 | 昼子 | Hiruko | | F | |
 | 夕子 | Yuko | | F | |
 | お輪 | Orin | | F, founder's mother | |
-| 源太 | Genta | | M, founder's father | |
+| 源太 | Genta | | M, founder's father; the reading field of his battle record says げんぞう, an error of the game: Genta there too (源蔵 Genzo is another name) | |
 | お業 | Ogo | | F, winged maiden | |
 | お紺 | Okon | | F, fox | |
 | お夏 | Onatsu | | F, cat | |

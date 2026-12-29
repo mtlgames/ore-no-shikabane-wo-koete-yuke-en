@@ -26,3 +26,7 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` (Review): show the reviewer why a line has no English (kept bytes, symbols only). Blank rows cost a round of false findings, and hid a real one: a string shared by a keyboard key and a sentence.
 - `references/translation.md` (Credits): staff names of an obscure game are often in the English credits of the studio's later games, or in the patch of its earlier one. Search the studio, not the game.
 - `references/platform-ps1.md`: when code order stands in for scene order, mind the MIPS delay slot: the word after a jump still runs. Without that, 477 lines were marked as alternatives, or not, the wrong way round.
+- `references/platform-ps1.md`: index 0 reaches a function as `move a0, zero` (`0x00002021`), not as `addiu a0, zero, 0`. A scanner that looks for the constant alone loses the first line of every talk, or gives it the index of an earlier call.
+- `references/translation.md` (Story pass): recordings order the lines of a talk, not the plot. Find the flag of the big reveal and list which talks test it: that gives the chapters, with proof.
+- `references/translation.md` (Story pass): show a name and its reading together even when one was shown before, or the reviewer judges the reading alone.
+- `references/translation.md` (Review): before taking or refusing a finding about `<s>`, read what the code passes. One word for "child" printed as if it were a name was wrong in two lines and right in the one that was reported.
