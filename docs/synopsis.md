@@ -5,8 +5,8 @@ Row ids in the script are the evidence; background from the Japanese and English
 ## Traps to keep in mind
 - **Don't leak.** Early lines hint at Kitsuto's guilt, Itsuka's link to Hiruko, Orin's godhood and Ogo as the mother of
   "those siblings". Keep a hint as vague as the Japanese, never clearer and never wrong.
-- **Reversed scenes.** Some modules store a scene's lines last-first (OPEN from 000748, SCPS_100 from 0A9500 and 0BC100,
-  parts of KOSIN and TITLE). If a scene reads backwards, it is.
+- **File order isn't playback order.** Most modules store a scene's lines last-first. The chapter files are in the order
+  the game plays them (`docs/re/scenes.md`); a list of ids or an old batch file is not.
 - `あの子` in boss lines is usually Kitsuto (he) or Hiruko (she). "Mother" said by Kitsuto in the last dungeon is Orin (his
   aunt); in the DINTER movie story it is Ogo.
 - いつか + きっと = Itsuka + Kitsuto: "someday, surely" (DEVMOD_003538, DEVMOD_006B24).
@@ -58,10 +58,10 @@ raised in heaven by Taishoten Yuko, became its ruler and planned the clan as a w
 
 # Chapters for the story pass
 
-## 01 Opening movie
-scripts: OPEN:24-748
-## 02 Prologue on Mt. Oe
+## 01 Prologue on Mt. Oe
 scripts: OPEN:748-C00
+## 02 The movie: Shuten Doji and Orin
+scripts: OPEN:0-748
 ## 03 The new game and Hiruko's oracle
 scripts: SCPS_100:A9500-BD400 TITLE:0-350 TITLE:51C-F58 TITLE:3CF0-5100
 ## 04 Itsuka's guide, first part
@@ -82,16 +82,16 @@ scripts: MAIN:12000-14800
 scripts: MAIN:14800-17600
 ## 12 News of the capital
 scripts: MAIN:17600-1A800 MAIN:B3000-B3100
-## 13 Kitsuto in the labyrinths, first part
-scripts: DEVMOD:0-1C00
-## 14 Kitsuto in the labyrinths, second part
-scripts: DEVMOD:1C00-3400
-## 15 Kitsuto's lessons and the first bosses
-scripts: DEVMOD:3400-5700
-## 16 Bosses of the labyrinths
-scripts: DEVMOD:5700-6F00
-## 17 The ogre, the hairs and the Hell Tour
-scripts: DEVMOD:6F00-8800
+## 13 Kitsuto appears, his first talks, and Ogo
+scripts: DEVMOD@7-8 FIELD@7-8
+## 14 The two Goros, Manahime and Kitsuto's talks
+scripts: DEVMOD@9 FIELD@9
+## 15 Kori no Oji, Okon and Kitsuto's talks
+scripts: DEVMOD@A FIELD@A
+## 16 Sutemaru, Onatsu, the river of the dead and Kitsuto's last talks
+scripts: DEVMOD@B-C FIELD@B-C
+## 17 The ogre, the Hell Tour and the last battle
+scripts: DEVMOD@0-1 DEVMOD
 ## 18 Deathbeds, first part
 scripts: MAIN2:0-7E00
 ## 19 Deathbeds, second part
@@ -103,14 +103,14 @@ scripts: KOSIN INFO
 ## 22 Adoption and branch shrines
 scripts: YOSHI
 ## 23 The Emperor's tournament
-scripts: GOZEN DUEL:61F00-64000
+scripts: GOZEN:65000-67000 DUEL:61F00-64000
 ## 24 Raids, commands and signs
 scripts: CMDMOD CMDMOD2 FIELD:0-700 TOWN DMAP1:87D00-89000 DMAP2 DMAP3 DMAP4 DMAP5 DMAP6 DMAP7 DMAP8 DMAP9
 ## 25 The last battle and the ending
 scripts: DINTER END:0-7E4
 
 ## 26. Battle messages, enemies and duels
-scripts: BTL DUEL:0-61F00 DMAP1:0-87D00 FIELD:700-10000
+scripts: BTL DUEL:0-61F00 DMAP1:0-87D00 FIELD:700-10000 OPEN:C00-100000 GOZEN
 
 ## 27. Names to pick from and the name entry
 scripts: TITLE:350-51C MAIN:D404-10114 MAIN:B1000-B2000

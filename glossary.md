@@ -7,7 +7,8 @@ Table rows are enforced by `tools/batches.py check`; `/` separates accepted form
 - Honorifics: kept, hyphenated (-san, -sama, -dono, -chan). Name order: Western for people (given name first). Gods keep
   the order of the official English release (Inari no Kojiro, Raio Shishimaru): the first part is a title or place.
 - Romanisation: official English names (*Oreshika: Tainted Bloodlines*) where they exist, else Hepburn without macrons;
-  the particle ノ is a lower-case "no".
+  the particle ノ is a lower-case "no". Syllabic n takes an apostrophe before y only (Ken'yukai, Gan'yaku), never before a
+  vowel (Kenichi, Aizenin). A person's own official spelling wins (Kenyu Horiuchi).
 - Credits: English, Western name order.
 - Abbreviations: full names and terms everywhere; the engine gives way first. HP and MP are the game's own words.
 - Spelling: American. Classes, stats and shops are capitalised; oni, gods, heaven, spell, raid are not.
@@ -61,11 +62,11 @@ Unison (command) | 進言 proposal, advice | 蔵 storehouse | 術者 caster | �
 | 姿絵 | portrait | | | |
 | 御前試合 | Imperial Tournament / tournament | | | |
 | 選考試合 | Selection Tournament / tournament / selection | | | |
-| 初陣 | first battle | | | |
+| 初陣 | first battle / First Raid | | "First Raid" in the names of the nine starting items | |
 | 元服 | coming of age / come of age / comes of age / came of age | | | |
 | 氏神 | clan god | | an ancestor raised to heaven | |
 | 分社 | branch shrine | | | |
-| 養子 | adopt | | adoption, adopted child | |
+| 養子 | adopt / the house you want for the match | | adoption, adopted child; the phrase is for DUEL_06216C only, an adoption line the game reuses by mistake in a duel | |
 | 指南書 | manual | | | |
 | 反魂の儀 | Rite of Soul Return | | | |
 | 当主ノ指輪 | Clan Leader's Ring | | | |

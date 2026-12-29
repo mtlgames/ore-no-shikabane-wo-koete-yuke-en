@@ -668,8 +668,8 @@
   "jp": "{clear}「{c14}{wide}{hira}」{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1558,8 +1558,8 @@
   "jp": "､{end}",
   "max": 1,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ",",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1836,7 +1836,7 @@
   "jp": "ごめんネ！{tab}{end}",
   "max": 11,
   "kind": "sjis",
-  "en": "I'm sorry!{tab}",
+  "en": "Sorry about that!{tab}",
   "status": "done",
   "notes": ""
  },
@@ -2487,7 +2487,7 @@
   "jp": "%s%sの　逆襲{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "%s %s's Revenge",
+  "en": "%s %s Strikes Back",
   "status": "done",
   "notes": ""
  },
@@ -2535,7 +2535,7 @@
   "jp": "武名高き　%s一族{end}",
   "max": 16,
   "kind": "sjis",
-  "en": "The Famed %s Clan",
+  "en": "The %s Clan of Martial Renown",
   "status": "done",
   "notes": ""
  },
@@ -2763,7 +2763,7 @@
   "jp": "%s家百物語{end}",
   "max": 10,
   "kind": "text",
-  "en": "100 %s Tales",
+  "en": "100 Ghost Tales of House %s",
   "status": "done",
   "notes": ""
  },
@@ -2787,7 +2787,7 @@
   "jp": "%s家　英霊の歌{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "%s: Hymn of Heroes",
+  "en": "%s: Hymn to the Fallen",
   "status": "done",
   "notes": ""
  },
@@ -3324,7 +3324,7 @@
   "jp": "陶{end}",
   "max": 2,
   "kind": "text",
-  "en": "Yo",
+  "en": "To",
   "status": "done",
   "notes": ""
  },
@@ -6955,7 +6955,7 @@
   "jp": "松葉彦{end}",
   "max": 6,
   "kind": "text",
-  "en": "Matsuhiko",
+  "en": "Matsubahiko",
   "status": "done",
   "notes": ""
  },
@@ -14694,7 +14694,7 @@
   "jp": "多津{end}",
   "max": 4,
   "kind": "text",
-  "en": "Tazu",
+  "en": "Tatsu",
   "status": "done",
   "notes": ""
  },
@@ -16601,8 +16601,8 @@
   "jp": "へ{end}",
   "max": 2,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "to",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19567,7 +19567,7 @@
   "jp": "{clear}{pause:0A}じゃ{narrow}、{c1C:07}{pause:0C}{kata}{wide}バーン{c1C:0E}{pause:0A}{hira}と{kata}ォ！{br}{c1C:15}{pause:13}頑張{hira}ってください{kata}ネ{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "All right, |with a |BANG! |Give it your best, okay?",
+  "en": "All right, |let's start with a |BANG! |Give it your best, okay?",
   "status": "done",
   "notes": ""
  },
@@ -20107,7 +20107,7 @@
   "jp": "{clear}{pause:0A}次は{c1C:08}{pause:11}あなたの{c1C:0D}{pause:10}苗字を{pause:7A} {c1C:12}{pause:0A}入力{c1C:17}{pause:15}してください{br}{c1C:29}{pause:0C}苗字の{c1C:2E}{pause:0C}入力は{pause:7A} {c1C:37}{pause:0E}これ１回{c1C:3D}{pause:11}だけです{pause:7A}{narrow}、{br}{c1C:4A}{pause:0C}面倒{wide}でも {c1C:53}{pause:0A}正確に{c1C:5A}{pause:10}漢字で{c1C:5E}{pause:12}お願いします{wait}{end}",
   "max": 130,
   "kind": "text",
-  "en": "Next, |please |enter |your |surname. |You only |get to |enter it |once, |so even if it's a bother, |please |get it exactly |right.",
+  "en": "Next, |please |enter |your |surname. |You only |get to |enter it |once, |so even if it's a bother, |please |write it correctly |in kanji.",
   "status": "done",
   "notes": ""
  },
@@ -20203,7 +20203,7 @@
   "jp": "{clear}{narrow}すろっと１{wide}の {narrow}めもりーかーど{wide}には{br}{narrow}{c13:00}年{narrow}{c13:00}月、{narrow}{c13:00}代目{c14}様{wide}の{br}{narrow}げーむでーた{wide}が 保存されています{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "The memory card in Slot 1 has game data saved on it: year <n:0>, month <n:0>, Generation <n:0>, <s>-sama.",
+  "en": "The Memory Card in Slot 1 has game data saved on it: year <n:0>, month <n:0>, Generation <n:0>, <s>-sama.",
   "status": "done",
   "notes": ""
  },
@@ -20585,7 +20585,7 @@
   "jp": "{clear}{pause:0A}じゃ{narrow}、{c1C:07}{pause:0C}{kata}{wide}バーン{c1C:0E}{pause:0A}{hira}と{kata}ォ！{br}{c1C:15}{pause:13}頑張{hira}ってください{kata}ネ{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "All right, |with a |BANG! |Give it your best, okay?",
+  "en": "All right, |let's start with a |BANG! |Give it your best, okay?",
   "status": "done",
   "notes": ""
  },

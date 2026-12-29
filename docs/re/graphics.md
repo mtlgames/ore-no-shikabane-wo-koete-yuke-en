@@ -5,7 +5,7 @@
 | Format | Layout | State |
 |---|---|---|
 | Archive member container (`*.DAT` inside `ORE*.DAT`) | `u8 count, u8 0, u8 0, u8 ?`, `count x u32 offset`, members | verified (offsets parse; images and palettes land on members) |
-| Image | `u16 width (16-bit VRAM words), u16 height, u32 0 or 1, lzx stream(s)` of up to `0xFF00` output bytes each, total `width*2*height` | verified: 1,752 distinct images render |
+| Image | `u16 width (16-bit VRAM words), u16 height, u32 flag (0 or 1: keep the original's, see pilot.md), lzx stream(s)` of up to `0xFF00` output bytes each, total `width*2*height` | verified: 1,752 distinct images render |
 | Palette | `u16 count, u16 0, count x BGR555`, follows its image | verified by rendering; see the palette caveat |
 | `lzx` | flag bits LSB first; literal / short match / long match; `tools/lzx.py` | verified, both ways (`lzx.compress`) |
 | TIM | `FACE.STD` portraits only: 248 records of 0x4800 bytes, nine sectors each with a 32-byte header; records 188-211 are the prints with lettering | verified (`tools/timscan.py`, `tools/gfx_faces.py`) |

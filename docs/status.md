@@ -3,22 +3,25 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 7. Insert, fit and check, not started. Phases 0 through 6 passed on 2026-12-29.
-- **Build:** none in English yet. `tools/build.py` still makes the Japanese disc; the translation is only in `script/` and
-  `gfx/out/`, and nothing of it has been seen in the emulator. `build/marker/oreshika_en.cue` is the marker disc
+- **Build:** none in English yet. `tools/build.py` still makes the Japanese disc; the translation is in `script/` and
+  `gfx/out/`. A sample of it runs on a pilot disc (`tools/pilot.py`, results in `docs/re/pilot.md`): a voiced talk, the home
+  dialogue, the narration, map and dungeon cards. `build/marker/oreshika_en.cue` is the marker disc
   (BIN SHA-1 `8312810ab493599a5499e9453872422ca4ea34be`).
 - **Done in phase 6:** 9,487 distinct entries translated (`tools/batches.py lint`: 0 problems). Codex reviewed all 27
-  batches and all 31 story chapters; findings were applied or ruled in `docs/review-rulings.tsv`. 404 pictures and
-  24 print plates redrawn, except the kept ones (`gfx/keep.tsv`); `docs/re/graphics.md` lists the pictures for each survey row.
-  `tools/phase6_check.py` proves all of it.
+  batches, and all 31 story chapters again after the last text change: in playback order with speakers
+  (`docs/re/scenes.md`), each report tied to the hash of its chapter. Findings were applied, or ruled in
+  `docs/review-rulings.tsv` for a reason other than width; full wordings that need more room are in `docs/wider-cells.tsv`.
+  404 pictures and 24 print plates redrawn, except the kept ones (`gfx/keep.tsv`); `docs/re/graphics.md` lists the pictures
+  for each survey row. One reading per staff member: `gfx/staff.tsv`. `tools/phase6_check.py` proves all of it.
 - **Recon and tools:** index `docs/re/README.md`. Warps and string viewer: `docs/re/debug.md` (56 scenes). Extraction:
   29 banks, 27,188 rows (`docs/re/extraction.md`). Marker disc: 56 measured windows (`docs/boxes.tsv`, `docs/re/marker.md`).
 - **Next:** phase 7. Work through "To do in phase 7" in `docs/re/english.md`: install the proportional font, make room
-  for the longer text, family and member name buffers, a Latin name entry, stat panels, credits, pictures. Then set the
-  phase's check in `docs/status.json`.
+  for the longer text, family and member name buffers, a Latin name entry, stat panels, wider cells, credits, pictures; and the Minor findings in `docs/polish.md`. Then set the phase's check in
+  `docs/status.json`.
 - **Don't run `clean.py` yet:** the review reports, verdicts and chapter files that phase 6's check and the release gate
   read are in `work/review/` and `work/qa/story/`, which git ignores. After any text change run `tools/batches.py chapters`,
-  `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, and give each changed chapter a new
-  verdict in `work/qa/story/verdicts/`.
+  `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `tools/review.py story` (sends
+  only the changed chapters), fix what it finds, and `tools/review.py verdicts`. Never write a verdict by hand.
 - **Open for later phases:** the title logo's source is not located. Most module bases are inferred
   (DUEL uses 0x800B5908 in the extractor, MAIN's base is confirmed by the string
   viewer's pointers); sprite palettes in the sweep are often wrong. The warp patches use fixed addresses

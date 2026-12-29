@@ -26,7 +26,6 @@ MAIN_00F83C kanji search, unreachable with the Latin keyboard
 MAIN_00F840 kanji search, unreachable with the Latin keyboard
 MAIN_00F844 kanji search, unreachable with the Latin keyboard
 MAIN_00F848 kanji search, unreachable with the Latin keyboard
-MAIN_00F84C kanji search, unreachable with the Latin keyboard
 MAIN_00F850 kanji search, unreachable with the Latin keyboard
 MAIN_00F854 kanji search, unreachable with the Latin keyboard
 MAIN_00F858 kanji search, unreachable with the Latin keyboard

@@ -247,7 +247,7 @@
   "jp": "ボクは君たちを 断じて許さないッ！{lf}生まれ育った都を 焼き払い！{end}",
   "max": 61,
   "kind": "sjis",
-  "en": "I'll never, ever forgive you lot! Those men who burned down the city where I was born and raised...",
+  "en": "I'll never, ever forgive you! The ones who burned down the city where I was born and raised...",
   "status": "done",
   "notes": ""
  },
@@ -499,7 +499,7 @@
   "jp": "みんなで 地獄に堕ちようよ！{lf}ねッ､母さん…{end}",
   "max": 41,
   "kind": "sjis",
-  "en": "Let's all fall into hell together! Right, Mother...?",
+  "en": "Let's all go to hell together! Right, Mother...?",
   "status": "done",
   "notes": ""
  },
@@ -571,7 +571,7 @@
   "jp": "それに母親の元へ 帰るのを{lf}誰も止められやしないよ{end}",
   "max": 48,
   "kind": "sjis",
-  "en": "And nobody can stop him going home to his mother.",
+  "en": "And nobody can stop him from going home to his mother.",
   "status": "done",
   "notes": ""
  },

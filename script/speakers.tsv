@@ -1,0 +1,105 @@
+bank	first	last	speaker	evidence
+OPEN	000024	000034	captive young woman	first movie: only she is on screen; it is the voice Shuten Doji hides in
+OPEN	000050	00068C	Shuten Doji (ogre)	second movie: his close-ups and his voice (俺, ～ゼ), except the lines below
+OPEN	0001C4	0001C4	Orin	movie: her face, woman's voice
+OPEN	000328	000328	Orin	movie: her face, woman's voice
+OPEN	000394	000394	Orin	movie: her face, woman's voice
+OPEN	0003E4	0003E4	Orin	movie: her face, woman's voice
+OPEN	000454	000454	Orin	movie: her face, woman's voice
+OPEN	0004A4	0004A4	Orin	movie: her face, woman's voice
+OPEN	0004C0	0004C0	Orin	movie: her face, woman's voice
+OPEN	000520	000520	Orin	movie: her face, woman's voice
+OPEN	000558	000558	Orin	movie: her face, woman's voice
+OPEN	000588	000588	Orin	movie: her face, woman's voice
+OPEN	0005E4	0005E4	Orin	movie: her face, woman's voice
+OPEN	000618	000618	Orin	movie: her face, woman's voice
+OPEN	000748	000748	captive young woman	私じゃないわ: "it's not me", the voice of the captive as the ogre comes out of her
+OPEN	00077C	00077C	Orin	warns Genta from behind
+OPEN	000790	000830	Genta	speaks to the captive: 娘
+OPEN	000824	000824	captive young woman	answers しっかりしろ
+OPEN	00084C	000894	Genta?	battle calls after they part; either parent
+OPEN	0008B4	0008B4	Orin	～よ; answers 生きて帰るぞ
+OPEN	0008C8	0008DC	Genta	～ぞ
+OPEN	0008F8	0008F8	Orin	あんた似だよ
+OPEN	000930	000990	Genta	俺
+OPEN	0009C4	0009C4	Orin	おっぱい
+OPEN	000A18	000A18	Genta	calls her お輪
+OPEN	000A3C	000A3C	Orin	the one who is hurt
+OPEN	000A74	000A74	Genta?	either parent could say it
+OPEN	000A9C	000A9C	Genta	answers Orin's battle plan
+OPEN	000AAC	000B14	Orin	～だよ, ～とくれ
+OPEN	000B5C	000B5C	Genta	apologises to Orin, who has just given birth
+OPEN	000BAC	000BAC	Orin	pilot disc: her portrait stands beside the line
+DINTER	000028	0003E8	Kitsuto	movie: he tells the story over its pictures, boy's voice
+DINTER	0003FC	00060C	Kitsuto	movie: his voice; from 000418 to 0004E0 he speaks through Orin's body
+DINTER	0003FC	000404	Orin	movie: woman's voice, her own words
+DINTER	000518	000518	Orin	movie: woman's voice, her own words
+DINTER	0005EC	0005EC	Orin	movie: woman's voice, her own words
+DINTER	000638	000970	Orin	movie: the ending, her voice throughout
+END	0004C8	000768	the developers	the present for beating the game
+END	000768	000768	Itsuka	her last words to the player
+SCPS_100	0A9500	0A9800	Itsuka	her demo farewell and the photo calls
+SCPS_100	0B2200	0B2400	Itsuka	window, voice table
+SCPS_100	0BC100	0BC530	Itsuka	her demo farewell and the note to playtesters
+SCPS_100	0BC56C	0BCB3C	Hiruko	の血を継ぐ子よ, なさい
+SCPS_100	0BCB78	0BCE14	Itsuka?	the name entry: Itsuka's jokes, recorded with Hiruko's oracle
+TITLE	000000	0005C0	Itsuka?	window, voice table
+TITLE	000050	0002B0	window: track list	the titles and commands of the music player
+TITLE	003C74	004044	Itsuka	her demo farewell and the note to playtesters
+TITLE	004098	004668	Hiruko	の血を継ぐ子よ, なさい
+TITLE	0046A4	004940	Itsuka?	the name entry: Itsuka's jokes, recorded with Hiruko's oracle
+TITLE	0049C0	004D00	Itsuka	memory card messages in her voice
+TITLE	004EB8	004FE0	Itsuka?	window, voice table
+MAIN	000058	007CA0	Itsuka's guide	she wrote it: MAIN_007CA8, SCPS_100_0B2228
+MAIN	007CA8	01A800	Itsuka	house, voiced lines and portrait window
+MAIN	00BD90	00C21C	family chronicle	window, voice table
+MAIN	008598	00887C	newly adopted child	<s>と申します: introduces themself after Itsuka's MAIN_01316C
+MAIN	009E6C	009E6C	window: choice	the leader's answers to Itsuka
+MAIN2	000004	00A494	dying clan member	each line is another person
+MAIN2	00002C	000500	clan member offering their life	asks for the Rite of Soul Return: この命がお役に立つなら
+MAIN2	0041BC	0047BC	Itsuka	the succession and her condolences: イツ花ですけどォ, バーンとォ
+MAIN2	001124	001124	Itsuka	the raid's return
+MAIN2	00A498	00ABF0	Itsuka	photos and clan gods
+MAIN2	00ABF0	00B7BC	Itsuka	photo studio and portrait shop
+MAIN2	00B5A0	00B61C	print shop's notes	window, voice table
+MAIN2	00BB30	00C000	family chronicle	window, voice table
+KOSIN	000000	000C00	Itsuka	the rite of union
+YOSHI	000000	001600	Itsuka	she holds the rites of adoption and branch shrines: her window, ンです
+TOWN	000000	000100	Itsuka	window, voice table
+INFO	000000	002000	album note	window, voice table
+INFO	000444	000444	Itsuka	window, voice table
+INFO	000E0C	000E0C	Itsuka	window, voice table
+GOZEN	065000	067000	Emperor or official?	court speech of the tournament; the code names no speaker
+GOZEN	065CB4	065D14	system	頂戴した: the clan receives it
+GOZEN	065D58	065D58	system	頂戴した: the clan receives it
+GOZEN	0667A4	0667E4	system	頂戴した, 辞退しますか: item messages
+DUEL	061F00	0620E0	Emperor or official?	court speech of the exhibition match
+DUEL	0620E8	064000	Itsuka	her window at the match
+FIELD	000094	0000FF	public notice	window, voice table
+CMDMOD	000000	003000	system	window, voice table
+BTL	000000	100000	system	window, voice table
+DEVMOD	000014	0041F8	Kitsuto	his talks in the labyrinths: ボク, ～のサ
+DEVMOD	004200	004248	Kitsuto	gives his name
+DEVMOD	004294	0046B0	Onatsu	あたし, ～よォ, ニャ
+DEVMOD	0046E8	0047A4	Agara Shinno	three functions in a row between Onatsu's and the river's; he says 俺
+DEVMOD	0047E0	004B74	Okon	～よ, コーン
+DEVMOD	004BA8	004BA8	laughing god?	four laughs between Kitsuto's talks; the code names no speaker
+DEVMOD	004BCC	00543C	Tachikaze Goro or Raiden Goro	the two gods of the Kujuro Tower talk in turn
+DEVMOD	005498	005AFC	Oe no Sutemaru	俺たち, ～ぜ
+DEVMOD	005B40	006274	Kori no Oji	～よな, ～ぬ
+DEVMOD	0062C8	006A10	Manahime	～のよ, ウフフ
+DEVMOD	006A44	006F60	Ogo	あたし, 返してよ
+DEVMOD	006FC8	006FC8	Dancers of Joy	an elephant's cry
+DEVMOD	006FD8	0075A0	Shuten Doji (ogre)	俺, ククク
+DEVMOD	0075E8	0075E8	monkey boss	a monkey's cry
+DEVMOD	0075FC	0075FC	Nio guardian	window, voice table
+DEVMOD	007620	0076B0	Kitsuto	the way up the last tower
+DEVMOD	007724	007908	old woman at the Sanzu River	window, voice table
+DEVMOD	00794C	007BB4	Kitsuto	the last battle: ボク
+DEVMOD	007BE0	007CC4	Kitsuto	いいねェ: mocks the reunion
+DEVMOD	007CD4	007F54	Orin	meets her descendants
+DEVMOD	007F74	0083B0	Kitsuto	ボク
+DEVMOD	0083C8	008624	Kitsuto	久しぶり
+DEVMOD	00847C	00847C	Orin?	a groan in Kitsuto's talk
+DEVMOD	008638	008638	Kitsuto	his laugh
+DEVMOD	008658	008658	Orin?	おまえたちは…: she sees her descendants

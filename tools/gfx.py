@@ -88,7 +88,8 @@ def decode(data, offset):
     return words, height, raw, end
 
 
-def encode(words, height, raw, flag=0):
+def encode(words, height, raw, flag):
+    """flag: the original's (0 or 1). With the wrong one the game shows the image with false colours, or stretched."""
     out = struct.pack("<HHI", words, height, flag)
     return out + b"".join(lzx.compress(raw[i:i + CHUNK]) for i in range(0, len(raw), CHUNK))
 
@@ -129,7 +130,8 @@ def pack(row, image):
     pixels = np.asarray(image, np.uint8)
     if row["bpp"] == 4:
         pixels = pixels[:, ::2] | pixels[:, 1::2] << 4
-    return encode(pixels.shape[1] // 2, pixels.shape[0], pixels.tobytes())
+    flag = struct.unpack_from("<I", source(row["file"]).read_bytes(), row["offset"] + 4)[0]
+    return encode(pixels.shape[1] // 2, pixels.shape[0], pixels.tobytes(), flag)
 
 
 def english(row):
@@ -329,8 +331,23 @@ def compare(group, out, names=()):
     print(f"{len(pairs)} pairs in {out}")
 
 
+def spelling(groups=()):
+    """Spellings from the glossary's Avoid column in the pictures' text. The Japanese isn't at hand, so any use counts."""
+    import re
+
+    import batches
+    avoid = sorted({a for _, _, forms in batches.glossary() for a in forms})
+    out = []
+    for group in sorted({r["group"] for r in manifest(groups)}):
+        table = GFX / f"{group}.tsv"
+        for r in read_table(table, STEP) if table.exists() else []:
+            text = r["text"].replace("\\n", " ")
+            out += [f"{group}/{r['name']}: glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", text)]
+    return out
+
+
 def check(groups=()):
-    bad, sizes, pool, waived = [], [0, 0], [0, 0], keep()
+    bad, sizes, pool, waived = spelling(groups), [0, 0], [0, 0], keep()
     for row in manifest(groups):
         label = f"{row['group']}/{row['name']}"
         if row["name"] in waived:
@@ -352,6 +369,8 @@ def check(groups=()):
         packed = pack(row, image)
         words, height, raw, _ = decode(packed, 0)
         data = source(row["file"]).read_bytes()
+        if packed[2:8] != data[row["offset"] + 2:row["offset"] + 8]:
+            bad.append(f"{label}: header (height, flag) differs from the original")
         room = decode(data, row["offset"])[3] - row["offset"]
         sizes[0] += len(packed)
         sizes[1] += room

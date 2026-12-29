@@ -10,11 +10,16 @@ same form, and `compose(row, en)` gives jpcodec source notation for the build.
   <s> <n:3>  text / a number of that many digits filled in by the game, in this fixed order
   <clan>     the family name; <name:XX> a family member's name
 """
+import json
 import re
 from functools import cache
+from pathlib import Path
 
 import vwf
 from marker_windows import exclusion, groups
+
+ROOT = Path(__file__).resolve().parents[1]
+WIDER = ROOT / "docs/wider-cells.tsv"
 
 FONT_CODES = re.compile(r"\{(?:kata|hira|narrow|wide|sj|font8)\}")
 SYNC = re.compile(r"(?:\{(?:c1C|c10|pause):[0-9A-F]{2}\})+")
@@ -36,7 +41,7 @@ BOXES = {
     "help-index": (128, 1, True), "caption": (300, 2, False), "credit-role": (84, 1, True),
     "credit-name": (216, 1, True), "credit-studio": (240, 1, True), "memorial": (176, 1, True),
     "chapter": (200, 1, True),  # 160 on screen; both names are counted at 72 px instead of their 52
- "month": (48, 1, True), "home-grid": (160, 9, True), "choice": (240, 9, True),
+ "month": (52, 1, True), "home-grid": (160, 9, True), "choice": (240, 9, True),
     "settings": (144, 9, True), "shop-choice": (208, 9, True), "shop-header": (288, 2, True),
     "shop-type": (80, 9, True), "shop-tab": (96, 9, True), "fund": (80, 1, True), "money": (160, 9, True),
     "key-command": (40, 9, True),  # 24 px of text; the cursor's 16 sit left of the rail
@@ -46,10 +51,22 @@ BOXES = {
     "field-status": (240, 9, True), "inventory": (84, 1, True), "equipment": (84, 1, True), "skill": (96, 1, True),
     "bag": (64, 9, True), "bag-tab": (208, 9, True), "sort": (48, 9, True), "transfer": (64, 9, True),
     "detail-name": (84, 1, True), "reading": (192, 1, True), "effect": (288, 1, True), "album-title": (128, 2, True),
-    "album-list": (80, 1, True), "album-slot": (64, 1, True), "location": (112, 1, True), "list": (128, 1, True),
+    "album-list": (100, 1, True), "album-slot": (64, 1, True), "location": (132, 1, True), "list": (128, 1, True),
     "encounter": (240, 9, True), "battle-name": (54, 1, True), "target": (120, 1, True), "loot": (84, 1, True),
     "battle-text": (240, 2, True), "battle-command": (72, 9, True), "enemy": (114, 1, True), "spell": (66, 1, True),
 }
+
+
+@cache
+def wider():
+    """{Japanese string: px} from docs/wider-cells.tsv: lines whose full wording needs a wider cell than was measured.
+    Phase 7 has to make that room; it is not a place for wordings that could fit."""
+    out = {}
+    for line in WIDER.read_text(encoding="utf-8").splitlines()[1:]:
+        rid, px, _ = line.split("\t")
+        rows = json.loads((ROOT / f"script/{rid.rsplit('_', 1)[0]}.json").read_text(encoding="utf-8"))
+        out[next(r["jp"] for r in rows if r["id"] == rid)] = int(px)
+    return out
 
 
 def shown(row):
@@ -160,7 +177,8 @@ def layout(row, boxes, en):
     """(narrow, pages of lines, problems) for the English in its tightest box."""
     limits = [BOXES[b] for b in boxes]
     limit, rows = min(l[0] for l in limits), min(l[1] for l in limits)
-    limit = max(limit, jp_pixels(row["jp"]))  # a box holds at least its own Japanese
+    # a box holds at least its own Japanese
+    limit = max(limit, jp_pixels(row["jp"]), wider().get(row["jp"], 0))
     may_narrow = all(l[2] for l in limits)
     fixed = structured(row["jp"])
     best = None

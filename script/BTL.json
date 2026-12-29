@@ -4032,7 +4032,7 @@
   "jp": "死に水運び{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "Last Water Bearer",
+  "en": "Deathbed Water Bearer",
   "status": "done",
   "notes": ""
  },
@@ -4692,7 +4692,7 @@
   "jp": "お笑い読経{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "Laughing Sutra",
+  "en": "Comedy Sutra Chant",
   "status": "done",
   "notes": ""
  },
@@ -5472,7 +5472,7 @@
   "jp": "あけからす{end}",
   "max": 5,
   "kind": "text",
-  "en": "Akegarasu",
+  "en": "Akekarasu",
   "status": "done",
   "notes": ""
  },
@@ -5748,7 +5748,7 @@
   "jp": "赤ん兵衛{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "Akanbei",
+  "en": "Akanbe",
   "status": "done",
   "notes": ""
  },
@@ -5964,7 +5964,7 @@
   "jp": "お笑い読経{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "Laughing Sutra",
+  "en": "Comedy Sutra Chant",
   "status": "done",
   "notes": ""
  },
@@ -7944,7 +7944,7 @@
   "jp": "九尾お紺{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "Kubitsuri Okon",
+  "en": "Nine-Tailed Okon",
   "status": "done",
   "notes": ""
  },
@@ -8136,7 +8136,7 @@
   "jp": "愚連隊丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hooligans C",
+  "en": "Hooligan C",
   "status": "done",
   "notes": ""
  },
@@ -8160,7 +8160,7 @@
   "jp": "愚連隊乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hooligans B",
+  "en": "Hooligan B",
   "status": "done",
   "notes": ""
  },
@@ -8184,7 +8184,7 @@
   "jp": "愚連隊甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hooligans A",
+  "en": "Hooligan A",
   "status": "done",
   "notes": ""
  },
@@ -8388,7 +8388,7 @@
   "jp": "ほんか゛んいんおつ{end}",
   "max": 9,
   "kind": "text",
-  "en": "Hongan'in Otsu",
+  "en": "Honganin Otsu",
   "status": "done",
   "notes": ""
  },
@@ -8400,7 +8400,7 @@
   "jp": "本願院乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hongan'in B",
+  "en": "Honganin B",
   "status": "done",
   "notes": ""
  },
@@ -8412,7 +8412,7 @@
   "jp": "ほんか゛んいんこう{end}",
   "max": 9,
   "kind": "text",
-  "en": "Hongan'in Ko",
+  "en": "Honganin Ko",
   "status": "done",
   "notes": ""
  },
@@ -8424,7 +8424,7 @@
   "jp": "本願院甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hongan'in A",
+  "en": "Honganin A",
   "status": "done",
   "notes": ""
  },
@@ -8436,7 +8436,7 @@
   "jp": "ほんか゛んいんたいしょう{end}",
   "max": 12,
   "kind": "text",
-  "en": "Hongan'in Taisho",
+  "en": "Honganin Taisho",
   "status": "done",
   "notes": ""
  },
@@ -8448,7 +8448,7 @@
   "jp": "本願院大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "Hongan'in Captain",
+  "en": "Honganin Captain",
   "status": "done",
   "notes": ""
  },
@@ -9648,7 +9648,7 @@
   "jp": "傭兵丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mercenaries C",
+  "en": "Mercenary C",
   "status": "done",
   "notes": ""
  },
@@ -9672,7 +9672,7 @@
   "jp": "傭兵乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mercenaries B",
+  "en": "Mercenary B",
   "status": "done",
   "notes": ""
  },
@@ -9696,7 +9696,7 @@
   "jp": "傭兵甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mercenaries A",
+  "en": "Mercenary A",
   "status": "done",
   "notes": ""
  },
@@ -11225,7 +11225,7 @@
   "jp": "三途の渡し・脱衣婆{end}",
   "max": 15,
   "kind": "text",
-  "en": "Ferryman and Datsueba",
+  "en": "Sanzu Ferryman and Datsueba",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0001BC"
@@ -14055,7 +14055,7 @@
   "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "The divine parent of <s> is in a distant land and can't be summoned!",
+  "en": "<s>'s parent god is in a distant land and can't be summoned!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000BEC"
@@ -14464,7 +14464,7 @@
   "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
   "max": 24,
   "kind": "text",
-  "en": "Swap rows (no turn used)",
+  "en": "Change rows (no turn used)",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000D38"
@@ -14566,7 +14566,7 @@
   "jp": "{c14}の 攻撃力を増加{end}",
   "max": 14,
   "kind": "text",
-  "en": "Raises the attack power of <s>",
+  "en": "Raises the Attack of <s>",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000E80"
@@ -14657,7 +14657,7 @@
   "jp": "“気”を溜めて 攻守の力を増加{end}",
   "max": 23,
   "kind": "text",
-  "en": "Builds up ki to raise attack and defense",
+  "en": "Builds up 'ki' to raise Attack and Defense",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000EE4"
@@ -17601,7 +17601,7 @@
   "jp": "投げ輪{end}",
   "max": 5,
   "kind": "text",
-  "en": "Ring Throw",
+  "en": "Ring Toss",
   "status": "done",
   "notes": "",
   "same": "DMAP1_002698"
@@ -19360,7 +19360,7 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "Genta",
+  "en": "Genzo",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003704"

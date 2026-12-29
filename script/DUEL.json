@@ -3037,7 +3037,7 @@
   "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
   "max": 24,
   "kind": "text",
-  "en": "Swap rows (no turn used)",
+  "en": "Change rows (no turn used)",
   "status": "done",
   "notes": ""
  },
@@ -3275,7 +3275,7 @@
   "jp": "{c14}の 攻撃力を増加{end}",
   "max": 14,
   "kind": "text",
-  "en": "Raises the attack power of <s>",
+  "en": "Raises the Attack of <s>",
   "status": "done",
   "notes": ""
  },
@@ -3359,7 +3359,7 @@
   "jp": "“気”を溜めて 攻守の力を増加{end}",
   "max": 23,
   "kind": "text",
-  "en": "Builds up ki to raise attack and defense",
+  "en": "Builds up 'ki' to raise Attack and Defense",
   "status": "done",
   "notes": ""
  },
@@ -5883,7 +5883,7 @@
   "jp": "投げ輪{end}",
   "max": 5,
   "kind": "text",
-  "en": "Ring Throw",
+  "en": "Ring Toss",
   "status": "done",
   "notes": ""
  },
@@ -6337,7 +6337,7 @@
   "jp": "３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "Three in a row, Glory x<n:0>!!",
+  "en": "Three alike! Glory x<n:0>!!",
   "status": "done",
   "notes": ""
  },
@@ -7533,7 +7533,7 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "Genta",
+  "en": "Genzo",
   "status": "done",
   "notes": ""
  },
@@ -7791,7 +7791,7 @@
   "jp": "{clear}最初からやるのも 面倒くさいですし{br}養子の送り先は この家でいいです{kata}ネ？{br}{c14}{end}",
   "max": 49,
   "kind": "text",
-  "en": "Starting all over would be such a pain! This is the house adopting the child, right? <s>",
+  "en": "Starting all over would be such a pain! This is the house you want for the match, right? <s>",
   "status": "done",
   "notes": ""
  },
@@ -8509,7 +8509,7 @@
   "jp": "α出撃隊がお一人も{br}居ません{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "There is nobody in the raiding party.",
+  "en": "There's nobody in the raiding party!",
   "status": "done",
   "notes": ""
  },
@@ -8701,7 +8701,7 @@
   "jp": "{clear}{pause:E0}{c14}様は 鋭意訓練中！{br}実戦部隊への 編入は{br}{c13:00}月を 予定してまーす{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "<s>-sama is training hard! They'll be joining the fighting force in month <n:0>!",
+  "en": "<s>-sama is training hard! They'll be all set to join the fighting force in month <n:0>!",
   "status": "done",
   "notes": ""
  },
@@ -9299,7 +9299,7 @@
   "jp": "けんゆうかいげ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Kenyukai D",
+  "en": "Ken'yukai D",
   "status": "done",
   "notes": ""
  },
@@ -9323,7 +9323,7 @@
   "jp": "けんゆうかいぐ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Kenyukai C",
+  "en": "Ken'yukai C",
   "status": "done",
   "notes": ""
  },
@@ -9347,7 +9347,7 @@
   "jp": "けんゆうかいぎ{end}",
   "max": 7,
   "kind": "text",
-  "en": "Kenyukai B",
+  "en": "Ken'yukai B",
   "status": "done",
   "notes": ""
  },
@@ -9371,7 +9371,7 @@
   "jp": "けんゆうかいが{end}",
   "max": 7,
   "kind": "text",
-  "en": "Kenyukai A",
+  "en": "Ken'yukai A",
   "status": "done",
   "notes": ""
  },
@@ -11365,7 +11365,7 @@
   "jp": "うらへ゛わたなへ゛ぐ{end}",
   "max": 10,
   "kind": "text",
-  "en": "Urabe Watanabe C",
+  "en": "Urabe-Watanabe C",
   "status": "done",
   "notes": ""
  },
@@ -11389,7 +11389,7 @@
   "jp": "うらへ゛わたなへ゛ぎ{end}",
   "max": 10,
   "kind": "text",
-  "en": "Urabe Watanabe B",
+  "en": "Urabe-Watanabe B",
   "status": "done",
   "notes": ""
  },
@@ -11413,7 +11413,7 @@
   "jp": "うらへ゛わたなへ゛が{end}",
   "max": 10,
   "kind": "text",
-  "en": "Urabe Watanabe A",
+  "en": "Urabe-Watanabe A",
   "status": "done",
   "notes": ""
  },
@@ -11629,7 +11629,7 @@
   "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効に{end}",
   "max": 23,
   "kind": "text",
-  "en": "Disables traps on nearby treasure chests and such",
+  "en": "Disables nearby traps, including chest traps",
   "status": "done",
   "notes": ""
  },
@@ -11677,7 +11677,7 @@
   "jp": "仲間の移動速度を しばらく大増加{end}",
   "max": 25,
   "kind": "text",
-  "en": "Greatly raises movement speed for a while",
+  "en": "The party moves much faster for a while",
   "status": "done",
   "notes": ""
  },

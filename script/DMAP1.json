@@ -376,7 +376,7 @@
   "jp": "三途の渡し・脱衣婆{end}",
   "max": 15,
   "kind": "text",
-  "en": "Ferryman and Datsueba",
+  "en": "Sanzu Ferryman and Datsueba",
   "status": "done",
   "notes": ""
  },
@@ -3025,7 +3025,7 @@
   "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "The divine parent of <s> is in a distant land and can't be summoned!",
+  "en": "<s>'s parent god is in a distant land and can't be summoned!",
   "status": "done",
   "notes": ""
  },
@@ -3423,7 +3423,7 @@
   "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
   "max": 24,
   "kind": "text",
-  "en": "Swap rows (no turn used)",
+  "en": "Change rows (no turn used)",
   "status": "done",
   "notes": ""
  },
@@ -3517,7 +3517,7 @@
   "jp": "{c14}の 攻撃力を増加{end}",
   "max": 14,
   "kind": "text",
-  "en": "Raises the attack power of <s>",
+  "en": "Raises the Attack of <s>",
   "status": "done",
   "notes": ""
  },
@@ -3601,7 +3601,7 @@
   "jp": "“気”を溜めて 攻守の力を増加{end}",
   "max": 23,
   "kind": "text",
-  "en": "Builds up ki to raise attack and defense",
+  "en": "Builds up 'ki' to raise Attack and Defense",
   "status": "done",
   "notes": ""
  },
@@ -6350,7 +6350,7 @@
   "jp": "投げ輪{end}",
   "max": 5,
   "kind": "text",
-  "en": "Ring Throw",
+  "en": "Ring Toss",
   "status": "done",
   "notes": ""
  },
@@ -8011,7 +8011,7 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "Genta",
+  "en": "Genzo",
   "status": "done",
   "notes": ""
  },
@@ -10032,7 +10032,7 @@
   "jp": "朱点閣去る橋{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "Shuten Monkey Bridge",
+  "en": "Shuten Palace, Monkey's Farewell Bridge",
   "status": "done",
   "notes": ""
  },
@@ -10044,7 +10044,7 @@
   "jp": " 朱点閣去る橋{br}{color:01}　石猿田衛門{end}",
   "max": 26,
   "kind": "text",
-  "en": " Shuten Palace Monkey Bridge {color:01} Ishizaru Denemon",
+  "en": " Shuten Palace, Monkey's Farewell Bridge {color:01} Ishizaru Denemon",
   "status": "done",
   "notes": ""
  },

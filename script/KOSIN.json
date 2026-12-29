@@ -569,7 +569,7 @@
   "jp": "{color:0D}　{c06}一族を 選び直す{br}　{c06}神様を 選び直す{br}　{c06}交神の儀を 中止{end}",
   "max": 47,
   "kind": "text",
-  "en": "{color:0D} {c06}Change Member\\n {c06}Change God\\n {c06}No Rite of Union",
+  "en": "{color:0D} {c06}Change Member\\n {c06}Change God\\n {c06}Cancel Rite of Union",
   "status": "done",
   "notes": ""
  },
@@ -797,7 +797,7 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:13}風邪を引かないだけが{br}{c1C:18}{pause:11}取り柄らしいですよ{pause:7A}{narrow}、{c1C:2B}{pause:10}{wide}いい{kata}ン{hira}ですか{pause:7A}？{end}",
   "max": 64,
   "kind": "text",
-  "en": "Hiruko-sama |never catches a cold. They say fools never do... |That's her one good point, I hear. |Still sure?",
+  "en": "Hiruko-sama's |one good point, they say, |is that she never catches a cold. You know what they say about fools... |Still sure?",
   "status": "done",
   "notes": ""
  },
@@ -821,7 +821,7 @@
   "jp": "{clear}{pause:0B}太照天昼子様を{c1C:0E}{pause:0A}選ぶと {c1C:18}{pause:10}{kata}イツ花{hira}の踊りは{br}{c1C:22}{pause:11}ご覧になれませんけど{pause:7A}{narrow}、{c1C:34}{pause:11}{wide}いいですか{pause:7A}？{end}",
   "max": 73,
   "kind": "text",
-  "en": "If you pick Taishoten Hiruko-sama, |though, |you won't get to see |Itsuka dance. |Is that okay?",
+  "en": "If Taishoten Hiruko-sama |is your choice, |you won't get to see |Itsuka dance. |Is that okay?",
   "status": "done",
   "notes": ""
  },
@@ -893,7 +893,7 @@
   "jp": "{clear}{pause:09}神様も{c1C:08}{pause:30}「{kata}ホイ{hira}よ！」{c1C:0F}{pause:14}ってわけには{br}さすがにいかないようで{narrow}、{c1C:25}{pause:10}{wide}お子様に{br}会えるのは {c1C:33}{pause:0C}今から数{kata}ヶ月後{hira}です{wait}{end}",
   "max": 84,
   "kind": "text",
-  "en": "Even for the gods, |it's not like they can go \"Here ya go!\" |just like that, it seems. |You'll meet your child |a few months from now",
+  "en": "Even the gods |can't just say \"Here ya go!\" |and hand you a baby, it seems. |You'll meet your child |a few months from now",
   "status": "done",
   "notes": ""
  },
@@ -929,7 +929,7 @@
   "jp": " 母系遺伝子{end}",
   "max": 11,
   "kind": "text",
-  "en": " Maternal",
+  "en": " Maternal Genes",
   "status": "done",
   "notes": ""
  },
@@ -941,7 +941,7 @@
   "jp": " 父系遺伝子{end}",
   "max": 11,
   "kind": "text",
-  "en": " Paternal",
+  "en": " Paternal Genes",
   "status": "done",
   "notes": ""
  },

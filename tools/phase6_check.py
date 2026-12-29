@@ -75,9 +75,10 @@ def main():
         "batch reviews": lambda: tool("tools/review.py", "check"),
         "chapters": chapters,
         "story pass": lambda: tool("tools/skill.py", "qa_gate.py", "check", STORY / "manifest.tsv", STORY / "verdicts"),
+        "story reports": lambda: tool("tools/review.py", "story-check"),  # each about the chapter as it is now
         "survey": survey,
         "prints": lambda: tool("tools/gfx_faces.py", "check"),
-        "tests": lambda: tool("-m", "pytest", "-q", "tests/test_english.py"),
+        "tests": lambda: tool("-m", "pytest", "-q", "tests/test_english.py", "tests/test_story.py"),
     }
     with ThreadPoolExecutor(min(10, os.cpu_count() or 4)) as pool:
         results = dict(zip(steps, pool.map(lambda f: f(), steps.values())))

@@ -377,7 +377,7 @@
   "jp": "%6d回{end}",
   "max": 5,
   "kind": "text",
-  "en": "No.: %6d",
+  "en": "Count: %6d",
   "status": "done",
   "notes": ""
  },
@@ -773,7 +773,7 @@
   "jp": "究極の成り金{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "Ultimate Upstart",
+  "en": "New Money Deluxe",
   "status": "done",
   "notes": ""
  },
@@ -845,7 +845,7 @@
   "jp": "花見でワッショイ{end}",
   "max": 16,
   "kind": "sjis",
-  "en": "Blossom Hurrah",
+  "en": "Hooray for Cherry Blossoms!",
   "status": "done",
   "notes": ""
  },
@@ -905,7 +905,7 @@
   "jp": "{narrow}{c13:02}代目　{name:80}　{name:81}{br}{x:06}{narrow}{c13:04}年{narrow}{c13:02}月撮影{end}",
   "max": 30,
   "kind": "text",
-  "en": "<n:2>: <name:81> <clan>\\n{x:06}Taken Year <n:4>, Month <n:2>",
+  "en": "Generation <n:2>: <name:81> <clan>\\n{x:06}Taken Year <n:4>, Month <n:2>",
   "status": "done",
   "notes": ""
  },
@@ -941,7 +941,7 @@
   "jp": "{color:0A}{narrow}{c13:02}代目当主{end}",
   "max": 13,
   "kind": "text",
-  "en": "{color:0A}Leader No. <n:2>",
+  "en": "{color:0A}Generation <n:2> Leader",
   "status": "done",
   "notes": ""
  },
@@ -1001,7 +1001,7 @@
   "jp": "雨の日が{kata}スキ{narrow}。{br}{hira}{wide}お客さんも{br}少ないし{sj}…{narrow}。{br}{wide}１日中{narrow}、雨粒{wide}を{br}数えていれば{br}それで俺は幸せ{narrow}。{end}",
   "max": 65,
   "kind": "text",
-  "en": "Love a rainy day. Fewer customers... Counting drops all day makes me happy.",
+  "en": "Love rainy days. Fewer customers, too... Let me count raindrops all day and I'm a happy guy.",
   "status": "done",
   "notes": ""
  },
@@ -1577,7 +1577,7 @@
   "jp": "私の趣味は{br}お人形作り{narrow}。{br}{kata}{wide}ワラ{hira}を束ねて{br}人型にして{kata}ェ{narrow}、{br}{wide}５寸釘{hira}を打てば{br}できあがり{kata}ィ！{end}",
   "max": 64,
   "kind": "text",
-  "en": "My hobby is making dolls. Tie straw into a body, hammer in a 6-inch nail, all done!",
+  "en": "My hobby is making dolls. Tie some straw into a little person, aaand hammer in a 6-inch nail. All dooone!",
   "status": "done",
   "notes": ""
  },
@@ -1685,7 +1685,7 @@
   "jp": "{narrow}みなみかんのんだゆう{end}",
   "max": 11,
   "kind": "text",
-  "en": "Minami Kannon",
+  "en": "Minami Kannon Dayu",
   "status": "done",
   "notes": ""
  },
@@ -1697,7 +1697,7 @@
   "jp": "南観音太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "Minami Kannon",
+  "en": "Minami Kannon Dayu",
   "status": "done",
   "notes": ""
  },
@@ -1721,7 +1721,7 @@
   "jp": "泣くたび増える{br}右の頬の泣き{br}{kata}ボクロ{hira}が嫌い{narrow}。{br}{wide}いつの間にか{br}右を向く癖が{br}ついちゃった{narrow}。{end}",
   "max": 59,
   "kind": "text",
-  "en": "Every time I cry, I get another mole under my right eye. I hate it. Now I always turn right.",
+  "en": "Every time I cry, I get one more tear mole on my right cheek. I hate them. Now I always turn my face to the right.",
   "status": "done",
   "notes": ""
  },
@@ -1877,7 +1877,7 @@
   "jp": "{narrow}にしきてんじんだゆう{end}",
   "max": 11,
   "kind": "text",
-  "en": "Nishiki Tenjin",
+  "en": "Nishiki Tenjin Dayu",
   "status": "done",
   "notes": ""
  },
@@ -1889,7 +1889,7 @@
   "jp": "錦天神太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "Nishiki Tenjin",
+  "en": "Nishiki Tenjin Dayu",
   "status": "done",
   "notes": ""
  },

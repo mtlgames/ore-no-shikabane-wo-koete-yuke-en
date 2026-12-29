@@ -19,7 +19,7 @@
   "jp": "ごめんネ！{tab}{end}",
   "max": 11,
   "kind": "sjis",
-  "en": "I'm sorry!{tab}",
+  "en": "Sorry about that!{tab}",
   "status": "done",
   "notes": ""
  },
@@ -79,7 +79,7 @@
   "jp": "{br}　　成長まで{narrow}{c13:05}{end}",
   "max": 12,
   "kind": "text",
-  "en": " To Grow<n:5>",
+  "en": " Until Growth <n:5>",
   "status": "done",
   "notes": ""
  },
@@ -91,7 +91,7 @@
   "jp": "{br}　　成長終了{narrow}{c13:05}{end}",
   "max": 14,
   "kind": "text",
-  "en": " Grown<n:5>",
+  "en": " Growth Complete <n:5>",
   "status": "done",
   "notes": ""
  },
@@ -271,7 +271,7 @@
   "jp": "{color:0D}暗{end}",
   "max": 4,
   "kind": "text",
-  "en": "{color:0D}Dark",
+  "en": "{color:0D}Blind",
   "status": "done",
   "notes": ""
  },
@@ -1466,7 +1466,7 @@
   "jp": "{clear}{color:0D}{c06}{narrow}ＤＥＢＵＧ　ＭＥＮＵ　　　　　　{c14}{br}{c06}ＰＲＩＮＴ　　　　　　　　　　　{c14}{br}{c06}ＰＲＯＧ　ＲＥＡＤ　ＦＲＯＭ　　{c14}{br}{c06}ＤＡＴＡ　ＲＥＡＤ　ＦＲＯＭ　　{c14}{br}{c06}ＰＲＯＣＥＳＳ　ＭＥＴＥＲ　　　{c14}{br}{c06}ＰＯＬＬＨＯＳＴ　　　　　　　　{c14}{br}{c06}ＶＲＡＭ　ＶＩＥＷ　　　　　　　{c14}{br}{c06}ＢＡＴＴＬＥ　ＤＥＢＵＧ　　　　{c14}{br}{c06}ＭＥＭＯＲＹ　ＣＨＥＣＫ　　　　{c14}{br}{c06}ＳＥＴＧＲＡＰＨＤＥＢＵＧ　　　{c13:02}{br}{c06}ＤＳＳＥＴＤＥＢＵＧ　　　　　　{c13:02}{br}{c06}ＳＯＵＮＤ　ＣＨＥＣＫ{br}{c06}ＦＬＡＧ　ＣＨＥＣＫ{end}",
   "max": 239,
   "kind": "text",
-  "en": "{color:0D}{c06}DEBUG <s>\\n{c06}PRINT <s>\\n{c06}PROG <s>\\n{c06}DATA <s>\\n{c06}METER <s>\\n{c06}HOST <s>\\n{c06}VRAM <s>\\n{c06}BATTLE <s>\\n{c06}RAM <s>\\n{c06}SETGRAPHDEBUG <n:2>\\n{c06}DSSETDEBUG <n:2>\\n{c06}SOUND CHECK\\n{c06}FLAG CHECK",
+  "en": "{color:0D}{c06}DEBUG MENU <s>\\n{c06}PRINT <s>\\n{c06}READ PROGRAM FROM <s>\\n{c06}READ DATA FROM <s>\\n{c06}PROCESS METER <s>\\n{c06}POLL HOST <s>\\n{c06}VRAM VIEW <s>\\n{c06}BATTLE DEBUG <s>\\n{c06}MEMORY CHECK <s>\\n{c06}SETGRAPHDEBUG <n:2>\\n{c06}DSSETDEBUG <n:2>\\n{c06}SOUND CHECK\\n{c06}FLAG CHECK",
   "status": "done",
   "notes": ""
  },
@@ -1478,7 +1478,7 @@
   "jp": "{clear}{color:0D}{c06}蛇１ {c13:01} {c06}蛇２ {c13:01} {c06}蛇３ {c13:01} {c06}蛇４ {c13:01} {br}{c06}蛇５ {c13:01} {c06}蛇６ {c13:01} {c06}蛇７ {c13:01} {c06}蛇８ {c13:01} {br}{c06}仁王 {c13:01} {c06}猿　 {c13:01} {c06}でぶ {c13:01} {c06}象　 {c13:01} {br}{c06}天女 {c13:01} {c06}達磨 {c13:01} {c06}風雷 {c13:01} {c06}３狐 {c13:01} {br}{c06}お紺 {c13:01} {c06}人魚 {c13:01} {c06}氷皇 {c13:01} {c06}骨足 {c13:01} {br}{c06}骨手 {c13:01} {c06}骨王 {c13:01} {c06}鳴神 {c13:01} {c06}赤猫 {c13:01} {br}{c06}土小 {c13:01} {c06}土大 {c13:01} {c06}魔神 {c13:01} {c06}渡婆 {c13:01} {br}{c06}百足 {c13:01} {c06}蛸　 {c13:01} {c06}朱点 {c13:01} {end}",
   "max": 274,
   "kind": "text",
-  "en": "{color:0D}{c06}Snake 1 <n:1> {c06}Snake 2 <n:1> {c06}Snake 3 <n:1> {c06}Snake 4 <n:1> \\n{c06}Snake 5 <n:1> {c06}Snake 6 <n:1> {c06}Snake 7 <n:1> {c06}Snake 8 <n:1> \\n{c06}Nio <n:1> {c06}Monkey <n:1> {c06}Fatso <n:1> {c06}Elephant <n:1> \\n{c06}Maiden <n:1> {c06}Daruma <n:1> {c06}Goros <n:1> {c06}3 Foxes <n:1> \\n{c06}Okon <n:1> {c06}Mermaid <n:1> {c06}Ice <n:1> {c06}Leg <n:1> \\n{c06}Arm <n:1> {c06}Bones <n:1> {c06}Narugami <n:1> {c06}Cat <n:1> \\n{c06}Doll S <n:1> {c06}Doll L <n:1> {c06}Demon <n:1> {c06}Ferry <n:1> \\n{c06}Centipede <n:1> {c06}Octopus <n:1> {c06}Shuten <n:1> ",
+  "en": "{color:0D}{c06}Snake 1 <n:1> {c06}Snake 2 <n:1> {c06}Snake 3 <n:1> {c06}Snake 4 <n:1> \\n{c06}Snake 5 <n:1> {c06}Snake 6 <n:1> {c06}Snake 7 <n:1> {c06}Snake 8 <n:1> \\n{c06}Nio <n:1> {c06}Monkey <n:1> {c06}Fatso <n:1> {c06}Elephant <n:1> \\n{c06}Maiden <n:1> {c06}Daruma <n:1> {c06}Goros <n:1> {c06}3 Foxes <n:1> \\n{c06}Okon <n:1> {c06}Mermaid <n:1> {c06}Ice <n:1> {c06}Leg <n:1> \\n{c06}Arm <n:1> {c06}Bones <n:1> {c06}Narugami <n:1> {c06}Cat <n:1> \\n{c06}Doll S <n:1> {c06}Doll L <n:1> {c06}Demon <n:1> {c06}Ferrywoman <n:1> \\n{c06}Centipede <n:1> {c06}Octopus <n:1> {c06}Shuten <n:1> ",
   "status": "done",
   "notes": ""
  },
@@ -1658,7 +1658,7 @@
   "jp": "{sj}Ｓ{sj}Ｅ{sj}Ｏ{sj}Ｆ{sj}Ｆ{end}",
   "max": 10,
   "kind": "text",
-  "en": "SE Off",
+  "en": "Sound Effects Off",
   "status": "done",
   "notes": ""
  },
@@ -1718,7 +1718,7 @@
   "jp": "{clear}{color:0D}{c15:07}{kata}ボス打倒フラグ{br}{c15:06}ボス打倒回数{br}{c15:03}指南書　{c15:02}昇天{br}{c15:07}{narrow}ＨＥＬＰ　ＤＥＢＵＧ　{c14}{br}{c15:07}姿絵　ＤＥＢＵＧ　{c14}{br}{c15:07}復興　ＤＥＢＵＧ　{c14}{br}{c15:07}鬼録　ＤＥＢＵＧ　{c14}{br}{c15:03}巻物{wide}１ {c15:03}巻物２{br}{c15:07}○{narrow}ボタン・リピート　{c14}{br}{c15:07}{c14}{end}",
   "max": 142,
   "kind": "text",
-  "en": "{color:0D}{c15:07}Boss Defeat Flags\\n{c15:06}Boss Defeat Counts\\n{c15:03}Manuals {c15:02}Ascension\\n{c15:07}Help <s>\\n{c15:07}Portrait <s>\\n{c15:07}Rebuild <s>\\n{c15:07}Oni Records <s>\\n{c15:03}Scroll 1 {c15:03}Scroll 2\\n{c15:07}○Repeat <s>\\n{c15:07}<s>",
+  "en": "{color:0D}{c15:07}Boss Defeat Flags\\n{c15:06}Boss Defeat Counts\\n{c15:03}Manuals {c15:02}Ascension\\n{c15:07}Help Debug <s>\\n{c15:07}Portrait Debug <s>\\n{c15:07}Restoration Debug <s>\\n{c15:07}Oni Records Debug <s>\\n{c15:03}Scroll 1 {c15:03}Scroll 2\\n{c15:07}○ Repeat <s>\\n{c15:07}<s>",
   "status": "done",
   "notes": ""
  },
@@ -1778,7 +1778,7 @@
   "jp": "{clear}{color:0D}{c06}大筒士発射音 {c14}{wide}{br}{c06}爆発{kata}ヒット音 {c14}{br}{c06}{narrow}エンカウント太鼓　　　{c14}{end}",
   "max": 50,
   "kind": "text",
-  "en": "{color:0D}{c06}Gunfire <s>\\n{c06}Blast <s>\\n{c06}Drum <s>",
+  "en": "{color:0D}{c06}Gunner Fire <s>\\n{c06}Explosion Hit <s>\\n{c06}Encounter Drum <s>",
   "status": "done",
   "notes": ""
  },
@@ -1862,7 +1862,7 @@
   "jp": "ごめんネ！{tab}{end}",
   "max": 11,
   "kind": "sjis",
-  "en": "I'm sorry!{tab}",
+  "en": "Sorry about that!{tab}",
   "status": "done",
   "notes": ""
  },
@@ -2714,7 +2714,7 @@
   "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効に{end}",
   "max": 23,
   "kind": "text",
-  "en": "Disables traps on nearby treasure chests and such",
+  "en": "Disables nearby traps, including chest traps",
   "status": "done",
   "notes": ""
  },
@@ -2762,7 +2762,7 @@
   "jp": "仲間の移動速度を しばらく大増加{end}",
   "max": 25,
   "kind": "text",
-  "en": "Greatly raises movement speed for a while",
+  "en": "The party moves much faster for a while",
   "status": "done",
   "notes": ""
  },

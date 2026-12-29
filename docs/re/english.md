@@ -1,7 +1,7 @@
 # The English side: font, translator form, limits
 
-State: the font patch and the text tools exist and are tested offline (`tests/test_english.py`). Nothing here is in the
-build yet: that is phase 7.
+State: the font patch and the text tools are tested offline (`tests/test_english.py`) and seen in the game on a pilot
+disc (`pilot.md`: a voiced talk, the home dialogue, redrawn pictures). Nothing is in the real build yet: that is phase 7.
 
 ## Proportional font
 
@@ -34,6 +34,9 @@ Pixels per line, lines, and whether the narrow font may be used. A line is allow
 Japanese (16 px a character). Reserved for what the game fills in: `<s>` and `%s` 72, `<clan>` 70, `<name:XX>` 54,
 6 a digit, `{c06}` 16 (the cursor). Developer screens (`engtext.developer`) have no width limit.
 
+A few budgets are wider than what was measured on the Japanese screens, because phase 7 widens the cell: month 52,
+album list 100, location 132, and the single lines of `docs/wider-cells.tsv`.
+
 ## To do in phase 7
 
 1. **Room.** English is one byte a letter and longer than the kana. Strings that no longer fit their place must move,
@@ -43,19 +46,21 @@ Japanese (16 px a character). Reserved for what the game fills in: `<s>` and `%s
    Find the size of the name buffer at the start of the save structure (selector 80) and of the member name (selector
    81/82, up to 54 px) before choosing how to store them: a preset index with a lookup is the way out if they are short.
    The surname window and the family tree were measured at 48 and 40 px: widen them.
-3. **Name entry:** replace the kana pages and the kanji search with one Latin keyboard, upper and lower case. The 273
-   kanji-search rows in `script/keep_jp.txt` disappear with it.
+3. **Name entry:** replace the kana pages and the kanji search with one Latin keyboard, upper and lower case. The
+   kanji-search rows in `script/keep_jp.txt` disappear with it. One of its keys, へ, is "to" in the script, because the
+   adoption and branch-shrine ceremonies print the same string.
 4. **Values longer than their reserve** (a long item name in a sentence) can push a line past the window: wrap at run
    time, or check every filled combination.
 5. **Credits:** some strips of the roll are wider than the Japanese; their draw size and x position come from code in
    `END.BIN`. Only the total has to fit, not each strip (`gfx.py check` compares the group).
 6. **Pictures** go back with `gfx.pack` at every offset in `gfx/manifest.tsv` (`copies` too), the prints with
-   `gfx_faces.patched`.
+   `gfx_faces.patched`. `tools/pilot.py` (`pictures`, `place`) does it for all but the credits and prints: in place, the
+   palette stays where it was.
 7. **Stat panels** (window `panel`, 130 or so rows): each label was one or two 16 px kanji and is now a word (Heart,
    Mind, Body, Fire, Attack, Vigor ...), so the values after it must move: change the `{x:NN}` columns and blanks, and
    the grids where a header row stands over number columns. The width check lets rows with `{x:}`/`{y:}` pass.
-8. **Album list:** `Minami Kannon` and `Nishiki Tenjin` lack the "Dayu" the other prints have, because the list cell is
-   80 px. If the list can be 92 px wide, add it (INFO_000A28, A34, BB8, BC4).
+8. **Wider cells:** every row of `docs/wider-cells.tsv` (line, pixels, what to do) and the three budgets above. The
+   wording is final: make the room, don't shorten. `tests/test_story.py` fails on a row that is not needed.
 9. Look at these on screen: the button glyph space on the Status and Switch buttons, the tournament title (its five
    lines may be separate sprites), the title-menu labels (columns 16 px wide, darker in the game than in the PNG).
 
@@ -64,4 +69,4 @@ Japanese (16 px a character). Reserved for what the game fills in: `<s>` and `%s
 `OPEN.BIN` plays `ORE1.STR` and `ORE2.STR`, `DINTER.BIN` plays `ORE3-5.STR`, and both draw their own captions over
 them (110 entries, window `caption`), so the translated script is the subtitle track. The element clips (`HI`, `KAZE`,
 `MIZU`, `TUCHI`, `HONOO`) and the logo clips have no speech. Verified by the file names inside the modules and the
-caption strings; not yet compared with the sound.
+caption strings, and all 110 captions were compared with frames and sound (`scenes.md`).

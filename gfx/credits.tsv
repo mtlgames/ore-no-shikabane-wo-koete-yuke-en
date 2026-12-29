@@ -11,32 +11,32 @@ c092			Gods & Last Words					l
 c093			< STAFF >					l		
 c094			General Director, Script & Game Design					l		
 c095			[MARS]					l		
-c096			Project Management					l		
+c096			Chief of Production					l		
 c097			Character Design					l		
-c098			Program Part					l		
+c098			Programming Team					l		
 c099			Character Events					l		
-c100			Dungeon Program					l		
+c100			Dungeon Programming					l		
 c101			Narration Sync					l		
-c102			Main Program					l		
-c103			Union, Adoption & History					l		
-c104			Tournament, Soul Return & Clan God Rites					l		
-c105			Graphic Part					l		
+c102			Main Programming					l		
+c103			Rite of Divine Union, Adoption & History					l		
+c104			Tournament, Rite of Soul Return & Clan God Rite					l		
+c105			Graphics Team					l		
 c106			Dungeon Maps					l		
 c107			Map Characters					l		
 c108			System Data					l		
-c109			Battle Player Characters					l		
-c110			Battle Monster Characters					l		
+c109			Player Characters in Battle					l		
+c110			Monsters in Battle					l		
 c111			Battle Backgrounds					l		
 c112			Field Map					l		
 c113			Spell & Secret Art Effects					l		
 c114			Town Map					l		
-c115			Map Illustration Processing					l		
+c115			Map Illustration Editing					l		
 c116			Festival Characters					l		
-c117			Design Part					l		
+c117			Design Team					l		
 c118			Monster Design					l		
 c119			Boss Design					l		
 c120			God Art Cleanup					l		
-c121			Planning Part					l		
+c121			Planning Team					l		
 c122			Dungeon Design					l		
 c123			Various Specs & Odd Jobs					l		
 c124			God & Monster Data					l		
@@ -48,42 +48,42 @@ c129			Management Unit					l
 c130			Production Supervisor					l		
 c131			Production Management					l		
 c132			Coordinator					l		
-c133			[MARS Fellow]					l		
+c133			[MARS/Fellow]					l		
 c134			Face Graphics					l		
-c135			Paint & Color Design					l		
+c135			Paint & Color Styling					l		
 c136			[Visual Workshop]					l		
 c137			Digital Processing					l		
 c138			Drawing					l		
 c139			[Studio Gash]					l		
-c140			Side Character (Geisha) Design					l		
+c140			Supporting Character Design - Geisha					l		
 c141			Key Animation					l		
-c142			[Studio Kagemichi]					l		
+c142			[Studio Shadow]					l		
 c143			[P.P.M]					l		
 c144			< ANIMATION STAFF >					l		
-c145			Anime Director					l		
+c145			Animation Director					l		
 c146			Direction					l		
-c147			Animation Director					l		
+c147			Animation Supervisor					l		
 c148			In-Between Animation					l		
 c149			In-Between Check					l		
 c150			Color Design					l		
-c151			Color Coordination					l		
-c152			Finishing					l		
-c153			Background Art					l		
+c151			Color Styling					l		
+c152			Ink & Paint					l		
+c153			Art & Backgrounds					l		
 c154			Photography					l		
 c155			Film Editing					l		
 c156			Video Editing					l		
 c157			Film Developing					l		
-c158			Sound Director					l		
+c158			Audio Director					l		
 c159			Recording					l		
 c160			Sound Effects					l		
 c161			Recording Studio					l		
-c162			Sound Production					l		
+c162			Audio Production					l		
 c163			Animation Producer					l		
 c164			Production Manager					l		
 c165			General Supervisor					l		
 c166			Animation Production					l		
 c167			< MUSIC STAFF >					l		
-c168			Music					l		
+c168			Composition					l		
 c169			Arrangement & Sound Production					l		
 c170			Recording & Mixing Engineer					l		
 c171			Music Producer					l		
@@ -96,8 +96,8 @@ c177			Acoustic Bass					l
 c178			Percussion					l		
 c179			"Staff Roll"					l		
 c180			Lyrics					l		
-c181			Lead					l		
-c182			And Everyone Else					l		
+c181			Lead Vocals					l		
+c182			And Many Others					l		
 c183			Music Coordination					l		
 c184			Music Programming					l		
 c185			[Riverside Music]					l		
@@ -112,7 +112,7 @@ c193			Promotion					l
 c194			Sales Promotion					l		
 c195			Package Design					l		
 c196			Manual Production					l		
-c197			Supervisor					l		
+c197			Supervisors					l		
 c198			Assistant Producer					l		
 c199			Producer					l		
 c200			Executive Producer					l		
@@ -148,7 +148,7 @@ c229			Keiji Nakanishi					c
 c230			Kazutaka Katoku					c		
 c231			Takeharu Shima					c		
 c232			Takeshi Sakurai					c		
-c233			Miki Sonoda					c		
+c233			Miku Sonoda					c		
 c234			Yohei Ariyoshi					c		
 c235			Takeshi Maeda					c		
 c236			Kyosuke Onoue					c		
@@ -156,18 +156,18 @@ c237			Megumi Ueno					c
 c238			Makoto Tsukino					c		
 c239			Koji Hisatomi					c		
 c240			Toshinari Miyauchi					c		
-c241			Emi Akahoshi					c		
+c241			Emi Akaboshi					c		
 c242			Naoya Yamada					c		
 c243			Tatsuya Nagata					c		
 c244			Kenichi Koga					c		
 c245			Rika Kawamoto					c		
 c246			Tomoya Ohara					c		
-c247			Mami Fujikawa					c		
+c247			Kazumi Fujikawa					c		
 c248			Junko Kimura					c		
 c249			Masaaki Kokubu					c		
 c250			Naoki Suda					c		
 c251			Katsuya Kira					c		
-c252			Toru Osa					c		
+c252			Susumu Cho					c		
 c253			Yuji Iwata					c		
 c254			Tsuyoshi Nagano					c		
 c255			Toshio Hashizume					c		
@@ -187,22 +187,22 @@ c268			Kimiaki Sato					c
 c269			Hiroki Watanabe					c		
 c270			Ako Tarama					c		
 c271			Hiroto Tanaka					c		
-c272			Jin Nagashima					c		
+c272			Hitoshi Nagashima					c		
 c273			Minetaka Hotta					c		
 c274			Katsuya Kira					c		
 c275			Kazuki Shibata					c		
 c276			Yumiko Ezaki					c		
 c277			Yoshito Kuwa					c		
-c278			Takatoshi Abe					c		
+c278			Takatoshi Anbe					c		
 c279			Tomohiro Nishikawa					c		
 c280			Hiroyuki Saito					c		
 c281			Tatsuro Arai					c		
 c282			Yusei Kawada					c		
 c283			Ikuo Tama					c		
-c284			Masaki Tanaka					c		
+c284			Seiki Tanaka					c		
 c285			Ryuji Kumano					c		
 c286			Mitsuo Kusakabe					c		
-c287			Shigeru Yamazaki					c		
+c287			Shigeru Yamasaki					c		
 c288			Miyuki Shimabukuro					c		
 c289			Akihiro Kanayama					c		
 c290			Yutaka Kawasuji					c		
@@ -213,14 +213,14 @@ c294			Masayuki Takagi					c
 c295			Yoshihiro Taniguchi					c		
 c296			Yuko Kiyoshima					c		
 c297			Saori Tomita					c		
-c298			Junko Nakata					c		
+c298			Junko Nakada					c		
 c299			Kayoko Wakayama					c		
 c300			Toshie Kawasuji					c		
 c301			Shindo Production					c		
-c302			Easy Film					c		
-c303			MI					c		
+c302			E&G Films					c		
+c303			M.I.					c		
 c304			Sunshine Corporation					c		
-c305			Martha					c		
+c305			Maasa					c		
 c306			HEE WON CORPORATION					c		
 c307			Keiko Ogimori					c		
 c308			Kazuko Sato					c		
@@ -228,26 +228,26 @@ c309			Natsuko Takio					c
 c310			Kazumi Hasegawa					c		
 c311			Aki Watanabe					c		
 c312			Kazumi Yamazaki					c		
-c313			Yukiko Eida					c		
+c313			Yukiko Toida					c		
 c314			Koji Abe					c		
 c315			Trans Arts					c		
 c316			Kazushi Torigoe					c		
 c317			Yasuyuki Kuroki					c		
 c318			Falcon					c		
-c319			Tobic					c		
-c320			Toei Chemical					c		
+c319			Tovic					c		
+c320			Toei Chemical Industry					c		
 c321			Noriyoshi Matsuura					c		
 c322			Mitsuyoshi Maruyama					c		
 c323			Katsumi Ito					c		
 c324			GEN					c		
 c325			Gen					c		
-c326			Noriko Nishimiya					c		
+c326			Noriko Nishinomiya					c		
 c327			Takayuki Otani					c		
 c328			Masayoshi Ozaki					c		
-c329			Studio Zain					c		
+c329			Studio SIGN					c		
 c330			Ryoko Kihara					c		
 c331			Kazuhiko Toyama					c		
-c332			Shigeru Okabe					c		
+c332			Kiyoshi Okabe					c		
 c333			Ryogen Kihara					c		
 c334			Gokigen Band					c		
 c335			Hiroki Miyano					c		
@@ -259,27 +259,27 @@ c340			The Celebrated\nParty Orchestra					c
 c341			Akihiko Shimizu					c		
 c342			Takehiro Kawabe					c		
 c343			Tomoyuki Hoshi					c		
-c344			Shoichi Ueda					c		
+c344			Yoichi Ueda					c		
 c345			Masamichi Seki					c		
-c346			Takashi Fujisawa					c		
+c346			Takafumi Fujisawa					c		
 c347			Junichi Akatsuka					c		
 c348			Satoshi Uchida					c		
 c349			Daisuke Okinaka					c		
 c350			Aiko Komatsu					c		
 c351			Akiko Nakamura					c		
 c352			Yuji Watanabe					c		
-c353			Shoko Abe					c		
+c353			Sachiko Abe					c		
 c354			Miki Arai					c		
 c355			Mika Endo					c		
-c356			Emi Okubo					c		
+c356			Megumi Okubo					c		
 c357			Eriko Ogawa					c		
 c358			Maki Kono					c		
 c359			Hirokazu Konno					c		
 c360			Atsushi Sakai					c		
 c361			Ryoso Sakamoto					c		
-c362			Motoi Sasaki					c		
+c362			Hajime Sasaki					c		
 c363			Yuki Sato					c		
-c364			Takashi Shimomo					c		
+c364			Kei Shimo					c		
 c365			Hiroyuki Nagai					c		
 c366			Kentaro Hareyama					c		
 c367			Daisuke Hirowatari					c		
@@ -287,7 +287,7 @@ c368			Sumi Fuji					c
 c369			Yukari Furuta					c		
 c370			Keiji Yoshimura					c		
 c371			OOOO					c		
-c372			Naofumi Masuyama					c		
+c372			Tadashi Masuyama					c		
 c373			Toshiyuki Miyata					c		
 c374			Yukio Nagasaki					c		
 c375			Satoshi Tsuihiji					c		

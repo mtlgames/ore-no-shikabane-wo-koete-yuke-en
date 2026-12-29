@@ -1,0 +1,294 @@
+strip	id	japanese	english	source
+c086	END_00184C	黄川人	Kitsuto	heading
+c087	END_001834	イツ花	Itsuka	heading
+c088	END_001808	ナレーション ＆ 源太（父親	Narration & Genta (Father)	heading
+c089	END_0017EC	輪（母親	Orin (Mother)	heading
+c090	END_0017CC	鬼タイプ朱点童子	Shuten Doji (Ogre)	heading
+c091	END_0017A8	天からのお告げ ＆ 若い娘	Voice from Heaven & Young Woman	heading
+c092	END_001788	神様 ＆ 遺言	Gods & Last Words	heading
+c094	END_001730	総監督・脚本・げーむでざいん	General Director, Script & Game Design	heading
+c096	END_00170C	制作総指揮	Chief of Production	heading
+c097	END_0016EC	きゃらくたーでざいん	Character Design	heading
+c098	END_0016D0	ぷろぐらむ・ぱーと	Programming Team	heading
+c099	END_0016C4	きゃらいべんと	Character Events	heading
+c100	END_0016A8	だんじょん・ぷろぐらむ	Dungeon Programming	heading
+c101	END_001680	ナレーション同期	Narration Sync	heading
+c102	END_001664	めいんぷろぐらむ	Main Programming	heading
+c103	END_001640	交神の儀・養子・歴史	Rite of Divine Union, Adoption & History	heading
+c104	END_001614	御前試合・反魂の儀・氏神の儀	Tournament, Rite of Soul Return & Clan God Rite	heading
+c105	END_0015EC	ぐらふぃっく・ぱーと	Graphics Team	heading
+c106	END_0015DC	だんじょんまっぷ	Dungeon Maps	heading
+c107	END_0015AC	まっぷきゃら	Map Characters	heading
+c108	END_001570	しすてむでーた	System Data	heading
+c109	END_001520	戦闘ぷれいやーきゃら	Player Characters in Battle	heading
+c110	END_0014F4	戦闘もんすたーきゃら	Monsters in Battle	heading
+c111	END_0014C4	戦闘背景	Battle Backgrounds	heading
+c112	END_0014B4	ふぃーるどまっぷ	Field Map	heading
+c113	END_0014A0	術・奥義えふぇくと	Spell & Secret Art Effects	heading
+c114	END_001488	街まっぷ	Town Map	heading
+c115	END_001474	まっぷ一枚絵加工	Map Illustration Editing	heading
+c116	END_001468	祭りきゃら	Festival Characters	heading
+c117	END_001458	でざいん・ぱーと	Design Team	heading
+c118	END_001448	もんすたーでざいん	Monster Design	heading
+c119	END_001430	ボスデザイン	Boss Design	heading
+c120	END_001420	神様クリンナップ	God Art Cleanup	heading
+c121	END_00140C	ぷらんにんぐ・ぱーと	Planning Team	heading
+c122	END_0013FC	だんじょんでざいん	Dungeon Design	heading
+c123	END_0013CC	その他イロイロ 仕様＆雑用	Various Specs & Odd Jobs	heading
+c124	END_001390	神様でーた＆もんすたーでーた作成	God & Monster Data	heading
+c125	END_00136C	しすてむでざいんあしすたんと	System Design Assistant	heading
+c126	END_001348	すぺしゃるさんくす	Special Thanks	heading
+c129	END_001234	まねーじめんと・ゆにっと	Management Unit	heading
+c130	END_001228	制作統括	Production Supervisor	heading
+c131	END_00121C	制作管理	Production Management	heading
+c132	END_00120C	こーでぃねーたー	Coordinator	heading
+c134	END_0011E0	ふぇいす・ぐらふぃっく	Face Graphics	heading
+c135	END_0011D0	ぺいんと・色指定	Paint & Color Styling	heading
+c137	END_0011A0	でぃじたる処理	Digital Processing	heading
+c138	END_001144	作画	Drawing	heading
+c140	END_0010CC	さぶきゃら（芸者）でざいん	Supporting Character Design - Geisha	heading
+c141	END_0010C4	原画	Key Animation	heading
+c145	END_001070	あにめーしょん監督	Animation Director	heading
+c146	END_001058	演出	Direction	heading
+c147	END_001020	作画監督	Animation Supervisor	heading
+c148	END_000FB8	動画	In-Between Animation	heading
+c149	END_000F1C	動画ちぇっく	In-Between Check	heading
+c150	END_000F04	色彩設定	Color Design	heading
+c151	END_000EEC	色指定	Color Styling	heading
+c152	END_000ED4	仕上	Ink & Paint	heading
+c153	END_000E8C	美術・背景	Art & Backgrounds	heading
+c154	END_000E78	撮影	Photography	heading
+c155	END_000E44	ふぃるむ編集	Film Editing	heading
+c156	END_000E2C	びでお編集	Video Editing	heading
+c157	END_000E18	現像	Film Developing	heading
+c158	END_000E00	音響監督	Audio Director	heading
+c159	END_000DEC	録音	Recording	heading
+c160	END_000DD8	効果	Sound Effects	heading
+c161	END_000DBC	録音すたじお	Recording Studio	heading
+c162	END_000DA8	音響制作	Audio Production	heading
+c163	END_000D88	あにめーしょん制作ぷろでゅーさー	Animation Producer	heading
+c164	END_000D70	制作担当	Production Manager	heading
+c165	END_000D58	総指揮	General Supervisor	heading
+c166	END_000D3C	あにめーしょん制作	Animation Production	heading
+c168	END_000D14	作曲	Composition	heading
+c169	END_000CF4	編曲・さうんどぷろでゅーす	Arrangement & Sound Production	heading
+c170	END_000CD0	れこーでぃんぐ＆みっくす・えんじにあ	Recording & Mixing Engineer	heading
+c171	END_000CB4	音楽ぷろでゅーさー	Music Producer	heading
+c172	END_000CA0	「花」	"Hana"	heading
+c173	END_000C90	作詞／作曲	Lyrics & Music	heading
+c174	END_000C88	編曲	Arrangement	heading
+c175	END_000C6C	ぴあの・う゛ぉーかる	Piano & Vocals	heading
+c176	END_000C58	あこーすてぃっく・ぎたー	Acoustic Guitar	heading
+c177	END_000C38	あこーすてぃっく・べーす	Acoustic Bass	heading
+c178	END_000C20	ぱーかっしょん	Percussion	heading
+c179	END_000C04	「すたっふ・ろーる」	"Staff Roll"	heading
+c180	END_000BFC	作詞	Lyrics	heading
+c181	END_000BE8	りーど	Lead Vocals	heading
+c182	END_000BB0	その他大勢	And Many Others	heading
+c183	END_000B78	みゅーしっくこーでぃねーと	Music Coordination	heading
+c184	END_000B54	みゅーじっくぷろぐらむ	Music Programming	heading
+c186	END_000B24	さうんどどらいばーぷろぐらまー	Sound Driver Programmer	heading
+c188	END_000AFC	さうんどつーるぷろぐらまー	Sound Tool Programmer	heading
+c189	END_000ACC	さうんどでぃれくたー＆さうんどえふぇくと	Sound Director & Sound Effects	heading
+c190	END_000AA8	さうんどぷろでゅーさー	Sound Producer	heading
+c192	END_000A74	でばっぐ	Debugging	heading
+c193	END_000934	ぷろもーしょん	Promotion	heading
+c194	END_00091C	せーるすぷろもーしょん	Sales Promotion	heading
+c195	END_000900	ぱっけーじでざいん	Package Design	heading
+c196	END_0008F0	解説書制作	Manual Production	heading
+c197	END_0008E0	すーぱーばいざー	Supervisors	heading
+c198	END_0008B4	あしすたんとぷろでゅーさー	Assistant Producer	heading
+c199	END_000890	ぷろでゅーさー	Producer	heading
+c200	END_000864	えぐぜくてぃぶぷろでゅーさー	Executive Producer	heading
+c201	END_000850	企画	Planning	heading
+c202	END_00083C	開発	Development	heading
+c203	END_00081C	ぷろでゅーす	Produced by	heading
+c204 c206	END_000800	制作著作	Production & Copyright	heading
+c211	END_001840	高山 みなみ	Minami Takayama	Hepburn
+c212	END_001824	吉田 古奈美	Konami Yoshida	Hepburn
+c213	END_0017FC	屋良 有作	Yusaku Yara	Hepburn
+c214	END_0017E0	小山 茉美	Mami Koyama	Hepburn
+c215	END_0017C0	堀内 賢雄	Kenyu Horiuchi	Hepburn
+c216	END_001798	根谷 美智子	Michiko Neya	Hepburn
+c217	END_00177C	千葉 一伸	Isshin Chiba	Hepburn
+c218	END_001770	森川 智之	Toshiyuki Morikawa	Hepburn
+c219	END_001764	ならはしみき	Miki Narahashi	Hepburn
+c220	END_001754	佐久間 紅美	Kumi Sakuma	Hepburn
+c221	END_000BF0 END_00171C	桝田 省治	Shoji Masuda	official (Oreshika: Tainted Bloodlines); 000BF0 misspells him 省冶
+c222	END_0016FC	佐々木 哲哉	Tetsuya Sasaki	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c223	END_0016E0	佐嶋 真実	Makoto Sajima	Hepburn
+c224	END_0016B8	赤澤 正雪	Masayuki Akazawa	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c225	END_00169C	山内 正志	Masashi Yamauchi	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c226	END_001690	渡辺 英樹	Hideki Watanabe	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c227	END_001674	安田 拓也	Takuya Yasuda	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c228	END_001658	長谷川 浩	Hiroshi Hasegawa	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c229	END_001634	中西 敬慈	Keiji Nakanishi	Hepburn
+c230	END_0015D0	可徳 和隆	Kazutaka Katoku	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c231	END_0015C4	嶋 丈晴	Takeharu Shima	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c232	END_0015B8	桜井 たけし	Takeshi Sakurai	Hepburn
+c233	END_0015A0	園田 未来	Miku Sonoda	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c234	END_001594	有吉 陽平	Yohei Ariyoshi	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c235	END_001588	前田 武士	Takeshi Maeda	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c236	END_00157C	尾上 恭輔	Kyosuke Onoue	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c237	END_001564	上野 恵	Megumi Ueno	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c238	END_001558	月野 真琴	Makoto Tsukino	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c239	END_00154C	久富 公志	Koji Hisatomi	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c240	END_001540	宮内 敏成	Toshinari Miyauchi	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c241	END_001534	赤星 衣美	Emi Akaboshi	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c242	END_001514	山田 直也	Naoya Yamada	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c243	END_001508	永田 竜也	Tatsuya Nagata	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c244	END_0014E8	古賀 健一	Kenichi Koga	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c245	END_0014DC	川元 利華	Rika Kawamoto	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c246	END_0014D0	大原 知也	Tomoya Ohara	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c247	END_001494	藤川 万美	Kazumi Fujikawa	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c248	END_00143C	木村 淳子	Junko Kimura	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c249	END_0013F0	国分 政昭	Masaaki Kokubu	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c250	END_0013E4	須田 直樹	Naoki Suda	Hepburn
+c251	-	鬼羅 勝夜	Katsuya Kira	Hepburn; only in the strips
+c252	END_0013B8	長 亨	Susumu Cho	official: Alfa System's English credits, Narikiri Dungeon 2/3 (raido.moe)
+c253	END_0013AC	岩田 裕司	Yuji Iwata	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c254	END_001380	長野 剛	Tsuyoshi Nagano	Hepburn
+c255	END_001358	橋爪俊雄	Toshio Hashizume	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c256	END_001330	塚谷 和規	Kazunori Tsukatani	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c257	END_001318	井上 尚樹	Naoki Inoue	Hepburn
+c258	END_001304	松尾  宏之	Hiroyuki Matsuo	Hepburn
+c259	-	杉野 正明	Masaaki Sugino	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c260	END_0012F8	石見 哲紀	Tetsunori Iwami	Hepburn
+c261	END_0012E8	犬神	Inugami	Hepburn
+c262	END_0012DC	江口 隆文	Takafumi Eguchi	Hepburn
+c263	END_0012D0	近藤 博次	Hirotsugu Kondo	Hepburn
+c264	END_0012C4	藤澤 嘉康	Yoshiyasu Fujisawa	Hepburn
+c265	END_0012B4	Ｔａｉｃｈｏ	Taicho	Hepburn
+c266	END_0012A8	鈴木 真奈	Mana Suzuki	Hepburn
+c267	END_001298	金田 美由起	Miyuki Kaneda	Hepburn
+c268	END_00128C	佐藤 公明	Kimiaki Sato	Hepburn
+c269	END_00127C	渡辺 洋己	Hiroki Watanabe	Hepburn; Hiroki, not Hiromi: the usual reading
+c270	END_00126C	田羅間亜子	Ako Tarama	Hepburn
+c271	END_001260	田中 浩人	Hiroto Tanaka	Hepburn
+c272	END_001254	永嶋 仁	Hitoshi Nagashima	Hepburn; Hitoshi, not Jin: the usual reading
+c273	END_001248	堀田 峰隆	Minetaka Hotta	Hepburn
+c274	END_0013C0	吉良 勝弥	Katsuya Kira	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c275	END_0011F4	柴田 一樹	Kazuki Shibata	Hepburn
+c276	END_0011B0	江崎 由美子	Yumiko Ezaki	Hepburn
+c277	END_001184	桑 良人	Yoshito Kuwa	Hepburn
+c278	END_001168	安部 貴俊	Takatoshi Anbe	MobyGames credits of this game, quoted by the credits review
+c279	END_00114C	西川 智宏	Tomohiro Nishikawa	Hepburn
+c280	END_00112C	斎藤 裕之	Hiroyuki Saito	Hepburn
+c281	END_001114	新井 達郎	Tatsuro Arai	Hepburn
+c282	END_0010FC	川田 勇誠	Yusei Kawada	Hepburn
+c283	END_0010E4	玉 郁夫	Ikuo Tama	Hepburn
+c284	END_0010AC	田中 誠輝	Seiki Tanaka	MobyGames credits of this game, quoted by the credits review
+c285	END_001098	熊野 竜二	Ryuji Kumano	Hepburn
+c286	END_001060	日下部 光雄	Mitsuo Kusakabe	Hepburn
+c287	END_00104C	山崎 茂	Shigeru Yamasaki	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c288	END_00102C	島袋 美由紀	Miyuki Shimabukuro	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c289	END_001014	金山 明博	Akihiro Kanayama	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c290	END_001008	川筋 豊	Yutaka Kawasuji	Hepburn
+c291	END_000FFC	小泉 謙三	Kenzo Koizumi	Hepburn
+c292	END_000FF0	朝倉 隆	Takashi Asakura	Hepburn
+c293	END_000FE4	市川 慶一	Keiichi Ichikawa	Hepburn
+c294	END_000FD8	高木 雅之	Masayuki Takagi	Hepburn
+c295	END_000FCC	谷口 嘉浩	Yoshihiro Taniguchi	Hepburn
+c296	END_000FC0	清島 裕子	Yuko Kiyoshima	Hepburn
+c297	END_000FAC	冨田 さおり	Saori Tomita	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c298	END_000FA0	仲田 淳子	Junko Nakada	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c299	END_000F90	若山 加代子	Kayoko Wakayama	Hepburn
+c300	END_000F84	川筋 俊江	Toshie Kawasuji	Hepburn
+c301	END_000F74	進藤ぷろだくしょん	Shindo Production	Hepburn
+c302	END_000F68	いーじーふいるむ	E&G Films	official: E&G Films (Anime News Network, company site)
+c303	END_000F60	えむあい	M.I.	Hepburn of the letters
+c304	END_000F4C	さんしゃいんこーぽれーしょん	Sunshine Corporation	as spelt in the script
+c305	END_000F44	まーさ	Maasa	MobyGames credits of this game, quoted by the credits review
+c306	END_000F2C	ＨＥＥ　ＷＯＮ　ＣＯＲＰＯＲＡＴＩＯＮ	HEE WON CORPORATION	as spelt in the script
+c307	END_000F10	荻森 啓子	Keiko Ogimori	Hepburn
+c308	END_000EF8	佐藤 和子	Kazuko Sato	Hepburn
+c309	END_000EDC	瀧尾 奈都子	Natsuko Takio	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c310	END_000EC4	長谷川 一美	Kazumi Hasegawa	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c311	END_000EB8	渡辺 亜紀	Aki Watanabe	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c312	END_000EAC	山崎 一美	Kazumi Yamazaki	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c313	END_000E9C	樋田 由紀子	Yukiko Toida	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c314	END_000E80	阿部 幸次	Koji Abe	Hepburn
+c315	END_000E6C	とらんす・あーつ	Trans Arts	as spelt in the script
+c316	END_000E60	鳥越 一志	Kazushi Torigoe	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c317	END_000E54	黒木 康之	Yasuyuki Kuroki	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c318	END_000E38	ふぁるこん	Falcon	as spelt in the script
+c319	END_000E20	とーびっく	Tovic	Hepburn, v for the Toei Video group's name; no source found
+c320	END_000E0C	東映化工	Toei Chemical Industry	official English name
+c321	END_000DF4	松浦 典良	Noriyoshi Matsuura	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c322	END_000DE0	丸山 光義	Mitsuyoshi Maruyama	Hepburn
+c323	END_000DCC	伊藤 克己	Katsumi Ito	Hepburn
+c324	END_000DB4	ＧＥＮ	GEN	as spelt in the script
+c325	END_000DA0	現	Gen	Hepburn
+c326	END_000D7C	西宮 規子	Noriko Nishinomiya	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c327	END_000D64	大谷 隆幸	Takayuki Otani	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c328	END_000D4C	尾崎 正喜	Masayoshi Ozaki	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c329	END_000D30	すたじお・ざいん	Studio SIGN	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c330	END_000D08	樹原 涼子	Ryoko Kihara	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c331	END_000CE8	外山 和彦	Kazuhiko Toyama	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c332	END_000CC4	岡部 潔	Kiyoshi Okabe	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c333	END_000CA8	木原 遼元	Ryogen Kihara	Hepburn
+c334	END_000C7C	ごきげんバンド	Gokigen Band	Hepburn
+c335	END_000C4C	宮野 弘紀	Hiroki Miyano	Hepburn
+c336	END_000C2C	高尾 幸宏	Yukihiro Takao	Hepburn
+c337	END_000C14	海沼 正利	Masatoshi Kainuma	Hepburn
+c338	END_000BD0	矢尾 一樹	Kazuki Yao	Hepburn
+c339	END_000BBC	石井 真	Makoto Ishii	Hepburn
+c341	END_000B64	清水 彰彦	Akihiko Shimizu	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c342	END_000B38	河辺 健宏	Takehiro Kawabe	Hepburn
+c343	END_000B10	星 智之	Tomoyuki Hoshi	Hepburn
+c344	END_000AE8	植田 洋一	Yoichi Ueda	Hepburn
+c345	END_000AB8	関 正道	Masamichi Seki	Hepburn
+c346	END_000A94	藤澤 孝史	Takafumi Fujisawa	MobyGames credits of this game, quoted by the credits review
+c347	END_000A64	赤塚 順一	Junichi Akatsuka	official: Sony's English credits, Minna no Golf (raido.moe)
+c348	END_000A58	内田 智	Satoshi Uchida	Hepburn
+c349	END_000A4C	沖中 大祐	Daisuke Okinaka	Hepburn
+c350	END_000A3C	小松 亜衣子	Aiko Komatsu	Hepburn
+c351	END_000A30	中村 昭子	Akiko Nakamura	Hepburn
+c352	END_000A24	渡辺 勇児	Yuji Watanabe	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c353	END_000A18	阿部 祥子	Sachiko Abe	MobyGames credits of this game, quoted by the credits review; her nickname in the strips is さちんこ
+c354	END_000A0C	荒井 美樹	Miki Arai	Hepburn
+c355	END_000A00	遠藤 美香	Mika Endo	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c356	END_0009F4	大窪 恵美	Megumi Okubo	official: Sony's English credits, Minna no Golf (raido.moe)
+c357	END_0009E4	小川 永倫子	Eriko Ogawa	Hepburn
+c358	END_0009D8	河野 真紀	Maki Kono	Hepburn
+c359	END_0009CC	今野 博和	Hirokazu Konno	Hepburn
+c360	END_0009C0	酒井 敦史	Atsushi Sakai	Hepburn
+c361	END_0009B4	坂本 遼早	Ryoso Sakamoto	Hepburn, on readings; no source found
+c362	END_0009A8	佐々木 基	Hajime Sasaki	official: Sony's English credits, Minna no Golf (raido.moe)
+c363	END_00099C	佐藤 有紀	Yuki Sato	Hepburn
+c364	END_000990	下茂 敬	Kei Shimo	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c365	END_000984	永井 裕之	Hiroyuki Nagai	Hepburn
+c366	END_000974	晴山 賢太郎	Kentaro Hareyama	official: Sony's English credits, Minna no Golf (raido.moe)
+c367	END_000968	広渡 大輔	Daisuke Hirowatari	Hepburn
+c368	END_00095C	藤 寿美	Sumi Fuji	Hepburn
+c369	END_00094C	古田 由香里	Yukari Furuta	Hepburn
+c370	END_000940	吉村 圭司	Keiji Yoshimura	Hepburn
+c372	END_000910	増山 直史	Tadashi Masuyama	MobyGames credits of this game, quoted by the credits review
+c373	END_0008D4	宮田 敏幸	Toshiyuki Miyata	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c374	END_0008C8	長崎 行男	Yukio Nagasaki	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c375	END_00089C	築比地 聡	Satoshi Tsuihiji	Hepburn
+c376	END_000878	金子 孝弘	Takahiro Kaneko	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c377	END_000858	佐藤 明	Akira Sato	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c378	END_000844	有）まーず	MARS Ltd.	heading
+c379	END_000828	株）あるふぁ・しすてむ	Alfa System Co., Ltd.	heading
+c380	END_00080C	株）こんとれいる	Contrail Co., Ltd.	heading
+c381	END_0007E4	株）そにー・こんぴゅーたえんたていんめんと	Sony Computer Entertainment Inc.	heading
+c382	-	金子 昌晃	Masaaki Kaneko	Hepburn; only in the strips
+c383	-	秋元 五月	Satsuki Akimoto	Hepburn; only in the strips
+c384	-	芳賀 竜一	Ryuichi Haga	Hepburn; only in the strips
+c385	-	阿部 さちんこ	Sachinko Abe	Hepburn; only in the strips
+c386	-	こまつ ちゅんた	Chunta Komatsu	Hepburn; only in the strips
+c387	-	藤田 隆子	Takako Fujita	Hepburn; only in the strips
+c388	-	山田 雅一	Masakazu Yamada	Hepburn; only in the strips
+c389	-	太田 浩司	Koji Ota	Hepburn; only in the strips
+c390	-	島田 達男	Tatsuo Shimada	Hepburn; only in the strips
+c391	-	高橋 美里	Misato Takahashi	Hepburn; only in the strips
+c392	-	遠藤 学	Manabu Endo	Hepburn; only in the strips
+c393	-	石川 宏史	Hiroshi Ishikawa	Hepburn; only in the strips
+c394	-	三好 由起子	Yukiko Miyoshi	Hepburn; only in the strips
+c395	-	小宮 浩典	Hironori Komiya	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c396	-	森 栄二郎	Eijiro Mori	Hepburn; only in the strips
+c397	-	鈴木 宏枝	Hiroe Suzuki	Hepburn; only in the strips
+c398	-	佐伯 雅司	Masashi Saeki	English patch of Linda Cubed Again, same staff (github.com/Eight-Mansions)
+c399	-	小室 吏	Tsukasa Komuro	Hepburn; only in the strips
+c400	-	山口 光秀	Mitsuhide Yamaguchi	Hepburn; only in the strips

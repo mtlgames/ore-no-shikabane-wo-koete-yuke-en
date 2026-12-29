@@ -55,7 +55,7 @@ NEWLINE = "\\n"
 PADS = set()
 LISTS = set()
 ORDERED = re.compile(r"<(?:s|n:\d+)>|%[-+ 0#]*\d*l?[dDiuxXscp]")  # the game fills these in, in source order
-HONORIFICS = {"様": "-sama"}  # D1
+HONORIFICS = {"様": "-sama", "くん": "-kun"}  # D1
 
 
 def docs():
@@ -141,22 +141,6 @@ def width_problems(entry, en):
     if en.count("|") != entry["jp"].count("|"):
         out.append(f"{en.count('|')} sync points, JP {entry['jp'].count('|')}")
     return list(dict.fromkeys(out))
-
-
-def story(synopsis):
-    """Chapters are id ranges: `scripts: BANK[:START-END] ..`, hexadecimal file offsets, END exclusive."""
-    banks = {path.stem: entries for path, _, entries in docs()}
-    out, heading = [], None
-    for line in synopsis.read_text(encoding="utf-8").splitlines():
-        if line.startswith("## "):
-            heading = line[3:].strip()
-        elif heading and line.lower().startswith("scripts:"):
-            out.append((heading, []))
-            for spec in line.split(":", 1)[1].split():
-                bank, _, span = spec.partition(":")
-                a, b = (int(x, 16) for x in span.split("-")) if span else (0, 1 << 24)
-                out[-1][1].extend(e for e in banks[bank] if a <= int(e["id"].rsplit("_", 1)[1], 16) < b)
-    return out
 
 
 def encodable(char):
@@ -477,24 +461,9 @@ def pairs(names, out, lang2=None):
 
 
 def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
-    out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
-        slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
-        path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
-        placed |= {entry_key(e) for e in entries}
-        written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
-    stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
-    print(f"{len(written)} chapters in {out}")
-    if stray:
-        print(f"warning: old chapter files not written this run: {stray[:8]}")
-    if lost:
-        print(f"{len(lost)} entries in no chapter (add `scripts:` globs to {synopsis}): {lost[:8]}")
-    return 1 if lost or not written else 0
+    """One file per chapter for the story pass: scenes in playback order with speakers (tools/story.py)."""
+    import story  # it reads this module's entries
+    return story.write(synopsis, out)
 
 
 def fit(text, box=None, key=None):

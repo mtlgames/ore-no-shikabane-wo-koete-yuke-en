@@ -139,8 +139,8 @@
   "jp": "へ{end}",
   "max": 1,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "to",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,7 +425,7 @@
   "jp": "{clear}{pause:E0}ご両家には 前世よりの{br}ただならぬ因縁がある{narrow}、{wide}と出ました{br}さて それでは{sj}…{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "The divination says your two houses share an uncommon bond from a previous life. And now, then...",
+  "en": "The divination says your two houses share an uncommon bond from a previous life. Now then...",
   "status": "done",
   "notes": ""
  },
@@ -713,7 +713,7 @@
   "jp": "{clear}{pause:E0}まず{narrow}すろっと１{wide}を {narrow}ろーど{wide}いたします{br}皆様{narrow}、めもりーかーど{wide}に 触れぬよう{br}合掌し{narrow}、{wide}お待ちくださいませ{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "To begin, I shall load Slot 1. Everyone, please don't touch the Memory Card: join your hands in prayer and wait",
+  "en": "First, I shall load Slot 1. Everyone, please keep your hands together in prayer while you wait, lest you touch the Memory Card!",
   "status": "done",
   "notes": ""
  },
@@ -833,8 +833,8 @@
   "jp": "へ{end}",
   "max": 1,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "to",
+  "status": "done",
   "notes": ""
  },
  {
@@ -893,7 +893,7 @@
   "jp": "{clear}{pause:E0}“分社”って なじみのない{br}言葉だと 思う{kata}ン{hira}で{kata}ェ{br}簡単{hira}に ご説明いたしま～す！{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "\"Branch shrine\" isn't a word you hear every day, I'd think, sooo let me give you a quick explanation!",
+  "en": "You probably don't hear the term \"branch shrine\" very often, sooo let me explain it real quick!",
   "status": "done",
   "notes": ""
  },
@@ -941,7 +941,7 @@
   "jp": "{clear}{pause:E0}ちなみに分身だからって お力は{br}大本と {kata}ゼンゼン変{hira}わりません{br}さ{kata}ッ{hira}すが 神様です{kata}ネ∥{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "By the way, being a double doesn't make their power any different from the original's. Not one bit! That's a god for you!!",
+  "en": "Oh, and the double's every bit as powerful as the original! That's a god for you!!",
   "status": "done",
   "notes": ""
  },
@@ -1119,7 +1119,7 @@
   "jp": "{clear}{pause:E0}この分社は 中止なさいますか？{br}{c14}{end}",
   "max": 24,
   "kind": "text",
-  "en": "Shall we call off this branch shrine?\\n<s>",
+  "en": "Shall we call off the branch shrine ceremony?\\n<s>",
   "status": "done",
   "notes": ""
  },
@@ -1359,7 +1359,7 @@
   "jp": " 母系遺伝子{end}",
   "max": 11,
   "kind": "text",
-  "en": " Maternal",
+  "en": " Maternal Genes",
   "status": "done",
   "notes": ""
  },
@@ -1371,7 +1371,7 @@
   "jp": " 父系遺伝子{end}",
   "max": 11,
   "kind": "text",
-  "en": " Paternal",
+  "en": " Paternal Genes",
   "status": "done",
   "notes": ""
  },

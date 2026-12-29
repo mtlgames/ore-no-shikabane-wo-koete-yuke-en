@@ -11,7 +11,7 @@ Every translated entry is `>> id | JP` then `EN`, with context lines around it. 
 `|` = a voice sync point that must stay in the same number and roughly at the same moment of speech; `\n` = a line break
 in a fixed menu; `<s> <n:3> <clan> <name:81> %d` = filled in by the game IN THIS ORDER, so English can't swap them.
 Many menu and list cells are narrow: a short wording there is deliberate; report it only when it misleads.
-Some scenes are stored last line first.
+The order is the file's: most modules store a scene last line first (the story pass reads them in playback order).
 
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning, wrong game rule or number.

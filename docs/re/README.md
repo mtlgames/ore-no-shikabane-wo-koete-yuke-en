@@ -16,7 +16,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text.md](text.md) | encoding, control codes, fonts, pointers | encoding verified on screen |
 | [extraction.md](extraction.md) | source script, exact ranges, fixed fields, references, repeats | phase 4 roundtrip |
 | [marker.md](marker.md) | 8×16 English, marker IDs, layout evidence and width limits | phase 5 |
-| [english.md](english.md) | English font, translator form, window limits, what phase 7 still has to do | tools tested offline, not in the build |
-| [graphics.md](graphics.md) | image and LZ formats, survey of Japanese drawn as graphics, movies | decompressor only; title logo not located |
+| [english.md](english.md) | English font, translator form, window limits, what phase 7 still has to do | tested offline and on the pilot disc, not in the build |
+| [scenes.md](scenes.md) | playback order of the talks, speakers, movie captions | order verified; a few speakers open |
+| [pilot.md](pilot.md) | phase 6 pilot disc: real English and redrawn pictures in the game | done |
+| [graphics.md](graphics.md) | image and LZ formats, survey of Japanese drawn as graphics, movies | images read and written, seen on the pilot disc; title logo not located |
 | [debug.md](debug.md) | module dispatcher, warps, string viewer, developer screens | phase 2 done |
 | [prior-work.md](prior-work.md) | earlier patches and tools | none found |

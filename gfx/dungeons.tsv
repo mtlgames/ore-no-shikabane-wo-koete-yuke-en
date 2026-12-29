@@ -1,6 +1,6 @@
 name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
 oe	3,4,38,144	none	Mt. Oe	brush		#ffffff		cm		90
-oe	0,0,0,0	none	Oeyama	bold	16	#ffffff			0.9	
+oe	0,0,0,0	none	Shuten Palace	bold	16	#ffffff			0.9	
 soyokuin	9,4,40,136	none	Soyokuin	brush		#ffffff		cm		90
 soyokuin	0,0,0,0	none	Temple	bold	16	#ffffff				
 kujuro	7,4,40,136	none	Kujuro	brush		#ffffff		cm		90

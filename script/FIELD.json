@@ -1484,7 +1484,7 @@
   "jp": "投げ輪{end}",
   "max": 5,
   "kind": "text",
-  "en": "Ring Throw",
+  "en": "Ring Toss",
   "status": "done",
   "notes": ""
  },
@@ -1998,7 +1998,7 @@
   "jp": "{color:0D}{c06}体防具　{c06}頭防具{end}",
   "max": 17,
   "kind": "text",
-  "en": "{color:0D}{c06}Body {c06}Head",
+  "en": "{color:0D}{c06}Body Armor {c06}Head Armor",
   "status": "done",
   "notes": ""
  },
@@ -4478,7 +4478,7 @@
   "jp": "死に水運び{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "Last Water Bearer",
+  "en": "Deathbed Water Bearer",
   "status": "done",
   "notes": ""
  },
@@ -5378,7 +5378,7 @@
   "jp": "あけからす{end}",
   "max": 5,
   "kind": "text",
-  "en": "Akegarasu",
+  "en": "Akekarasu",
   "status": "done",
   "notes": ""
  },
@@ -5654,7 +5654,7 @@
   "jp": "赤ん兵衛{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "Akanbei",
+  "en": "Akanbe",
   "status": "done",
   "notes": ""
  },
@@ -5870,7 +5870,7 @@
   "jp": "お笑い読経{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "Laughing Sutra",
+  "en": "Comedy Sutra Chant",
   "status": "done",
   "notes": ""
  },
@@ -9424,7 +9424,7 @@
   "jp": "お笑い読経{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "Laughing Sutra",
+  "en": "Comedy Sutra Chant",
   "status": "done",
   "notes": ""
  },
@@ -9988,7 +9988,7 @@
   "jp": "{clear}{pause:10}{kata}ボク{hira}ひとりでも 手に余る{narrow}、{br}{c1C:14}{pause:11}{wide}それをわざわざ もうひとり{br}{c1C:24}{pause:0D}自分から 増やそうってんだからね{kata}ェ{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "I'm more than they can handle all by myself, |and they go out of their way |to make another one. Can you believe it?",
+  "en": "I'm more than they can handle all by myself, |and they go out of their way |to make another one!",
   "status": "done",
   "notes": ""
  },
@@ -10036,7 +10036,7 @@
   "jp": "{clear}{pause:11}この計画が 耳に入ったときは{br}さすがに {kata}ボク{hira}も焦ったよ{narrow}、{br}{c1C:23}{pause:12}{wide}とうとう天界も 捨て身できたってね{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "When I got wind of this plan, even I broke a sweat. |So heaven's finally coming at me with nothing to lose, I thought.",
+  "en": "When I got wind of this plan, even I broke a sweat. |So heaven's finally decided to risk it all to get me, I thought.",
   "status": "done",
   "notes": ""
  },
@@ -10240,7 +10240,7 @@
   "jp": "{clear}{pause:0F}壊す手間が 省けるし{narrow}、{br}{c1C:11}{pause:13}自分{wide}でやるわけじゃないから{br}さほど 心も痛まない{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "It saves you the bother of breaking them, |and you're not doing it yourself, so it hardly even hurts.",
+  "en": "It saves you the bother of breaking them, |and since you're not doing it yourself, you barely feel a pang of guilt.",
   "status": "done",
   "notes": ""
  },
@@ -10372,7 +10372,7 @@
   "jp": "{clear}{c1C:02}{pause:0F}{kata}アハハハ{sj}… {c1C:14}{pause:0E}{hira}それにその子はね{pause:7A}{narrow}、{br}{c1C:27}{pause:09}{wide}なんと{c1C:2F}{pause:07}本物の{pause:7A} {c1C:38}{pause:13}神の子だったんだから{br}{c1C:44}{pause:11}{kata}チカラ{hira}は{pause:7A} {c1C:49}{pause:12}有り余ってた{pause:7A}∥{wait}{end}",
   "max": 99,
   "kind": "text",
-  "en": "Ahaha... |And what's more, |would you believe it, |that baby really was |a child of the gods, |so he had power |to burn!!",
+  "en": "Ahaha... |And what's more, |would you believe it, |that baby really was |a child of the gods, |with power |to burn!!",
   "status": "done",
   "notes": ""
  },
@@ -10384,7 +10384,7 @@
   "jp": "{clear}{pause:11}その子が{c1C:05}{pause:0C}最初に{pause:7A} {c1C:0A}{pause:10}覚えた{c1C:0F}{pause:0A}言葉が{br}{pause:7A}　　　{c1C:1B}{pause:7A}“{pause:06} 復 讐{pause:7A} ”{c1C:23}{pause:15}だ{br}{c1C:2F}{pause:12}どう育ったかは{pause:7A} {c1C:37}{pause:0A}想像{c1C:3B}{pause:11}できるだろ{pause:7A}？{wait}{end}",
   "max": 103,
   "kind": "text",
-  "en": "The very |first word |that child |ever learned |was \"revenge.\" |That's right. |You can imagine |how he |turned out, can't you?",
+  "en": "The very |first word |that child |ever learned |was \"revenge.\" |That's right. |You can imagine |how that kid |turned out, can't you?",
   "status": "done",
   "notes": ""
  },
@@ -10396,7 +10396,7 @@
   "jp": "{clear}{pause:0E}勝手に神の子に 奉り上げられたあげく{br}{c1C:1D}{pause:0E}人間の恨みまでかって {c1C:34}{pause:10}おまけに{br}目の前で {c1C:41}{pause:0A}親を殺された赤{kata}ン坊{sj}…{wait}{end}",
   "max": 83,
   "kind": "text",
-  "en": "Set up as a child of the gods without being asked, |hated by humans for it, |and to top it off, |his parents killed before his eyes. Poor baby...",
+  "en": "A baby proclaimed a child of the gods without a say in it, |hated by humans for it, |and to top it off, |made to watch a parent get killed...",
   "status": "done",
   "notes": ""
  },
@@ -11344,7 +11344,7 @@
   "jp": "{clear}{pause:10}母さんが 眠っ{c1C:0B}{pause:15}ている{kata}ボク{hira}の{sj}…{br}{c1C:12}{pause:0D}首を絞めたときより{c1C:24}{pause:0D} 優しくね{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "When I was |fast asleep and Mother... |tried to strangle me, |she wasn't quite that gentle.",
+  "en": "Gentler than |Mother was... |when she tried to strangle me |in my sleep.",
   "status": "done",
   "notes": ""
  },
@@ -11380,7 +11380,7 @@
   "jp": "{clear}{pause:7A}「{pause:0A}勝{c1C:04}{pause:0E}手に死ぬ{c1C:0B}{pause:07}母親{c1C:11}{pause:10}なんか{pause:7A} {c1C:16}{pause:11}いらない{pause:7A}{narrow}、{br}{c1C:23}{pause:11}{wide}あのときの{c1C:29}{pause:11}赤ん坊が{br}{c1C:2F}{pause:12}そう言ってた{pause:7A}」{c1C:37}{pause:15}ってね{wait}{end}",
   "max": 92,
   "kind": "text",
-  "en": "\"I don't need |a mother |who just |goes off and dies! |That's what |the baby |from back then |said.\" |Got it?",
+  "en": "\"'I don't need |a mother |who just |goes off and dies!' |That's what |the baby |from back then |said.\" |Got it?",
   "status": "done",
   "notes": ""
  },
@@ -11524,7 +11524,7 @@
   "jp": "{clear}{c1C:04}{pause:11}お礼参りで たまたま買った富{kata}クジ{hira}で{br}{c1C:18}{pause:12}１等１０００両 当てたのさ！{br}{c1C:2C}{pause:11}なんとそれが続くこと{narrow}、{wide}３回！{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "She bought a lottery ticket when she went to give thanks, |and won first prize, a thousand ryo! |And would you believe it, that happened three times!",
+  "en": "She bought a lottery ticket when she went to give thanks, |and won first prize, a thousand ryo! |And get this, she won three times in a row!",
   "status": "done",
   "notes": ""
  },
@@ -11992,7 +11992,7 @@
   "jp": "{clear}{pause:10}わが子を 守るために{br}{c1C:0E}{pause:12}人間に なぶり殺しに{br}されちまっ{c1C:1F}{pause:12}たらしいんだ{sj}…{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "To protect her own flesh and blood, |she let humans torture her to death, |or so it seems...",
+  "en": "She tried to protect her own flesh and blood, |and humans tortured her to death for it, |or so I hear...",
   "status": "done",
   "notes": ""
  },
@@ -12040,7 +12040,7 @@
   "jp": "{clear}{pause:0C}昔{sj}… {c1C:0A}{pause:15}天女のくせに {c1C:12}{pause:0F}地上の男に{br}恋した女がいた{sj}… {c1C:2A}{pause:14}よせばいいのに{br}そいつの 子供まで産んだんだ{wait}{end}",
   "max": 76,
   "kind": "text",
-  "en": "Once upon a time... |a heavenly maiden, of all people, |fell for a man on earth... |Silly thing, she even started a family with him.",
+  "en": "Once upon a time... |a heavenly maiden, of all people, |fell for a man on earth... |Silly thing, she even went and had a child by him.",
   "status": "done",
   "notes": ""
  },
@@ -12448,7 +12448,7 @@
   "jp": "{clear}{pause:0C}それが{c1C:05}{pause:08}己を{c1C:0B}{pause:08}守る術{pause:5A}{narrow}、{br}{c1C:18}{pause:10}{wide}さぼれば 犬死にするだけ{kata}サ{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "That's |how you |stay alive. |Slack off and you'll die like a dog, that's all.",
+  "en": "That's |how you spell |survival. |Slack off and you'll die like a dog, that's all.",
   "status": "done",
   "notes": ""
  },
@@ -12580,7 +12580,7 @@
   "jp": "{clear}{pause:15}やあ！{br}{c1C:0A}{pause:0D}今日は第２回{narrow}、{br}{c1C:19}{pause:10}黄川人{wide}くんの 戦闘初級講座だ！{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "Hey! |Today it's lesson two |of Kitsuto's Beginner Battle Course!",
+  "en": "Hey! |Today it's lesson two |of Kitsuto-kun's Beginner Battle Course!",
   "status": "done",
   "notes": ""
  },
@@ -12820,7 +12820,7 @@
   "jp": "{clear}{pause:15}やあ！{br}{c1C:0D}{pause:10}今日は{c1C:11}{pause:11}黄川人くんの 戦闘初級講座{narrow}、{br}{c1C:28}{pause:0D}{wide}「よくわかる戦勝点と{c1C:39}{pause:10}奉納点」だ！{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "Hey! |Today |it's Kitsuto's Beginner Battle Course, |with \"Glory and |Devotion Made Easy\"!",
+  "en": "Hey! |Today |it's Kitsuto-kun's Beginner Battle Course, |with \"Glory and |Devotion Made Easy\"!",
   "status": "done",
   "notes": ""
  },

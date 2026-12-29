@@ -439,7 +439,7 @@
   "jp": "　　約束は守られ{narrow}、{br}神{wide}と人の 血を引く子が{br} 再び地上に 生まれた{narrow}。{end}",
   "max": 49,
   "kind": "text",
-  "en": " The promise was kept:\\na child of god and man\\n was born on earth again.",
+  "en": " The promise was kept.\\nOnce more, a child of god and man\\nwas born on earth.",
   "status": "done",
   "notes": ""
  },
@@ -914,7 +914,7 @@
   "jp": "{pause:E0}{c1C:05}{pause:1D}がんばって{kata}ネ、{c1C:0F}{name:80}{name:81}様ッ！{c1C:1D}{br} {br}{x:06}{c1C:24}{pause:15}{hira}あなたの歴史は{c1C:2D} いつだって{c1C:3D}{br}{x:04}{pause:30}あなたから {c1C:43}始まるんだから！{c1C:4E}{br} {br}{x:0C}{c1C:53}{pause:0C}明日を{c1C:5A}{pause:15}{kata}バーン{pause:15}{hira}と{kata}ォ！{c1C:69}{br}{x:14}{pause:30}信{hira}じましょ！{end}",
   "max": 123,
   "kind": "text",
-  "en": "You can do it, |<clan> <name:81>-sama!|\\n \\n{x:06}|Your history| will always|\\n{x:04}begin |with you!|\\n \\n{x:0C}|Let's believe in tomorrow |with a BANG!|\\n{x:14}You and me!",
+  "en": "You can do it, |<name:81> <clan>-sama!|\\n \\n{x:06}|Your history| will always|\\n{x:04}begin |with you!|\\n \\n{x:0C}|Let's believe in tomorrow |with a BANG!|\\n{x:14}You and me!",
   "status": "done",
   "notes": ""
  },
@@ -998,7 +998,7 @@
   "jp": "{x:10}{narrow}（有）まーず{end}",
   "max": 10,
   "kind": "text",
-  "en": "{x:10}Mars Ltd.",
+  "en": "{x:10}MARS Ltd.",
   "status": "done",
   "notes": ""
  },
@@ -1154,7 +1154,7 @@
   "jp": "{x:17}増山 直史{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Naofumi Masuyama",
+  "en": "{x:17}Tadashi Masuyama",
   "status": "done",
   "notes": ""
  },
@@ -1279,7 +1279,7 @@
   "jp": "{x:17}下茂 敬{end}",
   "max": 9,
   "kind": "text",
-  "en": "{x:17}Takashi Shimo",
+  "en": "{x:17}Kei Shimo",
   "status": "done",
   "notes": ""
  },
@@ -1303,7 +1303,7 @@
   "jp": "{x:17}佐々木 基{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Motoi Sasaki",
+  "en": "{x:17}Hajime Sasaki",
   "status": "done",
   "notes": ""
  },
@@ -1315,7 +1315,7 @@
   "jp": "{x:17}坂本 遼早{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Ryosa Sakamoto",
+  "en": "{x:17}Ryoso Sakamoto",
   "status": "done",
   "notes": ""
  },
@@ -1375,7 +1375,7 @@
   "jp": "{x:17}大窪 恵美{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Emi Okubo",
+  "en": "{x:17}Megumi Okubo",
   "status": "done",
   "notes": ""
  },
@@ -1411,7 +1411,7 @@
   "jp": "{x:17}阿部 祥子{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Shoko Abe",
+  "en": "{x:17}Sachiko Abe",
   "status": "done",
   "notes": ""
  },
@@ -1519,7 +1519,7 @@
   "jp": "{x:17}藤澤 孝史{narrow}（ＳＣＥＩ）{end}",
   "max": 18,
   "kind": "text",
-  "en": "{x:17}Takashi Fujisawa (SCEI)",
+  "en": "{x:17}Takafumi Fujisawa (SCEI)",
   "status": "done",
   "notes": ""
  },
@@ -1675,7 +1675,7 @@
   "jp": "{narrow}{x:02}その他大勢{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:02}A Cast of Thousands",
+  "en": "{x:02}And Many Others",
   "status": "done",
   "notes": ""
  },
@@ -1891,7 +1891,7 @@
   "jp": "{narrow}{x:02}「花」{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:02}\"Flower\"",
+  "en": "{x:02}\"Hana\"",
   "status": "done",
   "notes": ""
  },
@@ -1939,7 +1939,7 @@
   "jp": "{narrow}{x:02}{narrow}れこーでぃんぐ＆みっくす・えんじにあ{end}",
   "max": 22,
   "kind": "text",
-  "en": "{x:02}Recording & Mix Engineer",
+  "en": "{x:02}Recording & Mixing Engineer",
   "status": "done",
   "notes": ""
  },
@@ -1989,7 +1989,7 @@
   "jp": "{narrow}{x:02}作曲{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:02}Music",
+  "en": "{x:02}Composition",
   "status": "done",
   "notes": ""
  },
@@ -2013,7 +2013,7 @@
   "jp": "{x:17}{narrow}すたじお・ざいん{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Studio Zain",
+  "en": "{x:17}Studio SIGN",
   "status": "done",
   "notes": ""
  },
@@ -2025,7 +2025,7 @@
   "jp": "{narrow}{x:02}{narrow}あにめーしょん制作{end}",
   "max": 15,
   "kind": "text",
-  "en": "{x:02}Anime Production",
+  "en": "{x:02}Animation Production",
   "status": "done",
   "notes": ""
  },
@@ -2085,7 +2085,7 @@
   "jp": "{x:17}西宮 規子{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Noriko Nishimiya",
+  "en": "{x:17}Noriko Nishinomiya",
   "status": "done",
   "notes": ""
  },
@@ -2097,7 +2097,7 @@
   "jp": "{narrow}{x:02}{narrow}あにめーしょん制作ぷろでゅーさー{end}",
   "max": 22,
   "kind": "text",
-  "en": "{x:02}Anime Producer",
+  "en": "{x:02}Animation Producer",
   "status": "done",
   "notes": ""
  },
@@ -2241,7 +2241,7 @@
   "jp": "{narrow}{x:02}現像{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:02}Film Processing",
+  "en": "{x:02}Film Developing",
   "status": "done",
   "notes": ""
  },
@@ -2373,7 +2373,7 @@
   "jp": "{x:17}樋田 由紀子{end}",
   "max": 13,
   "kind": "text",
-  "en": "{x:17}Yukiko Hida",
+  "en": "{x:17}Yukiko Toida",
   "status": "done",
   "notes": ""
  },
@@ -2517,7 +2517,7 @@
   "jp": "{x:17}{narrow}まーさ{end}",
   "max": 6,
   "kind": "text",
-  "en": "{x:17}Martha",
+  "en": "{x:17}Maasa",
   "status": "done",
   "notes": ""
  },
@@ -2553,7 +2553,7 @@
   "jp": "{x:17}{narrow}いーじーふいるむ{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}E.G. Films",
+  "en": "{x:17}E&G Films",
   "status": "done",
   "notes": ""
  },
@@ -2601,7 +2601,7 @@
   "jp": "{x:17}仲田 淳子{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Junko Nakata",
+  "en": "{x:17}Junko Nakada",
   "status": "done",
   "notes": ""
  },
@@ -2625,7 +2625,7 @@
   "jp": "{narrow}{x:02}動画{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:02}In-Betweens",
+  "en": "{x:02}In-Between Animation",
   "status": "done",
   "notes": ""
  },
@@ -2770,7 +2770,7 @@
   "jp": "{x:17}山崎 茂{end}",
   "max": 9,
   "kind": "text",
-  "en": "{x:17}Shigeru Yamazaki",
+  "en": "{x:17}Shigeru Yamasaki",
   "status": "done",
   "notes": ""
  },
@@ -2782,7 +2782,7 @@
   "jp": "{narrow}{x:02}演出{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:02}Staging",
+  "en": "{x:02}Direction",
   "status": "done",
   "notes": ""
  },
@@ -2842,7 +2842,7 @@
   "jp": "{x:17}田中 誠輝{narrow}（すたじお影道）{end}",
   "max": 22,
   "kind": "text",
-  "en": "{x:17}Masaki Tanaka (Studio Kagemichi)",
+  "en": "{x:17}Seiki Tanaka (Studio Shadow)",
   "status": "done",
   "notes": ""
  },
@@ -2951,7 +2951,7 @@
   "jp": "{x:17}安部 貴俊{narrow}（びじゅあるわーくしょっぷ）{end}",
   "max": 26,
   "kind": "text",
-  "en": "{x:17}Takatoshi Abe (Visual Workshop)",
+  "en": "{x:17}Takatoshi Anbe (Visual Workshop)",
   "status": "done",
   "notes": ""
  },
@@ -3023,7 +3023,7 @@
   "jp": "{x:17}柴田 一樹{narrow}（まーず・ふぇろー）{end}",
   "max": 22,
   "kind": "text",
-  "en": "{x:17}Kazuki Shibata (Mars Fellow)",
+  "en": "{x:17}Kazuki Shibata (MARS/Fellow)",
   "status": "done",
   "notes": ""
  },
@@ -3059,7 +3059,7 @@
   "jp": "{narrow}{x:02}制作統括{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:02}Production Head",
+  "en": "{x:02}Production Supervisor",
   "status": "done",
   "notes": ""
  },
@@ -3131,7 +3131,7 @@
   "jp": "{x:17}渡辺 洋己 {end}",
   "max": 12,
   "kind": "text",
-  "en": "{x:17}Hiromi Watanabe ",
+  "en": "{x:17}Hiroki Watanabe ",
   "status": "done",
   "notes": ""
  },
@@ -3227,7 +3227,7 @@
   "jp": "{x:17}犬神{narrow}（野望荘）{end}",
   "max": 15,
   "kind": "text",
-  "en": "{x:17}Inugami (Ambition Manor)",
+  "en": "{x:17}Inugami (Yaboso)",
   "status": "done",
   "notes": ""
  },
@@ -3299,7 +3299,7 @@
   "jp": "{x:17}橋爪俊雄{narrow}（まーず）{end}",
   "max": 16,
   "kind": "text",
-  "en": "{x:17}Toshio Hashizume (Mars)",
+  "en": "{x:17}Toshio Hashizume (MARS)",
   "status": "done",
   "notes": ""
  },
@@ -3323,7 +3323,7 @@
   "jp": "{x:17}長野 剛{narrow}（まーず）{end}",
   "max": 15,
   "kind": "text",
-  "en": "{x:17}Tsuyoshi Nagano (Mars)",
+  "en": "{x:17}Tsuyoshi Nagano (MARS)",
   "status": "done",
   "notes": ""
  },
@@ -3335,7 +3335,7 @@
   "jp": "{narrow}{x:02}神様{narrow}でーた{wide}＆{narrow}もんすたーでーた作成{end}",
   "max": 26,
   "kind": "text",
-  "en": "{x:02}God Data & Monster Data",
+  "en": "{x:02}God & Monster Data",
   "status": "done",
   "notes": ""
  },
@@ -3359,7 +3359,7 @@
   "jp": "{x:17}長 亨{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:17}Toru Cho",
+  "en": "{x:17}Susumu Cho",
   "status": "done",
   "notes": ""
  },
@@ -3384,7 +3384,7 @@
   "jp": "{narrow}{x:02}その他{kata}イロイロ 仕様＆雑用{end}",
   "max": 22,
   "kind": "text",
-  "en": "{x:02}All Sorts of Other Specs & Odd Jobs",
+  "en": "{x:02}Various Specs & Odd Jobs",
   "status": "done",
   "notes": ""
  },
@@ -3446,7 +3446,7 @@
   "jp": "{narrow}{x:02}神様{kata}クリンナップ{end}",
   "max": 14,
   "kind": "text",
-  "en": "{x:02}God Artwork Cleanup",
+  "en": "{x:02}God Art Cleanup",
   "status": "done",
   "notes": ""
  },
@@ -3544,7 +3544,7 @@
   "jp": "{x:17}藤川 万美{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Mami Fujikawa",
+  "en": "{x:17}Kazumi Fujikawa",
   "status": "done",
   "notes": ""
  },
@@ -3630,7 +3630,7 @@
   "jp": "{narrow}{x:02}戦闘{narrow}もんすたーきゃら{end}",
   "max": 16,
   "kind": "text",
-  "en": "{x:02}Battle Monsters",
+  "en": "{x:02}Monsters in Battle",
   "status": "done",
   "notes": ""
  },
@@ -3680,7 +3680,7 @@
   "jp": "{x:17}赤星 衣美{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Emi Akahoshi",
+  "en": "{x:17}Emi Akaboshi",
   "status": "done",
   "notes": ""
  },
@@ -3799,7 +3799,7 @@
   "jp": "{x:17}園田 未来{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:17}Miki Sonoda",
+  "en": "{x:17}Miku Sonoda",
   "status": "done",
   "notes": ""
  },
@@ -3896,7 +3896,7 @@
   "jp": "{narrow}{x:02}御前試合{narrow}・反魂{wide}の儀{narrow}・氏神{wide}の儀{end}",
   "max": 31,
   "kind": "text",
-  "en": "{x:02}Imperial Tournament, Rite of Soul Return & Clan God Rite",
+  "en": "{x:02}Tournament, Rite of Soul Return & Clan God Rite",
   "status": "done",
   "notes": ""
  },
@@ -3944,7 +3944,7 @@
   "jp": "{narrow}{x:02}{narrow}めいんぷろぐらむ{end}",
   "max": 12,
   "kind": "text",
-  "en": "{x:02}Main Program",
+  "en": "{x:02}Main Programming",
   "status": "done",
   "notes": ""
  },
@@ -4006,7 +4006,7 @@
   "jp": "{narrow}{x:02}{narrow}だんじょん・ぷろぐらむ{end}",
   "max": 15,
   "kind": "text",
-  "en": "{x:02}Dungeon Program",
+  "en": "{x:02}Dungeon Programming",
   "status": "done",
   "notes": ""
  },
@@ -4102,7 +4102,7 @@
   "jp": "{x:17}桝田 省治{narrow}（まーず）{end}",
   "max": 17,
   "kind": "text",
-  "en": "{x:17}Shoji Masuda (Mars)",
+  "en": "{x:17}Shoji Masuda (MARS)",
   "status": "done",
   "notes": ""
  },
@@ -4234,7 +4234,7 @@
   "jp": "{narrow}{x:02}鬼{kata}タイプ朱点童子{end}",
   "max": 17,
   "kind": "text",
-  "en": "{x:02}Shuten Doji (Ogre Form)",
+  "en": "{x:02}Shuten Doji (Ogre)",
   "status": "done",
   "notes": ""
  },

@@ -7,7 +7,7 @@ one at a time in the order given, each one finished before the next. Do all the 
 1. `work/gfx/<group>.txt`: your images, what each says, the English to use and layout notes.
 2. `python -X utf8 tools/gfx.py` (prints its help: the table format) and the docstring of `tools/strokes.py` (two more
    ways to clear lettering).
-3. The pilot: `gfx/areas.tsv`, `tools/gfx_areas.py`, and the results in `gfx/out/areas/`. Copy its approach.
+3. The first group done: `gfx/areas.tsv`, `tools/gfx_areas.py`, and the results in `gfx/out/areas/`. Copy its approach.
 4. `glossary.md`: names exactly as there. Files over ~4 KB must be read in parts (offset/limit).
 
 ## How it works

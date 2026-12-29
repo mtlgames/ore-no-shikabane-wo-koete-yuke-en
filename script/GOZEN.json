@@ -2605,7 +2605,7 @@
   "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "The divine parent of <s> is in a distant land and can't be summoned!",
+  "en": "<s>'s parent god is in a distant land and can't be summoned!",
   "status": "done",
   "notes": ""
  },
@@ -3003,7 +3003,7 @@
   "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
   "max": 24,
   "kind": "text",
-  "en": "Swap rows (no turn used)",
+  "en": "Change rows (no turn used)",
   "status": "done",
   "notes": ""
  },
@@ -3097,7 +3097,7 @@
   "jp": "{c14}の 攻撃力を増加{end}",
   "max": 14,
   "kind": "text",
-  "en": "Raises the attack power of <s>",
+  "en": "Raises the Attack of <s>",
   "status": "done",
   "notes": ""
  },
@@ -3181,7 +3181,7 @@
   "jp": "“気”を溜めて 攻守の力を増加{end}",
   "max": 23,
   "kind": "text",
-  "en": "Builds up ki to raise attack and defense",
+  "en": "Builds up 'ki' to raise Attack and Defense",
   "status": "done",
   "notes": ""
  },
@@ -5930,7 +5930,7 @@
   "jp": "投げ輪{end}",
   "max": 5,
   "kind": "text",
-  "en": "Ring Throw",
+  "en": "Ring Toss",
   "status": "done",
   "notes": ""
  },
@@ -7591,7 +7591,7 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "Genta",
+  "en": "Genzo",
   "status": "done",
   "notes": ""
  },
@@ -7876,7 +7876,7 @@
   "jp": "茶屋町自治会{end}",
   "max": 12,
   "kind": "text",
-  "en": "Chayamachi Residents",
+  "en": "Chayamachi Locals' Club",
   "status": "done",
   "notes": ""
  },
@@ -7888,7 +7888,7 @@
   "jp": "京極町内会{end}",
   "max": 10,
   "kind": "text",
-  "en": "Kyogoku Town Council",
+  "en": "Kyogoku Neighbors' Club",
   "status": "done",
   "notes": ""
  },
@@ -7936,7 +7936,7 @@
   "jp": "池田本家代表{end}",
   "max": 12,
   "kind": "text",
-  "en": "Ikeda Main House",
+  "en": "Main Ikeda House Delegates",
   "status": "done",
   "notes": ""
  },
@@ -7972,7 +7972,7 @@
   "jp": "向日町決起隊{end}",
   "max": 12,
   "kind": "text",
-  "en": "Mukomachi Uprising",
+  "en": "Mukomachi Insurgents",
   "status": "done",
   "notes": ""
  },
@@ -8020,7 +8020,7 @@
   "jp": "石火矢保存会{end}",
   "max": 12,
   "kind": "text",
-  "en": "Old Cannon Society",
+  "en": "Old Cannon Preservers",
   "status": "done",
   "notes": ""
  },
@@ -8152,7 +8152,7 @@
   "jp": "立命冠三本槍{end}",
   "max": 12,
   "kind": "text",
-  "en": "Ritsumeikan 3 Spears",
+  "en": "Ritsumeikan Spear Trio",
   "status": "done",
   "notes": ""
  },
@@ -8164,7 +8164,7 @@
   "jp": "誠心女子有志{end}",
   "max": 12,
   "kind": "text",
-  "en": "Seishin Women's Troop",
+  "en": "Seishin Women Volunteers",
   "status": "done",
   "notes": ""
  },
@@ -8356,7 +8356,7 @@
   "jp": "{clear}{pause:E0}ではこれより １回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "We shall now hold the first round match, <s> versus <s>! Both sides, come forth!",
+  "en": "We shall now hold the first-round match, <s> versus <s>! Both sides, come forth!",
   "status": "done",
   "notes": ""
  },
@@ -8368,7 +8368,7 @@
   "jp": "{clear}{pause:E0}ではこれより ２回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "We shall now hold the second round match, <s> versus <s>! Both sides, come forth!",
+  "en": "We shall now hold the second-round match, <s> versus <s>! Both sides, come forth!",
   "status": "done",
   "notes": ""
  },
@@ -8380,7 +8380,7 @@
   "jp": "{clear}{pause:E0}ではこれより ３回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "We shall now hold the third round match, <s> versus <s>! Both sides, come forth!",
+  "en": "We shall now hold the third-round match, <s> versus <s>! Both sides, come forth!",
   "status": "done",
   "notes": ""
  },
@@ -8512,7 +8512,7 @@
   "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、次{wide}の機会には{br}上位入賞を 目指すがよい！{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "\"<clan> Clan\", aim higher still next time!",
+  "en": "\"<clan> Clan\", aim for a place among the winners next time!",
   "status": "done",
   "notes": ""
  },
@@ -8548,7 +8548,7 @@
   "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、{br}{wide}そちたちは ようするに力不足じゃ！{br}出直して参れ{wait}{end}",
   "max": 47,
   "kind": "text",
-  "en": "\"<clan> Clan\", in short, you are simply too weak! Go home and start over.",
+  "en": "\"<clan> Clan\", in short, you are simply too weak! Come back when you are ready.",
   "status": "done",
   "notes": ""
  },
@@ -8596,7 +8596,7 @@
   "jp": "{clear}{pause:E0}これが あの源太とお輪の子孫の{br}実力とは 信じたくないの{kata}ォ{sj}…{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "We can scarcely believe that this is all the descendants of the great Genta and Orin can do...",
+  "en": "We hate to think this is all the descendants of the great Genta and Orin can do...",
   "status": "done",
   "notes": ""
  },
@@ -9084,7 +9084,7 @@
   "jp": "愚連隊丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hooligans C",
+  "en": "Hooligan C",
   "status": "done",
   "notes": ""
  },
@@ -9108,7 +9108,7 @@
   "jp": "愚連隊乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hooligans B",
+  "en": "Hooligan B",
   "status": "done",
   "notes": ""
  },
@@ -9132,7 +9132,7 @@
   "jp": "愚連隊甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hooligans A",
+  "en": "Hooligan A",
   "status": "done",
   "notes": ""
  },
@@ -9336,7 +9336,7 @@
   "jp": "ほんか゛んいんおつ{end}",
   "max": 9,
   "kind": "text",
-  "en": "Hongan'in Otsu",
+  "en": "Honganin Otsu",
   "status": "done",
   "notes": ""
  },
@@ -9348,7 +9348,7 @@
   "jp": "本願院乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hongan'in B",
+  "en": "Honganin B",
   "status": "done",
   "notes": ""
  },
@@ -9360,7 +9360,7 @@
   "jp": "ほんか゛んいんこう{end}",
   "max": 9,
   "kind": "text",
-  "en": "Hongan'in Ko",
+  "en": "Honganin Ko",
   "status": "done",
   "notes": ""
  },
@@ -9372,7 +9372,7 @@
   "jp": "本願院甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "Hongan'in A",
+  "en": "Honganin A",
   "status": "done",
   "notes": ""
  },
@@ -9384,7 +9384,7 @@
   "jp": "ほんか゛んいんたいしょう{end}",
   "max": 12,
   "kind": "text",
-  "en": "Hongan'in Taisho",
+  "en": "Honganin Taisho",
   "status": "done",
   "notes": ""
  },
@@ -9396,7 +9396,7 @@
   "jp": "本願院大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "Hongan'in Captain",
+  "en": "Honganin Captain",
   "status": "done",
   "notes": ""
  },
@@ -10596,7 +10596,7 @@
   "jp": "傭兵丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mercenaries C",
+  "en": "Mercenary C",
   "status": "done",
   "notes": ""
  },
@@ -10620,7 +10620,7 @@
   "jp": "傭兵乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mercenaries B",
+  "en": "Mercenary B",
   "status": "done",
   "notes": ""
  },
@@ -10644,7 +10644,7 @@
   "jp": "傭兵甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "Mercenaries A",
+  "en": "Mercenary A",
   "status": "done",
   "notes": ""
  },
@@ -11844,7 +11844,7 @@
   "jp": "{clear}{pause:E0}正々堂々の 悔いなき戦いを{br}出場者全員に希望するぞよ{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "We wish all who take part a fair fight, and one without regrets.",
+  "en": "We expect every contestant to fight fair and square and leave no room for regret.",
   "status": "done",
   "notes": ""
  },
