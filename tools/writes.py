@@ -77,6 +77,9 @@ def main():
                 pointers = {(textbank.BASE + at).to_bytes(4, "little") for at, _ in rows}
                 out += [(at, size + 4 & ~3) for at, size in rows]
                 out += [(at, 4) for at in range(0, len(data) - 3, 4) if data[at:at + 4] in pointers]
+            if key in insert.CAPTIONERS:
+                setter, epilogue, delay, _, _ = insert.caption_places(data)
+                out += [(setter, 44), (epilogue, 40), (delay, 4)]
             if key in nameentry.MODULES:
                 out += nameentry.places(key, data)
             return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]

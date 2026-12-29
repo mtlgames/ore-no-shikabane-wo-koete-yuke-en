@@ -278,7 +278,7 @@ load_hook:                      ; a0, a1 = prog_read's arguments
 ; The name decoder lies over the kanji variants of the 16x16 font (entries 61-148 of its list), which only the
 ; kanji search of the Japanese name entry offers. textbank.py takes them out of the list.
 .org 0x8004A2EC
-.area 88 * 32, 0
+.area 88 * 32 - 136, 0          ; the last 136 bytes are vwf.asm's: its carry and small signs
 ; Stands in for the modules' copy of the campaign title into the memory card header (keep it first, textbank.py
 ; jumps here). a0 = 24 bytes on the caller's stack, a1 = title -> v0 = a0, the family name in Shift-JIS. The title is
 ; "<name> ..." in letters or a name code; a Japanese save's is Shift-JIS already.
@@ -349,6 +349,97 @@ card_name:
     sb zero, 0(a3)
     jr t9
     move v0, a0
+
+; The movie captions (OPEN, DINTER; insert.captions). Their printer reads bytes itself, so it gets the string
+; itself, not a stub, and proportional advances. Its upload starts on even pixels only, so advances are even.
+; a0 = caption -> v0 = the text, v1 = the x that centres its widest line on the 320 px screen.
+cap_set:
+    move t9, ra
+    lbu t0, 0(a0)
+    li t1, 0x1B
+    bne t0, t1, @@bank
+    li t1, 0x1A
+    jal far_address
+    addiu a1, a0, 1
+    j @@text
+    move a0, v0
+@@bank:
+    bne t0, t1, @@text
+    nop
+    lbu t0, 1(a0)
+    lbu t1, 2(a0)
+    jal resolve
+    nop
+    move a0, v0
+@@text:
+    move a1, a0
+    move a2, zero               ; this line
+    move a3, zero               ; the widest
+    li t3, 0x80048F48 - 0x200 + 15  ; + 16 * code = its advance
+@@next:
+    lbu t0, 0(a1)
+    addiu a1, a1, 1
+    beqz t0, @@end
+    li t1, 0x0A
+    beq t0, t1, @@line
+    sltiu t1, t0, 0x20
+    bnez t1, @@next
+    sltiu t1, t0, 0x80
+    beqz t1, @@wide
+    sll t0, t0, 4
+    addu t0, t0, t3
+    lbu t0, 0(t0)
+    nop
+    addiu t0, t0, 1
+    srl t0, t0, 1
+    sll t0, t0, 1
+    j @@next
+    addu a2, a2, t0
+@@wide:
+    addiu t1, t0, -0xA0
+    sltiu t1, t1, 0x40
+    bnez t1, @@next
+    addiu a2, a2, 8
+    addiu a2, a2, 8
+    j @@next
+    addiu a1, a1, 1
+@@line:
+    sltu t1, a3, a2
+    beqz t1, @@next
+    move t2, a2
+    move a3, t2
+    j @@next
+    move a2, zero
+@@end:
+    sltu t1, a3, a2
+    beqz t1, @@centre
+    nop
+    move a3, a2
+@@centre:
+    li v1, 320
+    subu v1, v1, a3
+    bgez v1, @@ret
+    sra v1, v1, 1
+    move v1, zero
+@@ret:
+    srl v1, v1, 1
+    sll v1, v1, 1
+    jr t9
+    move v0, a0
+
+cap_advance:                    ; s1 = the character just printed, a1 = the printer's x
+    andi t0, s1, 0xFF
+    sll t0, t0, 4
+    li t1, 0x80048F48 - 0x200 + 15
+    addu t0, t0, t1
+    lbu t0, 0(t0)
+    lw t2, 0(a1)
+    addiu t0, t0, 1
+    srl t0, t0, 1
+    sll t0, t0, 1
+    addu t2, t2, t0
+    jr ra
+    sw t2, 0(a1)
 
 ; a1 = the units after 1D -> v0 = the name (one of four buffers in turn), a1 = the byte after the units
 name_decode:

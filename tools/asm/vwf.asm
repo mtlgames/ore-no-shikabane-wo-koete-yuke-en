@@ -15,7 +15,7 @@ MODE    equ 0x8008F709          ; 0 wide, 1 narrow, 2 font8
     nop
 
 .org 0x8001B2F4
-.area 0x8001B5B4-., 0
+.area 0x8001B54C-., 0
 moji816_put:
     addiu sp, sp, -0x28
     sw    ra, 0x24(sp)
@@ -171,10 +171,44 @@ moji816_put:
     lw    s0, 0x18(sp)
     jr    ra
     addiu sp, sp, 0x28
-.align 4
+.endarea
+
+; In the last 136 bytes of the name decoder's room (bank.asm): the carry, and glyphs 80-85 of code 16
+; (tools/vwf.py signs).
+.org 0x8004A2EC + 88 * 32 - 136
+.area 136, 0
 CARRY:                          ; 16 halfwords, window, x, y
     .fill 0x28, 0
-EXTRA:                          ; glyphs 80-85 of code 16 (tools/vwf.py signs)
+EXTRA:
     .incbin "signs.bin"
+.endarea
+
+; The movie modules call this for their captions: a0 = code, a2 = 16 bytes -> v0 = a2, the glyph's rows (or 0).
+; Row 15 of a font slot holds the advance, so it is handed over blank.
+.org 0x8001B54C
+.area 0x8001B5B4-., 0
+moji816_getfont:
+    addiu v1, a0, -0x20
+    sltiu v0, v1, 0xC0
+    beqz  v0, @@none
+    sll   v1, v1, 4
+    li    v0, FONT
+    addu  t0, v1, v0
+    move  a3, zero
+@@row:
+    lbu   a0, 0(t0)
+    addiu t0, t0, 1
+    addu  v0, a2, a3
+    sb    a0, 0(v0)
+    addiu a3, a3, 1
+    slti  v0, a3, 15
+    bnez  v0, @@row
+    nop
+    sb    zero, 15(a2)
+    jr    ra
+    move  v0, a2
+@@none:
+    jr    ra
+    move  v0, zero
 .endarea
 .close

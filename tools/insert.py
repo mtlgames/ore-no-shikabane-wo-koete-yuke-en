@@ -84,6 +84,63 @@ def status_header(modules):
         data[at:at + len(new)] = new
 
 
+CAPTIONERS = ("OPEN", "DINTER")  # the movie modules, each with its own caption printer
+GETFONT = 0x8001B54C
+# sw ra,0x14(sp) and friends of the printer's setter: keep the string, after measuring where to start
+SETTER = (0x27BDFFE8, 0xAFB00010, 0xAFBF0014, None, 0x00808021, 0x8FBF0014, None, None, 0x8FB00010, 0x03E00008,
+          0x27BD0018)
+
+
+def caption_places(data):
+    """(setter, glyph epilogue, the space branch's delay slot, the printer's x start) as offsets and one address."""
+    words = list(unpack_from(f"<{len(data) // 4}I", data))
+    setters = [i for i in range(len(words) - len(SETTER))
+               if all(w is None or words[i + k] == w for k, w in enumerate(SETTER))
+               and words[i + 3] >> 26 == 3 and words[i + 6] >> 16 == 0x3C02 and words[i + 7] >> 16 == 0xAC50]
+    calls = [i for i, w in enumerate(words) if w == jal(GETFONT)]
+    if len(setters) != 1 or len(calls) != 1:
+        raise ValueError(f"caption printer not found: {len(setters)} setters, {len(calls)} glyph calls")
+    setter, call = setters[0], calls[0]
+    epilogue = words.index(0x03E00008, call) - 8  # lui v1 / lw v0 = x / three lw / addiu v0, 8 / sw / jr
+    if (words[epilogue] >> 16 != 0x3C03 or words[epilogue + 1] >> 16 != 0x8C62
+            or words[epilogue + 6] != 0x24420008 or words[epilogue + 7] >> 16 != 0xAC62):
+        raise ValueError("caption glyph epilogue not as expected")
+    skips = [i for i in range(call - 16, call) if words[i] >> 16 == 0x1222 and words[i + 1] >> 16 == 0x3C03]
+    if len(skips) != 1 or skips[0] + 1 + (words[skips[0]] & 0xFFFF) != epilogue + 1:
+        raise ValueError("caption space branch not as expected")
+    return setter * 4, epilogue * 4, (skips[0] + 1) * 4, words[epilogue] & 0xFFFF, words[epilogue + 1] & 0xFFFF
+
+
+def captions(modules, symbols):
+    """Send the movie captions through bank.asm: stubs followed, centred by the English, proportional."""
+    done = []
+    for path, data in modules.items():
+        if path.stem not in CAPTIONERS or path.suffix != ".BIN":
+            continue
+        setter, epilogue, delay, hi, x = caption_places(data)
+        hi_string, string = unpack_from("<I", data, setter + 24)[0] & 0xFFFF, unpack_from("<I", data, setter + 28)[0] & 0xFFFF
+        old = list(unpack_from("<10I", data, epilogue))
+        measure = (unpack_from("<I", data, setter + 12)[0] & 0x03FFFFFF) << 2 | 0x80000000
+        start = measure - textbank.BASE
+        while unpack_from("<I", data, start)[0] != 0x24020140:  # addiu v0, zero, 320
+            start += 4
+        x_start = unpack_from("<I", data, start + 16)[0]  # sw v0, x_start(v1), in the delay slot
+        if x_start >> 16 != 0xAC62 or hi != hi_string:
+            raise ValueError("caption measure not as expected")
+        pack_into("<11I", data, setter,
+                  0x27BDFFE8, 0xAFBF0014, jal(symbols["cap_set"]), 0,  # sp, sw ra, jal cap_set
+                  0x3C080000 | hi_string, 0x8FBF0014,  # lui t0, lw ra
+                  0xAD020000 | string, 0xAD030000 | x_start & 0xFFFF,  # sw v0, sw v1
+                  0x03E00008, 0x27BD0018, 0)
+        pack_into("<10I", data, epilogue,
+                  0x3C050000 | hi, jal(symbols["cap_advance"]), 0x24A50000 | x,  # a1 = &x
+                  *old[2:6], 0x03E00008, old[9], 0)  # lw ra, s2, s1, s0; jr ra; addiu sp
+        pack_into("<I", data, delay, 0x3C050000 | hi)  # a space branches to the call: lui a1 there too
+        done.append(path.stem)
+    if sorted(done) != sorted(CAPTIONERS):
+        raise ValueError(f"caption printers patched: {done}")
+
+
 def stage(exe, dat):
     spots = pilot.pictures()
     count = sum(map(len, spots.values()))
@@ -105,6 +162,7 @@ def stage(exe, dat):
     relabel(modules)
     sound_values(modules)
     status_header(modules)
+    captions(modules, textbank.SYMBOLS)
     nameentry.patch(modules, textbank.SYMBOLS)
     faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives
     faces.write_bytes(gfx_faces.patched(faces.read_bytes()))

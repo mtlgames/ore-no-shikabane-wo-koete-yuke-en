@@ -83,6 +83,15 @@ Traps: the prompt is compared with "あなたの" to pick the surname's menu (pa
 pick printed `%s` and two full-width blanks cut at 6 bytes (patched to `%s`: after a coded name the blank's `81` read as
 one more unit). `tools/debug/entry.lua` opens `MAIN`'s copy from a `home` state.
 
+## Movie captions (`insert.captions`, `bank.asm`; seen on the `movie_*` warps, which are `DINTER`)
+
+`OPEN` and `DINTER` print their own captions, not through the interpreter. They fetch glyphs with `moji816_getfont`
+(`0x8001B54C`; `vwf.asm` supplies it, row 15 blank), centre at 8 px a byte and advance 8 px. So a stub there is printed
+as garbage. The module's setter now calls `cap_set` (follows `1A`/`1B`, centres by the real widths) and the glyph
+printer's epilogue calls `cap_advance`. The printer uploads 24-bit pixels, which start on even columns only, so
+advances are rounded up to even (the widest line is 306 px). Not yet seen on screen: `OPEN`'s own movie, which plays
+after the name entry. Its code is the same.
+
 ## To do in phase 7
 
 1. (done, see above)
