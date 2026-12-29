@@ -20,6 +20,7 @@ def main():
     if still:
         sys.exit(f"{len(still)} items open, first ones:\n" + "\n".join(still[:5]))
     run("tools/check.py")
+    run("tools/writes.py")
     run("tools/build.py")
     run("tools/debug/check_debug.py", "build/oreshika_en.cue", "--jobs", "4")
 

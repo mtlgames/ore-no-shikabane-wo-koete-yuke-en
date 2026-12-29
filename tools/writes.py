@@ -1,0 +1,83 @@
+"""Does the English build change only what it means to? Runs the build's edit stage on a copy of the disc files and
+compares: every changed byte must lie in a translated string's place, a redrawn picture's old place, the font, a hook,
+a widened window or, for a module, past its old end (its text bank).
+
+    python -X utf8 tools/writes.py          exit 0 when nothing else changed (needs work/disc and work/dat)
+"""
+import shutil
+import sys
+import tempfile
+from pathlib import Path
+
+import numpy as np
+
+import gfx
+import gfx_faces
+import insert
+import pilot
+import textbank
+import vwf
+
+ROOT = Path(__file__).resolve().parents[1]
+DISC, DAT = ROOT / "work/disc", ROOT / "work/dat"
+# code and tables the hooks replace, as addresses: tools/asm/vwf.asm and tools/asm/bank.asm
+EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB98, 4), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x80017B30, 4),
+            (0x8001DD34, 4), (0x8002ACF0, 8), (0x80049E6C, 35 * 32)]
+
+
+def allowed_exe(data):
+    spans = [(at - vwf.BASE, size) for at, size in EXE_CODE]
+    spans.append((vwf.FONT, 192 * 16))
+    spans += [(vwf.DISPATCH + 4 * b, 4) for b in range(32, 127)]
+    return spans
+
+
+def stray(before, after, spans, grows=False):
+    """Offsets that changed outside spans; a file may only grow where `grows` says so."""
+    if len(after) != len(before) and not (grows and len(after) > len(before)):
+        return [min(len(before), len(after))]
+    changed = np.frombuffer(before, np.uint8) != np.frombuffer(after[:len(before)], np.uint8)
+    for at, size in spans:
+        changed[at:at + size] = False
+    return np.flatnonzero(changed).tolist()
+
+
+def main():
+    with tempfile.TemporaryDirectory(dir=ROOT / "work", prefix="writes-") as tmp:
+        disc, dat = Path(tmp) / "disc", Path(tmp) / "dat"
+        (disc / "ORECD").mkdir(parents=True)
+        shutil.copy(DISC / "SCPS_100.74", disc)
+        shutil.copy(DISC / "ORECD/FACE.STD", disc / "ORECD")
+        shutil.copytree(DAT, dat)
+        insert.stage(disc / "SCPS_100.74", dat)
+
+        original = (DISC / "SCPS_100.74").read_bytes()
+        script, pictures = textbank.Script(original), pilot.pictures()
+
+        def spans(name, key, data):
+            out = [(at, gfx.decode(data, at)[3] - at) for at, _ in pictures.get(name, [])]
+            if key in script.banks:
+                out += [(at, room) for at, room, _ in script.strings(key)]
+            return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]
+
+        exe = DISC / "SCPS_100.74"
+        results = {exe.name: stray(original, (disc / exe.name).read_bytes(),
+                                   allowed_exe(original) + spans(exe.name, textbank.EXE, original))}
+        for path in sorted(p for p in DAT.glob("*/*") if p.is_file()):
+            name, before = f"{path.parent.name}/{path.name}", path.read_bytes()
+            after = (dat / path.parent.name / path.name).read_bytes()
+            key = path.stem if path.suffix == ".BIN" else None
+            results[name] = stray(before, after, spans(name, key, before), grows=key in textbank.MODULES)
+        faces = (DISC / "ORECD/FACE.STD").read_bytes()
+        records = [((gfx_faces.FIRST + int(n[1:])) * gfx_faces.RECORD, gfx_faces.RECORD) for n, *_ in gfx_faces.table()]
+        results["FACE.STD"] = stray(faces, (disc / "ORECD/FACE.STD").read_bytes(), records)
+
+    bad = {name: hits for name, hits in results.items() if hits}
+    for name, hits in bad.items():
+        print(f"{name}: {len(hits)} bytes changed outside the allowed places, first at {[hex(h) for h in hits[:6]]}")
+    print(f"{len(results)} files compared, {len(bad)} with stray writes")
+    return bool(bad)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

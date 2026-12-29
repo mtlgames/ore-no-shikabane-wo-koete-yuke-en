@@ -1,6 +1,7 @@
 """The English build's edits to a fresh disc tree: proportional font, script, redrawn pictures, window sizes."""
 from struct import pack_into, unpack_from
 
+import gfx_faces
 import pilot
 import textbank
 import vwf
@@ -41,6 +42,8 @@ def stage(exe, dat):
         raise ValueError(f"no such files: {sorted(spots)}")
     sizes = textbank.install(image, modules)
     widen(modules)
+    faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives
+    faces.write_bytes(gfx_faces.patched(faces.read_bytes()))
     exe.write_bytes(image)
     for path, data in modules.items():
         if data != sources[path]:

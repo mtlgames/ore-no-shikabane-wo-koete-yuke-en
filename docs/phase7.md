@@ -19,10 +19,16 @@
 - [ ] Stat panels: columns and header grids moved for word labels.
 - [ ] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets.
 - [ ] Credits roll: draw sizes and positions in `END.BIN`, then the `credits` pictures into the build.
-- [ ] Print plates (`gfx_faces.patched`) into the build.
+- [x] Print plates (`gfx_faces.patched`) into the build.
 - [ ] Redraw borders: `rectcover.py --new` over the redraws, exceptions written down.
 - [ ] Look on screen: button glyph space on Status and Switch, tournament title, title-menu labels.
-- [ ] Writes outside the allowed ranges: a test that compares the built EXE and modules with the originals and admits
-  only text places, the pictures, the font and the hooks (`romdiff.py`).
+- [x] Writes outside the allowed ranges: `tools/writes.py` (in the phase check). It found text written into
+  `DUEL.DAT`, `GOZEN.DAT` and `OPEN.DAT`, which had also pointed those modules' banks at the wrong place.
 - [ ] Remaining kana in the compact alphabet on screen (rows with no `en`): they now draw as small letters.
-- [ ] Look through every warp of the English build (`work/states/` proof shots) for garbled or cut text.
+- [ ] Look through every warp of the English build (`work/states/` proof shots) for garbled or cut text. Seen on
+  2026-12-29, each to fix:
+  - dungeon location box: long names run off to the left, leaving `lope`, `ol`, `ace`, `ream`, `d`, `nce`;
+  - god list: the heading shows only `ment`; `氏神７`, `氏神４` entries are Japanese;
+  - storehouse and travel bag: item names overlap in the three columns;
+  - settings: the sound value `モノラル`; status: `素質`, `状態` headings and a clipped line (`le`) above the class;
+  - title menu scrolls and the family tree banner `一族系図` are Japanese: compare with the graphics survey.

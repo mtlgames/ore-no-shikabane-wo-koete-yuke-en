@@ -168,7 +168,8 @@ def install(exe, modules):
     done, sizes = {}, {}
     for path, data in modules.items():
         key = path.stem
-        if key not in script.banks or key == "DEVMOD":
+        # code modules only: DUEL, GOZEN and OPEN also have a data file of the same name (pictures), not a text bank
+        if path.suffix != ".BIN" or key not in script.banks or key == "DEVMOD":
             continue
         if key not in done:
             bank = Bank(script)
