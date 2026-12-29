@@ -115,7 +115,7 @@
   "jp": "{clear}{pause:E0}{name:80}家の者は 急激な速さで成長し{br}誕生から およそ１年半～２年{narrow}、{br}避{wide}けられない 死を迎えます{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "Everyone in the <clan> house grows at a furious pace, and about 1 1/2 to 2 years after birth, they meet a death they can't escape.",
+  "en": "Everyone in the <clan> house grows at a furious pace. About a year and a half to two years after birth, death comes for them all.",
   "status": "done",
   "notes": ""
  },
@@ -199,7 +199,7 @@
   "jp": "{clear}{pause:E0}少なくは なかったような{sj}…{br}気がしまーす！{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "There were... not too few of them... I'm pretty suuure!",
+  "en": "Well, there were more than a few... I'm pretty suuure!",
   "status": "done",
   "notes": ""
  },
@@ -223,7 +223,7 @@
   "jp": "{clear}{pause:E0}１{kata}ヶ月{hira}につき １回だけですが{narrow}、{br}{wide}こっちの都合で 年がら年中{br}いつでも 行えます{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "It's only once a month, but you can hold it whenever it suits us, any time, all year round!",
+  "en": "Just once a month, mind you, but you can hold it whenever you like, all year round!",
   "status": "done",
   "notes": ""
  },
@@ -259,7 +259,7 @@
   "jp": "{clear}{pause:E0}交神の儀で 指名した神様に{br}奉納する 一族の功績点です{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "These are the points for the clan's great deeds, which you offer up to the god you name in the Rite of Divine Union.",
+  "en": "The clan earns these points for its deeds. You offer them to the god you choose for the Rite of Divine Union.",
   "status": "done",
   "notes": ""
  },
@@ -271,7 +271,7 @@
   "jp": "{clear}{pause:E0}奉納点は 鬼や妖怪をやっつけると{br}戦勝点と同じだけ 貯まります{narrow}、{br}{wide}これが神様には 何よりの贈り物！{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "Beat up oni and monsters and you save up Devotion, the same amount as your Glory. To the gods, there's no finer gift!",
+  "en": "Beat up oni and monsters and you'll earn just as much Devotion as you earn Glory. To the gods, there's no finer gift!",
   "status": "done",
   "notes": ""
  },
@@ -319,7 +319,7 @@
   "jp": "{clear}{pause:E0}特に悩ましいのが{narrow}、母方{wide}の遺伝情報は{br}申し分ないけど 父方が{kata}イマイチ{sj}…{br}子供{hira}には丁と出るか{narrow}、半{wide}と出るか？{wait}{end}",
   "max": 80,
   "kind": "text",
-  "en": "The real headache is when the genes on the mother's side are perfect but the father's are so-so... Will the child's dice come up odd or even?",
+  "en": "The real headache is when the mother's genes are perfect but the father's are so-so... Which will the child get? It's a roll of the dice!",
   "status": "done",
   "notes": ""
  },
@@ -355,7 +355,7 @@
   "jp": "{clear}{pause:E0}一族の数と質{narrow}、{wide}どちらを優先するか{narrow}、{br}{wide}つまり奉納点を どれぐらい貯めて{br}交神の儀に臨むかが 悩みどころです{wait}{end}",
   "max": 75,
   "kind": "text",
-  "en": "Which comes first, the clan's numbers or its quality? I mean, how much Devotion to save up for a Rite of Divine Union? That's the puzzle.",
+  "en": "Do you go for quantity or quality? In other words, how much Devotion should you save up before each Rite of Divine Union? That's the tricky part!",
   "status": "done",
   "notes": ""
  },
@@ -367,7 +367,7 @@
   "jp": "{clear}{pause:E0}２年で ５～７回くらいが{br}無難な{kata}セン{hira}かなあ{narrow}、{br}{sj}…{wide}よく わかりませ～ん（笑）{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "I'd say 5 to 7 times in 2 years is the safe line, maybe... I really have no ideaaa! (hee hee)",
+  "en": "I'd say 5 to 7 times in 2 years is a safe bet, maybe... I really have no ideaaa! (Hee hee.)",
   "status": "done",
   "notes": ""
  },
@@ -379,7 +379,7 @@
   "jp": "{clear}{pause:E0}同じ系統の神様と 何代も何代も{br}続けて交わると{narrow}、血{wide}が濃くなって{br}その特徴が {kata}ハッキリ{hira}と現れてきます{wait}{end}",
   "max": 73,
   "kind": "text",
-  "en": "If you keep joining with gods of the same line, generation after generation, the blood thickens and their traits show up loud and clear.",
+  "en": "If you keep joining with gods of the same line, generation after generation, their blood runs stronger and their traits show up loud and clear.",
   "status": "done",
   "notes": ""
  },
@@ -391,7 +391,7 @@
   "jp": "{clear}{pause:E0}手{kata}ッ取{hira}り早く {kata}バーン{hira}と{kata}ォ！{br}戦力{hira}を上げるには これは{br}もってこいの方法{sj}… な{kata}ン{hira}ですが{sj}…{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "If you want to raise your fighting strength in a hurry, with a BANG!, this is the perfect way... only, the thing is...",
+  "en": "Want to boost your fighting strength in a hurry, with a BANG! This is just the trick... Only, the thing is...",
   "status": "done",
   "notes": ""
  },
@@ -403,7 +403,7 @@
   "jp": "{clear}{pause:E0}実は虚弱な子が 生まれやすくなる{br}もろ刃の剣な{kata}ン{hira}です{wait}{end}",
   "max": 39,
   "kind": "text",
-  "en": "It's actually a double-edged sword, because frail children become more likely to be born.",
+  "en": "It's a double-edged sword, you see. You're more likely to have frail children.",
   "status": "done",
   "notes": ""
  },
@@ -511,7 +511,7 @@
   "jp": "{clear}{pause:E0}鬼や妖怪の成敗や 朱点童子討伐隊の{br}選考試合に でかけることを{br}“出陣”と言います{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "Going off to punish oni and monsters, or to the Selection Tournament for the Shuten Doji raiding party, is called \"setting out\".",
+  "en": "Setting out to fight oni and monsters or enter the Selection Tournament for the Shuten Doji raiding party is called a \"Sortie\".",
   "status": "done",
   "notes": ""
  },
@@ -619,7 +619,7 @@
   "jp": "{clear}{pause:E0}{kata}メチャ危険{hira}なので お勧めしませんが{narrow}、{br}一気{wide}に力を つけたいときは{br}少人数で出陣されると よいでしょう{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "It's super dangerous, so I don't recommend it, but if you want to get strong all at once, try setting out with just a few people.",
+  "en": "It's super dangerous, so I don't recommend it, but if you want to get stronger fast, try setting out with just a few people.",
   "status": "done",
   "notes": ""
  },
@@ -643,7 +643,7 @@
   "jp": "{clear}{pause:E0}で{narrow}、止{wide}まったところが{br}今回の戦いに 勝つと{br}手に入る予定の 戦利品！{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "And wherever it stops, that's the loot you'll get if you win this battle!",
+  "en": "And wherever it stops, that's the loot you stand to win in this battle!",
   "status": "done",
   "notes": ""
  },
@@ -715,7 +715,7 @@
   "jp": "{clear}{pause:E0}両親からもらった ふたり分の{br}遺伝情報は 混ざり合った後{narrow}、{br}半分{wide}が その人の代で表に出ます{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "The two sets of genes you get from your parents mix together, and then half of them show on the surface in that person's generation.",
+  "en": "The two sets of genes you inherit from your parents mix together, and half of them show up in you.",
   "status": "done",
   "notes": ""
  },
@@ -751,7 +751,7 @@
   "jp": "{clear}{pause:E0}親の代では“素質”として{br}表面に出ていなかった 遺伝情報が{br}子や孫の代で 開花すること{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "Sometimes, genes that never showed on the surface as \"Aptitude\" in the parent bloom in the children's or grandchildren's generation.",
+  "en": "Sometimes genes that never showed up as a parent's \"Aptitude\" come into bloom in their children or grandchildren.",
   "status": "done",
   "notes": ""
  },
@@ -871,7 +871,7 @@
   "jp": "{clear}{pause:E0}もうひとつ 大事なことは{br}①の成長が 術や奥義の修得に必須∥{br}{sj}…ってこと{narrow}、{wide}お忘れなきように{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "One more important thing: growing your ① is a must for learning spells and Secret Arts!! ...Please don't forget that.",
+  "en": "One more important thing! Raising your ① is a must for learning spells and Secret Arts!! ...Don't forget, okay?",
   "status": "done",
   "notes": ""
  },
@@ -931,7 +931,7 @@
   "jp": "{clear}{pause:E0}でもその優しさが 裏目に出て{br}ここ１番の 押しが弱い{sj}…{br}そういうところも なくはない{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "But that kindness can backfire, and when it really counts, they lack that final push... I can't say it never happens.",
+  "en": "But sometimes that kindness backfires, and they hesitate just when they need to press the attack... Well, it does happen.",
   "status": "done",
   "notes": ""
  },
@@ -967,7 +967,7 @@
   "jp": "{clear}{pause:E0}敵の弱点を 見事に突く{br}起死回生の戦術を 提案する{br}天才肌の方も 多いようです{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "Plenty of them seem to be born geniuses, who hit the enemy right in the weak spot with a plan that turns the whole battle around.",
+  "en": "Plenty of them seem to have a real genius for proposing tactics that hit the enemy's weak spot and turn a losing battle around!",
   "status": "done",
   "notes": ""
  },
@@ -991,7 +991,7 @@
   "jp": "{clear}{pause:E0}でもね{narrow}、策{wide}におぼれやすいし{narrow}、{br}{wide}ちょっと{sj}… かなり{sj}… かな？{br}{kata}ワガママ{hira}で 気まぐれな{kata}ン{hira}ですよね{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "But you know, they trip over their own clever plans, and they're a little... pretty... maybe? ...selfish and fickle.",
+  "en": "But you know, they get too clever for their own good, and they're a little... well, maybe a LOT... selfish and fickle.",
   "status": "done",
   "notes": ""
  },
@@ -1003,7 +1003,7 @@
   "jp": "{clear}{pause:E0}①の{color:03}⑦{pop}が でっかい方を{br}一言で表すと 縁の下の力持ち！{br}石橋をたたいて渡る 性格です{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "People with great big ①{color:03}⑦{pop}, in a word, are the unsung heroes! They're the type to tap a stone bridge before they cross it.",
+  "en": "People with great big ①{color:03}⑦{pop} are the unsung heroes! They're so careful they'd test even a stone bridge before setting foot on it.",
   "status": "done",
   "notes": ""
  },
@@ -1051,7 +1051,7 @@
   "jp": "{clear}{pause:E0}巻物を 手に入れても{br}②の力が 修得条件に{br}達していなければ 使えません{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "Even if you get hold of a scroll, you can't use it if your ② hasn't reached the level needed to learn it.",
+  "en": "Even if you have the scroll, you can't cast the spell until your ② is high enough to learn it.",
   "status": "done",
   "notes": ""
  },
@@ -1075,7 +1075,7 @@
   "jp": "{clear}{pause:E0}攻撃系の術の 約半数は{color:01}④{pop}の術{narrow}、{br}②{wide}の{color:01}④{pop}の真価は 術で敵に大きな{br}{kata}ダメージ{hira}を与えることに 尽きます{wait}{end}",
   "max": 80,
   "kind": "text",
-  "en": "About half of all attack spells are {color:01}④{pop} spells. The true worth of ②{color:01}④{pop} is all about dealing huge damage to enemies with spells.",
+  "en": "About half of all attack spells are {color:01}④{pop} spells. And dealing huge spell damage is where ②{color:01}④{pop} really shines!",
   "status": "done",
   "notes": ""
  },
@@ -1147,7 +1147,7 @@
   "jp": "{clear}{pause:E0}また ②の{color:05}⑥{pop}に秀でた方の術は{br}敵に対し かかりやすくなります{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "Also, spells cast by people who excel in ②{color:05}⑥{pop} work on enemies more easily.",
+  "en": "Also, people with high ②{color:05}⑥{pop} have a better chance of landing spells on enemies.",
   "status": "done",
   "notes": ""
  },
@@ -1219,7 +1219,7 @@
   "jp": "{clear}{pause:E0}武器を使って 攻撃したとき{narrow}、{br}攻撃力{wide}が高いほど 敵に与える{br}{kata}ダメージ{hira}が 大きくなります{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "When you attack with a weapon, the higher your Attack, the bigger the damage to the enemy.",
+  "en": "The higher your Attack, the more damage you deal with a weapon.",
   "status": "done",
   "notes": ""
  },
@@ -1531,7 +1531,7 @@
   "jp": "{clear}{pause:E0}戦闘中{narrow}、移動中、体力{wide}が減った状態が{br}続くと 知らず知らずのうちに{br}健康度が {kata}ドンドン減{hira}っています{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "If your HP stays low in battle or on the move, your Vigor drops and drops before you even know it.",
+  "en": "If you leave HP below full in battle or on the move, your Vigor drops and drops before you even know it.",
   "status": "done",
   "notes": ""
  },
@@ -1555,7 +1555,7 @@
   "jp": "{clear}{pause:E0}月をまたぐ 長期の遠征では{br}十分な配慮が 必要です{wait}{end}",
   "max": 40,
   "kind": "text",
-  "en": "On a long expedition that runs from one month into the next, you need to take plenty of care.",
+  "en": "So be extra careful on long expeditions that carry over into the next month.",
   "status": "done",
   "notes": ""
  },
@@ -1831,7 +1831,7 @@
   "jp": "{clear}{pause:E0}その神様たちの 多くは{narrow}、{br}朱点童子{wide}に 心の闇に付け込まれ{br}鬼に変えられて しまったのです{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "Most of those gods had the darkness in their hearts preyed on by Shuten Doji, and were turned into oni.",
+  "en": "Shuten Doji preyed on the darkness in the hearts of most of those gods and turned them into oni.",
   "status": "done",
   "notes": ""
  },
@@ -1843,7 +1843,7 @@
   "jp": "{clear}{pause:E0}この神様たちを 天界に戻すことが{br}できれば{narrow}、{name:80}家悲願達成{wide}の力に{br}必ずや なってくださるでしょう{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "If we can return these gods to heaven, they're sure to lend their strength to the <clan> house's greatest wish.",
+  "en": "If we can return these gods to heaven, they're sure to help the <clan> house fulfill its dearest wish.",
   "status": "done",
   "notes": ""
  },
@@ -1951,7 +1951,7 @@
   "jp": "{clear}{pause:E0}{c13:00}月のほうは 帝のお目に止まった{br}その道の“ぷろ”のみ 集めて{br}開かれているそうです{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "The month <n:0> one, I hear, is only for the \"pros\" of the trade who have caught the Emperor's eye.",
+  "en": "I hear the tournament in month <n:0> is just for the \"pros\" who've caught the Emperor's eye.",
   "status": "done",
   "notes": ""
  },
@@ -2071,7 +2071,7 @@
   "jp": "{clear}{pause:E0}前列に陣取り 敵前列１体を{br}刀で斬り捨てます{wait}{end}",
   "max": 37,
   "kind": "text",
-  "en": "They take their place in the front row and cut down 1 enemy in the enemy front row with a sword.",
+  "en": "They fight in the front row, cutting down 1 foe in the opposing front row with a sword.",
   "status": "done",
   "notes": ""
  },
@@ -2083,7 +2083,7 @@
   "jp": "{clear}{pause:E0}刀は攻撃力が極めて高く 種類も豊富{narrow}、{br}防具{wide}も 最も防御力の高い{br}重装備まで つけられます{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "Swords have extremely high Attack and come in lots of kinds, and they can wear up to heavy armor, which has the highest Defense of all.",
+  "en": "Swords come in all sorts of varieties and have extremely high Attack. Fencers can even wear heavy armor, which has the highest Defense of all!",
   "status": "done",
   "notes": ""
  },
@@ -2143,7 +2143,7 @@
   "jp": "{clear}{pause:E0}{name:81}様のお母上は 術を身上と{br}されたそうですが{narrow}、薙刀士{wide}としての{br}腕前も 一流だったそうですね{sj}…{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "<name:81>-sama, I'm told that your mother lived for her spells, but that she was a first-rate Halberdier, too...",
+  "en": "<name:81>-sama, I hear your mother specialized in spells, but she was a first-rate Halberdier, too...",
   "status": "done",
   "notes": ""
  },
@@ -2167,7 +2167,7 @@
   "jp": "{clear}{pause:E0}槍の攻撃力は かなり高く{br}防具も 大装備までつけられます{narrow}、{br}{wide}もしかしたら剣士より 使えるかも？{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "Spears have quite high Attack, and they can wear up to large armor. They might even be handier than Fencers, you know?",
+  "en": "Spears have pretty high Attack, and Lancers can wear up to large armor. They might even be handier than Fencers, you know?",
   "status": "done",
   "notes": ""
  },
@@ -2227,7 +2227,7 @@
   "jp": "{clear}{pause:E0}攻撃力では 刀に{kata}チョイ負{hira}けますが{narrow}、{br}手数{wide}の多さと 素早い先制攻撃で{br}十分すぎるほど お釣りが来ます{wait}{end}",
   "max": 75,
   "kind": "text",
-  "en": "Their Attack is a teeny bit below a sword's, but they hit so often and strike first so fast that it more than makes up for it.",
+  "en": "Their Attack is a teeny bit below a sword's, but all those hits and speedy first strikes more than make up for it!",
   "status": "done",
   "notes": ""
  },
@@ -2263,7 +2263,7 @@
   "jp": "{clear}{pause:E0}ただし 槌自身が重いため{br}素早い攻撃が {kata}チョッピリ苦手{sj}…{br}術{hira}もどちらかと言えば {kata}ヘタクソ{sj}…{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "But the hammer itself is heavy, so they're a teeny bit bad at quick attacks... and, if anything, pretty clumsy with spells...",
+  "en": "But those heavy hammers make them a teeny bit slow on the attack... and they're pretty lousy at spells, too...",
   "status": "done",
   "notes": ""
  },
@@ -2299,7 +2299,7 @@
   "jp": "{clear}{pause:E0}もちろん 防具は重装備まで大丈夫{narrow}、{br}衣装{wide}も{kata}イナセ{hira}で かっこいい！{br}{kata}イツ花{hira}のお薦め職業{narrow}、{wide}２等賞∥{wait}{end}",
   "max": 76,
   "kind": "text",
-  "en": "And of course they can wear up to heavy armor, and the outfit is so dashing and cool! It's Itsuka's No. 2 recommended class!!",
+  "en": "Of course they can wear up to heavy armor, and their outfits are sooo dashing! They take second place on Itsuka's list of favorite classes!!",
   "status": "done",
   "notes": ""
  },
@@ -2383,7 +2383,7 @@
   "jp": "{clear}{pause:E0}おもしろいし{narrow}、{kata}{wide}カワイイ{hira}から{br}{kata}バーン{hira}と{kata}ォ！ 許{hira}しましょ{narrow}、{br}{kata}{wide}イツ花{hira}のお薦め職業{narrow}、{wide}１等賞∥{wait}{end}",
   "max": 68,
   "kind": "text",
-  "en": "They're fun and they're cute, so let's forgive them, with a BANG! It's Itsuka's No. 1 recommended class!!",
+  "en": "They're fun and they're cute, so let's forgive them with a BANG! First prize on Itsuka's list of favorite classes!!",
   "status": "done",
   "notes": ""
  },
@@ -2539,7 +2539,7 @@
   "jp": "{clear}{pause:E0}前列から 敵前列１体に{br}素早い攻撃を 仕掛けます{narrow}、{br}会心{wide}の一撃や 連続攻撃が魅力です{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "From the front row, it launches quick attacks on 1 enemy in front. Critical hits and repeat attacks are its charm.",
+  "en": "From the front row, you can land quick blows on 1 enemy in front. The best part? Critical hits and attacks in quick succession!",
   "status": "done",
   "notes": ""
  },
@@ -2707,7 +2707,7 @@
   "jp": "{clear}{pause:E0}最も防御力の低い 防具です{narrow}、{br}軽装備{wide}は“気休め”と {kata}ハナ{hira}から{br}割り切って考えたほうが 安全です{wait}{end}",
   "max": 73,
   "kind": "text",
-  "en": "This is the armor with the lowest Defense. It's safer to think of light armor as \"just for comfort\" right from the start.",
+  "en": "This armor has the lowest Defense. It's safer to think of light armor as \"just for peace of mind\" from the start.",
   "status": "done",
   "notes": ""
  },
@@ -2755,7 +2755,7 @@
   "jp": "{clear}{pause:E0}根拠はないけど{narrow}、自分{wide}にだけは{br}{kata}ゼ～ッタイ攻撃{hira}が 当たらないと{narrow}、{br}強{wide}く強く強く 念じてみるとか{sj}…？{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "Or, for no reason whatsoever, wishing really, really, REALLY hard that attacks will neeever hit you, just you...?",
+  "en": "Or you could try telling yourself really, really, REALLY hard that attacks will neeever hit you, of all people... No reason to think so, mind you...?",
   "status": "done",
   "notes": ""
  },
@@ -2815,7 +2815,7 @@
   "jp": "{clear}{pause:E0}常に戦の最前線で 踏ん張って{br}自分と仲間を守る 命の盾{narrow}、{br}{wide}それが 重装備の役目です{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "Always standing firm on the front line, a shield of life for yourself and your friends: that's the job of heavy armor.",
+  "en": "Heavy armor lets you stand firm on the front line, shielding your own life and your friends' lives, too.",
   "status": "done",
   "notes": ""
  },
@@ -2851,7 +2851,7 @@
   "jp": "{clear}{pause:E0}武器や防具では 補えない{br}①や②の力{narrow}、敏捷性{wide}などを{br}装備することで補うのが 装飾品！{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "When weapons and armor can't boost it, like your ①, ② or Speed, what you equip to make up for it is an accessory!",
+  "en": "Accessories give you boosts that weapons and armor can't, like a little extra ①, ② or Speed!",
   "status": "done",
   "notes": ""
  },
@@ -2911,7 +2911,7 @@
   "jp": "{clear}{pause:E0}{name:80}家 当主の証し{narrow}、{br}当主交代{wide}の折は 新当主へと{br}受け継がれる 大切な装飾品です{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "The proof of being Clan Leader of the <clan> house. This precious accessory is handed on to the new Clan Leader at each succession.",
+  "en": "The proof of being leader of the <clan> house. This precious accessory is handed on to the new Clan Leader at each succession.",
   "status": "done",
   "notes": ""
  },
@@ -2923,7 +2923,7 @@
   "jp": "{clear}{pause:E0}当代一の剣士と うたわれた{br}{name:81}様の お父上の魂を{br}宿していると 聞いております{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "I've heard that it holds the soul of your father, <name:81>-sama, who was hailed as the greatest Fencer of his day.",
+  "en": "<name:81>-sama, I hear it holds the soul of your father, who was hailed as the greatest Fencer of his day.",
   "status": "done",
   "notes": ""
  },
@@ -2995,7 +2995,7 @@
   "jp": "{clear}{pause:E0}が{narrow}、{kata}{wide}イツ花{hira}は そういうささいなこと{br}気にしませんから{narrow}、大{wide}きな心で{br}{kata}バーン{hira}と{kata}ォ！ {hira}ひとつよろしく{kata}ネ{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "But Itsuka doesn't fuss over little things like that, so please be big-hearted and bear with me, with a BANG!",
+  "en": "But Itsuka doesn't fuss over little things like that, so be a good sport and let me get on with it, with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -3019,7 +3019,7 @@
   "jp": "{clear}{pause:E0}都に にぎわいが戻れば{narrow}、{br}{wide}さまざまな店が 自然に開き{br}取引される品目も 増えます{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "When the capital gets lively again, all sorts of shops will open by themselves, and more kinds of goods will be traded.",
+  "en": "Once the capital's bustling again, all sorts of shops will spring up, and you'll find more goods for sale.",
   "status": "done",
   "notes": ""
  },
@@ -3031,7 +3031,7 @@
   "jp": "{clear}{pause:E0}これは 間接的に{br}{name:80}家 悲願達成の{br}強力な後押しと なるでしょう{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "Indirectly, that should be a powerful push toward the <clan> house's greatest wish.",
+  "en": "In a roundabout way, that'll bring the <clan> house a big step closer to fulfilling its dearest wish.",
   "status": "done",
   "notes": ""
  },
@@ -3103,7 +3103,7 @@
   "jp": "{clear}{pause:E0}緊急に必要な {kata}モノ以外{hira}は{br}大売り出しを待って {kata}バーン{hira}と{kata}ォ！{br}{hira}まとめ買いするのが 生活の知恵{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "Unless you need it in a hurry, wait for the big sale and buy it all at once, with a BANG! That's how to live wisely.",
+  "en": "Unless you need something right away, wait for the big sale and stock up with a BANG! That's how to stretch your money!",
   "status": "done",
   "notes": ""
  },
@@ -3199,7 +3199,7 @@
   "jp": "{clear}{pause:E0}なんですけど{kata}ォ{narrow}、人{hira}{wide}には心のゆとりが{br}必要というか{narrow}、{wide}たまには {kata}バーン{hira}と{kata}ォ！{br}息抜{hira}きもしないと{sj}… ね{kata}ッ！{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "Buuut people need a little room in their hearts, or rather, you've got to take a breather now and then, with a BANG!... right?",
+  "en": "Buuut everyone needs a little time to relax, or, well, you've got to let off steam now and then, with a BANG!... Right?",
   "status": "done",
   "notes": ""
  },
@@ -3211,7 +3211,7 @@
   "jp": "{clear}{pause:E0}何か{kata}イイコト{hira}があったとき{narrow}、自分{wide}に{br}ご褒美を上げるくらいの 気軽さで{br}投資されては いかがでしょう{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "When something nice happens, how about investing as lightly as if you were giving yourself a little treat?",
+  "en": "Next time something good happens, why not put a little money into this sector as a treat for yourself?",
   "status": "done",
   "notes": ""
  },
@@ -3355,7 +3355,7 @@
   "jp": "{clear}{pause:E0}ここ数千年 まとまりのなかった{br}天界を {kata}メチャクチャ強引{hira}な手段で{br}{kata}バーン{hira}と{kata}ォ！ 統一{hira}した凄い方{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "Heaven hadn't pulled together in thousands of years, and she used crazy pushy methods and united it with a BANG! She's amazing!",
+  "en": "Heaven had been divided for thousands of years, and she used some seriously strong-arm tactics to unite it with a BANG! She's amazing!",
   "status": "done",
   "notes": ""
  },
@@ -3595,7 +3595,7 @@
   "jp": "{clear}{pause:E0}それと{kata}ォ{narrow}、奥義{hira}{wide}を究めた方が{br}実子で同じ職業の方の 先生になれば{narrow}、{br}{wide}その奥義もまた 自然に伝授されます{wait}{end}",
   "max": 78,
   "kind": "text",
-  "en": "Oh, and if someone who's mastered a Secret Art teaches their own child of the same class, that Secret Art gets passed on naturally, too.",
+  "en": "Oh, and if someone who's mastered a Secret Art trains their biological child in the same class, that Secret Art gets passed on naturally, too.",
   "status": "done",
   "notes": ""
  },
@@ -3631,7 +3631,7 @@
   "jp": "{clear}{pause:E0}この“{kata}ドキドキ”{hira}が 熱いうちに{br}初陣を {kata}バーン{hira}と{kata}ォ！{br}飾{hira}らせてあげて ください{kata}ネ{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "While that \"pitter-pat\" is still hot, please let them make their first battle a glorious one, with a BANG!",
+  "en": "While their heart's still going \"pitter-pat\", let them make their first battle a glorious one, with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -3679,7 +3679,7 @@
   "jp": "{clear}{pause:E0}手頃な噛ませ{kata}イヌ{hira}を 見つくろって{br}退屈な戦{kata}ゴッコ{hira}で 成長を{br}助けてあげるか{sj}…{narrow}、{wide}さもなきゃ{sj}…{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "You could pick them out some nice easy prey and help them grow with boring play-battles... or else...",
+  "en": "You could find them a nice easy opponent and help them grow with a few boring little practice fights... or else...",
   "status": "done",
   "notes": ""
  },
@@ -3727,7 +3727,7 @@
   "jp": "{clear}{pause:E0}が{narrow}、{wide}なにせ体力半人前、気持ちだけは{br}{kata}イッチョ前{hira}なので{kata}ェ{narrow}、{wide}「{hira}あ{kata}ッ！」{hira}と{br}いう間の事故も 起こりやすい{sj}…{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "But with half a grown-up's HP and a whole grown-up's spirit, accidents can happen, too, before you can even say \"Ah!\"...",
+  "en": "But they've got a grown-up's confidence without a grown-up's strength, sooo... accidents can happen before you can even say \"Ah!\"...",
   "status": "done",
   "notes": ""
  },
@@ -3799,7 +3799,7 @@
   "jp": "{clear}{pause:E0}だいたい １歳２{kata}ヶ月{hira}を過ぎると{narrow}、{br}最近{wide}ちょっと疲れが 残り気味{sj}…{br}③の成長も {kata}スズメ{hira}の涙{sj}…{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "Once they're past about 1 year 2 months, tiredness starts to linger a bit lately... and ③ grows by no more than a sparrow's tear...",
+  "en": "Once they're past about 1 year 2 months, they start feeling tired for longer... and ③ barely grows at all...",
   "status": "done",
   "notes": ""
  },
@@ -3871,7 +3871,7 @@
   "jp": "{clear}{pause:E0}子供は 親の背中を見て育ちます{narrow}、{br}後{wide}に憂いを残さぬよう{narrow}、最後{wide}にひと花{br}{kata}バーン{hira}と{kata}ォ！ 咲{hira}かせましょ{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "Children grow up watching their parents' backs. Leave no regrets behind, and bloom one last time, with a BANG!",
+  "en": "Children learn by watching what their parents do. Let's leave them nothing to worry about and bloom one last time, with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -3955,7 +3955,7 @@
   "jp": "{clear}{pause:E0}心の準備を しておいていただけると{br}{kata}イツ花{hira}も 少しは気が楽です{sj}…{br}自分勝手ばかり言って{narrow}、{wide}ごめんなさい{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "...and get your heart ready ahead of time, it'd be a little easier on Itsuka, too... I'm sorry for only thinking of myself.",
+  "en": "...and prepare yourself for what's coming, it'd make things a little easier for Itsuka, too... I'm sorry for being so selfish.",
   "status": "done",
   "notes": ""
  },
@@ -3979,7 +3979,7 @@
   "jp": "{clear}{pause:E0}でもおひとりにつき 月１回しか{br}投与できませんし{narrow}、{wide}それに値段は{br}人の弱みに付け込んで {kata}ベラボー！{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "But each person can only take it once a month, and the price preys on people when they're weak. It's outrageous!",
+  "en": "But each person can only take it once a month, and the prices are outrageous! Talk about taking advantage of people when they're desperate!",
   "status": "done",
   "notes": ""
  },
@@ -4039,7 +4039,7 @@
   "jp": "{clear}{pause:E0}ちなみに ひと月に買えるのは１品目{narrow}、{br}{wide}あまり 熱くなりすぎて{br}身代を お潰しになられませんように{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "By the way, you can only buy 1 kind of goods a month. Please don't get too hot-headed and lose your whole fortune.",
+  "en": "By the way, you can only buy 1 kind of commodity a month. Please don't get carried away and lose your whole fortune!",
   "status": "done",
   "notes": ""
  },
@@ -4063,7 +4063,7 @@
   "jp": "{clear}{pause:E0}値段も手頃なので お正月や誕生日{narrow}、{br}強敵{wide}を倒した 記念などなど{sj}…{br}そういうときに ご利用ください{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "The price is reasonable, too, so for New Year's, birthdays, to mark beating a strong enemy and so on... do please make use of it.",
+  "en": "It's affordable, too! Why not take a picture at New Year's, on a birthday, or to celebrate beating a tough enemy?",
   "status": "done",
   "notes": ""
  },
@@ -4087,7 +4087,7 @@
   "jp": "{clear}{pause:E0}{name:80}家の 皆様には{br}せめて 思い出の数くらい{br}人様より 増やしてほしいです{sj}…{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "I do so wish that everyone in the <clan> house could have more memories than other people, at the very least...",
+  "en": "If there's one thing I want everyone in the <clan> house to have more of than anyone else, it's memories...",
   "status": "done",
   "notes": ""
  },
@@ -4111,7 +4111,7 @@
   "jp": "{clear}{pause:E0}次はその{kata}コガネ色{hira}に{narrow}、{kata}{wide}シロ塗{hira}りの{br}“地方生まれの京美人”たちが{br}全国から 集まってきま～す∥{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "And next, drawn to all that gold, \"Kyoto beauties born in the provinces\", in their white powder, come from all over the country tooo!!",
+  "en": "And then, drawn by all that gold, here come the powdered faces of \"Kyoto beauties born in the provinces\" from all over the countryyy!!",
   "status": "done",
   "notes": ""
  },
@@ -4147,7 +4147,7 @@
   "jp": "{clear}{pause:E0}噂じゃ{sj}… {kata}ハズレ{hira}も混ざってる{br}らしい{kata}ン{hira}ですけど{kata}ォ{narrow}、{hira}{wide}それがまた{br}収集家魂に 火をつけるとか{sj}…{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "Rumor has it... there are some duds mixed in, but they say that only sets a collector's soul on fire even more...",
+  "en": "Rumor has it... there are a few duds mixed in, too. But they say that just makes collectors all the more eager to get their hands on them...",
   "status": "done",
   "notes": ""
  },
@@ -4171,7 +4171,7 @@
   "jp": "{clear}{pause:E0}ち～{kata}ッ{hira}とも 建立しないこともあります{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "Then again, they may not put up a single thing.",
+  "en": "Then again, they might not build a siiingle thing!",
   "status": "done",
   "notes": ""
  },
@@ -4195,7 +4195,7 @@
   "jp": "{clear}{pause:E0}ま{kata}ッ{narrow}、建{hira}{wide}ってみてのお楽しみ！{br}あまり期待せずに 待ちませう{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "Well, you'll see when it's up! Let us wait without getting our hopes too high.",
+  "en": "Well, half the fun is finding out what they build! Let's just not get our hopes up too high, okay?",
   "status": "done",
   "notes": ""
  },
@@ -4219,7 +4219,7 @@
   "jp": "{clear}{pause:E0}そういうときは {kata}イツ花{hira}のほうから{br}当主様に お屋敷の“増築”を{br}提言させて いただきます{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "When that happens, Itsuka will come to you, Leader-sama, and humbly propose a \"house extension\".",
+  "en": "When that happens, Itsuka will come to you, Leader-sama, and suggest a little \"House Extension\"!",
   "status": "done",
   "notes": ""
  },
@@ -4291,7 +4291,7 @@
   "jp": "{clear}{pause:E0}はじめは ややこしいですけど{kata}ォ{br}覚{hira}えてしまえば 簡単便利！{br}慣れちゃった{kata}モン勝{hira}ちです{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "It's a bit confusing at first, but once you've learned it, it's easy and handy! Whoever gets used to it first wins.",
+  "en": "It's a bit confusing at first, but once you get the hang of it, it's easy and handy! And that's half the battle!",
   "status": "done",
   "notes": ""
  },
@@ -4303,7 +4303,7 @@
   "jp": "{clear}{pause:E0}洞窟や迷宮の中を 歩いているとき{br}ひと月の持ち時間を表す ８つの炎が{br}画面の左上で 燃えています{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "While you walk through a cave or labyrinth, eight flames burn at the top left of the screen. They're the time you have for the month.",
+  "en": "As you walk through a cave or labyrinth, eight flames burn at the top left of the screen. They show how much time you have left this month.",
   "status": "done",
   "notes": ""
  },
@@ -4363,7 +4363,7 @@
   "jp": "{clear}{pause:E0}むしろ時間を惜しむなら ゆっくりと{br}より少ない手数で勝つ 作戦を考えて{narrow}、{br}簡潔{wide}に{kata}カッコ{hira}よく ご指示ください{wait}{end}",
   "max": 75,
   "kind": "text",
-  "en": "If you want to save time, go slowly instead: think up a plan that wins in fewer moves, then give your orders, short and stylish.",
+  "en": "Want to save time? Take your time! Think of a way to win in fewer moves, then give your orders. Keep 'em short and snappy!",
   "status": "done",
   "notes": ""
  },
@@ -4399,7 +4399,7 @@
   "jp": "{clear}{pause:E0}体力と健康度に 注意しながら{br}×{kata}ボタン{hira}で走れば{narrow}、迷宮{wide}の最深部まで{br}たどり着くのも 夢じゃない∥{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "Keep an eye on HP and Vigor, run with the X button, and reaching the very depths of a labyrinth is no idle dream!!",
+  "en": "Keep an eye on HP and Vigor and run with the X button, and you could make it all the way to the bottom of a labyrinth!!",
   "status": "done",
   "notes": ""
  },
@@ -4423,7 +4423,7 @@
   "jp": "{clear}{pause:E0}戦闘中はともかく{narrow}、移動中{wide}には{br}全員の体力を 最高値近くで{br}常に保つように しませう{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "In battle it can't be helped, but while you're on the move, do let us keep everyone's HP close to maximum at all times.",
+  "en": "Battles are another story, but while you're on the move, let's keep everyone's HP as close to full as we can!",
   "status": "done",
   "notes": ""
  },
@@ -4435,7 +4435,7 @@
   "jp": "{clear}{pause:E0}回復の薬や術を 惜しんで{br}強行軍を続け{narrow}、{wide}そのあげくに{br}命を落としては 元も子もありません{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "If you skimp on healing medicines and spells, force the march and end up losing your life, then what was it all for?",
+  "en": "If you skimp on healing items and spells and keep pushing on, only to get yourself killed, what was it all for?",
   "status": "done",
   "notes": ""
  },
@@ -4483,7 +4483,7 @@
   "jp": "{clear}{pause:E0}辺りの鬼の大将を 小指の先で{br}ぴょいと 倒すことができる{narrow}、{br}{wide}それくらいが 進軍の目安です{kata}ネ{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "When you can flick over the local oni boss with the tip of your little finger, that's about the time to push on.",
+  "en": "When you can knock down the local oni chief with a flick of your little finger, that's about when you're ready to push on!",
   "status": "done",
   "notes": ""
  },
@@ -4687,7 +4687,7 @@
   "jp": "{clear}{pause:E0}前列は 敵から受ける{kata}ダメージ大{br}後列{hira}は 前列より{kata}ダメージ小、{br}{hira}まず これが基本{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "The front row takes a lot of damage from enemies. The back row takes less damage than the front. That's the first basic.",
+  "en": "First things first! The Front Row takes heavy damage from enemies. The Back Row takes less.",
   "status": "done",
   "notes": ""
  },
@@ -4699,7 +4699,7 @@
   "jp": "{clear}{pause:E0}だからと言って みんな後ろじゃ{br}全員が前列なのと 同じです{narrow}、{br}{kata}{wide}ゼンゼン意味{hira}が ありま温せん{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "But if everybody hides at the back, it's the same as everybody standing in front. There's no point to it at all.",
+  "en": "But put everyone in the back row and you might as well have everyone up front. So much for soaking up less damage, huh?",
   "status": "done",
   "notes": ""
  },
@@ -4711,7 +4711,7 @@
   "jp": "{clear}{pause:E0}体力や防御力の高い方を 前列{narrow}、{br}体力{wide}に自信のない方や 初陣の方は{br}後列に配するのが 定石です{kata}ネ{wait}{end}",
   "max": 76,
   "kind": "text",
-  "en": "The standard rule: people with high HP and defense in front, people short on HP or in their first battle at the back.",
+  "en": "The usual rule is to put people with high HP or Defense in the Front Row, and those with low HP or on their first battle in the Back Row.",
   "status": "done",
   "notes": ""
  },
@@ -4723,7 +4723,7 @@
   "jp": "{clear}{pause:E0}職業によっては 後列からじゃ{br}攻撃範囲が 狭くなっちゃったり{br}へ{kata}タ{hira}すると 攻撃できなかったり{sj}…{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "Some classes can't reach as many enemies from the back row, and with a bit of bad luck, they can't attack at all...",
+  "en": "Some classes can't reach as many enemies from the Back Row, and in some cases they can't attack at all...",
   "status": "done",
   "notes": ""
  },
@@ -4771,7 +4771,7 @@
   "jp": "{clear}{pause:E0}負けなきゃ 明日につながります{narrow}、{br}戦闘中{wide}に{kata}ヤバイ！ {hira}と感じたら{br}迷わず「退却」を 選択してください{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "As long as you don't lose, there's a tomorrow. If a battle starts to feel bad, don't think twice: choose \"Retreat\".",
+  "en": "As long as you don't lose, you can fight another day. If things start looking bad in battle, don't hesitate to choose \"Retreat\".",
   "status": "done",
   "notes": ""
  },
@@ -4867,7 +4867,7 @@
   "jp": "{clear}{pause:E0}たたいて{kata}ダメ{hira}なら 火の術！{br}火の術も効かなきゃ 風の術！{wait}{end}",
   "max": 41,
   "kind": "text",
-  "en": "If hitting it doesn't work, a fire spell! If fire doesn't work either, a wind spell!",
+  "en": "If hitting it doesn't work, try a Fire spell! If Fire doesn't work either, try an Air spell!",
   "status": "done",
   "notes": ""
  },
@@ -4891,7 +4891,7 @@
   "jp": "{clear}{pause:E0}そこを探して 一気に{br}{kata}バーン{hira}と{kata}ォ！ {hira}たたみ掛ける{wait}{end}",
   "max": 36,
   "kind": "text",
-  "en": "Find it, and then all at once, with a BANG! Don't let up until it's over!",
+  "en": "Find that weak spot, then hit it with a BANG! And don't let up!",
   "status": "done",
   "notes": ""
  },
@@ -4903,7 +4903,7 @@
   "jp": "{clear}{pause:E0}あ{kata}ッ{sj}…{narrow}、{hira}{wide}もしも敵がこの作戦を{br}やってきたら どうしましょ？{br}{sj}…考えておいて ください{kata}ネ！{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "Oh...! And what do we do if the enemy tries this plan on us? ...Please have a think about that, okay?",
+  "en": "Oh...! What if the enemy tries that on us? ...Give that some thought, okay?",
   "status": "done",
   "notes": ""
  },
@@ -4988,7 +4988,7 @@
   "jp": "{clear}{pause:E0}中身は最少限の消耗品{narrow}、{wide}あとは{br}空っぽで出かけ 帰りは宝物で満杯！{br}これが携帯袋の 理想的な活用法です{wait}{end}",
   "max": 80,
   "kind": "text",
-  "en": "Leave with the bare minimum of supplies and the rest empty, come home stuffed with treasure! That's the ideal travel bag.",
+  "en": "Pack the bare minimum of supplies, leave the rest empty, and come home bursting with treasure! That's the ideal way to use a travel bag!",
   "status": "done",
   "notes": ""
  },
@@ -5048,7 +5048,7 @@
   "jp": "{clear}{pause:E0}まずひとりめが 他の人も使える{br}攻撃系の術を 選び{narrow}、{br}併{wide}せ技を 宣言します！{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "First, one person chooses an attack spell that the others can use too, and calls for a unison!",
+  "en": "First, have someone choose an attack spell the others know too, then call for everyone to cast it in unison!",
   "status": "done",
   "notes": ""
  },
@@ -5084,7 +5084,7 @@
   "jp": "{clear}{pause:E0}効果を 大きくするためには{br}併せるのべ人数を 増やすこと{wait}{end}",
   "max": 39,
   "kind": "text",
-  "en": "To make the effect bigger, have more people join in, counting every time someone does.",
+  "en": "Want a stronger spell? Get more people to join in! And if someone joins in twice, that counts twice!",
   "status": "done",
   "notes": ""
  },
@@ -5120,7 +5120,7 @@
   "jp": "{clear}{pause:E0}戦闘中に天にかざせば{narrow}、{wide}１回だけ{br}使った方の 親にあたる神様が{br}ご威光を 奮ってくださいます{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "Hold it up to the heavens in battle, and just once, the god who is the user's parent will show off their divine might.",
+  "en": "Hold it up to the heavens in battle, and just this once, your divine parent will show you what they can do!",
   "status": "done",
   "notes": ""
  },
@@ -5180,7 +5180,7 @@
   "jp": "{clear}{pause:E0}よい機会です！ 今年の目標を書いて{br}{kata}プレイステーション{hira}の {kata}フタ{hira}にでも{br}{kata}ペタン{hira}と 貼っておきませう{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "It's a good opportunity! Let us write down this year's goals and slap them on the lid of the PlayStation or something.",
+  "en": "Now's your chance! Write down your goals for the year and slap them right on the lid of your PlayStation or something!",
   "status": "done",
   "notes": ""
  },
@@ -5252,7 +5252,7 @@
   "jp": "{clear}{pause:E0}当然 ここに巣くう鬼や妖怪は{br}他の迷宮に比べて {kata}ケタ違{hira}いに強い！{br}{sj}…のですが{narrow}、{wide}それよりも{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "Of course, the oni and monsters nesting here are in a whole different league from the other labyrinths! ...But more than that,",
+  "en": "Of course, the oni and monsters here are in a whole different league from the ones in other labyrinths! ...But even more important than that,",
   "status": "done",
   "notes": ""
  },
@@ -5288,7 +5288,7 @@
   "jp": "{clear}{pause:E0}心ない人に わが子を奪われた天女の{br}悲しみや恨みが 鬼となり{br}建物に宿っていると 言われています{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "They say the grief and hatred of a heavenly maiden, whose children were taken by heartless people, became an oni and haunts the building.",
+  "en": "They say heartless people took a heavenly maiden's child away. Her grief and hatred took the form of an oni that haunts the building.",
   "status": "done",
   "notes": ""
  },
@@ -5420,7 +5420,7 @@
   "jp": "{clear}{pause:E0}天界でも 一二の実力があって{kata}ェ{narrow}、{br}{hira}{wide}おまけに超美形∥ {sj}…の男神様が{br}人間のために造られた 上水道です{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "This is a waterway built for humans by a god who's one of the strongest in all of heaven, and suuuper gorgeous to boot!!",
+  "en": "A god built this aqueduct to bring water to humans. He's one of the strongest gods in all of heaven, and suuuper handsome to boot!!",
   "status": "done",
   "notes": ""
  },
@@ -5468,7 +5468,7 @@
   "jp": "{clear}{pause:E0}情の深い女の人を 助けておくと{br}思わぬところで 因果なお返しが{br}きっとある {sj}…ような気がしま～す！{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "Help a woman with a deep heart, and someday, when you least expect it, fate will surely pay you back... or so I feeeel!",
+  "en": "Help a woman who cares that deeply, and one day fate's sure to return the favor in the strangest way... I've just got a feeeling!",
   "status": "done",
   "notes": ""
  },
@@ -5516,7 +5516,7 @@
   "jp": "{clear}{pause:E0}火をつけるのが ３度のご飯より{br}大好きという {kata}ハタ迷惑{hira}な化け猫娘が{br}洞窟の奥に 隠れているそうです{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "They say a pest of a cat-monster girl is hiding deep in the cave. She'd rather set fires than eat three square meals a day!",
+  "en": "I hear there's a real nuisance of a cat girl hiding deep in the cave. She'd rather set fires than eat three square meals a day!",
   "status": "done",
   "notes": ""
  },
@@ -5612,7 +5612,7 @@
   "jp": "{clear}{pause:E0}ここの鬼や妖怪は 総じて{color:03}⑦{pop}の属性が{br}高いので 術が効きにくいそうです{narrow}、{br}{sj}…{wide}となると 最後は肉弾戦です{kata}ネ{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "The oni and monsters here are mostly high in {color:03}⑦{pop}, so they say spells don't work well... which means it'll come down to fists, right?",
+  "en": "Most of the oni and monsters here are strong in {color:03}⑦{pop}, so I hear spells don't work too well... Guess it'll come down to physical attacks, then!",
   "status": "done",
   "notes": ""
  },
@@ -5672,7 +5672,7 @@
   "jp": "{clear}{pause:E0}その炎の順番がきて 燃え尽きるまでは{br}{kata}クルクル回{hira}る 鬼の宝物は{br}珍しい{kata}モノ貴重{hira}な{kata}モノ{hira}が 出まくり∥{wait}{end}",
   "max": 73,
   "kind": "text",
-  "en": "When that flame's turn comes, until it burns out, the spinning oni treasures just keep coming up rare and precious!!",
+  "en": "From the moment that flame starts burning until it goes out, rare and valuable treasures keep popping up on the spinning list!!",
   "status": "done",
   "notes": ""
  },
@@ -5684,7 +5684,7 @@
   "jp": "{clear}{pause:E0}{kata}ジャンジャンバリバリ∥{br}出{hira}ます{narrow}、出{wide}します{narrow}、取{wide}らせま～す∥{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "Ding-ding-ding, clatter-clatter!! They're coming out, we're letting them out, and you're taking them hooome!!",
+  "en": "Ding-ding-ding, clatter-clatter!! The prizes keep coming, we're paying out big, and you're taking it all hooome!!",
   "status": "done",
   "notes": ""
  },
@@ -5864,7 +5864,7 @@
   "jp": "{clear}{pause:E0}目安としては 体力の最大値の７割！{br}“健康度注意”が 表示されたら{br}すぐに体力を 回復してください{wait}{end}",
   "max": 73,
   "kind": "text",
-  "en": "As a guide, stay at 70 percent of maximum HP! If you see \"Watch Your Vigor\", please restore HP right away.",
+  "en": "As a rule of thumb, keep HP at 70 percent or more! If you see \"Watch Your Vigor\", restore HP right away.",
   "status": "done",
   "notes": ""
  },
@@ -5888,7 +5888,7 @@
   "jp": "{clear}{pause:E0}この世界の摂理や お作法を{br}覚えるまでは{narrow}、×{kata}{wide}ボタン{hira}でやたら{br}走り回るのも 考え物ですよ{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "Until you've learned how this world works, and its manners, think twice before running all over the place with the X button.",
+  "en": "Until you've learned how things work around here and gotten the hang of the rules, think twice before running everywhere with the X button.",
   "status": "done",
   "notes": ""
  },
@@ -5972,7 +5972,7 @@
   "jp": "{clear}{pause:E0}そんなことに ならないよう{narrow}、{br}明日{wide}につながる“負けない戦”を{br}常に 心掛けてくださいませ{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "So that it never comes to that, please always aim for \"a battle you don't lose\", one that leads to tomorrow.",
+  "en": "To keep that from happening, please remember the most important rule of battle. Don't lose. Live to fight another day.",
   "status": "done",
   "notes": ""
  },
@@ -6044,7 +6044,7 @@
   "jp": "{name:80}一族悲願{end}",
   "max": 10,
   "kind": "text",
-  "en": "The <clan> Clan's Wish",
+  "en": "The <clan> Wish",
   "status": "done",
   "notes": ""
  },
@@ -6718,7 +6718,7 @@
   "jp": "血の濃さの影響{end}",
   "max": 11,
   "kind": "text",
-  "en": "Effects of Close Blood",
+  "en": "Effects of Close Kinship",
   "status": "done",
   "notes": ""
  },
@@ -7690,7 +7690,7 @@
   "jp": "{name:80}家のお正月{end}",
   "max": 10,
   "kind": "text",
-  "en": "The <clan> New Year",
+  "en": "A <clan> New Year",
   "status": "done",
   "notes": ""
  },
@@ -7822,7 +7822,7 @@
   "jp": "もっと交神の儀{end}",
   "max": 10,
   "kind": "text",
-  "en": "More: Rite of Union",
+  "en": "More on the Rite of Union",
   "status": "done",
   "notes": ""
  },
@@ -8086,7 +8086,7 @@
   "jp": "{clear}{pause:E0}今月は {c14}の「朱点童子公式討伐隊{br}選考試合」が 開催されます{br}{kata}バーン{hira}と{kata}ォ！ 頑張{hira}ってください{kata}ネ{wait}{end}",
   "max": 75,
   "kind": "text",
-  "en": "This month, it's the <s> \"Official Shuten Doji Raiding Party Selection Tournament\". Do your best with a BANG, okay?",
+  "en": "This month, it's the <s> \"Official Shuten Doji Raiding Party Selection Tournament\". Give it your best shot with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -8110,7 +8110,7 @@
   "jp": "{clear}{pause:E0}今月は {c14}の「朱点童子公式討伐隊{br}選考試合」が 開催されます{br}賞金{narrow}、{kata}{wide}バーン{hira}と{kata}ォ！ 期待{hira}してま～す{wait}{end}",
   "max": 79,
   "kind": "text",
-  "en": "This month, it's the <s> \"Official Shuten Doji Raiding Party Selection Tournament\". The prize money, BANG! I'm counting on iiit!",
+  "en": "This month, it's the <s> \"Official Shuten Doji Raiding Party Selection Tournament\". Bring home that prize money with a BANG! I'm counting on yooou!",
   "status": "done",
   "notes": ""
  },
@@ -8184,7 +8184,7 @@
   "jp": "{clear}{pause:E0}大江山の門が 開きました！{br}いよいよです{kata}ネ！{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "The gate of Mt. Oe has opened! This is it, isn't it!",
+  "en": "The gate of Mt. Oe has opened! It's finally time!",
   "status": "done",
   "notes": ""
  },
@@ -8204,7 +8204,7 @@
   "jp": "{clear}{pause:E0}大江山の門が 開きました！{br}{kata}バーン{hira}と{kata}ォ！ 行{hira}きましょう{kata}ネ{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "The gate of Mt. Oe has opened! Let's go with a BANG, okay?",
+  "en": "The gate of Mt. Oe has opened! Ready? Let's go with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -8214,7 +8214,7 @@
   "jp": "{clear}{pause:E0}大江山の門が 開きました！{br}{name:80}家の力を{br}{kata}バーン{hira}と{kata}ォ！ 信{hira}じましょ{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "The gate of Mt. Oe has opened! Let's believe in the strength of the <clan> clan with a BANG!",
+  "en": "The gate of Mt. Oe has opened! Let's put our faith in the <clan> house with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -8318,7 +8318,7 @@
   "jp": "{clear}{pause:E0}{c14}様が １日も早く手柄を{br}お立てに なられますことを{br}心から お祈り申し上げます！{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "I pray with all my heart that <s>-sama will do great deeds in battle, and as soon as can be!",
+  "en": "I pray with all my heart that <s>-sama will soon do great deeds in battle!",
   "status": "done",
   "notes": ""
  },
@@ -8389,7 +8389,7 @@
   "jp": "{clear}{pause:E0}{c14}様は ご自分の弱きところを{br}補ってくださる {c14}神様を{br}交神の儀に お望みのご様子ですよ{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "<s>-sama seems to be hoping to perform the Rite of Divine Union with some <s> god who can make up for their own weak points.",
+  "en": "<s>-sama wants to make up for their weak points, so they're hoping for one of the <s> gods for the Rite of Divine Union.",
   "status": "done",
   "notes": ""
  },
@@ -8462,7 +8462,7 @@
   "jp": "{clear}{pause:E0}{c14}様の血を引く お子を{br}お世話できる日を{br}楽しみに しております！{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "I'm looking forward to the day I can take care of a child with <s>-sama's blood!",
+  "en": "I can't wait for the day I get to look after <s>-sama's little one!",
   "status": "done",
   "notes": ""
  },
@@ -8510,7 +8510,7 @@
   "jp": "{clear}{pause:E0}{c14}様は 意外と面食いですから{narrow}、{br}交神{wide}の儀の お相手の選択には{br}そのへんの{kata}コト 少{hira}しご配慮ください{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "<s>-sama is surprisingly weak for a pretty face, so do think of that a little when you choose a partner for the Rite of Divine Union.",
+  "en": "<s>-sama has quite a weakness for a pretty face, surprisingly enough. Keep that in mind when you choose a partner for the Rite of Divine Union, okay?",
   "status": "done",
   "notes": ""
  },
@@ -8558,7 +8558,7 @@
   "jp": "{clear}{pause:E0}２人あわせて{br}紺{narrow}（{kata}{wide}コン{narrow}）{hira}{wide}と礼留{narrow}（{kata}{wide}レイル{narrow}）{hira}{wide}で～す{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "Put the two of us together and we're Kon (Con) and Reiru (Trail)!",
+  "en": "We're Kon and Reiru! Put us together and you get Kon-to-Reiru... Contrail!",
   "status": "done",
   "notes": ""
  },
@@ -9050,7 +9050,7 @@
   "jp": "{clear}{pause:E0}戦利品を 仕分けしましたところ{narrow}、{br}新{wide}しい職業の 指南書が{br}{c13:00}冊ございました！{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "When I sorted through the spoils, I found manuals for new classes! Number of books: <n:0>!",
+  "en": "I found manuals for new classes among the spoils! <n:0> in all!",
   "status": "done",
   "notes": ""
  },
@@ -9062,7 +9062,7 @@
   "jp": "{clear}{pause:E0}戦利品を仕分けしましたところ{narrow}、{br}新{wide}しい術の 巻物が{br}{c13:00}本ございました！{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "When I sorted through the spoils, I found scrolls for new spells! Number of scrolls: <n:0>!",
+  "en": "I found scrolls for new spells among the spoils! <n:0> in all!",
   "status": "done",
   "notes": ""
  },
@@ -9074,7 +9074,7 @@
   "jp": "{clear}{pause:E0}戦利品を仕分けしましたところ{narrow}、{br}新{wide}しい職業の指南書が {c13:00}冊{br}新しい術の巻物が {c13:00}本ございました{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "When I sorted through the spoils, I found new things! Manuals for new classes: <n:0>. Scrolls for new spells: <n:0>.",
+  "en": "Look what I found among the spoils! Manuals for new classes: <n:0>. Scrolls for new spells: <n:0>!",
   "status": "done",
   "notes": ""
  },
@@ -9098,7 +9098,7 @@
   "jp": "{clear}{pause:E0}巻物の名前を 書き出して来ました{narrow}、{br}読{wide}み上げます！{wait}{end}",
   "max": 40,
   "kind": "text",
-  "en": "I've written down the names of the scrolls. Here goes, I'll read them out!",
+  "en": "I've written down the names of the scrolls. I'll read them out now!",
   "status": "done",
   "notes": ""
  },
@@ -9182,7 +9182,7 @@
   "jp": "{clear}{pause:E0}早く {c14}の衣装をお洗濯して{narrow}、{br}{wide}お日様の前に {kata}バーン{hira}と{kata}ォ！{br}並{hira}べて 干してみたいです{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "I can't wait to wash the <s> outfits and hang them out in a row in front of the sun with a BANG!",
+  "en": "I can't wait to wash the <s> outfits and hang them all out in a row to dry in the sunshine with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -9194,7 +9194,7 @@
   "jp": "{clear}{pause:E0}ぜひ {c14}の職を増やして{narrow}、{br}戦術{wide}の厚みも{br}{kata}バーン{hira}と{kata}ォ！ 増{hira}やしましょ{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "By all means, let's add the <s> class, and add some depth to our tactics too, with a BANG!",
+  "en": "Let's add the <s> class and give our tactics some extra depth with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -9206,7 +9206,7 @@
   "jp": "{clear}{pause:E0}{c14}の 勇姿が{br}{name:80}家に 登場する日が{br}今から とっても楽しみです{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "The dashing figure of the <s>... I'm already sooo looking forward to the day we see one in the <clan> house.",
+  "en": "Just imagine how dashing a member of the <s> class will look! I can't wait to see one in the <clan> house!",
   "status": "done",
   "notes": ""
  },
@@ -9238,7 +9238,7 @@
   "jp": "{clear}{pause:E0}１日でも早く 新しい術を{br}修得される方が お出になると{br}助かります{kata}ネ{wait}{end}",
   "max": 48,
   "kind": "text",
-  "en": "It'd be a big help if someone learned the new spells even a day sooner, wouldn't it?",
+  "en": "The sooner someone learns the new spells, the better, right?",
   "status": "done",
   "notes": ""
  },
@@ -9286,7 +9286,7 @@
   "jp": "今は {c14}にはなれません{br}早く「指南書」が 手に入るよう{br}{kata}バーン{hira}と{kata}ォ！ 頑張{hira}りましょ{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "Nobody can take the <s> class yet. Let's give it our all with a BANG, and get hold of that \"manual\" soon!",
+  "en": "Nobody can take the <s> class yet. Let's get that \"manual\" as soon as we can! Let's give it our all with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -9608,7 +9608,7 @@
   "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大所帯∥{br}これ以上 ご家族を増やされますと{br}お部屋の数が 足りなくなります{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "The <clan> house is a big household of <n:0> right now!! If you add any more to the family, we'll run out of rooms",
+  "en": "The <clan> house already has <n:0> people under one roof!! Any more family members and we'll run out of rooms",
   "status": "done",
   "notes": ""
  },
@@ -9620,7 +9620,7 @@
   "jp": "{clear}{pause:E0}残念ですが 今回の交神の儀は{br}見送ってくださいませ{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": "It's a shame, but please let this Rite of Divine Union go by",
+  "en": "It's a shame, but please skip the Rite of Divine Union this time",
   "status": "done",
   "notes": ""
  },
@@ -9656,7 +9656,7 @@
   "jp": "{clear}{pause:E0}そんなことになったら 大変です{br}てことで{kata}ェ{narrow}、今回{hira}{wide}の交神の儀は{br}ご容赦くださいませ{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "And wouldn't that be a disaster? Sooo, I must beg you to excuse us from this Rite of Divine Union",
+  "en": "Wouldn't that be a disaster? Sooo, please forgive me, but we'll have to skip this Rite of Divine Union",
   "status": "done",
   "notes": ""
  },
@@ -9666,7 +9666,7 @@
   "jp": "{clear}{pause:E0}今でも{name:80}家は {c13:00}名の大所帯∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "Even now, the <clan> house is a big household of <n:0>!!",
+  "en": "The <clan> house already has <n:0> people under one roof!!",
   "status": "done",
   "notes": ""
  },
@@ -9678,7 +9678,7 @@
   "jp": "{clear}{pause:E0}毎朝 お便所の前は大行列{narrow}、{br}{wide}お風呂は おひとり５分まで{narrow}、{br}空気{wide}の薄さも感じる 今日この頃{sj}…{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "Every morning there's a huge line for the toilet, baths are 5 minutes a head, and these days even the air feels thin...",
+  "en": "Every morning there's a huge line for the toilet, everyone gets just 5 minutes in the bath, and lately even the air feels thin...",
   "status": "done",
   "notes": ""
  },
@@ -9726,7 +9726,7 @@
   "jp": "{clear}{pause:E0}今回の 交神の儀は{br}{kata}スッパリキッパリ{br}{hira}おあきらめ くださいませ{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "As for this Rite of Divine Union, please give it up, clean and simple, once and for all",
+  "en": "Please give this Rite of Divine Union a miss. No ifs, ands or buts!",
   "status": "done",
   "notes": ""
  },
@@ -9738,7 +9738,7 @@
   "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大所帯∥{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "The <clan> house is a big household of <n:0> right now!!",
+  "en": "The <clan> house already has <n:0> people under one roof!!",
   "status": "done",
   "notes": ""
  },
@@ -9786,7 +9786,7 @@
   "jp": "　　ここまでの 記録を{br}{kata}バーン{hira}と{kata}ォ！ セーブ{hira}です{kata}ネ{br}　　 {hira}お任せください{br}{x:06}{c14}{end}",
   "max": 49,
   "kind": "text",
-  "en": "  Everything you've done so far,\\nall saved with a BANG! Right?\\n  Leave it to me!\\n{x:06}<s>",
+  "en": " Save everything so far\\nwith a BANG! Right?\\n  Leave it to me!\\n{x:06}<s>",
   "status": "done",
   "notes": ""
  },
@@ -9917,7 +9917,7 @@
   "jp": "　 今月のお務めは{br}すべて お済みですか？{br}{x:04}{c14}{end}",
   "max": 29,
   "kind": "text",
-  "en": "  Is everything you had to do\\nthis month all finished?\\n{x:04}<s>",
+  "en": " Have you finished everything\\nyou need to do this month?\\n{x:04}<s>",
   "status": "done",
   "notes": ""
  },
@@ -10496,7 +10496,7 @@
   "jp": "{clear}今度は{narrow}すろっと１{wide}に {narrow}めもりーかーど{wide}が{br}ちゃ～んと 差してありますか？{br}{c14}{end}",
   "max": 44,
   "kind": "text",
-  "en": "Is there a memory card in Slot 1 this time? Is it in there niiice and properly? <s>",
+  "en": "Is the memory card in Slot 1 this time? Is it pushed aaall the way in? <s>",
   "status": "done",
   "notes": ""
  },
@@ -10520,7 +10520,7 @@
   "jp": "{clear}{kata}イツ花{hira}にお任せ！ {narrow}めもりーかーど{wide}を{br}{kata}バーン{hira}と{kata}ォ！ 初期化{hira}しましょ？{br}{c14}{end}",
   "max": 49,
   "kind": "text",
-  "en": "Leave it to Itsuka! Shall we format the memory card with a BANG? <s>",
+  "en": "Leave it to Itsuka! Let's format the memory card with a BANG! Shall we? <s>",
   "status": "done",
   "notes": ""
  },
@@ -10688,7 +10688,7 @@
   "jp": "{br}　{c06}{x:06}{kata}イツ花{hira}の留守電{end}",
   "max": 18,
   "kind": "text",
-  "en": " {c06}{x:06}Itsuka's Phone Message",
+  "en": " {c06}{x:06}Itsuka's Voicemail Greeting",
   "status": "done",
   "notes": ""
  },
@@ -10808,7 +10808,7 @@
   "jp": "{clear}{pause:E0}御所より 春の選抜試合への{br}招待状が 届いています！{br}今年は春から 縁起良しです{kata}ネ{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "An invitation to the Spring Selection Tournament has come from the palace! What a lucky start to the spring, isn't it?",
+  "en": "An invitation to the Spring Selection Tournament has come from the palace! What a lucky start to the year!",
   "status": "done",
   "notes": ""
  },
@@ -10892,7 +10892,7 @@
   "jp": "{clear}{pause:E0}これも {name:80}家の投資のおかげ∥{br}{kata}イツ花{narrow}、胸{hira}{wide}を張って {kata}バーン{hira}と{kata}ォ！{br}{hira}お買い物に 行っちゃいます{wait}{end}",
   "max": 68,
   "kind": "text",
-  "en": "It's all thanks to the <clan> house's investments!! Itsuka's going shopping with her head held high and a BANG!",
+  "en": "It's all thanks to the <clan> house's investments!! Itsuka's holding her head high and going shopping with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -10940,7 +10940,7 @@
   "jp": "{clear}{pause:E0}商業部門各店の 品揃えが{br}いろいろと 充実してまいりました！{br}あとで ゆっくりご覧ください{kata}ネ{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "The shops in Commerce are getting a fuller selection of all sorts of things! Take your time and have a look later, okay?",
+  "en": "The shops in Commerce have lots more to choose from now! Take your time and have a look later, okay?",
   "status": "done",
   "notes": ""
  },
@@ -10952,7 +10952,7 @@
   "jp": "{clear}{pause:E0}またまた 投資の成果です！{br}武器・防具・装飾品・雑貨屋さんの{br}お品が{kata}バーン{hira}と{kata}ォ！ 変{hira}わりましたよ{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "Our investments pay off yet again! The weapon, armor, accessory and general stores have changed their goods with a BANG!",
+  "en": "Our investments have paid off again! The weaponsmith, armorer, jeweler and general store have all restocked with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -11180,7 +11180,7 @@
   "jp": "{clear}{pause:E0}「{kata}チリ{hira}も{kata}ツレバー{narrow}、{wide}タン{narrow}、{wide}ハツ{narrow}、{wide}ミノ！」{br}{sj}…{hira}よく火を 通しませんと{kata}ネ{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "\"Every little liver, tongue, heart and tripe helps!\" ...You do have to cook them through, you know.",
+  "en": "\"Every little bit helps! Liver, tongue, heart, tripe... every last bit!\" ...Just make sure you cook them through, okay?",
   "status": "done",
   "notes": ""
  },
@@ -11192,7 +11192,7 @@
   "jp": "{clear}{pause:E0}奉納点も ずいぶん下がりましたし{narrow}、{br}宗教部門{wide}へ 投資するのは{br}そろそろ やめにしましょう{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "The Devotion the gods ask for has come down a lot, so let's stop investing in Religion about now.",
+  "en": "The Devotion the gods ask for has come down quite a bit, so I think we can stop investing in Religion now.",
   "status": "done",
   "notes": ""
  },
@@ -11240,7 +11240,7 @@
   "jp": "{clear}{pause:E0}娯楽部門への投資が 花開きました！{br}幻灯屋さんに 新たに加わった{br}額縁も {kata}サクラ満開{hira}でーす！{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "Our investments in Entertainment have blossomed! And the new picture frame at the photo studio is cherry trees in full blooom!",
+  "en": "Our investments in Entertainment have blossomed! And the new frame at the photo studio is covered in cherry blossoms in full blooom!",
   "status": "done",
   "notes": ""
  },
@@ -11361,7 +11361,7 @@
   "jp": "{clear}{pause:E0}公共部門への 投資が功を奏し{narrow}、{br}相場屋{wide}さんが 開きました！{wait}{end}",
   "max": 47,
   "kind": "text",
-  "en": "Our investments in Public Works have paid off, and a market broker has opened!",
+  "en": "Our investments in Public Works have paid off! A market broker has set up shop!",
   "status": "done",
   "notes": ""
  },
@@ -11397,7 +11397,7 @@
   "jp": "{clear}{pause:E0}とりあえずこれも 公共部門への{br}当家の投資の成果∥ これに懲りずに{br}{kata}バーン{hira}と{kata}ォ！ 投資{hira}しましょ{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "Anyway, this too is what our house's investments in Public Works got us!! Don't let it put you off, let's invest with a BANG!",
+  "en": "Anyway, that's another result of our house's investments in Public Works!! Don't let it put you off! Let's keep investing with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -11493,7 +11493,7 @@
   "jp": "{clear}{pause:E0}汗水垂らして やっと手にしても{br}相場で一発当てただけでも お金に{br}出所が 書いてあるわけじゃなし{sj}…{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "You can sweat buckets for it or just get lucky once on the market. It's not like money has where it came from written on it...",
+  "en": "You can sweat buckets earning it or strike it rich on the market. Either way, money doesn't say where it came from...",
   "status": "done",
   "notes": ""
  },
@@ -11529,7 +11529,7 @@
   "jp": "{clear}{pause:E0}名前は“東方淫羊根”とか{sj}…{br}薬の材料は 知らないほうが{br}気兼ねなく飲めると 思いますよ{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "It's called \"Eastern Horny Goat Root\" or something... I think you'll drink it with an easier mind if you don't know what's in it.",
+  "en": "It's called \"Eastern Horny Goat Root\" or something... I think it'll go down a lot easier if you don't know what's in it.",
   "status": "done",
   "notes": ""
  },
@@ -11601,7 +11601,7 @@
   "jp": "{clear}{pause:E0}公共部門の 漢方薬屋さんが{br}またまた 新薬の開発に成功∥{wait}{end}",
   "max": 47,
   "kind": "text",
-  "en": "Our Public Works herbalist has done it again! Another new medicine, successfully developed!!",
+  "en": "Our Public Works herbalist has done it again! They've come up with another new medicine!!",
   "status": "done",
   "notes": ""
  },
@@ -11625,7 +11625,7 @@
   "jp": "{clear}{pause:E0}相場屋さんの 新顔は“麻”{narrow}、{br}今後{wide}の値動きに 要注目の１品です！{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "The new face at the market broker's is \"hemp\". Keep a close eye on how this one moves!",
+  "en": "The market broker's newest offering is \"hemp\". Keep a close eye on that price!",
   "status": "done",
   "notes": ""
  },
@@ -11685,7 +11685,7 @@
   "jp": "{clear}{pause:E0}「相場の品目も 炭で済み！」って{narrow}、{br}{wide}さむい{kata}ダジャレ{hira}を 相場屋さんが{br}何度も 飛ばしたらしくって{sj}…{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "Apparently the market broker kept cracking the same chilly pun, over and over: \"Charcoal on the market? Well, coal me crazy!\"",
+  "en": "Apparently the market broker kept cracking the same awful joke over and over. \"Now that we've added charcoal, we can coal it a day!\"",
   "status": "done",
   "notes": ""
  },
@@ -11697,7 +11697,7 @@
   "jp": "{clear}{pause:E0}お客が 引いちゃって{br}相場まで 冷え込んじゃったとか{wait}{end}",
   "max": 36,
   "kind": "text",
-  "en": "The customers all backed away, and I hear even the market went cold.",
+  "en": "The customers gave the broker the cold shoulder, and I hear even the market froze up!",
   "status": "done",
   "notes": ""
  },
@@ -11911,7 +11911,7 @@
   "jp": "{clear}{pause:E0}これ以上 娯楽部門へ{br}投資しても 何も出ません{wait}{end}",
   "max": 37,
   "kind": "text",
-  "en": "Put any more into Entertainment and nothing else will come out of it.",
+  "en": "You won't get anything more out of investing in Entertainment.",
   "status": "done",
   "notes": ""
  },
@@ -11945,7 +11945,7 @@
   "jp": "{clear}{pause:E0}どうでしょう！ 腕のいい大工さんに{br}心当たりもありますし{narrow}、{wide}この機会に{br}増築を お考えになられては？{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "So how about it! I know of a good carpenter, too. Why not take this chance and think about building an extension?",
+  "en": "So how about it? I know a really good carpenter! Why don't we build an extension while we have the chance?",
   "status": "done",
   "notes": ""
  },
@@ -11994,7 +11994,7 @@
   "jp": "{clear}{pause:E0}{name:80}一族の数{narrow}、現在{wide}{c13:00}人！{br}このまま増え続けると いずれ{br}屋根の上か 庭で寝なきゃならない{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "The <clan> clan now numbers <n:0>! If we keep on growing like this, sooner or later somebody will have to sleep on the roof or in the garden.",
+  "en": "The <clan> clan now numbers <n:0>! If we keep on growing like this, someone will soon have to sleep on the roof or in the garden.",
   "status": "done",
   "notes": ""
  },
@@ -12194,7 +12194,7 @@
   "jp": "{clear}{pause:E0}「物との出会いも一期一会」って{br}お店の人は 言いますけど{sj}…{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "\"Every meeting with a thing is once in a lifetime, too\", or so the shop people say...",
+  "en": "The shopkeepers always say, \"You might only come across something like this once in a lifetime!\" But...",
   "status": "done",
   "notes": ""
  },
@@ -12206,7 +12206,7 @@
   "jp": "{clear}{pause:E0}なけりゃないで 何とかなるのが{br}物って{kata}モン{hira}ですし{narrow}、{wide}なけりゃないで{br}何とかするのが 人って{kata}モン{hira}ですよ{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "But things are things: you can always get by without them. And people are people: without them, we always find a way to get by.",
+  "en": "But that's the thing about things. You can get by without them. And that's the thing about people. We always find a way!",
   "status": "done",
   "notes": ""
  },
@@ -12362,7 +12362,7 @@
   "jp": "{clear}{pause:E0}{c14}屋さんも 出血奉仕の{br}大売り出し！{wait}{end}",
   "max": 30,
   "kind": "text",
-  "en": "The <s> shop's slashing prices till it bleeds, too: big sale!",
+  "en": "The <s> shop's having a big sale, too! They're practically giving things away!",
   "status": "done",
   "notes": ""
  },
@@ -12374,7 +12374,7 @@
   "jp": "{clear}{pause:E0}{c14}屋さんも 右へならえと{br}大売り出し！{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "The <s> shop's falling in line, too: big sale!",
+  "en": "The <s> shop's following suit with a big sale of its own!",
   "status": "done",
   "notes": ""
  },
@@ -12386,7 +12386,7 @@
   "jp": "{clear}{pause:E0}{c14}屋さんも 持ってけ泥棒！の{br}大売り出し！{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "The <s> shop's having a \"Take it, you thieves!\" big sale, too!",
+  "en": "The <s> shop's having a big sale, too! At those prices, it's practically a steal!",
   "status": "done",
   "notes": ""
  },
@@ -13010,7 +13010,7 @@
   "jp": "{br}{c14}の 朱点童子公式討伐隊選考会{br}{c13:00}回大会{narrow}、{c14}。{end}",
   "max": 41,
   "kind": "text",
-  "en": "The <s> Official Shuten Doji Raiding Party Selection, Tournament No. <n:0>: <s>.",
+  "en": "The <s> Official Shuten Doji Raiding Party Selection Tournament No. <n:0> - <s>.",
   "status": "done",
   "notes": ""
  },
@@ -13250,7 +13250,7 @@
   "jp": "地黄玉金丸{end}",
   "max": 10,
   "kind": "text",
-  "en": "Jio Golden Ball Pills",
+  "en": "Jiko Golden Ball Pills",
   "status": "done",
   "notes": ""
  },
@@ -13432,7 +13432,7 @@
   "jp": "{x:04}『{c14}』を{br}{c14}様の ご就寝前に{br}忘れず 一服です{kata}ネ？{br}{x:04}{c14}{end}",
   "max": 41,
   "kind": "text",
-  "en": "{x:04}'<s>'\\nfor <s>-sama, just before bed,\\none dose, and no forgetting! Right?\\n{x:04}<s>",
+  "en": "{x:04}'<s>'\\nfor <s>-sama, one dose before bed.\\nMustn't forget, right?\\n{x:04}<s>",
   "status": "done",
   "notes": ""
  },
@@ -13444,7 +13444,7 @@
   "jp": "{x:04}『{c14}』を{br}{c14}様の お食事後に{br}必ず１日３回{narrow}、{wide}です{kata}ネ？{br}{x:04}{c14}{end}",
   "max": 44,
   "kind": "text",
-  "en": "{x:04}'<s>'\\nfor <s>-sama, after meals,\\nthree times a day, always! Right?\\n{x:04}<s>",
+  "en": "{x:04}'<s>'\\nfor <s>-sama, after meals,\\nthree times a day without fail, right?\\n{x:04}<s>",
   "status": "done",
   "notes": ""
  },
@@ -13480,7 +13480,7 @@
   "jp": "{x:04}『{c14}』を{br}{c14}様の お食事に{br}混ぜちゃう{kata}ン{hira}です{kata}ネ〆{br}{x:04}{c14}{end}",
   "max": 40,
   "kind": "text",
-  "en": "{x:04}'<s>',\\nand into <s>-sama's food\\nwe sneak it, right!?\\n{x:04}<s>",
+  "en": "{x:04}'<s>'?\\nWe're sneaking it into <s>-sama's\\nfood, right!?\\n{x:04}<s>",
   "status": "done",
   "notes": ""
  },
@@ -13600,7 +13600,7 @@
   "jp": "{clear}{pause:E0}{c13:00}月の {c14}相場{narrow}{c13:00}、{br}{narrow}{c13:00}枚{wide}の買いで 手数料込み{narrow}{c13:00}両、{br}{wide}さて 今月の{c14}相場は{sj}…{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "Month <n:0>, <s> at <n:0>: you bought <n:0> lots for <n:0> ryo, fee included. And now, this month's <s> price is...",
+  "en": "Month <n:0>, <s> at <n:0>. Your <n:0>-lot purchase cost <n:0> ryo, fee included. And now, this month's <s> price is...",
   "status": "done",
   "notes": ""
  },
@@ -13670,7 +13670,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥{br}{narrow}{c13:00}枚{wide}で {c13:00}両の儲けで～す{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "<n:0>!! With <n:0> lots, that's a <n:0> ryo profiiit!",
+  "en": "<n:0>!! That <n:0>-lot trade made us <n:0> ryo in profiiit!",
   "status": "done",
   "notes": ""
  },
@@ -13682,7 +13682,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥{br}{narrow}{c13:00}枚{wide}ですから {narrow}{c13:00}両{wide}の差益！{br}ま{kata}ッ{narrow}、{hira}{wide}いい{kata}セン{hira}です{kata}ネ！{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "<n:0>!! That's <n:0> lots, so <n:0> ryo to the good! Well, not bad at all, right?",
+  "en": "<n:0>!! That <n:0>-lot trade earned us <n:0> ryo! Well, not bad at all, right?",
   "status": "done",
   "notes": ""
  },
@@ -13692,7 +13692,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥{br}{narrow}{c13:00}枚{wide}で 総額{narrow}{c13:00}両{wide}の得！{br}{kata}バーン{hira}と{kata}ォ！ 赤飯{narrow}、炊{hira}{wide}いちゃいます{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "<n:0>!! With <n:0> lots, that's a grand total of <n:0> ryo gained! I'm cooking up red bean rice with a BANG!",
+  "en": "<n:0>!! That <n:0>-lot trade earned us a grand total of <n:0> ryo! I'm cooking up red bean rice with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -13704,7 +13704,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥{br}{narrow}{c13:00}枚{wide}なので{kata}ェ{narrow}、{narrow}{c13:00}両{hira}{wide}の利益！{br}{kata}ヤミツキ{hira}に なりそうです{kata}ネ{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "<n:0>!! And with <n:0> lots, that makes sooo... a <n:0> ryo profit! This could get addictive, you know?",
+  "en": "<n:0>!! Sooo, that <n:0>-lot trade made us <n:0> ryo! This could get addictive, you know?",
   "status": "done",
   "notes": ""
  },
@@ -13714,7 +13714,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥{br}{narrow}{c13:00}枚{wide}で {narrow}{c13:00}両{wide}の丸儲け！{br}おめでとう ございま～す！{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "<n:0>!! With <n:0> lots, that's <n:0> ryo, pure profit! Congratulaaations!",
+  "en": "<n:0>!! That <n:0>-lot trade made us <n:0> ryo in pure profit! Congratulaaations!",
   "status": "done",
   "notes": ""
  },
@@ -13726,7 +13726,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥　{sj}…ってことは{narrow}、{br}{narrow}{c13:00}枚{wide}で {narrow}{c13:00}両{wide}の大儲け！{br}笑いが 止まりません{kata}ネ{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "<n:0>!! ...Which means, with <n:0> lots, a whopping <n:0> ryo profit! I just can't stop laughing!",
+  "en": "<n:0>!! ...Which means that <n:0>-lot trade earned us a whopping <n:0> ryo! I just can't stop laughing!",
   "status": "done",
   "notes": ""
  },
@@ -13736,7 +13736,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥{br}{narrow}{c13:00}枚{wide}で 濡れ手で{c14}の{narrow}{c13:00}両{wide}！{br}万歳∥ 万歳∥ ばんざ～{kata}イ∥{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "<n:0>!! With <n:0> lots, it's like scooping up <s> with wet hands: <n:0> ryo! Hooray!! Hooray!! Hooraaay!!",
+  "en": "<n:0>!! That <n:0>-lot trade in <s> just dropped <n:0> ryo right in our laps! Hooray!! Hooray!! Hooraaay!!",
   "status": "done",
   "notes": ""
  },
@@ -13748,7 +13748,7 @@
   "jp": "{clear}{pause:E0}{c13:00}{sj}…{br}{narrow}{c13:00}枚{wide}で {narrow}{c13:00}両{wide}の損です{kata}ネ{sj}…{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "<n:0>... With <n:0> lots, that's a <n:0> ryo loss...",
+  "en": "<n:0>... That <n:0>-lot trade cost us <n:0> ryo...",
   "status": "done",
   "notes": ""
  },
@@ -13760,7 +13760,7 @@
   "jp": "{clear}{pause:E0}{c13:00}{sj}…　{narrow}{c13:00}枚{wide}ですから{br}なんと{narrow}{c13:00}両{wide}の 食い込みです{sj}…{br}相場って 鬼よりこわいです{kata}ネ{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "<n:0>... With <n:0> lots, we're a whole <n:0> ryo in the hole... The market's scarier than any oni, isn't it?",
+  "en": "<n:0>... That <n:0>-lot trade put us a whole <n:0> ryo in the hole... The market's scarier than any oni, isn't it?",
   "status": "done",
   "notes": ""
  },
@@ -13772,7 +13772,7 @@
   "jp": "{clear}{pause:E0}{c13:00}{sj}…{br}{narrow}{c13:00}枚{wide}で {narrow}{c13:00}両{wide}の損失です{br}高い授業料に つきました{kata}ネ{sj}…{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "<n:0>... With <n:0> lots, that's <n:0> ryo lost. That was one expensive lesson...",
+  "en": "<n:0>... We lost <n:0> lots' worth of money, <n:0> ryo in all. That was one expensive lesson...",
   "status": "done",
   "notes": ""
  },
@@ -13784,7 +13784,7 @@
   "jp": "{clear}{pause:E0}{c13:00}{sj}…{br}{narrow}{c13:00}枚{wide}で 総計{narrow}{c13:00}両{wide}の赤字！{br}ご愁傷さまでした{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "<n:0>... With <n:0> lots, that's <n:0> ryo in the red, all told! My deepest condolences.",
+  "en": "<n:0>... That <n:0>-lot trade put us <n:0> ryo in the red, all told! My deepest condolences.",
   "status": "done",
   "notes": ""
  },
@@ -13794,7 +13794,7 @@
   "jp": "{clear}{pause:E0}{c13:00}{sj}…{br}{narrow}{c13:00}枚{wide}で 総額{narrow}{c13:00}両{wide}の穴！{br}でも次はいけそうな 気がしま～す{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "<n:0>... With <n:0> lots, that's a hole of <n:0> ryo in total! But I've got a good feeling about next tiiime!",
+  "en": "<n:0>... We lost a total of <n:0> lots' worth, <n:0> ryo! But I've got a good feeling about next tiiime!",
   "status": "done",
   "notes": ""
  },
@@ -13818,7 +13818,7 @@
   "jp": "{clear}{pause:E0}“{c14}”は{narrow}、買{wide}い気配の {narrow}{c13:00}両高、{br}現在　{narrow}{c13:00}両{wait}{end}",
   "max": 40,
   "kind": "text",
-  "en": "\"<s>\": buyers about, up <n:0> ryo. Now at <n:0> ryo.",
+  "en": "\"<s>\": buying interest has driven the price up <n:0> ryo. Now at <n:0> ryo.",
   "status": "done",
   "notes": ""
  },
@@ -13854,7 +13854,7 @@
   "jp": "{clear}{pause:E0}“{c14}”は{narrow}、売{wide}り先行の {narrow}{c13:00}両安、{br}現在　{narrow}{c13:00}両{wait}{end}",
   "max": 40,
   "kind": "text",
-  "en": "\"<s>\": sellers in the lead, down <n:0> ryo. Now at <n:0> ryo.",
+  "en": "\"<s>\": selling pressure has driven the price down <n:0> ryo. Now at <n:0> ryo.",
   "status": "done",
   "notes": ""
  },
@@ -13974,7 +13974,7 @@
   "jp": "{x:08}『{c14}』を {narrow}{c13:00}枚{wide}だと{br}手数料込みで {narrow}{c13:00}両、{br}{wide}これで よろしいです{kata}ネ？{br}{x:06}{c14}{end}",
   "max": 54,
   "kind": "text",
-  "en": "{x:08}'<s>': <n:0> lots comes to\\n<n:0> ryo, fee included.\\nIs that all right with you?\\n{x:06}<s>",
+  "en": "{x:08}'<s>'\\nOrder size: <n:0> lots. Total: <n:0> ryo.\\nFee included. Is that right?\\n{x:06}<s>",
   "status": "done",
   "notes": ""
  },
@@ -14010,7 +14010,7 @@
   "jp": "{clear}{pause:E0}{c13:00}月の{c14}相場が {kata}バーン{hira}と{kata}ォ！{br}キ{hira}てると いいです{kata}ネ{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": "Come month <n:0>, I hope the <s> market's red-hot with a BANG!",
+  "en": "Come month <n:0>, I hope the price of <s> shoots up with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -14047,7 +14047,7 @@
   "jp": "{clear}{pause:E0}{c13:00}月の{c14}相場が どうなって{br}いるか{narrow}、今{wide}から{kata}ドキドキ{hira}です{kata}ネ{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "Month <n:0>, and the <s> price... My heart's pounding already, wondering where it'll be!",
+  "en": "I wonder where the price will be in month <n:0> for <s>... My heart's pounding already!",
   "status": "done",
   "notes": ""
  },
@@ -14059,7 +14059,7 @@
   "jp": "{clear}{x:0C}『{c14}』です{kata}ネ！{br}{hira}いかほど 押さえますか？{br}{x:0C}{narrow}{c13:03}{c06}枚{wide}　{narrow}{c13:06}両{end}",
   "max": 44,
   "kind": "text",
-  "en": "{x:0C}'<s>', right!\\nHow much shall we snap up?\\n{x:0C}<n:3>{c06} lots <n:6> ryo",
+  "en": "{x:0C}'<s>', right!\\nHow much shall we snap up?\\n{x:0C}Lots:<n:3>{c06} <n:6> ryo",
   "status": "done",
   "notes": ""
  },
@@ -15007,7 +15007,7 @@
   "jp": "吉之進{end}",
   "max": 6,
   "kind": "text",
-  "en": "Kichinosin",
+  "en": "Kichinoshin",
   "status": "done",
   "notes": ""
  },
@@ -17329,7 +17329,7 @@
   "jp": "若狭丸{end}",
   "max": 6,
   "kind": "text",
-  "en": "Wakasa",
+  "en": "Wakasamaru",
   "status": "done",
   "notes": ""
  },
@@ -18566,7 +18566,7 @@
   "jp": "元網{end}",
   "max": 4,
   "kind": "text",
-  "en": "Mototsuna",
+  "en": "Motoami",
   "status": "done",
   "notes": ""
  },
@@ -20332,7 +20332,7 @@
   "jp": "塔{end}",
   "max": 2,
   "kind": "text",
-  "en": "Araragi",
+  "en": "To",
   "status": "done",
   "notes": ""
  },
@@ -27783,7 +27783,7 @@
   "jp": "{color:0D}{c06}漢字{br}{c06}かな{br}{c06}{kata}カナ{br}{c06}委任{br}{c06}削除{br}{c06}全消{br}{c06}決定{end}",
   "max": 40,
   "kind": "text",
-  "en": "{color:0D}{c06}123\\n{c06}ABC\\n{c06}abc\\n{c06}Auto\\n{c06}Undo\\n{c06}Clear\\n{c06}Done",
+  "en": "{color:0D}{c06}123\\n{c06}ABC\\n{c06}abc\\n{c06}Auto\\n{c06}Delete\\n{c06}Clear\\n{c06}Done",
   "status": "done",
   "notes": ""
  },
@@ -27793,7 +27793,7 @@
   "jp": "{color:0D}{c06}委任{br}{c06}漢字{br}{c06}かな{br}{c06}{kata}カナ{br}{c06}削除{br}{c06}全消{br}{c06}決定{end}",
   "max": 40,
   "kind": "text",
-  "en": "{color:0D}{c06}Auto\\n{c06}123\\n{c06}ABC\\n{c06}abc\\n{c06}Undo\\n{c06}Clear\\n{c06}Done",
+  "en": "{color:0D}{c06}Auto\\n{c06}123\\n{c06}ABC\\n{c06}abc\\n{c06}Delete\\n{c06}Clear\\n{c06}Done",
   "status": "done",
   "notes": ""
  },
@@ -31367,7 +31367,7 @@
   "jp": "{clear}{pause:11}とりあえず{c1C:06}{pause:10}今日は {c1C:12}{pause:0C}ここまで{narrow}、{br}{sj}…{c1C:22}{pause:0C}{wide}ですか{pause:5A}？{end}",
   "max": 42,
   "kind": "text",
-  "en": "So for now, |that's all |for today... |is it?",
+  "en": "So, |are we |calling it a day... |then?",
   "status": "done",
   "notes": ""
  },
@@ -31391,7 +31391,7 @@
   "jp": "{clear}{pause:15}はい{pause:5A}{narrow}、{c1C:09}{pause:0C}{kata}{wide}マント{c1C:10}{pause:06}{hira}ひー{c1C:17}{pause:07}ひ{kata}ィ{pause:5A}！{end}",
   "max": 35,
   "kind": "text",
-  "en": "Okay, |baboon |mon|keeey!",
+  "en": "Okay, |show |some |teeeeth!",
   "status": "done",
   "notes": ""
  },
@@ -31403,7 +31403,7 @@
   "jp": "{clear}{pause:0E}はい{pause:5A}{narrow}、{c1C:09}{pause:05}漬物{c1C:13}{pause:06}{wide}いーし{kata}ィ{pause:5A}！{end}",
   "max": 30,
   "kind": "text",
-  "en": "Okay, |pickle |stoneeey!",
+  "en": "Okay, |pickle press... |squeeeze!",
   "status": "done",
   "notes": ""
  },
@@ -31439,7 +31439,7 @@
   "jp": "{clear}{pause:0C}思わぬ{c1C:05}{pause:0C}強敵に{pause:7A} {c1C:0A}{pause:15}出会ってしまったときは{br}{c1C:1A}{pause:7A}「{pause:07}他{pause:7A}」{c1C:1E}{pause:15}で{pause:5A} {c1C:20}{pause:0C}最後の{pause:10}切り札{br}{c1C:30}{pause:7A}「{pause:0D}当主{kata}ノ指輪{pause:7A}」{c1C:06}{pause:15}{hira}を{pause:7A} {c1C:39}{pause:12}お使いください{wait}{end}",
   "max": 116,
   "kind": "text",
-  "en": "If you run into |an enemy |far tougher than you expected, |go to |\"Other\" |and play your last trump card: |the |\"Clan Leader's Ring\". |Please use it!",
+  "en": "If you run into |an enemy |far tougher than you expected, |open \"Other\" |and play |your trump card, |the \"Clan Leader's Ring\"! |That's what |it's there for!",
   "status": "done",
   "notes": ""
  },
@@ -31451,7 +31451,7 @@
   "jp": "{clear}{pause:08}戦の{c1C:05}{pause:15}駆け引きに{pause:5A} {c1C:0B}{pause:10}慣れるまでは{br}{c1C:16}{pause:08}薬を{c1C:1C}{pause:11}{kata}ケチ{hira}らず{pause:5A} {c1C:25}{pause:0B}体力の回復は{br}{c1C:32}{pause:0E}余裕をもって{pause:5A} {c1C:3D}{pause:10}早めにお願いします{wait}{end}",
   "max": 98,
   "kind": "text",
-  "en": "Until you |get the hang |of battle, |don't be |stingy with medicine! |Heal your HP |with room to spare, |nice and early, please.",
+  "en": "Until you |get the hang |of battle, |don't be |stingy with medicine! |Restore your HP |while you've still got |plenty left, okay?",
   "status": "done",
   "notes": ""
  },
@@ -31511,7 +31511,7 @@
   "jp": "{clear}{pause:08}です{kata}ン{hira}で{pause:5A}{narrow}、{c1C:11}{pause:0F}{wide}いい装備を{c1C:18}{pause:0D}付けたい方の順に{br}{c1C:28}{pause:0A}出撃隊の{c1C:30}{pause:0C}指名を{pause:7A} {c1C:35}{pause:12}行ってください{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "So, |when you pick |the raiding party, |please |name people in the order |you want them to get the good gear.",
+  "en": "So, |pick the people |you want to get the best gear |first |when you're choosing |your raiding party.",
   "status": "done",
   "notes": ""
  },
@@ -31523,7 +31523,7 @@
   "jp": "{clear}{pause:09}最強装備は{c1C:0E}{pause:7A}「{pause:0B}出撃隊指名{pause:7A}」{c1C:18}{pause:0A}の{br}選択順に{pause:5A} {c1C:25}{pause:0C}装備の{c1C:2A}{pause:0A}性能の{c1C:31}{pause:0C}数字だけ見て{br}{c1C:40}{pause:08}私が{pause:7A} {c1C:45}{pause:0F}{kata}テキトー{hira}に{c1C:4D}{pause:11}お渡ししています{wait}{end}",
   "max": 115,
   "kind": "text",
-  "en": "For \"Equip Best\", |I go by the order |you picked |the raiding party in, |look at |nothing but |the numbers, |and |hand it all out, more or less!",
+  "en": "For \"Equip Best\", |I go in the order |you picked |your raiding party. |I just |look at |the numbers, |then I sort of |hand things out as I see fit!",
   "status": "done",
   "notes": ""
  },
@@ -31547,7 +31547,7 @@
   "jp": "{clear}{pause:0D}その戦術を{pause:7A} {c1C:09}{pause:10}拒むこともできますが{pause:5A}{narrow}、{br}{c1C:1A}{pause:0E}自主性{wide}を{c1C:20}{pause:10}育てるためにも {c1C:2E}{pause:0A}進言の{br}{c1C:34}{pause:15}ひとつを{pause:7A} {c1C:39}{pause:15}なるべく{pause:7A} {c1C:3D}{pause:10}ご採用ください{wait}{end}",
   "max": 104,
   "kind": "text",
-  "en": "You can |turn those tactics down, |but to help them |learn to think for themselves, |please |take up |one of their proposals |whenever you can.",
+  "en": "You can |turn them down, |but to help them |learn to think for themselves, |please |go with |one of their proposals |whenever you can.",
   "status": "done",
   "notes": ""
  },
@@ -31571,7 +31571,7 @@
   "jp": "{clear}{pause:09}その１{pause:5A}．{c1C:10}{pause:19}{name:81}様が{br}{c1C:17}{pause:10}出陣されないときは {c1C:27}{pause:0A}信頼できる方を{br}{c1C:36}{pause:0D}隊長の任に{pause:7A} {c1C:3E}{pause:18}つけてください{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "Number one: |if you're not setting out yourself, |<name:81>-sama, |please put |someone you trust |in as captain.",
+  "en": "Number one: |<name:81>-sama, |if you're staying home, |please choose someone you trust |to serve |as captain.",
   "status": "done",
   "notes": ""
  },
@@ -31667,7 +31667,7 @@
   "jp": "{clear}{pause:09}なので{kata}ェ{pause:5A}{narrow}、{c1C:0F}{pause:08}宝物{hira}{wide}や{c1C:18}{pause:0D}美人画の収集は{br}{c1C:26}{pause:15}今日で{pause:7A} {c1C:2A}{pause:15}{kata}スッ{c1C:2D}{pause:10}パリ{hira}あきらめて{br}{c1C:38}{pause:0A}朱点{c1C:3D}{pause:10}打倒に{pause:5A} {c1C:42}{pause:0A}まい進{c1C:48}{pause:15}してください{wait}{end}",
   "max": 111,
   "kind": "text",
-  "en": "Sooo, |all that |collecting |of treasures and pictures of pretty ladies |ends |to|day! |Make a clean break, |and charge straight ahead |to beat Shuten, please!",
+  "en": "Sooo, |as for treasures |and pictures of pretty ladies, |as of today, |no |more collecting! |Shuten's |going down! |Give it |all you've got!",
   "status": "done",
   "notes": ""
  },
@@ -31679,7 +31679,7 @@
   "jp": "{clear}{pause:0A}残り{c1C:04}{pause:0A}記憶容量は {c1C:11}{pause:13}{kata}キャラクター数{hira}にして{br}{c1C:1D}{pause:0E}おおよそ２０人{sj}…{br}{c1C:30}{pause:0D}年数で計算すると{pause:5A}、{c1C:40}{pause:08}十年弱{wait}{end}",
   "max": 83,
   "kind": "text",
-  "en": "The memory |left is enough |for about 20 more |characters... |Counted in years, |that's a little under ten.",
+  "en": "There's enough |memory left |for about |20 more characters... |In years, |that's just under ten.",
   "status": "done",
   "notes": ""
  },
@@ -31727,7 +31727,7 @@
   "jp": "{clear}{pause:11}ですから{c1C:05}{pause:0C}この際{pause:5A}{narrow}、{c1C:0F}{pause:11}{name:81}様{wide}の手で{br}{c1C:1B}{pause:10}ご自分なりの{pause:5A} {c1C:24}{pause:15}{name:80}家の歴史を{br}{c1C:2D}{pause:15}おつけになる{kata}コト{hira}を{pause:5A} {c1C:36}{pause:0E}お勧めします{pause:7A}∥{wait}{end}",
   "max": 97,
   "kind": "text",
-  "en": "So |while we're at it, |<name:81>-sama, |I recommend |keeping your very own |history of the <clan> house |by your own hand!!",
+  "en": "So |why don't you, |<name:81>-sama, |start keeping |your own account |of the <clan> house's history? |I highly recommend it!!",
   "status": "done",
   "notes": ""
  },
@@ -31811,7 +31811,7 @@
   "jp": "{clear}{pause:0C}変更の{c1C:05}{pause:0A}際は {c1C:0C}{pause:15}変えたい{c1C:10}{pause:0C}項目に{br}{c1C:16}{pause:15}合わせて {c1C:1C}{pause:10}○{kata}ボタン{hira}です{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "To change |one, |line up |with the item |you want |and press ○.",
+  "en": "To change |a setting, |move the cursor |to the one |you want |and press ○.",
   "status": "done",
   "notes": ""
  },
@@ -31847,7 +31847,7 @@
   "jp": "{clear}{pause:0C}なので{kata}ェ{pause:5A}{narrow}、{c1C:0C}{pause:12}{hira}{wide}ちょっと煮詰まったとき{pause:5A}{narrow}、{br}{c1C:1C}{pause:11}気休{wide}めや{c1C:22}{pause:0F}暇つぶしに{pause:5A} {c1C:2A}{pause:0A}ご笑読{c1C:31}{pause:15}くだされば{br}{c1C:36}{pause:0C}幸いで{c1C:3C}{pause:30}ござい{c1C:40}{pause:0A}ま～す{pause:5A}！{wait}{end}",
   "max": 105,
   "kind": "text",
-  "en": "Sooo, |when you're feeling a bit stuck, |if you'd have |a read and a laugh |to ease your mind |or kill some time, |I'd be |veeery |happy!",
+  "en": "Sooo, |when you're feeling a bit stuck, |whether you need |a little cheering up |or just want |to kill some time, |I'd be |thrilled if you read it |for a laugh!",
   "status": "done",
   "notes": ""
  },
@@ -31871,7 +31871,7 @@
   "jp": "{clear}{pause:7A}「{pause:07}説明{pause:7A}」{c1C:06}{pause:0A}は{pause:5A} {c1C:0B}{pause:0E}この世界{c1C:12}{pause:0C}独特の{br}{c1C:18}{pause:10}用語や仕組みの{pause:5A} {c1C:24}{pause:0F}{kata}イイ加減{hira}な{c1C:2C}{pause:0A}解説と{br}{c1C:35}{pause:11}あまり当てにならない{pause:5A} {c1C:41}{pause:11}{kata}アドバイス{wait}{end}",
   "max": 111,
   "kind": "text",
-  "en": "The \"Guide\" |has |slapdash |explanations of |the terms and workings |peculiar to |this world, |plus some advice |you can't really count on.",
+  "en": "The \"Guide\" |has |some pretty shaky |explanations of |the special terms |and rules |of this world, |plus some advice |you can't really count on.",
   "status": "done",
   "notes": ""
  },
@@ -31883,7 +31883,7 @@
   "jp": "{clear}{pause:0E}討伐から{c1C:06}{pause:0D}戻られたら{pause:5A} {c1C:10}{pause:10}忘れないうちに{br}{c1C:1B}{pause:0E}戦利品で{c1C:21}{pause:0A}一{c1C:24}{pause:05}杯{c1C:29}{pause:15}の{pause:5A} {c1C:2A}{pause:0A}携帯袋を{c1C:34}{pause:0E}整理{pause:5A}！{br}{c1C:3D}{pause:0A}当面{c1C:41}{pause:10}使わない物は{pause:5A} {c1C:4B}{pause:10}お蔵へ{c1C:51}{pause:15}{kata}ポイポイ{pause:5A}{hira}っ{wait}{end}",
   "max": 134,
   "kind": "text",
-  "en": "When you're back |from a raid, |before you |forget, |sort out |your |loot-|stuffed |travel bag! |Things |you won't need yet, |toss, toss |into the storehouse!",
+  "en": "When you're back |from a raid, |before you |forget, |sort out |that |bursting |travel bag! |Things |you won't |need yet, |just toss them |into the storehouse!",
   "status": "done",
   "notes": ""
  },
@@ -31931,7 +31931,7 @@
   "jp": "{clear}{pause:0E}悲しい{kata}コト{hira}も {c1C:0A}{pause:0D}辛い{kata}コト{hira}も{br}{c1C:14}{pause:11}み～んなまとめて{narrow}、{c1C:1F}{pause:10}{kata}{wide}バーン{c1C:24}{pause:1C}{hira}と{kata}ォ∥{br}{c1C:2C}{pause:19}食{hira}べちゃうくらいでなきゃ∥{wait}{end}",
   "max": 81,
   "kind": "text",
-  "en": "The sad things, |the painful things, |you've got to lump them aaall together |and gobble them up |with a |BANG!!",
+  "en": "Take all the sadness, |all the pain, |roll it aaall together, |and with a |BANG! |Gobble the whole thing up!!",
   "status": "done",
   "notes": ""
  },
@@ -31979,7 +31979,7 @@
   "jp": "{clear}{pause:0E}高額買い取りや {c1C:0C}{pause:0C}安売りの情報が{br}{c1C:1A}{pause:14}頃合いよく 出てるかもしれません{br}{c1C:34}{pause:35}あ{kata}ッ{narrow}、{c1C:3A}{pause:10}私{hira}{wide}にたずねても {kata}ダメ{sj}…{wait}{end}",
   "max": 85,
   "kind": "text",
-  "en": "News of high buying prices |or bargain sales |might just turn up at the right time. |Oh, |it's no use asking me...",
+  "en": "News of shops paying extra |or holding sales |might pop up just when you need it. |Oh, |it's no use asking me...",
   "status": "done",
   "notes": ""
  },
@@ -32003,7 +32003,7 @@
   "jp": "{clear}{pause:11}ですから {c1C:09}{pause:0D}力や技に溺れることなく{narrow}、{br}{c1C:20}{pause:08}心{wide}の{c1C:26}{pause:10}{kata}バーン{c1C:2C}{pause:15}{hira}と{kata}ォ！ {c1C:33}{pause:0E}大{hira}きい子を{br}育むことを {c1C:44}{pause:0E}心掛けてください{kata}ネ{wait}{end}",
   "max": 92,
   "kind": "text",
-  "en": "So |don't get carried away with strength or Mind. |Please try |to raise children |whose hearts are big |with a |BANG!",
+  "en": "So |don't get carried away with strength or Mind. |A child's Heart |should grow with a |BANG! |Keep that in mind as you raise them, |okay?",
   "status": "done",
   "notes": ""
  },
@@ -32027,7 +32027,7 @@
   "jp": "{clear}{pause:0C}術の強さや {c1C:0B}{pause:0C}使える回数は{br}{c1C:18}{pause:0F}技の力で 決まります{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "How strong your spells are |and how many times you can use them |is decided by Mind.",
+  "en": "Mind determines how strong your spells are |and how many times |you can cast them.",
   "status": "done",
   "notes": ""
  },
@@ -32075,7 +32075,7 @@
   "jp": "{clear}{pause:0A}奥義は {c1C:0A}{pause:0C}一子相伝です{narrow}、{br}{c1C:1C}{pause:0E}伝{wide}えられるのは{br}{c1C:29}{pause:0C}同じ職業についた {c1C:3A}{pause:0B}実子ひとりのみ{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "A Secret Art |goes from parent to one child alone. |It can only be passed on |to a single child by blood |who's taken up the same class.",
+  "en": "A Secret Art |passes from parent to child. |Only one child can inherit it, |and they must be your own flesh and blood |and share your class.",
   "status": "done",
   "notes": ""
  },
@@ -32087,7 +32087,7 @@
   "jp": "{clear}{pause:11}{c14}様の能力を {c1C:0F}{pause:0C}今１度確かめて{br}{c1C:20}{pause:0D}氏神として{pause:7A} {c1C:27}{pause:0E}お奉りするか{c1C:32}{pause:0A}否か{br}{c1C:3B}{pause:0C}慎重に{pause:7A} {c1C:41}{pause:10}ご判断ください{wait}{end}",
   "max": 87,
   "kind": "text",
-  "en": "Look over |<s>-sama's abilities once more, |and |please decide |carefully |whether or not |to enshrine them as a clan god.",
+  "en": "Review <s>-sama's abilities |once more. |Should you enshrine them |as a clan god |or not? |Please think carefully |before you decide.",
   "status": "done",
   "notes": ""
  },
@@ -32147,7 +32147,7 @@
   "jp": "{clear}{pause:0E}{name:81}様{pause:7A}{narrow}、{c1C:0E}{pause:0D}反魂{wide}の儀を{br}{c1C:16}{pause:0E}志願される方が{pause:7A} {c1C:20}{pause:1C}いらっしゃいます{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "<name:81>-sama, |someone |has volunteered for |the Rite of Soul Return.",
+  "en": "<name:81>-sama, |for the Rite of Soul Return, |we have |a volunteer.",
   "status": "done",
   "notes": ""
  },
@@ -32195,7 +32195,7 @@
   "jp": "{clear}{pause:0C}明日を{c1C:06}{pause:15}{kata}バーン{c1C:0B}{pause:15}{hira}と{kata}ォ{pause:7A}∥ {c1C:11}{pause:11}信{hira}じましょ{wait}{end}",
   "max": 41,
   "kind": "text",
-  "en": "Let's believe |in tomorrow |with a |BANG!!",
+  "en": "Let's put our faith in tomorrow |with a |BANG!! |What do you say?",
   "status": "done",
   "notes": ""
  },
@@ -32219,7 +32219,7 @@
   "jp": "{clear}{pause:08}先々 {c1C:06}{pause:11}{name:80}家の力になると{pause:7A}{narrow}、{br}{c1C:16}{pause:0C}昼子様{wide}が {c1C:1E}{pause:0F}判断されたのだと{br}{c1C:2C}{pause:08}私は{pause:7A} {c1C:31}{pause:0F}信じてます{pause:7A}！{wait}{end}",
   "max": 80,
   "kind": "text",
-  "en": "...would someday |be a help to the <clan> house. |Hiruko-sama |must have judged it so. |That's what |I believe!",
+  "en": "...would someday |help the <clan> house. |Hiruko-sama |must've thought so, too. |That's what |I believe!",
   "status": "done",
   "notes": ""
  },
@@ -32351,7 +32351,7 @@
   "jp": "{clear}{pause:7A}{sj}…{pause:0D}なーんてね{pause:7A}{narrow}、{c1C:0C}{pause:0E}{kata}{wide}ヘヘ{br}{c1C:16}{pause:15}{hira}けっこう{pause:7A} {pause:15}似てたでしょ{pause:5A}？{br}{c1C:2A}{pause:11}あそこまで{kata}マネ{hira}るの {c1C:38}{pause:0E}大変な{kata}ン{hira}ですよ{wait}{end}",
   "max": 82,
   "kind": "text",
-  "en": "...Just kidding! |Hehe! |Pretty good likeness, right? |Copying her that well |is hard work, you know!",
+  "en": "...Just kidding! |Hehe! |Pretty good impression, right? |Copying her that well |is hard work, you know!",
   "status": "done",
   "notes": ""
  },
@@ -32363,7 +32363,7 @@
   "jp": "{clear}{pause:0C}{kata}イツ花{hira}の正体は {c1C:11}{pause:0A}な{pause:7A}{narrow}、{c1C:17}{pause:0A}{wide}なん{c1C:1C}{pause:0E}と{kata}ォ{pause:5A}！{br}{c1C:26}{pause:0A}天界{hira}の{c1C:2C}{pause:0D}頂点に立つ {c1C:38}{pause:08}太照天昼子{br}{c1C:45}{pause:09}だったとは{pause:7A}∥　{c1C:55}{pause:07}だまされ{c1C:60}{pause:06}たああ{pause:7A}∥{wait}{end}",
   "max": 115,
   "kind": "text",
-  "en": "Itsuka's true identity |is, |wh-|what!? |The one at the very top |of |heaven, |Taishoten Hiruko!! |I've been |haaad!!",
+  "en": "So Itsuka was... |n-|no |way! |The ruler |of all heaven, |Taishoten Hiruko |herself!? |I've been |haaad!!",
   "status": "done",
   "notes": ""
  },
@@ -32375,7 +32375,7 @@
   "jp": "{clear}{pause:0C}{name:81}様{pause:5A}！ {c1C:0D}{pause:09}先日の{c1C:16}{pause:0D}交神の儀で{br}{c1C:22}{pause:0D}昼子様のお顔を {c1C:2E}{pause:12}ご覧になって{br}{c1C:3B}{pause:0A}さぞ{c1C:3F}{pause:15}{kata}ビックリ{pause:7A} {pause:15}{hira}なさったでしょ{pause:7A}〆{wait}{end}",
   "max": 94,
   "kind": "text",
-  "en": "<name:81>-sama! |At the other day's |Rite of Divine Union, |when you saw |Hiruko-sama's face, |you must've had |quite a shock, right!?",
+  "en": "<name:81>-sama! |The other day, |at the Rite of Divine Union, |when you saw |Hiruko-sama's face, |you must've had |quite a shock, right!?",
   "status": "done",
   "notes": ""
  },
@@ -32387,7 +32387,7 @@
   "jp": "{clear}{pause:15}ね{kata}ッ！ {c1C:09}{pause:10}{hira}みんなそろって元気なら{narrow}、{br}{c1C:1A}{pause:11}{wide}とりあえず{c1C:23}{pause:5A}「{c1C:24}{pause:0E}よ～{c1C:2B}{pause:30}し！」{br}{c1C:34}{pause:0A}明日を{c1C:3B}{pause:0A}{kata}バーン{c1C:43}{pause:15}{hira}と{kata}ォ！ {c1C:4A}{pause:15}信{hira}じましょ{wait}{end}",
   "max": 97,
   "kind": "text",
-  "en": "See? |If we're all together and well, |then for now, |\"|it's aaall |good!\" |Let's believe |in tomorrow |with a |BANG!",
+  "en": "See? |As long as we're all here and healthy, |for now we can say, |\"|All |right!\" |Let's believe in tomorrow |with a |BANG! |Together, okay?",
   "status": "done",
   "notes": ""
  },
@@ -32399,7 +32399,7 @@
   "jp": "{clear}{pause:0E}人生{narrow}、{kata}{wide}ハナ{hira}から 正解なんか{br}{c1C:14}{pause:10}ありゃしないし{narrow}、{c1C:21}{pause:10}{kata}{wide}ヤ{hira}なことでも{br}{c1C:2D}{pause:10}何もないより {c1C:36}{pause:0F}ずっと{kata}マシ！{wait}{end}",
   "max": 76,
   "kind": "text",
-  "en": "Life never had any right answers to begin with, |and even nasty things |are way better |than |nothing at all!",
+  "en": "There aren't any right answers in life |to begin with, |and even the bad stuff |is way better |than nothing at all!",
   "status": "done",
   "notes": ""
  },
@@ -32423,7 +32423,7 @@
   "jp": "{clear}{pause:0A}じゃ{narrow}、{c1C:07}{pause:11}準備{wide}が終わったら{br}{c1C:14}{pause:0E}今度こそ {c1C:1D}{pause:0D}本物の「出陣」の命令を{br}{c1C:31}{pause:0C}{kata}バーン{c1C:37}{pause:15}{hira}と{kata}ォ！ {c1C:3E}{pause:15}{hira}お願い{c1C:42}{pause:0C}しまーす{pause:5A}！{wait}{end}",
   "max": 96,
   "kind": "text",
-  "en": "Okay, |once you're all ready, |this time |give the order for |a real \"Sortie\" |with a |BANG! |Pleeease!",
+  "en": "Okay, |once you're ready, |this time |give the real \"Sortie\" order |with a |BANG! |Pretty |pleeease!",
   "status": "done",
   "notes": ""
  },
@@ -32435,7 +32435,7 @@
   "jp": "{clear}{pause:0A}今は{c1C:08}{pause:0A}戦って戦って戦って {c1C:1E}{pause:0E}とにかく{br}力をつけること{narrow}、{c1C:32}{pause:13}{wide}それしかない{kata}ン{hira}です{br}{c1C:42}{pause:10}細かいことは {c1C:4C}{pause:0B}みんな後回し！{wait}{end}",
   "max": 85,
   "kind": "text",
-  "en": "For now, |fight and fight and fight |and just |get stronger. |That's all there is to it! |The little details can all wait!",
+  "en": "For now, |fight, fight, fight! |Just get stronger. |That's all you need to do! |The little things |can wait!",
   "status": "done",
   "notes": ""
  },
@@ -32459,7 +32459,7 @@
   "jp": "{clear}{pause:0C}それと {c1C:08}{pause:0D}いろんな情報も{br}{c1C:13}{pause:0F}{kata}パパパパパ{c1C:1B}{pause:17}{hira}くらいで かまいませんから{br}{c1C:2A}{pause:15}目を通しておいて ください{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "And |do run your eye over |all the other information, too. |Just a quick |flip-flip-flip will do!",
+  "en": "And |take a look through |the other information, too. |Flip-flip-flip-flip-flip! |A quick skim will do!",
   "status": "done",
   "notes": ""
  },
@@ -32471,7 +32471,7 @@
   "jp": "{clear}{pause:7A}{sj}…{pause:08}の前に{kata}ィ{narrow}、{c1C:10}{pause:0A}剣{hira}{wide}や鎧を装備して{narrow}、{br}{c1C:23}{pause:11}持{wide}っていく道具も {c1C:2F}{pause:11}ちゃ～んと揃えて{br}{c1C:3D}{pause:10}忘れ物しないでください{kata}ネ{wait}{end}",
   "max": 87,
   "kind": "text",
-  "en": "...But before that, |put on your swords and armor, |get your items |aaall lined up, |and don't forget anything, okay?",
+  "en": "...But before that, |strap on your swords and armor, |get your supplies |aaall ready, |and don't forget anything, okay?",
   "status": "done",
   "notes": ""
  },
@@ -32519,7 +32519,7 @@
   "jp": "{clear}{pause:0D}とりあえず {c1C:0B}{pause:10}風邪を引かないだけが{br}取り柄の私ですから{narrow}、{c1C:29}{pause:0A}何{wide}でも{br}{c1C:31}{pause:0C}{kata}バーン{c1C:37}{pause:15}{hira}と{kata}ォ！ {c1C:40}{pause:15}{hira}お言いつけください{wait}{end}",
   "max": 85,
   "kind": "text",
-  "en": "For what it's worth, my one strong point |is that I never catch a cold, |so ask me |for anything at all |with a |BANG!",
+  "en": "Well, |my one talent is never catching a cold, |so whatever you need, |with a |BANG! |Just say the word!",
   "status": "done",
   "notes": ""
  },
@@ -32531,7 +32531,7 @@
   "jp": "{clear}{pause:11}今日から {c1C:09}{pause:11}身の回りのお世話を{br}させていただく{c1C:1F}{pause:15}“{kata}イツ花”{hira}です{br}{c1C:2D}{pause:10}よろしく お願いしまーす∥{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "As of today, |I'll be looking after you. |The name's |\"Itsuka\". I'm so pleased to be here!!",
+  "en": "Starting today, |I'll be looking after you. |I'm Itsuka! |I'm sooo glad to be here!!",
   "status": "done",
   "notes": ""
  },
@@ -32567,7 +32567,7 @@
   "jp": "{clear}{pause:0F}さまざまな {c1C:0A}{pause:10}特殊な{c1C:0F}{pause:10}条件を{br}{c1C:14}{pause:13}満たしたときにのみ {c1C:1F}{pause:0C}現れる{c1C:25}{pause:15}よう{br}{c1C:2B}{pause:10}朱点は {c1C:2F}{pause:11}呪いをかけているはず{wait}{end}",
   "max": 84,
   "kind": "text",
-  "en": "Shuten |must have |cursed them |so they appear |only when |all sorts of |special |conditions are met.",
+  "en": "All sorts of |special |conditions |must be met |before a collar |will appear. |Shuten |must have cursed them that way.",
   "status": "done",
   "notes": ""
  },
@@ -32663,7 +32663,7 @@
   "jp": "{clear}{pause:15}{name:80}家に {c1C:09}{pause:0A}帝の{c1C:0E}{pause:0C}勅命を{c1C:14}{pause:0C}携えた{br}{c1C:1A}{pause:11}ご使者が {c1C:22}{pause:11}もしお見えになったら{narrow}、{br}{c1C:34}{pause:08}赤飯{c1C:3B}{pause:10}{kata}{wide}バーン{c1C:40}{pause:15}{hira}と{kata}ォ！ {c1C:48}{pause:35}炊{hira}い{c1C:4B}{pause:35}ちゃ{c1C:4C}{pause:35}おっ{c1C:4F}{pause:15}と{wait}{end}",
   "max": 116,
   "kind": "text",
-  "en": "If |a messenger |bearing |the Emperor's |command |should call on the <clan> house, |I'm |gonna |cook up |red bean |rice |with a |BANG!",
+  "en": "If |a messenger |bearing |the Emperor's |command |ever calls on the <clan> house, |I'm |gonna |cook up |red bean |rice |with a |BANG!",
   "status": "done",
   "notes": ""
  },
@@ -32675,7 +32675,7 @@
   "jp": "{clear}{pause:0F}そういえば {c1C:0B}{pause:0B}討伐隊の選考試合って{br}{c1C:21}{pause:08}帝の{c1C:27}{pause:12}お目に止まった {c1C:30}{pause:0C}精鋭のみを集めて{br}{c1C:42}{pause:11}春にも 行われているそうですよ{wait}{end}",
   "max": 90,
   "kind": "text",
-  "en": "Come to think of it, |that raiding party Selection Tournament |is held |in spring, too, they say, |for the elite few |who've caught the Emperor's eye.",
+  "en": "Come to think of it, |that raiding party Selection Tournament |is just for the elite few |who've caught |the Emperor's eye, |and they hold it in spring, too!",
   "status": "done",
   "notes": ""
  },
@@ -32711,7 +32711,7 @@
   "jp": "{clear}{pause:0A}心根の{c1C:06}{pause:13}強い方ばかりじゃ ない{kata}ン{hira}です{narrow}、{br}{c1C:1D}{pause:10}{wide}そういう{kata}トコ{hira}に 目を配るのも{br}{c1C:33}{pause:11}{name:81}様の 大事なお務めですから{kata}ネ{wait}{end}",
   "max": 83,
   "kind": "text",
-  "en": "Not everybody's |strong at heart. |Keeping an eye on that sort of thing |is part of your important work, <name:81>-sama.",
+  "en": "Not everybody's |that strong at heart. |Looking out for them |is one of your most important duties, <name:81>-sama.",
   "status": "done",
   "notes": ""
  },
@@ -32723,7 +32723,7 @@
   "jp": "{clear}{pause:11}「俺なんか{narrow}、{c1C:0D}{pause:0C}{wide}どーせ{c1C:12}{pause:15}いてもいなくても{br}　おんなじ{c1C:20}{pause:0D}だあああ{kata}ッ{c1C:28}{pause:7A}！」{c1C:2B}{pause:15}{hira}って{narrow}、{br}{c1C:32}{pause:0F}家出{wide}を 考えるやもしれません{wait}{end}",
   "max": 86,
   "kind": "text",
-  "en": "\"Who |cares if I'm here or not? |It's all |the saaame|!\" |they might think, |and run away from home.",
+  "en": "\"It |doesn't matter |whether I'm here |or nooot|!\" |That's when |they might start thinking about running away from home.",
   "status": "done",
   "notes": ""
  },
@@ -32783,7 +32783,7 @@
   "jp": "{clear}{pause:0E}もうひとつの使い道は {c1C:13}{pause:0F}{name:80}家への{br}忠誠心が {c1C:24}{pause:0D}今ひとつのご家族に{br}{c1C:35}{pause:10}{kata}バーン{c1C:3A}{pause:15}{hira}と{kata}ォ！ {c1C:41}{pause:15}{hira}あげちゃう！{wait}{end}",
   "max": 82,
   "kind": "text",
-  "en": "The other use |is for family members whose Loyalty |to the <clan> house |is a bit lacking: |give it to them |with a BANG!",
+  "en": "The other way? |If anyone in the <clan> house |is a little low on Loyalty, |with a |BANG! |Surprise them with a gift!",
   "status": "done",
   "notes": ""
  },
@@ -32843,7 +32843,7 @@
   "jp": "{clear}{pause:08}特に{c1C:09}{pause:0D}年齢が上の方には {c1C:19}{pause:0B}出撃の{br}前の月には {c1C:2A}{pause:10}ゆっくり休んでもらって{br}{c1C:3D}{pause:10}疲れを みじんも残さぬように{wait}{end}",
   "max": 79,
   "kind": "text",
-  "en": "Especially |your older members: |let them rest up |the month before they set out, |so there's not a speck of tiredness left.",
+  "en": "Especially |the older members of the family. |Let them rest up |the month before they set out, |so they're completely refreshed.",
   "status": "done",
   "notes": ""
  },
@@ -32903,7 +32903,7 @@
   "jp": "{clear}{pause:12}いろんな素質が ある方が{br}揃っていれば {c1C:1A}{pause:09}どんな敵も{br}{c1C:25}{pause:0F}恐るるに 足りませんよ！{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "If you've got people |with all kinds of Aptitude, |no enemy is anything to be afraid of!",
+  "en": "If your family's got |all kinds of Aptitude, |you've got nothing to fear from any enemy!",
   "status": "done",
   "notes": ""
  },
@@ -32915,7 +32915,7 @@
   "jp": "{clear}{pause:0F}少数精鋭も {kata}カッコ{hira}いい{kata}ン{hira}ですけど{narrow}、{br}{c1C:1C}{pause:10}{wide}もしもどなたかが 倒れたとき{br}{c1C:32}{pause:14}取り返しが つかなくなりますから{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "A small elite is cool and all, |but if somebody were to fall, |there'd be no making up for it.",
+  "en": "A small team of elite fighters is cool and all, |but if even one of them fell, |you might never recover.",
   "status": "done",
   "notes": ""
  },
@@ -32927,7 +32927,7 @@
   "jp": "{clear}{pause:0C}鬼を倒して 奉納点を貯めて{br}{c1C:1B}{pause:0C}交神の儀を繰り返し{narrow}、{c1C:2E}{pause:10}{wide}まずは{c1C:33}{pause:10}家族を{br}{c1C:38}{pause:17}増やすことを お奨めします！{wait}{end}",
   "max": 82,
   "kind": "text",
-  "en": "Beat oni, save up Devotion, |hold the Rite of Divine Union |again and again: |first of all, |I recommend making the family bigger!",
+  "en": "Beat oni and save up Devotion, |then hold the Rite of Divine Union again and again. |Your first priority |should be |making the family bigger!",
   "status": "done",
   "notes": ""
  },
@@ -32951,7 +32951,7 @@
   "jp": "{clear}{pause:0D}さまざまな職業の方が 家族にいれば{narrow}、{br}{c1C:1D}{pause:10}{wide}いろいろ工夫できて {c1C:2C}{pause:0B}戦法の幅も{br}{c1C:37}{pause:0C}{kata}バーン{c1C:3D}{pause:15}{hira}と{kata}ォ！ {c1C:42}{pause:11}広{hira}がると思います{wait}{end}",
   "max": 92,
   "kind": "text",
-  "en": "With people of all sorts of classes in the family, |you can get creative, |and I think |your choice of tactics will open up |with a |BANG!",
+  "en": "With all sorts of classes in the family, |you can get creative |and expand your choice of tactics |with a |BANG! |Just think of the possibilities!",
   "status": "done",
   "notes": ""
  },
@@ -33023,7 +33023,7 @@
   "jp": "{clear}{pause:0A}初陣の前に {c1C:0D}{pause:0C}お子様に{c1C:16}{pause:0A}１対１で{br}{c1C:1F}{pause:0F}“訓練”を行えば{narrow}、{c1C:2F}{pause:0E}{wide}いろんな力が{br}少しずつですが {c1C:44}{pause:0D}確実に伸びます{wait}{end}",
   "max": 87,
   "kind": "text",
-  "en": "If you give a child |one-on-one \"Training\" |before their first battle, |all sorts of strengths |will grow, little by little, |but surely.",
+  "en": "Before their first battle, |give your child |one-on-one |\"Training\"! |They'll improve in all sorts of ways, |slowly but surely.",
   "status": "done",
   "notes": ""
  },
@@ -33071,7 +33071,7 @@
   "jp": "{clear}{pause:07}③の力は{c1C:0F}{pause:0A}若い時ほど {c1C:1B}{pause:0F}{kata}ガンガン伸{hira}びます{br}{c1C:30}{pause:0D}でも年を経るごとに {c1C:42}{pause:0D}残念ながら{br}{c1C:4C}{pause:10}その上がり方は {c1C:56}{pause:11}緩やかに変わります{wait}{end}",
   "max": 95,
   "kind": "text",
-  "en": "③ |shoots right up |while they're young! |But with every passing year, |I'm sorry to say, |the gains |get slower and slower.",
+  "en": "③ |shoots right up |when they're young! |But as they get older, |I'm sorry to say, |the gains |get smaller and smaller.",
   "status": "done",
   "notes": ""
  },
@@ -33107,7 +33107,7 @@
   "jp": "{clear}{pause:0B}だから大丈夫！{br}{c1C:10}{pause:0C}明日を{c1C:16}{pause:10}{kata}バーン{c1C:1B}{pause:35}{hira}と{kata}ォ∥ {c1C:21}{pause:15}信{hira}じましょ{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "So it's all right! |Let's believe |in tomorrow |with a |BANG!!",
+  "en": "So don't worry! |Let's believe in tomorrow |with a |BANG!! |Together, okay?",
   "status": "done",
   "notes": ""
  },
@@ -33131,7 +33131,7 @@
   "jp": "{clear}{pause:0E}この{c1C:07}{pause:0B}半分のたまたまが{c1C:18}{pause:11}“素質”{br}{c1C:24}{pause:10}つまり {c1C:2C}{pause:0B}人の遺伝情報の残りの半分は{br}{c1C:48}{pause:10}その人の代では 眠っているわけです{wait}{end}",
   "max": 90,
   "kind": "text",
-  "en": "This |half-by-chance |is \"Aptitude\". |In other words, |the other half of a person's genes |stays asleep for their generation.",
+  "en": "The |half that shows up by chance |is your \"Aptitude\". |In other words, |the other half of your genes |lies dormant your whole life.",
   "status": "done",
   "notes": ""
  },
@@ -33143,7 +33143,7 @@
   "jp": "{clear}{pause:10}このふたり分の 遺伝情報が{br}{c1C:12}{pause:0E}混ざった後に {c1C:20}{pause:0E}半分のひとり分だけが{br}{c1C:33}{pause:10}“たまたま”表に出ます{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "After the genes of the two |have been mixed, |just half, one person's worth, |shows up on the outside \"by chance\".",
+  "en": "Once both parents' genes |are mixed together, |only half of them, one person's worth, |show through, purely by chance.",
   "status": "done",
   "notes": ""
  },
@@ -33335,7 +33335,7 @@
   "jp": "{clear}{pause:0F}個性的で かっこいい名前と{br}{c1C:17}{pause:10}この子に合った 職業を{br}{c1C:29}{pause:10}{kata}バーン{c1C:2E}{pause:15}{hira}と{kata}ォ！ {c1C:36}{pause:15}考{hira}えてあげてください{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "Please think up |a cool name with character |and a class that suits this child |with a |BANG!",
+  "en": "A cool name with character |and a class that suits this child... |With a |BANG! |Let's pick them both!",
   "status": "done",
   "notes": ""
  },
@@ -33347,7 +33347,7 @@
   "jp": "{clear}{pause:0D}よい名前をつけて{narrow}、{br}{c1C:10}{pause:0C}将来{wide}を考えた 職業に{br}{c1C:22}{pause:15}就けてあげてください{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "Please give them a good name |and a class |that looks to their future.",
+  "en": "Please give them a good name |and choose a class |with their future in mind.",
   "status": "done",
   "notes": ""
  },
@@ -33695,7 +33695,7 @@
   "jp": "{clear}{pause:0C}男のお子様です{br}{c1C:14}{pause:13}{kata}イツ花{hira}と 気が合いそうな{br}{c1C:25}{pause:10}{kata}バーン{c1C:2A}{pause:15}{hira}と{kata}ォ！ {c1C:31}{pause:11}{hira}した感じの方です{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "It's a boy! |I think he and Itsuka are going to get along. |He's a real \"with a |BANG!\" |kind of person.",
+  "en": "It's a boy! |I think he and Itsuka will get along just fine. |He's the sort who does everything with a |BANG! |I can just tell!",
   "status": "done",
   "notes": ""
  },
@@ -33911,7 +33911,7 @@
   "jp": "{clear}{pause:0C}{name:81}様{narrow}、{c1C:0E}{pause:13}{c14}様{wide}から{br}{c1C:19}{pause:0D}新しいご家族を{br}{c1C:24}{pause:11}預かって 参りました{pause:5A}！{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "<name:81>-sama, |from <s>-sama, |a new member of the family |has been placed in my care!",
+  "en": "<name:81>-sama, |<s>-sama entrusted me |with a new member of the family, |and here we are!",
   "status": "done",
   "notes": ""
  },
@@ -33959,7 +33959,7 @@
   "jp": "{clear}{pause:09}一族が {c1C:0F}{pause:15}{c14}様の分まで{br}{c1C:18}{pause:0F}強く生きることが{br}{c1C:29}{pause:12}何よりの 供養でございます{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "For the clan |to live on for <s>-sama too, |and to live strongly, |is the finest tribute there could be.",
+  "en": "As a clan, |live on for <s>-sama, too. |Stay strong. |That's the finest tribute you can pay.",
   "status": "done",
   "notes": ""
  },
@@ -33983,7 +33983,7 @@
   "jp": "{clear}{pause:11}{c14}様のご無念{narrow}、{c1C:16}{pause:0F}{wide}しっかりと{br}{c1C:26}{pause:0C}心に刻んでくださいませ{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "All that <s>-sama left undone... |Please, hold on to it, |and carve it into your heart.",
+  "en": "<s>-sama's bitter regret... |Please take it to heart |and never forget it.",
   "status": "done",
   "notes": ""
  },
@@ -34271,7 +34271,7 @@
   "jp": "{clear}{pause:11}いつの日か {c1C:0C}{pause:10}またお目にかかれたなら{br}{c1C:20}{pause:12}おそばにお仕えしたいと 存じます{narrow}、{br}{c1C:3C}{pause:0E}当主様{wide}のこと {c1C:4A}{pause:0F}忘れません{sj}…{wait}{end}",
   "max": 80,
   "kind": "text",
-  "en": "Someday, |if we should ever meet again, |I'd like to serve at your side. |Leader-sama, |I won't forget you...",
+  "en": "Someday, |if we meet again, |I'd like to serve at your side once more. |Leader-sama, |I'll never forget you...",
   "status": "done",
   "notes": ""
  },
@@ -34295,7 +34295,7 @@
   "jp": "{clear}{pause:12}おそばに お仕えできたこと{br}{c1C:16}{pause:11}{kata}イツ花{hira}は 生涯忘れません{narrow}、{br}{c1C:2C}{pause:09}長{wide}い間 {c1C:37}{pause:13}お世話になりました{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "I got to serve at your side. |Itsuka will never forget it, as long as she lives. |For all this time, |thank you for everything.",
+  "en": "I had the honor of serving at your side. |Itsuka will never forget that. |Thank you for being so good to me |all this time.",
   "status": "done",
   "notes": ""
  },
@@ -34343,7 +34343,7 @@
   "jp": "{clear}{pause:0A}では{c1C:09}{pause:0E}{name:81}様{narrow}、{c1C:19}{pause:10}名残{wide}はつきませんが{br}{c1C:2A}{pause:11}これにて {c1C:34}{pause:10}失礼いたします{narrow}、{br}{c1C:47}{pause:0C}長{wide}い間のお務め {c1C:5B}{pause:0E}ご苦労様でした{wait}{end}",
   "max": 88,
   "kind": "text",
-  "en": "Well then, |<name:81>-sama, |I could never be done saying goodbye, |but with this, |I'll take my leave. |For your long service, |thank you.",
+  "en": "Well then, |<name:81>-sama, |as hard as it is to say goodbye, |it's time |I took my leave. |Thank you for serving us |all this time.",
   "status": "done",
   "notes": ""
  },
@@ -34355,7 +34355,7 @@
   "jp": "{clear}{pause:12}{name:81}様の意志を 忘れぬよう{narrow}、{br}{c1C:17}{pause:0B}代々{wide}の当主様が{c1C:28}{pause:13}「{name:81}」を{br}継がれることを お許しください！{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "So that <name:81>-sama's will is never forgotten, |please allow each leader to come |to take the name \"<name:81>\"!",
+  "en": "So we never lose sight of <name:81>-sama's wishes, |please let each new Clan Leader |take the name \"<name:81>\"!",
   "status": "done",
   "notes": ""
  },
@@ -34463,7 +34463,7 @@
   "jp": "{clear}{pause:0C}今すぐ {c1C:09}{pause:0E}次の当主様を{br}{c1C:13}{pause:12}ご指名ください{kata}ッ！{wait}{end}",
   "max": 40,
   "kind": "text",
-  "en": "Right now, |please, the next Leader-sama... |You have to name one!",
+  "en": "Right now, |name the next |Leader-sama, please!",
   "status": "done",
   "notes": ""
  },
@@ -34727,7 +34727,7 @@
   "jp": "{clear}{pause:0E}そ{kata}ッ{pause:5A}！ {c1C:05}{pause:12}ドブ{hira}に捨てるわけじゃなし{pause:5A}{narrow}、{br}{c1C:15}{pause:0D}巡{wide}り巡って{pause:7A} {c1C:1D}{pause:10}いつかは何倍にもなって{br}{c1C:2E}{pause:0A}{kata}バーン{c1C:35}{pause:0E}{hira}と{kata}ォ{pause:5A}！ {c1C:3D}{pause:11}戻{hira}ってきますって{wait}{end}",
   "max": 101,
   "kind": "text",
-  "en": "Yep! |It's not like we're tossing it down the drain. |It goes round and round, |and someday, many times bigger, |with a |BANG! |it'll come right back to us!",
+  "en": "Yep! |It's not like we're pouring it down the drain! |What goes around |comes around, and someday it'll be back, |many times over, |with a |BANG!",
   "status": "done",
   "notes": ""
  },
@@ -34739,7 +34739,7 @@
   "jp": "{clear}{pause:0C}店が増えれば {c1C:0B}{pause:0E}商品も増える{pause:5A}！{br}{c1C:17}{pause:0E}腕のいい職人さんや{pause:5A} {c1C:25}{pause:11}きれいな{br}お姉さん方も{pause:7A} {c1C:31}{pause:12}集まってきます{pause:5A}！{wait}{end}",
   "max": 84,
   "kind": "text",
-  "en": "More shops |means more goods! |Skilled craftsmen |and pretty ladies |will all come flocking in, too!",
+  "en": "More shops |mean more goods! |Skilled craftsmen |and pretty ladies |will all come flocking in, too!",
   "status": "done",
   "notes": ""
  },
@@ -34799,7 +34799,7 @@
   "jp": "{clear}{pause:7A}「{pause:0A}施設{pause:7A}」{c1C:04}{pause:0E}では{c1C:0B}{pause:0C}武器屋{pause:5A}{narrow}、{c1C:11}{pause:0C}防具屋{pause:5A}、{br}{c1C:18}{pause:0E}雑貨屋以外{wide}の {c1C:23}{pause:0E}さまざまな店や{br}{c1C:2D}{pause:11}施設を 利用できます{wait}{end}",
   "max": 96,
   "kind": "text",
-  "en": "\"Places\" |lets you use, |besides the weaponsmith, |armorer |and general store, |all sorts of other shops |and facilities.",
+  "en": "\"Places\" |covers everything beyond |the weaponsmith, |armorer |and general store. |There are all sorts of other shops |and facilities to visit!",
   "status": "done",
   "notes": ""
  },
@@ -34859,7 +34859,7 @@
   "jp": "{clear}{pause:0B}年に１度は {c1C:0C}{pause:0E}お蔵の肥やしを{br}{c1C:16}{pause:0E}景気よく {c1C:1F}{pause:11}{kata}バンバン{c1C:24}{pause:0C}バーン{c1C:2A}{pause:0E}{hira}と{kata}ォ{pause:5A}！{br}{c1C:33}{pause:30}売{hira}っちゃって{pause:7A}{narrow}、{c1C:37}{pause:1C}{kata}{wide}スッキリ{hira}しましょ{wait}{end}",
   "max": 96,
   "kind": "text",
-  "en": "Once a year, |let's take what's rotting in the storehouse |and go wild, |bam, bam, |with a |BANG! |Sell it all off, |and feel nice and tidy!",
+  "en": "Once a year, |let's take everything gathering dust in the storehouse |and clear it out! |Bam, bam, |with a |BANG! |Sell it all off |and make some room!",
   "status": "done",
   "notes": ""
  },
@@ -34895,7 +34895,7 @@
   "jp": "{clear}{pause:7A}“{pause:0E}交神の儀{pause:7A}”{c1C:07}{pause:0D}を行う際は{br}{c1C:13}{pause:0A}家族全員の心を{pause:7A} {c1C:21}{pause:0D}１{kata}ヶ月{hira}の間{pause:5A}{narrow}、{br}{c1C:2A}{pause:15}{wide}ひとつにしなければ{pause:7A} {c1C:34}{pause:15}なりません{wait}{end}",
   "max": 94,
   "kind": "text",
-  "en": "The \"Rite of Divine Union\" |calls for |the hearts of the whole family, |for a full month, |to be joined |as one.",
+  "en": "The \"Rite of Divine Union\" |means |the whole family |has to spend a full month |with all our hearts |beating as one.",
   "status": "done",
   "notes": ""
  },
@@ -34907,7 +34907,7 @@
   "jp": "{clear}{pause:11}手持ちの{c1C:05}{pause:0C}奉納点や{c1C:0D}{pause:7A}「{pause:10}家系図{pause:7A}」{c1C:12}{pause:15}と{br}{c1C:16}{pause:0C}神様の{c1C:1C}{pause:0C}能力を{c1C:21}{pause:0E}見比べて{pause:5A}{narrow}、{c1C:29}{pause:0C}{kata}{wide}ピ～ン{c1C:30}{pause:12}{hira}ときた{br}お相手が{c1C:38}{pause:15}見つかったら{c1C:41}{pause:7A}「{pause:08}実行{pause:7A}」{c1C:46}{pause:0E}です{wait}{end}",
   "max": 130,
   "kind": "text",
-  "en": "Compare your |Devotion, |the \"Family Tree\", |and |the gods' |abilities. |Then, |when you feel that |ping! |about someone, |choose |\"Proceed\"!",
+  "en": "Compare your |Devotion |and your \"Family Tree\" |with |the gods' |abilities. |Then, |when you feel that |spark! |You've found your match! |Choose |\"Proceed\"!",
   "status": "done",
   "notes": ""
  },
@@ -34931,7 +34931,7 @@
   "jp": "{clear}{pause:09}朗報を {c1C:0A}{pause:13}お待ちしております{br}{c1C:25}{pause:08}当主様{narrow}、{c1C:32}{pause:06}{wide}ご出{c1C:3A}{pause:30}陣∥{end}",
   "max": 52,
   "kind": "text",
-  "en": "Good news, please! |I'll be waiting for it! |Leader-sama |sets |out!!",
+  "en": "I'll be waiting |for good news! |Leader-sama |sets |out!!",
   "status": "done",
   "notes": ""
  },
@@ -35075,7 +35075,7 @@
   "jp": "{clear}{pause:0A}その後 {c1C:08}{pause:0C}朱点童子討伐隊の{br}選考試合がある月は{narrow}、{c1C:28}{pause:0E}討伐{wide}に行くか{br}{c1C:32}{pause:10}試合に出るかを 決定！{wait}{end}",
   "max": 80,
   "kind": "text",
-  "en": "After that, |in months with a Selection Tournament for the Shuten Doji raid, |go on a raid, or enter the tournament? |You decide!",
+  "en": "After that, |if there's a Selection Tournament for the Shuten Doji raid that month, |will you go on a raid |or enter the tournament?",
   "status": "done",
   "notes": ""
  },
@@ -35123,7 +35123,7 @@
   "jp": "{clear}{pause:0E}疲れてる者は{pause:5A} {c1C:09}{pause:12}いないだろうか{pause:5A}？{br}{c1C:16}{pause:1D}{name:80}家への{pause:5A} {c1C:1C}{pause:0E}忠誠心は{c1C:23}{pause:09}大丈夫{pause:5A}？{br}{c1C:2F}{pause:0A}次は{c1C:33}{pause:0D}誰の子供を{pause:5A} {c1C:3C}{pause:0A}残すべきか{pause:5A}？{wait}{end}",
   "max": 103,
   "kind": "text",
-  "en": "Could anyone |be tired? |As for Loyalty |to the <clan> house, |is it all right? |And next, |whose children |should carry on the line?",
+  "en": "Is anyone |getting tired? |Is everyone's Loyalty |to the <clan> house |holding up? |And next, |who should |have children?",
   "status": "done",
   "notes": ""
  },
@@ -35159,7 +35159,7 @@
   "jp": "{clear}{pause:0E}ごめんなさ～い{pause:5A}！ {c1C:11}{pause:11}ですから{sj}…{br}{c1C:1C}{pause:10}{name:81}様の 興味のある{kata}トコ{hira}だけ{br}{c1C:33}{pause:35}{kata}パッ{c1C:35}{pause:30}パパッ{c1C:3A}{pause:0E}{hira}とね{narrow}、{c1C:41}{pause:0E}{wide}ご覧くださいませ{wait}{end}",
   "max": 87,
   "kind": "text",
-  "en": "I'm sooorry! |So... |just the parts that interest you, <name:81>-sama. |Quick |as a |flash, |please have a look at those.",
+  "en": "I'm sooorry! |So... |just pick out what interests you, <name:81>-sama, |and give it |a quick |little |look, okay?",
   "status": "done",
   "notes": ""
  },
@@ -35183,7 +35183,7 @@
   "jp": "{clear}{pause:0C}「報告」は {c1C:0A}{pause:0C}先月から{c1C:11}{pause:0E}今月にかけて{br}{c1C:1E}{pause:10}市中やご家族に 起きた変化を{br}{c1C:31}{pause:12}まとめた{kata}モノ{hira}です{wait}{end}",
   "max": 75,
   "kind": "text",
-  "en": "\"Reports\" |gathers up, from last month |to this one, |all the changes in town and in the family, |in one place.",
+  "en": "\"Reports\" |covers the period from last month |to this one. |Everything that's changed in town or in the family |is summed up right there.",
   "status": "done",
   "notes": ""
  },
@@ -35195,7 +35195,7 @@
   "jp": "{clear}{pause:08}そりゃも{kata}ォ{narrow}、{c1C:10}{pause:10}{hira}{wide}びっくりの{br}猫の{kata}ウンチ{hira}に効く {c1C:24}{pause:0A}便利な奥義か巻物{narrow}、{br}{c1C:39}{pause:10}{wide}ありませんでしたっけ？{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "I mean, |for cat poop this shocking, |isn't there some handy Secret Art or scroll |that does the trick?",
+  "en": "I mean, |for monster cat poops like those, |there's got to be some handy Secret Art or scroll |that'll do the trick, right?",
   "status": "done",
   "notes": ""
  },
@@ -35207,7 +35207,7 @@
   "jp": "{clear}{pause:0E}{name:81}様{pause:5A}！ {c1C:0B}{pause:15}どうにかしてください{pause:5A}！{br}{c1C:1C}{pause:35}最近{c1C:21}{pause:0F}うちの庭で{c1C:2B}{pause:0A}猫が {c1C:32}{pause:10}そりゃ{c1C:38}{pause:0E}も{kata}ォ{pause:5A}{narrow}、{br}{c1C:3E}{pause:15}{hira}{wide}びっくりの{c1C:43}{pause:1C}{kata}ウンチ{hira}を {c1C:46}{pause:18}しちゃう{kata}ン{hira}ですよ{wait}{end}",
   "max": 111,
   "kind": "text",
-  "en": "<name:81>-sama! |Please do something! |Lately, |in our garden, |a cat |has |been doing |these shocking |poops, |I'm telling you!",
+  "en": "<name:81>-sama! |Please do something! |Lately, |out in our garden, |there's this cat... |You won't |believe |the size of |the poops |it's been leaving!",
   "status": "done",
   "notes": ""
  },
@@ -35291,7 +35291,7 @@
   "jp": "{clear}{pause:11}{kata}モミジ{hira}の紅に 負けないよう{narrow}、{br}{c1C:15}{pause:07}心{wide}も{c1C:1B}{pause:10}{kata}バーン{c1C:21}{pause:0E}{hira}と{kata}ォ！ {c1C:29}{pause:12}燃{hira}やしましょ{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "We can't lose to the red of the maples! |Let's set our hearts, too, |with a |BANG! |ablaze!",
+  "en": "Think those red maples are fiery? |Our hearts can beat that! |With a |BANG! |Let's set 'em ablaze!",
   "status": "done",
   "notes": ""
  },
@@ -35627,7 +35627,7 @@
   "jp": "{clear}{pause:0C}これで {c1C:07}{pause:11}{name:80}家の名声も{br}{c1C:14}{pause:0A}{kata}バーン{c1C:1A}{pause:15}{hira}と{kata}ォ！ {c1C:22}{pause:0F}上{hira}がるはず{narrow}、{br}{c1C:2F}{pause:10}{wide}さらなる精進に お努めください{kata}ネ{wait}{end}",
   "max": 80,
   "kind": "text",
-  "en": "And with that, |the <clan> house's fame, |with a |BANG! |should shoot right up! |Do keep working even harder, okay?",
+  "en": "And now, |the <clan> house's fame should soar |with a |BANG! |Just you wait! |Let's keep working harder than ever, okay?",
   "status": "done",
   "notes": ""
  },
@@ -35651,7 +35651,7 @@
   "jp": "{clear}{pause:0A}都での{c1C:06}{pause:12}{name:80}家の評価は {c1C:13}{pause:0C}まさに{narrow}、{br}{c1C:18}{pause:10}{kata}{wide}ウナギ{hira}のぼりか {c1C:22}{pause:0C}鯉のぼり{c1C:2D}{pause:15}といった{br}具合で{pause:5A} {c1C:34}{pause:15}ござい{c1C:38}{pause:10}ま～す{pause:5A}！{wait}{end}",
   "max": 91,
   "kind": "text",
-  "en": "In the capital, |the <clan> house's reputation |is, quite simply, |shooting up like an eel, |or a carp streamer, |or something |along |those liiines!",
+  "en": "In the capital, |the <clan> house's reputation |is climbing |the social ladder... |or was it the fish ladder? |Well, you |get the |ideaaa!",
   "status": "done",
   "notes": ""
  },
@@ -35675,7 +35675,7 @@
   "jp": "{clear}{pause:10}洛中での {name:80}家の評判{narrow}、{br}{c1C:14}{pause:0F}{wide}まさに 日の出のごとし！{br}{c1C:2A}{pause:0E}{kata}イツ花{hira}も {c1C:32}{pause:0A}鼻が{c1C:37}{pause:0E}高うございます{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "The <clan> house's reputation in the capital |is just like the rising sun! |Itsuka, too, |has her nose |held high!",
+  "en": "The <clan> house's reputation in the capital |is rising like the morning sun! |Even Itsuka |can hold her head |high!",
   "status": "done",
   "notes": ""
  },
@@ -35699,7 +35699,7 @@
   "jp": "{clear}{pause:0D}帝からの信任も ますます厚く{narrow}、{br}{c1C:1B}{pause:11}{name:80}家{wide}の隆盛は {c1C:28}{pause:10}まさに{br}飛ぶ鳥落とす勢いで ございます{kata}ネ！{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "The Emperor trusts you more and more. |The <clan> house is rising |fast enough to knock birds right out of the sky!",
+  "en": "The Emperor trusts you more and more. |Why, the <clan> house |is fast becoming the most powerful house in the land!",
   "status": "done",
   "notes": ""
  },
@@ -35807,7 +35807,7 @@
   "jp": "{clear}{pause:11}今夜は 腕に寄りをかけて{br}{c1C:12}{pause:12}おいしい{kata}モノ{narrow}、{c1C:1B}{pause:10}{wide}バーン{c1C:20}{pause:30}{hira}と{kata}ォ！{br}{c1C:2B}{pause:13}{hira}いっぱい作ります{kata}ネ{wait}{end}",
   "max": 68,
   "kind": "text",
-  "en": "Tonight I'm pulling out all the stops! |Tasty things, |with a |BANG! |I'll cook loads and loads of them!",
+  "en": "Tonight I'm pulling out all the stops! |Let's have a feast |with a |BANG! |I'll cook up enough to feed an army!",
   "status": "done",
   "notes": ""
  },
@@ -35915,7 +35915,7 @@
   "jp": "{clear}{pause:0C}{name:81}様！ {c1C:0C}{pause:10}これからは{br}もう少し慎重に 行動されますよう{narrow}、{br}{c1C:2C}{pause:13}{kata}{wide}イツ花{hira}からの お願いです{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "<name:81>-sama! |From now on, please be a little more careful. |That's a request from Itsuka.",
+  "en": "<name:81>-sama! |Please be a little more careful from now on. |Do it for Itsuka, please.",
   "status": "done",
   "notes": ""
  },
@@ -35927,7 +35927,7 @@
   "jp": "{clear}{pause:0E}やられた分は {c1C:0C}{pause:11}いつか利子をつけて{br}{c1C:19}{pause:13}１００万倍にして{kata}ェ{narrow}、{c1C:24}{pause:10}{wide}バーン{c1C:29}{pause:0E}{hira}と{kata}ォ{pause:5A}！{br}{c1C:33}{pause:10}{hira}お返し{c1C:37}{pause:18}してやりましょ{wait}{end}",
   "max": 86,
   "kind": "text",
-  "en": "What they did to us, |someday, with interest, |a million times over, |with a |BANG! |we're gonna |pay it all back!",
+  "en": "We'll pay them back |someday, with interest! |A million times over, |with a |BANG! |Let's give 'em |what's coming to 'em!",
   "status": "done",
   "notes": ""
  },
@@ -35951,7 +35951,7 @@
   "jp": "{clear}{pause:0E}{name:81}様のお体は{br}{c1C:10}{pause:15}{name:81}様ひとりのものでは ありません{br}{c1C:2E}{pause:0C}そのこと {c1C:3C}{pause:0F}肝にお銘じください{kata}ネ{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "This body of yours, <name:81>-sama, |doesn't belong to <name:81>-sama alone. |Please, |take that to heart, okay?",
+  "en": "<name:81>-sama, you're the Clan Leader. |Everyone depends on you, <name:81>-sama. |Please |take that to heart, okay?",
   "status": "done",
   "notes": ""
  },
@@ -35975,7 +35975,7 @@
   "jp": "{clear}{pause:15}め{kata}ッ！{br}{c1C:05}{sj}…{c1C:06}{pause:11}{hira}ですから{kata}ネ{wait}{end}",
   "max": 24,
   "kind": "text",
-  "en": "It'll be a big \"No-no!\" |... |from me, got it?",
+  "en": "I'll have to scold you! |... |I mean it, you know.",
   "status": "done",
   "notes": ""
  },
@@ -36407,7 +36407,7 @@
   "jp": "{pause:E0}{c14}様のご指導には {c14}{br}{c14}様自ら 当たられるのです{kata}ネ？{br}{c14}{end}",
   "max": 37,
   "kind": "text",
-  "en": "So for <s>-sama's lessons, <s> <s>-sama will be the teacher in person, right? <s>",
+  "en": "So <s>-sama will be taught by <s> <s>-sama personally, right? <s>",
   "status": "done",
   "notes": ""
  },
@@ -36503,7 +36503,7 @@
   "jp": "{clear}{pause:E0}じゃ{narrow}、{c14}様{wide}には{br}”上手な{kata}ヌカ床{hira}のかき混ぜ方”でも{br}{kata}イツ花{hira}が お教えしておきます！{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "Well then, Itsuka will teach <s>-sama something like \"How to Stir a Pickling Bed Properly\"!",
+  "en": "Well then, Itsuka will teach <s>-sama something like \"The Proper Way to Stir the Rice Bran in a Pickle Crock\"!",
   "status": "done",
   "notes": ""
  },
@@ -36681,7 +36681,7 @@
   "jp": "出撃隊を ご指名ください！{br}{x:0C}最大４名です{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "Name your raiding party!\\n{x:0C}Four at most",
+  "en": "Choose your raiding party!\\n{x:0C}Up to four members",
   "status": "done",
   "notes": ""
  },
@@ -36729,7 +36729,7 @@
   "jp": "{c14}様{narrow}、緊要{wide}の出撃にて{br}訓練は中止と{narrow}、{c14}様{wide}には{br}お伝えしておきます！{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "<s>-sama, this raid is urgent, so I'll let <s>-sama know that training is cancelled!",
+  "en": "Since <s>-sama has to set out on an urgent raid, I'll let <s>-sama know that training is canceled!",
   "status": "done",
   "notes": ""
  },
@@ -36789,7 +36789,7 @@
   "jp": "{pause:E0}{c14}様は {c14}な{kata}ン{hira}ですけど{br}初陣な{kata}ン{hira}で{kata}ェ{narrow}、大事{hira}{wide}を取って{br}後列を 担当してもらいます{kata}ネ{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "<s>-sama may be <s>, but it's their first battle, sooo to be on the safe side, let's have them take the back row, okay?",
+  "en": "<s>-sama's class is <s>, but it's their first battle, sooo let's play it safe and put them in the Back Row, okay?",
   "status": "done",
   "notes": ""
  },
@@ -36825,7 +36825,7 @@
   "jp": "最強装備は{narrow}、出撃隊{wide}の編成を{br}{x:08}お決めになってから{br}今一度 お命じくださいませ{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "To use Equip Best, please\\n{x:08}settle the raiding party,\\nand then ask me once more",
+  "en": "To use Equip Best, please\\n{x:08}choose your raiding party\\nand then ask me again.",
   "status": "done",
   "notes": ""
  },
@@ -37017,7 +37017,7 @@
   "jp": "{clear}{pause:E0}{c14}様は 鋭意修行中！{br}実戦部隊への 編入は{br}{c13:00}月を 予定してまーす{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "<s>-sama is hard at training! They're due to join the fighting force in Month <n:0>!",
+  "en": "<s>-sama is training hard! They're due to join the fighting force in Month <n:0>!",
   "status": "done",
   "notes": ""
  },
@@ -37555,7 +37555,7 @@
   "jp": "{pause:E0}『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "The 'Clan Leader's Ring' is the mark of the <clan> clan's leader! It can't be taken off until the day a new leader takes over.",
+  "en": "The 'Clan Leader's Ring' marks the leader of the <clan> house! It can't be removed until a new leader takes over.",
   "status": "done",
   "notes": ""
  },
@@ -37579,7 +37579,7 @@
   "jp": "周囲の敵の動きが しばらく混乱{end}",
   "max": 21,
   "kind": "text",
-  "en": "Confuses nearby enemies' movements for a while",
+  "en": "Makes nearby enemies move erratically for a while",
   "status": "done",
   "notes": ""
  },
@@ -37603,7 +37603,7 @@
   "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効にする{end}",
   "max": 25,
   "kind": "text",
-  "en": "Disables the traps on nearby treasure chests and the like",
+  "en": "Disables nearby traps, including those on treasure chests",
   "status": "done",
   "notes": ""
  },
@@ -37866,7 +37866,7 @@
   "jp": "　前列後列の 変更指示を{br}○{kata}ボタン{hira}で お願いします{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": " Please use the ○ button to give your orders for the front and back rows.",
+  "en": " Press ○ to move members between the Front Row and Back Row.",
   "status": "done",
   "notes": ""
  },
@@ -38244,7 +38244,7 @@
   "jp": "{pause:E0}{c14}は 三国一の{br}果報者にございます{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "<s> is the luckiest soul in the three kingdoms.",
+  "en": "<s> is the luckiest soul in all the world.",
   "status": "done",
   "notes": ""
  },
@@ -38314,7 +38314,7 @@
   "jp": "{color:0D}{c06} 自分で{br}{c06}装備全部{br}{c06}名品全部{end}",
   "max": 29,
   "kind": "text",
-  "en": "{color:0D}{c06} By Hand\\n{c06}All Gear\\n{c06}Treasures",
+  "en": "{color:0D}{c06} By Hand\\n{c06}All Gear\\n{c06}All Rarities",
   "status": "done",
   "notes": ""
  },
@@ -39158,7 +39158,7 @@
   "jp": "{clear}{pause:E0}{narrow}{c13:00}両{wide}で～す∥{br}帝は{kata}ケチンボ{hira}って 噂でしたけど{narrow}、{br}{sj}…{wide}たぶん明日は 雨ですね{kata}ェ{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "It's <n:0> ryooo!! They do say the Emperor's a cheapskate, but... I bet it rains tomorrow.",
+  "en": "It's <n:0> ryooo!! And they say the Emperor's a cheapskate... I bet we'll see pigs flying tomorrow.",
   "status": "done",
   "notes": ""
  },
@@ -39363,7 +39363,7 @@
   "jp": "{clear}{pause:E0}橋の名前は{br}“未来へ駆ける{kata}ゼ{narrow}、{name:80}大橋{wide}”{wait}{end}",
   "max": 36,
   "kind": "text",
-  "en": "The bridge's name is \"March to the Future! Great <clan> Bridge\".",
+  "en": "The bridge's name is \"March to the Future! Great <clan> Arch Bridge\".",
   "status": "done",
   "notes": ""
  },
@@ -39423,7 +39423,7 @@
   "jp": "{clear}{pause:E0}長くて覚えられないから みんな{br}“{kata}チビ{hira}っ子神殿”って 呼んでる{kata}ン{hira}です{br}あんまりだと 思いません〆{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "It's too long to remember, so everybody just calls it the \"Tiny Tot Temple\"! Don't you think that's awful!?",
+  "en": "It's too long to remember, so they shortened \"Temple of Taishoten\" to \"T.T.\" Now everyone calls it the \"Tiny Tot Temple\"! Isn't that awful!?",
   "status": "done",
   "notes": ""
  },
@@ -39459,7 +39459,7 @@
   "jp": "{clear}{pause:E0}偉い人の お考えになることって{br}私なんかにゃ{narrow}、{wide}とんと{br}わかりませんですよ{narrow}、{wide}はい{sj}…{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "What goes on in the heads of important people, the likes of me just can't make head or tail of it, nope...",
+  "en": "What goes on in the heads of important people? Well, the likes of me can't make head or tail of it, nope...",
   "status": "done",
   "notes": ""
  },
@@ -39555,7 +39555,7 @@
   "jp": "{clear}{pause:E0}{kata}イツ花{hira}は こういうわかりやすくて{br}思いきりのいい名前{narrow}、{br}決{wide}して決して 嫌いじゃないですよ{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "A name that's nice and clear and goes all the way... Itsuka doesn't dislike that sort of thing. Not one bit!",
+  "en": "A name that's nice and clear and bold as can be... Itsuka doesn't mind that sort of name. Not one bit!",
   "status": "done",
   "notes": ""
  },
@@ -39603,7 +39603,7 @@
   "jp": "{clear}{pause:E0}社の名前は“永久（とわ）に輝け{narrow}、{br}{wide}そして安らかに眠れ{narrow}、{name:80}家{wide}の{br}御魂（みたま）よ神社”です！{wait}{end}",
   "max": 68,
   "kind": "text",
-  "en": "It's called the \"Shine On Forever and Rest in Peace, O Spirits of the <clan> House Shrine\"!",
+  "en": "It's called the \"Shine On Forever and Rest in Peace, O Spirits of the <clan> House\" Shrine!",
   "status": "done",
   "notes": ""
  },
@@ -39687,7 +39687,7 @@
   "jp": "{clear}{pause:E0}後で「復興」の「町並」で{br}ゆっくり ご覧くださいませ{wait}{end}",
   "max": 36,
   "kind": "text",
-  "en": "Later on, please take your time and have a look, in \"Townscape\" under \"Restoration\".",
+  "en": "Later on, please take your time and have a look in \"Townscape\" under \"Restoration\".",
   "status": "done",
   "notes": ""
  },
@@ -39759,7 +39759,7 @@
   "jp": "{clear}{pause:E0}いい{kata}ン{hira}です！ お祭りは人の{kata}モノ{narrow}、{br}{hira}{wide}やる人と見る人が 盛り上がれば！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "And that's fine! Festivals belong to people. As long as the ones doing it and the ones watching have a blast!",
+  "en": "And that's fine! Festivals are for people, after all! As long as everyone taking part or watching has a blast, that's what counts!",
   "status": "done",
   "notes": ""
  },
@@ -39771,7 +39771,7 @@
   "jp": "{clear}{pause:E0}今月{c13:00}月は“{kata}ウラボン水神祭{hira}り”が{br}市中で 催されま～す！{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "This month, Month <n:0>, the \"Urabon Water God Festival\" is being held in tooown!",
+  "en": "It's Month <n:0>, and the \"Urabon Water God Festival\" is coming to town~!",
   "status": "done",
   "notes": ""
  },
@@ -39855,7 +39855,7 @@
   "jp": "{clear}{pause:E0}今月は“豊年{kata}ムキムキ祭{hira}り”{sj}…{narrow}、{br}{kata}{wide}アレ{hira}をこれから毎年 見せられると{br}思うと{narrow}、少々気{wide}が滅入ります{sj}…{wait}{end}",
   "max": 76,
   "kind": "text",
-  "en": "This month it's the \"Bumper Crop Muscle Festival\"... When I think we'll be shown THAT every year from now on, it gets me a little down...",
+  "en": "This month it's the \"Bumper Crop Muscle Festival\"... Just thinking about having to see THAT every year from now on gets me a little down...",
   "status": "done",
   "notes": ""
  },
@@ -40197,7 +40197,7 @@
   "jp": "{clear}{pause:E0}これもひとえに {name:80}家の活躍の賜物{narrow}、{br}{wide}こんど天界に戻ったとき {kata}イツ花{narrow}、{br}{wide}バーン{hira}と{kata}ォ！ 自慢{hira}しちゃいま～す{wait}{end}",
   "max": 75,
   "kind": "text",
-  "en": "It's all thanks to the <clan> house's hard work. Next time Itsuka goes back to heaven, I'm gonna brag about it, with a BANG!",
+  "en": "It's all thanks to the <clan> house's hard work. Next time Itsuka goes back to heaven, she's gonna brag about it with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -40222,7 +40222,7 @@
   "jp": "{clear}{pause:E0}あとで 復帰された神様の{br}顔や情報を {kata}パパパ{hira}っと{br}ご覧になっておいて くださいませ{kata}ネ{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "Later on, please have a quick flip through the faces and details of the gods who've come back, okay?",
+  "en": "Later on, please take a quick look at the portraits and profiles of the gods who've come back, okay?",
   "status": "done",
   "notes": ""
  },
@@ -40321,7 +40321,7 @@
   "jp": "{clear}{pause:E0}「これからもよろしく お願いしま～す{br}　いつも ありがと{kata}ネ！ 昼子☆」{br}{sj}…{hira}という{kata}コト{hira}です{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "\"I'm counting on you from now on, tooo! Thanks a bunch, as always! Hiruko☆\" ...And that's what it says.",
+  "en": "\"I'm still counting on yooou! Thanks a bunch, as always! Hiruko☆\" ...And that's what it says.",
   "status": "done",
   "notes": ""
  },
@@ -40417,7 +40417,7 @@
   "jp": "周囲の敵の動きが しばらく混乱{end}",
   "max": 21,
   "kind": "text",
-  "en": "Confuses nearby enemies' movements for a while",
+  "en": "Makes nearby enemies move erratically for a while",
   "status": "done",
   "notes": ""
  },
@@ -40477,7 +40477,7 @@
   "jp": "仲間の移動速度を しばらく大増加{end}",
   "max": 25,
   "kind": "text",
-  "en": "Greatly raises the party's speed for a while",
+  "en": "Greatly raises movement speed for a while",
   "status": "done",
   "notes": ""
  },

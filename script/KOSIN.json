@@ -31,7 +31,7 @@
   "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大所帯∥{br}これ以上 ご家族を増やされますと{br}お部屋の数が 足りなくなります{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "The <clan> house is a big household of <n:0> right now!! If you add any more to the family, we'll run out of rooms",
+  "en": "The <clan> house already has <n:0> people under one roof!! Any more family members and we'll run out of rooms",
   "status": "done",
   "notes": ""
  },
@@ -43,7 +43,7 @@
   "jp": "{clear}{pause:E0}残念ですが 今回の交神の儀は{br}見送ってくださいませ{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": "It's a shame, but please let this Rite of Divine Union go by",
+  "en": "It's a shame, but please skip the Rite of Divine Union this time",
   "status": "done",
   "notes": ""
  },
@@ -79,7 +79,7 @@
   "jp": "{clear}{pause:E0}そんなことになったら 大変です{br}てことで{kata}ェ{narrow}、今回{hira}{wide}の交神の儀は{br}ご容赦くださいませ{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "And wouldn't that be a disaster? Sooo, I must beg you to excuse us from this Rite of Divine Union",
+  "en": "Wouldn't that be a disaster? Sooo, please forgive me, but we'll have to skip this Rite of Divine Union",
   "status": "done",
   "notes": ""
  },
@@ -89,7 +89,7 @@
   "jp": "{clear}{pause:E0}今でも{name:80}家は {c13:00}名の大所帯∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "Even now, the <clan> house is a big household of <n:0>!!",
+  "en": "The <clan> house already has <n:0> people under one roof!!",
   "status": "done",
   "notes": ""
  },
@@ -101,7 +101,7 @@
   "jp": "{clear}{pause:E0}毎朝 お便所の前は大行列{narrow}、{br}{wide}お風呂は おひとり５分まで{narrow}、{br}空気{wide}の薄さも感じる 今日この頃{sj}…{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "Every morning there's a huge line for the toilet, baths are 5 minutes a head, and these days even the air feels thin...",
+  "en": "Every morning there's a huge line for the toilet, everyone gets just 5 minutes in the bath, and lately even the air feels thin...",
   "status": "done",
   "notes": ""
  },
@@ -149,7 +149,7 @@
   "jp": "{clear}{pause:E0}今回の 交神の儀は{br}{kata}スッパリキッパリ{br}{hira}おあきらめ くださいませ{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "As for this Rite of Divine Union, please give it up, clean and simple, once and for all",
+  "en": "Please give this Rite of Divine Union a miss. No ifs, ands or buts!",
   "status": "done",
   "notes": ""
  },
@@ -161,7 +161,7 @@
   "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大所帯∥{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "The <clan> house is a big household of <n:0> right now!!",
+  "en": "The <clan> house already has <n:0> people under one roof!!",
   "status": "done",
   "notes": ""
  },
@@ -761,7 +761,7 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:10}敬語もまともに使えないし{br}{c1C:20}{pause:0A}喋り方も{c1C:29}{pause:0E}変だとか{sj}… {c1C:39}{pause:0E}問題ないですか{pause:7A}？{end}",
   "max": 69,
   "kind": "text",
-  "en": "Hiruko-sama |can't even manage polite speech, |and they say the way she talks |is weird, too... |Is that no problem?",
+  "en": "Hiruko-sama |can't even manage polite speech, |and they say the way she talks |is weird, too... |You're okay with that?",
   "status": "done",
   "notes": ""
  },
@@ -797,7 +797,7 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:13}風邪を引かないだけが{br}{c1C:18}{pause:11}取り柄らしいですよ{pause:7A}{narrow}、{c1C:2B}{pause:10}{wide}いい{kata}ン{hira}ですか{pause:7A}？{end}",
   "max": 64,
   "kind": "text",
-  "en": "Hiruko-sama's |one good point |is that she never catches cold, they say. |You're okay with that?",
+  "en": "Hiruko-sama |never catches a cold. |That's her only good point, they say. |You're okay with that?",
   "status": "done",
   "notes": ""
  },
@@ -881,7 +881,7 @@
   "jp": "{clear}{pause:11}そのときが来たら{pause:7A}{narrow}、{c1C:0D}{pause:05}私{pause:7A}　{c1C:12}{pause:1A}{wide}ちょこ{kata}ッ{hira}と{br}{c1C:17}{pause:0C}神様の{c1C:1C}{pause:12}{kata}トコ{hira}へ戻って{pause:7A} {c1C:24}{pause:15}お連れします{pause:7A}{narrow}、{br}{c1C:31}{pause:10}名前{wide}を{pause:7A} {c1C:36}{pause:13}考えておいてください{kata}ネ{wait}{end}",
   "max": 110,
   "kind": "text",
-  "en": "When the time comes, |I'll |just pop back |to the gods' |place |and bring the child home to you. |So think up a name |and have it ready, okay?",
+  "en": "When the time comes, |I'll |just pop |back up |to see the gods |and bring your little one home. |Have a name |picked out by then, okay?",
   "status": "done",
   "notes": ""
  },
@@ -905,7 +905,7 @@
   "jp": "{clear}{pause:0B}神と人間でも {c1C:0D}{pause:0D}しょせんは男と女です{br}{c1C:24}{pause:12}だいたいは そんな感じで{br}{c1C:33}{pause:13}うまくいきますって{narrow}、{c1C:40}{pause:0E}{wide}はい{pause:5A}{narrow}、{c1C:44}{pause:0A}大丈夫{wide}！{wait}{end}",
   "max": 87,
   "kind": "text",
-  "en": "God and human, maybe, |but in the end it's just a man and a woman. |That's more or less how it goes, |so it'll all work out. |Yep, |you'll be fine!",
+  "en": "One's a god and one's human, |but they're still a man and a woman. |Things like that |usually work themselves out, you know. |Yep, |you'll be fine!",
   "status": "done",
   "notes": ""
  },
@@ -917,7 +917,7 @@
   "jp": "{clear}{pause:0E}どの{c1C:03}{pause:0A}神様と{c1C:09}{pause:0E}交わるか {c1C:12}{pause:11}迷ったら{br}時間が 惜しいです{narrow}、{br}{c1C:29}{pause:0A}{wide}この際 {c1C:30}{pause:15}顔で決めちゃいましょ！{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "Which |god |should you pair up with? |If you can't decide, you're wasting precious time. |So why not |just pick by looks!",
+  "en": "Which |god |should you pair up with? |If you can't decide, there's no time to lose. |Let's just |pick by looks!",
   "status": "done",
   "notes": ""
  },

@@ -43,7 +43,7 @@
   "jp": "{color:0D}{c06}状態　{c06}装備{br}{c06} 術 　{c06}道具{br}{c06}陣形　{c06}予定{br}{c06}設定　{c06}帰還{end}",
   "max": 49,
   "kind": "text",
-  "en": "{color:0D}{c06}Status       {c06}Equip\\n{c06}Spells       {c06}Items\\n{c06}Formation  {c06}Plans\\n{c06}Settings    {c06}Return",
+  "en": "{color:0D}{c06}Status       {c06}Equip\\n{c06}Spells       {c06}Items\\n{c06}Formation  {c06}Schedule\\n{c06}Settings    {c06}Return",
   "status": "done",
   "notes": ""
  },
@@ -1073,7 +1073,7 @@
   "jp": "{pause:E0}『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "The 'Clan Leader's Ring' is the mark of the <clan> clan's leader! It can't be taken off until the day a new leader takes over.",
+  "en": "The 'Clan Leader's Ring' marks the leader of the <clan> house! It can't be removed until a new leader takes over.",
   "status": "done",
   "notes": ""
  },
@@ -1097,7 +1097,7 @@
   "jp": "周囲の敵の動きが しばらく混乱{end}",
   "max": 21,
   "kind": "text",
-  "en": "Confuses nearby enemies' movements for a while",
+  "en": "Makes nearby enemies move erratically for a while",
   "status": "done",
   "notes": ""
  },
@@ -1121,7 +1121,7 @@
   "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効にする{end}",
   "max": 25,
   "kind": "text",
-  "en": "Disables the traps on nearby treasure chests and the like",
+  "en": "Disables nearby traps, including those on treasure chests",
   "status": "done",
   "notes": ""
  },
@@ -1934,7 +1934,7 @@
   "jp": "　前列後列の 変更指示を{br}○{kata}ボタン{hira}で お願いします{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": " Please use the ○ button to give your orders for the front and back rows.",
+  "en": " Press ○ to move members between the Front Row and Back Row.",
   "status": "done",
   "notes": ""
  },
@@ -2126,7 +2126,7 @@
   "jp": "{br}周囲の宝箱などの{kata}ワナ{hira}が 無効に∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "The traps on nearby treasure chests and the like are disabled!!",
+  "en": "Nearby traps, including those on treasure chests, are disabled!!",
   "status": "done",
   "notes": ""
  },
@@ -2162,7 +2162,7 @@
   "jp": "{br}最寄りの進入口まで 瞬時撤退∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "Instant withdrawal to the nearest entrance!!",
+  "en": "You retreat instantly to the nearest entrance!!",
   "status": "done",
   "notes": ""
  },
@@ -2222,7 +2222,7 @@
   "jp": "{br}今月の経過時間が 過去へ逆流∥{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "The time spent this month flows back into the past!!",
+  "en": "Time rewinds within the current month!!",
   "status": "done",
   "notes": ""
  },
@@ -2558,7 +2558,7 @@
   "jp": "{br}周囲の宝箱などの{kata}ワナ{hira}が 無効に∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "The traps on nearby treasure chests and the like are disabled!!",
+  "en": "Nearby traps, including those on treasure chests, are disabled!!",
   "status": "done",
   "notes": ""
  },
@@ -2666,7 +2666,7 @@
   "jp": "全員の体力{narrow}、万全∥{br}{wide}これ以上の回復は できません{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": "Everyone's HP is in perfect shape!! No further recovery is possible",
+  "en": "Everyone's at full HP!! No further healing is possible.",
   "status": "done",
   "notes": ""
  },
@@ -2678,7 +2678,7 @@
   "jp": "全員とも正常∥{br}状態に 憂いなし∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "Everyone's normal!! Not a thing wrong with anyone's condition!!",
+  "en": "Everyone's fine!! No status ailments to cure!!",
   "status": "done",
   "notes": ""
  },
@@ -2702,7 +2702,7 @@
   "jp": "周囲の敵の動きが しばらく混乱{end}",
   "max": 21,
   "kind": "text",
-  "en": "Confuses nearby enemies' movements for a while",
+  "en": "Makes nearby enemies move erratically for a while",
   "status": "done",
   "notes": ""
  },
@@ -2762,7 +2762,7 @@
   "jp": "仲間の移動速度を しばらく大増加{end}",
   "max": 25,
   "kind": "text",
-  "en": "Greatly raises the party's speed for a while",
+  "en": "Greatly raises movement speed for a while",
   "status": "done",
   "notes": ""
  },
@@ -3010,7 +3010,7 @@
   "jp": "{br}相場品”{c14}”精算{end}",
   "max": 14,
   "kind": "text",
-  "en": "Settlement of market goods \"<s>\"",
+  "en": "Market settlement for \"<s>\"",
   "status": "done",
   "notes": ""
  }

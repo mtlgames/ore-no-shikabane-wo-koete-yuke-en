@@ -223,7 +223,7 @@
   "jp": "　{c06}心自慢{br}　{c06}技自慢{br}　{c06}体自慢{br}　{c06}他自慢{end}",
   "max": 35,
   "kind": "text",
-  "en": " {c06}Top Heart\\n {c06}Top Mind\\n {c06}Top Body\\n {c06}Other Tops",
+  "en": " {c06}Top Heart\\n {c06}Top Mind\\n {c06}Top Body\\n {c06}Other Bests",
   "status": "done",
   "notes": ""
  },
@@ -377,7 +377,7 @@
   "jp": "%6d回{end}",
   "max": 5,
   "kind": "text",
-  "en": "%6d times",
+  "en": "No.: %6d",
   "status": "done",
   "notes": ""
  },
@@ -401,7 +401,7 @@
   "jp": "%3d人{end}",
   "max": 5,
   "kind": "text",
-  "en": "%3d children",
+  "en": "Kids: %3d",
   "status": "done",
   "notes": ""
  },
@@ -1049,7 +1049,7 @@
   "jp": "絵師をたらし{br}込んで{narrow}、自分{wide}の{br}姿絵だけ派手な{br}黄と桃の着物に{br}描かせた女狐が{br}いるらしいわよ{narrow}。{end}",
   "max": 66,
   "kind": "text",
-  "en": "A vixen wooed the artist: only her portrait has a loud yellow-pink robe, I hear.",
+  "en": "Some vixen sweet-talked the artist: only her portrait has a loud yellow and pink robe, I hear.",
   "status": "done",
   "notes": ""
  },
@@ -1085,7 +1085,7 @@
   "jp": "元祖！ 京美人{end}",
   "max": 12,
   "kind": "text",
-  "en": "#1 Kyoto Beauty!",
+  "en": "Original Capital Belle!",
   "status": "done",
   "notes": ""
  },
@@ -1097,7 +1097,7 @@
   "jp": "商売柄{narrow}、半日{wide}は{br}鏡に向かう{narrow}。{br}近{wide}ごろ自分の{br}素顔が思い出せ{br}なくなった{sj}…{br}不便はない{kata}ヨ{narrow}。{end}",
   "max": 67,
   "kind": "text",
-  "en": "I'm at the mirror half the day for work. I forget my bare face now... No bother.",
+  "en": "Half my day's at the mirror. It's the job. I can't recall my bare face lately... No great loss.",
   "status": "done",
   "notes": ""
  },
@@ -1193,7 +1193,7 @@
   "jp": "振り向いた{br}この角度なら{br}女っぽく肩幅が{br}狭く見えるの{narrow}、{br}{wide}それに{kata}ノド仏{hira}も{br}目立たないし{narrow}。{end}",
   "max": 61,
   "kind": "text",
-  "en": "At this angle my shoulders look slim, like a lady's. My Adam's apple hides, too.",
+  "en": "When I look back like this, my shoulders look dainty. You hardly notice my Adam's apple, either.",
   "status": "done",
   "notes": ""
  },
@@ -1241,7 +1241,7 @@
   "jp": "{kata}ネギ{hira}を刻む音で{br}目を覚ます{narrow}。{br}台所{wide}に{narrow}１２歳{wide}の{br}美少年の背中{sj}…{br}それが私の夢{narrow}。{br}（１３歳{wide}でも可！{narrow}）{end}",
   "max": 74,
   "kind": "text",
-  "en": "The sound of leeks being chopped wakes me. My son, 12, is making breakfast... That is my dream. (13 will do, too!)",
+  "en": "I wake to the sound of leeks being chopped. In the kitchen, the back of a handsome boy of 12... That's my dream. (13 will do, too!)",
   "status": "done",
   "notes": ""
  },
@@ -1337,7 +1337,7 @@
   "jp": "胸で箸を飛ばす{br}遊びをお座敷で{br}やってたら{kata}サ{narrow}、{br}客{hira}{wide}の額に{kata}ブスリ{narrow}。{br}{hira}{wide}あ{kata}ン{hira}ときは{br}{kata}チョイ焦{hira}ったね{narrow}。{end}",
   "max": 69,
   "kind": "text",
-  "en": "I was flicking chopsticks off my chest at a party. Stabbed a client's brow. Bit of a panic!",
+  "en": "I was launching chopsticks with my chest at a party. One stuck right in a guest's forehead. Had me worried for a second!",
   "status": "done",
   "notes": ""
  },
@@ -1385,7 +1385,7 @@
   "jp": "ごめん{kata}ネ！{br}今虫歯{hira}が痛くて{br}おまけに２週間{br}お通じなくて{kata}ェ{narrow}。{br}{hira}{wide}なわけなんで{narrow}、{br}笑顔{wide}は今度{kata}ネ！{end}",
   "max": 66,
   "kind": "text",
-  "en": "Sorry! I've a toothache and haven't 'gone' in 2 weeks. I'll smile next time!",
+  "en": "Sorry! I've got a toothache and haven't 'gone' in 2 weeks. I'll smile next time!",
   "status": "done",
   "notes": ""
  },
@@ -1577,7 +1577,7 @@
   "jp": "私の趣味は{br}お人形作り{narrow}。{br}{kata}{wide}ワラ{hira}を束ねて{br}人型にして{kata}ェ{narrow}、{br}{wide}５寸釘{hira}を打てば{br}できあがり{kata}ィ！{end}",
   "max": 64,
   "kind": "text",
-  "en": "My hobby is making dolls. Tie straw into a body, hammer in a 5-inch nail, all done!",
+  "en": "My hobby is making dolls. Tie straw into a body, hammer in a 6-inch nail, all done!",
   "status": "done",
   "notes": ""
  },
@@ -1625,7 +1625,7 @@
   "jp": "満月の夜は{br}おなかが減る{narrow}。{br}手当{wide}たり次第に{br}食べて満月より{br}丸い顔になる{narrow}。{br}{wide}こんな私{kata}スキ？{end}",
   "max": 64,
   "kind": "text",
-  "en": "Full moons make me hungry. I eat and eat till my face beats the moon. Like me?",
+  "en": "Full moons make me hungry. I eat everything in sight till my face is rounder than the moon. Like me?",
   "status": "done",
   "notes": ""
  },
@@ -1673,7 +1673,7 @@
   "jp": "北観音太夫って{br}私の{kata}ニセモノ{narrow}。{br}{hira}{wide}いつもあぐらを{br}かいて{narrow}、鼻{wide}を{br}ほじって食べ{sj}…{br}噂ですけどね{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "Kita Kannon Dayu is a fake me. Sits like a man, picks her nose, eats it... I hear.",
+  "en": "Kita Kannon Dayu's a cheap copy of me. Sits cross-legged, picks her nose and eats it... So I hear.",
   "status": "done",
   "notes": ""
  },
@@ -1709,7 +1709,7 @@
   "jp": "本家！ 京美人{end}",
   "max": 12,
   "kind": "text",
-  "en": "True Kyoto Belle!",
+  "en": "Genuine Capital Belle!",
   "status": "done",
   "notes": ""
  },
@@ -1721,7 +1721,7 @@
   "jp": "泣くたび増える{br}右の頬の泣き{br}{kata}ボクロ{hira}が嫌い{narrow}。{br}{wide}いつの間にか{br}右を向く癖が{br}ついちゃった{narrow}。{end}",
   "max": 59,
   "kind": "text",
-  "en": "I hate my right cheek's tear moles. Each cry adds one. Now I always turn right.",
+  "en": "Every time I cry, I get another mole under my right eye. I hate it. Now I always turn right.",
   "status": "done",
   "notes": ""
  },
@@ -1769,7 +1769,7 @@
   "jp": "私の十八番は{br}かなり捨て身！{br}{kata}ゲップ{hira}で歌を{br}うたっちゃう{narrow}。{br}通人{wide}と耳の遠い{br}方には大{kata}ウケ！{end}",
   "max": 63,
   "kind": "text",
-  "en": "My best act is daring! I burp whole songs. Snobs and the half-deaf love it!",
+  "en": "My specialty takes nerve! I burp whole songs. Connoisseurs and the hard of hearing love it!",
   "status": "done",
   "notes": ""
  },
@@ -1817,7 +1817,7 @@
   "jp": "先斗町の角に{br}ある松の木に{br}昇るのが好き{narrow}。{br}北山{wide}の向こうに{br}故郷の村が{sj}…{sj}…{br}見えないんだ{kata}ナ{narrow}。{end}",
   "max": 67,
   "kind": "text",
-  "en": "I like to climb a pine in Pontocho. Past Kitayama, my home village... can't be seen.",
+  "en": "I like climbing the pine on the corner in Pontocho. My village beyond Kitayama... Still can't see it.",
   "status": "done",
   "notes": ""
  },
@@ -1865,7 +1865,7 @@
   "jp": "今でもときどき{br}{kata}オネショ{hira}する{narrow}。{br}{wide}でも「こんなに{br}濡れちゃった」{br}で{narrow}、客{wide}は喜ぶ{narrow}。{br}男{wide}って{kata}バカ{hira}だ{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "Even at my age I wet the bed. I say \"I'm all wet\" and clients love it. Men are fools.",
+  "en": "I still wet the bed sometimes. I say \"Look how wet I am!\" and my clients love it. Men are idiots.",
   "status": "done",
   "notes": ""
  },
@@ -1913,7 +1913,7 @@
   "jp": "すごく悪いこと{br}一杯してきた{sj}…{br}頭を丸めろって{br}言われたけど{narrow}、{br}{kata}{wide}ツル頭{hira}で～す！{br}で{narrow}、{wide}ごまかせた{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "I did lots of awful things... Told to shave my head, I said \"I'm bald!\" Got away with it.",
+  "en": "I've done some awful things... They told me to shave my head. \"Already baaald!\" Got away with it.",
   "status": "done",
   "notes": ""
  },
@@ -2057,7 +2057,7 @@
   "jp": "黒潮{kata}ニ乗ッテ{br}{narrow}２３日、命懸{wide}ケデ{br}日本キマシタ{narrow}。{br}夢{wide}ニマデ見タ{br}ウタマロ{hira}さん{narrow}、{br}早{kata}{wide}ク会イタイネ{narrow}。{end}",
   "max": 69,
   "kind": "text",
-  "en": "Black Current 23 days, risk life, I come Japan. Dream man Utamaro, meet soon.",
+  "en": "I ride Black Current 23 days, risk life to reach Japan. I dream of Utamaro-san. Want to meet him soon!",
   "status": "done",
   "notes": ""
  },

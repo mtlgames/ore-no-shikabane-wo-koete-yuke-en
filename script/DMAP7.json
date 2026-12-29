@@ -214,7 +214,7 @@
   "jp": "敵を一掃∥ 完全勝利∥{end}",
   "max": 20,
   "kind": "text",
-  "en": "All slain!! Total victory!!",
+  "en": "All enemies slain!! Total victory!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0000F8"
@@ -643,7 +643,7 @@
   "jp": "太刀風五郎・雷電五郎{end}",
   "max": 19,
   "kind": "text",
-  "en": "Tachikaze & Raiden Goro",
+  "en": "Tachikaze Goro & Raiden Goro",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000290"
@@ -847,7 +847,7 @@
   "jp": "先頭のキャラをリーダーにします。{lf}{end}",
   "max": 33,
   "kind": "sjis",
-  "en": "First one becomes leader.",
+  "en": "The first member leads.",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0004A4"
@@ -1227,7 +1227,7 @@
   "jp": "風鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "Wind Oni",
+  "en": "Air Oni",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000594"
@@ -2783,7 +2783,7 @@
   "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "The 'Clan Leader's Ring' is the mark of the <clan> clan's leader! It can't be taken off until the day a new leader takes over.",
+  "en": "The 'Clan Leader's Ring' marks the leader of the <clan> house! It can't be removed until a new leader takes over.",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000A20"
@@ -3661,7 +3661,7 @@
   "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
   "max": 27,
   "kind": "text",
-  "en": "Ancestral blow (1 a raid)",
+  "en": "Ancestral blow (once per raid)",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000D6C"
@@ -3700,7 +3700,7 @@
   "jp": "{c06}勝ち{br}{c06}{narrow}ＨＰ１{br}{c06}負{wide}け{br}{c06}親神{br}{c06}復活{br}{c06}{kata}パス{br}{c06}逃{hira}げ{end}",
   "max": 39,
   "kind": "text",
-  "en": "{c06}Win\\n{c06}HP 1\\n{c06}Lose\\n{c06}God Parent\\n{c06}Revive\\n{c06}Pass\\n{c06}Flee",
+  "en": "{c06}Win\\n{c06}HP 1\\n{c06}Lose\\n{c06}Parent God\\n{c06}Revive\\n{c06}Pass\\n{c06}Flee",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000DC4"
@@ -3828,7 +3828,7 @@
   "jp": "“気”を溜めて 攻守の力を増加{end}",
   "max": 23,
   "kind": "text",
-  "en": "Ki: attack and defense up",
+  "en": "Builds up ki to raise attack and defense",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000EE4"
@@ -3841,7 +3841,7 @@
   "jp": "自陣への攻撃を 無効に{end}",
   "max": 17,
   "kind": "text",
-  "en": "Nullify attacks on party",
+  "en": "Negates attacks on the party",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000EFC"
@@ -3867,7 +3867,7 @@
   "jp": "自分への攻撃を 無効に{end}",
   "max": 17,
   "kind": "text",
-  "en": "Nullify attacks on self",
+  "en": "Negates attacks on the user",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000F20"
@@ -3945,7 +3945,7 @@
   "jp": "{c14}に 混乱{kata}ダメージ{end}",
   "max": 12,
   "kind": "text",
-  "en": "Deals confusing damage to <s>",
+  "en": "Damages and confuses <s>",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000F78"
@@ -3958,7 +3958,7 @@
   "jp": "{c14}に 気絶{kata}ダメージ{end}",
   "max": 12,
   "kind": "text",
-  "en": "Deals stunning damage to <s>",
+  "en": "Damages and stuns <s>",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000F88"
@@ -4010,7 +4010,7 @@
   "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
   "max": 21,
   "kind": "text",
-  "en": "Poison: lasting damage",
+  "en": "Poisoned blade deals damage over time",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000FC4"
@@ -4140,7 +4140,7 @@
   "jp": "{c14}に 即座に報復{end}",
   "max": 12,
   "kind": "text",
-  "en": "Takes instant revenge on <s>",
+  "en": "Immediately retaliates against <s>",
   "status": "done",
   "notes": "",
   "same": "DMAP1_00106C"
@@ -4374,7 +4374,7 @@
   "jp": "の 昇天蹴り{end}",
   "max": 9,
   "kind": "text",
-  "en": "kicks to high heaven",
+  "en": "delivers a sky-high kick",
   "status": "done",
   "notes": "",
   "same": "DMAP1_00138C"
@@ -4543,7 +4543,7 @@
   "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "<s> falls back to the back row",
+  "en": "<s> moves to the back row",
   "status": "done",
   "notes": "",
   "same": "DMAP1_001510"
@@ -5810,7 +5810,7 @@
   "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "The seal on the spells of <s> is broken",
+  "en": "The spell seal on <s> wears off",
   "status": "done",
   "notes": "",
   "same": "DMAP1_001F88"
@@ -7131,7 +7131,7 @@
   "jp": "{clear}{wait}戦利品決定{end}",
   "max": 12,
   "kind": "text",
-  "en": "{page}Loot decided",
+  "en": "{page}Loot determined",
   "status": "done",
   "notes": "",
   "same": "DMAP1_002F10"
@@ -7573,7 +7573,7 @@
   "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
   "max": 20,
   "kind": "text",
-  "en": "{y:98}Free in travel bag   <n:2>",
+  "en": "{y:98}Travel bag space   <n:2>",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003160"
@@ -7623,7 +7623,7 @@
   "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "The spells of <s> are sealed",
+  "en": "<s>'s spells are sealed",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003200"
@@ -7869,7 +7869,7 @@
   "jp": "全部の技{end}",
   "max": 7,
   "kind": "text",
-  "en": "All Mind",
+  "en": "Every Mind stat",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0032E0"
@@ -8061,7 +8061,7 @@
   "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "\"<s>\" goes on! Enemies take fire damage!",
+  "en": "\"<s>\" continues! Enemies take fire damage!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003404"
@@ -8215,7 +8215,7 @@
   "jp": "{clear}{c14}の くさい息！{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "<s> lets out a stinking breath!",
+  "en": "<s> breathes out a foul stench!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003544"
@@ -8228,7 +8228,7 @@
   "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "<s> lands a hip attack!!",
+  "en": "<s> uses a hip attack!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003550"
@@ -8357,7 +8357,7 @@
   "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "The true form of <s> is revealed!",
+  "en": "<s> reveals their true form!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0035E0"
@@ -9291,7 +9291,7 @@
   "jp": "{clear}『{c14}』を 奪取！{br}だが携帯袋は満杯{narrow}、何{wide}か捨てますか？{br}{c14}{end}",
   "max": 42,
   "kind": "text",
-  "en": "Seized '<s>'! But the travel bag is full. Throw something away? <s>",
+  "en": "You seize '<s>'! But the travel bag is full. Throw something away? <s>",
   "status": "done",
   "notes": "",
   "same": "DMAP1_066CEC"
@@ -9315,7 +9315,7 @@
   "jp": "{clear}『{c14}』を 投げ捨てた！{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "Threw away '<s>'!",
+  "en": "You throw away '<s>'!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_066D2C"
@@ -10008,7 +10008,7 @@
   "jp": "{y:08}{c14}{color:03}「{c13:00}月終了{narrow}、{wide}ご指示を！」{pop}{br}{color:0D}{y:20}{x:05}{c06}討伐続行時の体調変化{br}{x:05}{c06}　　　京へ帰還{br}{x:05}{c06}　　 討伐を続行{end}",
   "max": 83,
   "kind": "text",
-  "en": "{y:08}<s>{color:03} \"Month <n:0> is over. Orders?\"{pop}\\n{color:0D}{y:20}{x:05}{c06}Health If Raid Continues\\n{x:05}{c06} Return to the Capital\\n{x:05}{c06} Continue the Raid",
+  "en": "{y:08}<s>{color:03} \"Month <n:0> is over. Orders?\"{pop}\\n{color:0D}{y:20}{x:05}{c06}Health Changes if Raid Continues\\n{x:05}{c06} Return to the Capital\\n{x:05}{c06} Continue the Raid",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0672BC"
@@ -10044,7 +10044,7 @@
   "jp": "討伐続行は 不可能{narrow}、{br}今{wide}すぐ帰還命令を！{wait}{end}",
   "max": 35,
   "kind": "text",
-  "en": "The raid can't go on. Order a return at once!",
+  "en": "The raid can't go on. Order the party back at once!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_067320"
@@ -10057,7 +10057,7 @@
   "jp": "白骨城は 今月で消滅します{end}",
   "max": 20,
   "kind": "text",
-  "en": "Hakkotsu's final month",
+  "en": "Hakkotsu vanishes this month",
   "status": "done",
   "notes": "",
   "same": "DMAP1_067344"
@@ -10083,7 +10083,7 @@
   "jp": "{c14}{br}討伐の続行は できません{br}「帰還」してください{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "<s> The raid cannot continue. Please choose \"Return\"",
+  "en": "<s>. The raid cannot continue. Please choose \"Return\"",
   "status": "done",
   "notes": "",
   "same": "DMAP1_067374"
@@ -11458,7 +11458,7 @@
   "jp": "あかんへ゛え{end}",
   "max": 6,
   "kind": "text",
-  "en": "Akanbei",
+  "en": "Akanbe",
   "status": "done",
   "notes": ""
  },

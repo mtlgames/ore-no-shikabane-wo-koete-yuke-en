@@ -37,13 +37,13 @@ BOXES = {
     "shop-type": (80, 9, True), "shop-tab": (96, 9, True), "fund": (80, 1, True), "money": (160, 9, True),
     "key-command": (40, 9, True),  # 24 px of text; the cursor's 16 sit left of the rail
  "key-grid": (256, 9, True), "key-label": (24, 1, True),
-    "name-prompt": (112, 1, True), "surname": (52, 1, True), "member": (52, 1, True), "tree": (52, 1, True),
+    "name-prompt": (112, 1, True), "surname": (70, 1, True), "member": (54, 1, True), "tree": (70, 1, True),
     "roster": (72, 1, True), "roster-info": (96, 9, True), "god": (128, 1, True), "status": (68, 9, True),
     "field-status": (240, 9, True), "inventory": (84, 1, True), "equipment": (84, 1, True), "skill": (96, 1, True),
     "bag": (64, 9, True), "bag-tab": (208, 9, True), "sort": (48, 9, True), "transfer": (64, 9, True),
     "detail-name": (84, 1, True), "reading": (192, 1, True), "effect": (288, 1, True), "album-title": (128, 2, True),
     "album-list": (80, 1, True), "album-slot": (64, 1, True), "location": (112, 1, True), "list": (128, 1, True),
-    "encounter": (240, 9, True), "battle-name": (52, 1, True), "target": (120, 1, True), "loot": (84, 1, True),
+    "encounter": (240, 9, True), "battle-name": (54, 1, True), "target": (120, 1, True), "loot": (84, 1, True),
     "battle-text": (240, 2, True), "battle-command": (72, 9, True), "enemy": (114, 1, True), "spell": (66, 1, True),
 }
 
@@ -95,8 +95,10 @@ def allowance(token):
     """Pixels to reserve for something the game fills in."""
     if token == "<s>" or token.startswith("%") and token.endswith("s"):
         return 72
-    if token == "<clan>" or token.startswith("<name"):
-        return 52
+    if token == "<clan>":
+        return 70  # Shichihonmatsu, the longest surname on offer
+    if token.startswith("<name"):
+        return 54
     if token.startswith("<n:"):
         return 6 * int(NUMBER.get(token[3:-1], token[3:-1]))
     if token.startswith("%") and token[-1] in "dDiuxX":

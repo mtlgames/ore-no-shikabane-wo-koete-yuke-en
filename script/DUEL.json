@@ -210,7 +210,7 @@
   "jp": "敵を一掃∥ 完全勝利∥{end}",
   "max": 20,
   "kind": "text",
-  "en": "All slain!! Total victory!!",
+  "en": "All enemies slain!! Total victory!!",
   "status": "done",
   "notes": ""
  },
@@ -380,7 +380,7 @@
   "jp": "先頭のキャラをリーダーにします。{lf}{end}",
   "max": 33,
   "kind": "sjis",
-  "en": "First one becomes leader.",
+  "en": "The first member leads.",
   "status": "done",
   "notes": ""
  },
@@ -720,7 +720,7 @@
   "jp": "風鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "Wind Oni",
+  "en": "Air Oni",
   "status": "done",
   "notes": ""
  },
@@ -2262,7 +2262,7 @@
   "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "The 'Clan Leader's Ring' is the mark of the <clan> clan's leader! It can't be taken off until the day a new leader takes over.",
+  "en": "The 'Clan Leader's Ring' marks the leader of the <clan> house! It can't be removed until a new leader takes over.",
   "status": "done",
   "notes": ""
  },
@@ -3061,7 +3061,7 @@
   "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
   "max": 27,
   "kind": "text",
-  "en": "Ancestral blow (1 a raid)",
+  "en": "Ancestral blow (once per raid)",
   "status": "done",
   "notes": ""
  },
@@ -3359,7 +3359,7 @@
   "jp": "“気”を溜めて 攻守の力を増加{end}",
   "max": 23,
   "kind": "text",
-  "en": "Ki: attack and defense up",
+  "en": "Builds up ki to raise attack and defense",
   "status": "done",
   "notes": ""
  },
@@ -3371,7 +3371,7 @@
   "jp": "自陣への攻撃に 迎撃の構え{end}",
   "max": 20,
   "kind": "text",
-  "en": "Set to counter for party",
+  "en": "Ready to counter attacks on the party",
   "status": "done",
   "notes": ""
  },
@@ -3395,7 +3395,7 @@
   "jp": "自分への攻撃に 迎撃の構え{end}",
   "max": 20,
   "kind": "text",
-  "en": "Set to counter for self",
+  "en": "Ready to counter attacks on self",
   "status": "done",
   "notes": ""
  },
@@ -3467,7 +3467,7 @@
   "jp": "{c14}に 混乱{kata}ダメージ{end}",
   "max": 12,
   "kind": "text",
-  "en": "Deals confusing damage to <s>",
+  "en": "Damages and confuses <s>",
   "status": "done",
   "notes": ""
  },
@@ -3479,7 +3479,7 @@
   "jp": "{c14}に 気絶{kata}ダメージ{end}",
   "max": 12,
   "kind": "text",
-  "en": "Deals stunning damage to <s>",
+  "en": "Damages and stuns <s>",
   "status": "done",
   "notes": ""
  },
@@ -3527,7 +3527,7 @@
   "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
   "max": 21,
   "kind": "text",
-  "en": "Poison: lasting damage",
+  "en": "Poisoned blade deals damage over time",
   "status": "done",
   "notes": ""
  },
@@ -3551,7 +3551,7 @@
   "jp": "{c14}を 素早く２度なぎ払う{end}",
   "max": 16,
   "kind": "text",
-  "en": "Swiftly mows down <s> twice over",
+  "en": "Makes two quick sweeping strikes at <s>",
   "status": "done",
   "notes": ""
  },
@@ -3647,7 +3647,7 @@
   "jp": "{c14}に 即座に報復{end}",
   "max": 12,
   "kind": "text",
-  "en": "Takes instant revenge on <s>",
+  "en": "Immediately retaliates against <s>",
   "status": "done",
   "notes": ""
  },
@@ -3887,7 +3887,7 @@
   "jp": "の 昇天蹴り{end}",
   "max": 9,
   "kind": "text",
-  "en": "kicks to high heaven",
+  "en": "delivers a sky-high kick",
   "status": "done",
   "notes": ""
  },
@@ -4043,7 +4043,7 @@
   "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "<s> falls back to the back row",
+  "en": "<s> moves to the back row",
   "status": "done",
   "notes": ""
  },
@@ -5168,7 +5168,7 @@
   "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "The seal on the spells of <s> is broken",
+  "en": "The spell seal on <s> wears off",
   "status": "done",
   "notes": ""
  },
@@ -6195,7 +6195,7 @@
   "jp": "{clear}{wait}戦利品決定{end}",
   "max": 12,
   "kind": "text",
-  "en": "{page}Loot decided",
+  "en": "{page}Loot determined",
   "status": "done",
   "notes": ""
  },
@@ -6613,7 +6613,7 @@
   "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
   "max": 20,
   "kind": "text",
-  "en": "{y:98}Free in travel bag   <n:2>",
+  "en": "{y:98}Travel bag space   <n:2>",
   "status": "done",
   "notes": ""
  },
@@ -6671,7 +6671,7 @@
   "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "The spells of <s> are sealed",
+  "en": "<s>'s spells are sealed",
   "status": "done",
   "notes": ""
  },
@@ -6897,7 +6897,7 @@
   "jp": "全部の技{end}",
   "max": 7,
   "kind": "text",
-  "en": "All Mind",
+  "en": "Every Mind stat",
   "status": "done",
   "notes": ""
  },
@@ -7135,7 +7135,7 @@
   "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "\"<s>\" goes on! Enemies take fire damage!",
+  "en": "\"<s>\" continues! Enemies take fire damage!",
   "status": "done",
   "notes": ""
  },
@@ -7279,7 +7279,7 @@
   "jp": "{clear}{c14}の くさい息！{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "<s> lets out a stinking breath!",
+  "en": "<s> breathes out a foul stench!",
   "status": "done",
   "notes": ""
  },
@@ -7291,7 +7291,7 @@
   "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "<s> lands a hip attack!!",
+  "en": "<s> uses a hip attack!!",
   "status": "done",
   "notes": ""
  },
@@ -7399,7 +7399,7 @@
   "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "The true form of <s> is revealed!",
+  "en": "<s> reveals their true form!",
   "status": "done",
   "notes": ""
  },
@@ -7707,7 +7707,7 @@
   "jp": "{clear}{pause:E0}α{kata}データ{hira}の読み込みを{br}完了しました{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "The data has finished loading.",
+  "en": "Loading complete.",
   "status": "done",
   "notes": ""
  },
@@ -7779,7 +7779,7 @@
   "jp": "{clear}え～っと{narrow}、{kata}{wide}スロット{c13:00}{hira}の{kata}カード{hira}は{br}{c13:00}代目{c14}様率いる {c14}家の{br}記録と お見受けしますが{sj}…{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "Ummm, the card in Slot <n:0> looks to me like the records of Generation <n:0>, <s>-sama, and the <s> house, but...",
+  "en": "Ummm, the card in Slot <n:0> shows Generation <n:0>, with <s>-sama leading the <s> house...",
   "status": "done",
   "notes": ""
  },
@@ -7791,7 +7791,7 @@
   "jp": "{clear}最初からやるのも 面倒くさいですし{br}養子の送り先は この家でいいです{kata}ネ？{br}{c14}{end}",
   "max": 49,
   "kind": "text",
-  "en": "Starting all over again would be such a pain, so shall we adopt this house as the place to send the child? <s>",
+  "en": "Starting all over would be such a pain! This is the house adopting the child, right? <s>",
   "status": "done",
   "notes": ""
  },
@@ -7839,7 +7839,7 @@
   "jp": "{clear}お気をしっかりもって 跡継ぎの{br}{kata}メモリーカード{hira}を 差してください{br}{c14}{end}",
   "max": 41,
   "kind": "text",
-  "en": "Please be strong, and insert a Memory Card to succeed it. <s>",
+  "en": "Stay strong! Please insert the late Memory Card's heir. <s>",
   "status": "done",
   "notes": ""
  },
@@ -7911,7 +7911,7 @@
   "jp": "{clear}{pause:E0}αこの面子で対戦を始めます{br}{c14}{end}",
   "max": 24,
   "kind": "text",
-  "en": "The match will begin with these members. <s>",
+  "en": "We'll start the match with this lineup. <s>",
   "status": "done",
   "notes": ""
  },
@@ -8317,7 +8317,7 @@
   "jp": "　前列後列の 変更指示を{br}○{kata}ボタン{hira}で お願いします{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": " Please use the ○ button to give your orders for the front and back rows.",
+  "en": " Press ○ to move members between the Front Row and Back Row.",
   "status": "done",
   "notes": ""
  },
@@ -8425,7 +8425,7 @@
   "jp": "{pause:E0}『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "The 'Clan Leader's Ring' is the mark of the <clan> clan's leader! It can't be taken off until the day a new leader takes over.",
+  "en": "The 'Clan Leader's Ring' marks the leader of the <clan> house! It can't be removed until a new leader takes over.",
   "status": "done",
   "notes": ""
  },
@@ -8449,7 +8449,7 @@
   "jp": "出撃隊を ご指名ください！{br}{x:0C}最大４名です{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "Name your raiding party!\\n{x:0C}Four at most",
+  "en": "Choose your raiding party!\\n{x:0C}Up to four members",
   "status": "done",
   "notes": ""
  },
@@ -8701,7 +8701,7 @@
   "jp": "{clear}{pause:E0}{c14}様は 鋭意訓練中！{br}実戦部隊への 編入は{br}{c13:00}月を 予定してまーす{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "<s>-sama is hard at work training! We're planning on a transfer to the fighting force in month <n:0>!",
+  "en": "<s>-sama is training hard! They'll be joining the fighting force in month <n:0>!",
   "status": "done",
   "notes": ""
  },
@@ -11617,7 +11617,7 @@
   "jp": "周囲の敵の動きが しばらく混乱{end}",
   "max": 21,
   "kind": "text",
-  "en": "Confuses nearby enemies' movements for a while",
+  "en": "Makes nearby enemies move erratically for a while",
   "status": "done",
   "notes": ""
  },
@@ -11677,7 +11677,7 @@
   "jp": "仲間の移動速度を しばらく大増加{end}",
   "max": 25,
   "kind": "text",
-  "en": "Greatly raises the party's speed for a while",
+  "en": "Greatly raises movement speed for a while",
   "status": "done",
   "notes": ""
  },

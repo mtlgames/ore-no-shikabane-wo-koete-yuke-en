@@ -1,0 +1,18 @@
+id	reason
+INFO_0003CC	<clan> and <name:81> are looked up by code, not by position, so Western order (D1) is safe
+INFO_000804	<clan> and <name:81> are looked up by code, not by position, so Western order (D1) is safe
+KOSIN_0005EC	<clan> is looked up by code; the two <s> keep their order
+MAIN_00885C	<clan> is looked up by code; there is one <s>
+DMAP1_088048	the fuller name does not fit the 112 px place label
+INFO_000418	the fuller wording does not fit the 80 px album line; "Leader No." says the same
+MAIN_0091A0	September is one pixel too wide for the month cell; Sept. is the standard short form
+MAIN2_00A58C	the skill name with "no" does not fit the 128 px list line
+MAIN2_00A5F4	the skill name with "no" does not fit the 128 px list line
+MAIN2_00A6A0	the skill name with "no" does not fit the 128 px list line
+SCPS_100_004B64	the longer name does not fit the 84 px item cell
+SCPS_100_051FE4	the longer name does not fit the skill cell beside a family member's name
+SCPS_100_051FF4	the longer name does not fit the skill cell beside a family member's name
+MAIN_00999C	the quoted form does not fit; "Bag" and "Storage" are the same two choices
+MAIN_011594	the fuller question does not fit the 184 px prompt
+SCPS_100_0059B8	the longer names do not fit the 84 px item cell; a naginata is a pole weapon
+MAIN_00DD44	the longer spelling does not fit the 54 px name cell; Matsuhiko is a common reading of the same kind

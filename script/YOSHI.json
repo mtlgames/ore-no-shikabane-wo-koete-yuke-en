@@ -31,7 +31,7 @@
   "jp": "{clear}{pause:E0}まずは{narrow}すろっと１{wide}の {narrow}ろーど{wide}からです{narrow}、{br}めもりーかーど{wide}に さわらないように{br}しばし ご歓談くださいませ{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "First comes loading from Slot 1. Please don't touch the Memory Card, and do enjoy a little chat for the moment",
+  "en": "First, I shall load the data from Slot 1. Please refrain from touching the Memory Card and mingle among yourselves.",
   "status": "done",
   "notes": ""
  },
@@ -223,7 +223,7 @@
   "jp": "{clear}{pause:E0}比叡に伝わる 子秘移{narrow}（こぴー）{wide}の{br}転生術を用いますから 大丈夫{narrow}、{br}万事{kata}{wide}バーン{hira}と{kata}ォ！ {hira}お任せください{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "We use the art of rebirth handed down on Mt. Hiei, the \"Kopii,\" so it's fine! Leave it all to me, with a BANG!",
+  "en": "Don't worry! We use Mt. Hiei's secret art of rebirth, the \"Child Copy\" technique! Leave it all to me, with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -281,7 +281,7 @@
   "jp": "{clear}現在{narrow}すろっと{c13:00}{wide}の {narrow}げーむでーた{wide}は{br}{c13:00}代目{c14}様率いる {c14}家{narrow}、{br}{wide}と お見受けいたしますが{sj}…{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "The game data in Slot <n:0> now appears to be Generation <n:0>, <s>-sama leading the <s> house, if I'm not mistaken...",
+  "en": "Let's see... Slot <n:0> now holds the data for Generation <n:0>, with <s>-sama leading the <s> house. Have I got that right?",
   "status": "done",
   "notes": ""
  },
@@ -293,7 +293,7 @@
   "jp": "{clear}最初からやるのも 面倒くさいですし{kata}ィ{br}養子{hira}の送り先は この家でいいです{kata}ネ？{br}{c14}{end}",
   "max": 52,
   "kind": "text",
-  "en": "Starting all over would be a pain, sooo is this house okay as the place to send your adoptee?\\n<s>",
+  "en": "Starting all over would be a pain, sooo shall we send the adoptee to this house?\\n<s>",
   "status": "done",
   "notes": ""
  },
@@ -557,7 +557,7 @@
   "jp": "{clear}{pause:E0}だって{kata}ズル{hira}する人{narrow}、多{wide}い{kata}ン{hira}だもん{sj}…{br}てことで{kata}ェ{narrow}、趣旨{hira}{wide}をご理解のうえ{br}ご了承くださいませ{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "Because sooo many people cheat, you know... So please understand the reason and accept it",
+  "en": "Because sooo many people cheat, you know... Sooo, we kindly ask for your understanding and cooperation.",
   "status": "done",
   "notes": ""
  },
@@ -569,7 +569,7 @@
   "jp": "{clear}{pause:E0}{c14}様と 瓜ふたつの方が{br}{c14}家にも いらっしゃいます{br}養子を送ることは できません{kata}ネ{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "The <s>-sama we'd send has a spitting image in the <s> house already. We can't do the adoption, I'm afraid",
+  "en": "The spitting image of <s>-sama already lives in the <s> house. I'm afraid we can't do the adoption.",
   "status": "done",
   "notes": ""
  },
@@ -605,7 +605,7 @@
   "jp": "{clear}{pause:E0}既に {c14}家の歴史書は{br}いっぱいに なっています{br}養子の受け入れは できません{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "The <s> house's history book is already full. It can't take in an adoptee",
+  "en": "The <s> house's history book is already full. The family can't take in an adoptee.",
   "status": "done",
   "notes": ""
  },
@@ -653,7 +653,7 @@
   "jp": "{clear}{pause:E0}{c14}様の消息が 途絶えました{sj}…{br}{narrow}こぴー{wide}に 失敗したようです{br}今一度 やり直してくださいませ{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "We've lost all word of <s>-sama... It seems the copying failed. Please do it over once more",
+  "en": "We've lost contact with <s>-sama... It seems the copy failed. Please try again.",
   "status": "done",
   "notes": ""
  },
@@ -725,7 +725,7 @@
   "jp": "{clear}{pause:E0}続きまして {narrow}すろっと２{wide}の{narrow}ろーど{wide}です{br}お祈りを 捧げつつ{br}今しばらく お待ちください{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "Next comes loading Slot 2. Keep offering up your prayers, and please wait a little while longer",
+  "en": "I shall now load the data from Slot 2. Please continue your prayers and wait just a little longer.",
   "status": "done",
   "notes": ""
  },
@@ -737,7 +737,7 @@
   "jp": "{clear}{pause:E0}はい{kata}ッ{narrow}、{hira}{wide}お祈り終わり{kata}ィ！{br}氏神様{hira}も 降臨されたご様子ですし{kata}ィ{br}バーン{hira}と{kata}ォ！ 分社{hira}に移りまーす{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "Riiight, prayers over! Looks like the clan god has come down to us, too, so let's move to the branch shrine, with a BANG!",
+  "en": "Riiight, prayers over! Looks like the clan god's come down to us, too, so let's set up that branch shrine with a BANG!",
   "status": "done",
   "notes": ""
  },
@@ -917,7 +917,7 @@
   "jp": "{clear}{pause:E0}もっと身近な例では あちこちの{br}結婚式場の かわいい祠にお住まいの{br}出雲や伊勢の神様たちも 分社です{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "Closer to home, the gods of Izumo and Ise who live in those cute little shrines at wedding halls everywhere are branch shrines, too",
+  "en": "Closer to home, you know those cute little shrines to the gods of Izumo and Ise at wedding halls everywhere? Those are branch shrines, too!",
   "status": "done",
   "notes": ""
  },
@@ -929,7 +929,7 @@
   "jp": "{clear}{pause:E0}つまり“分社”は平たく言えば{narrow}、{br}人気爆発{wide}の神様の分身に ご近所まで{br}お引っ越し いただく{kata}コト！{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "So to put it plainly, a \"branch shrine\" is when you ask the double of a smash-hit god to move into your neighborhood!",
+  "en": "So basically, setting up a \"branch shrine\" means asking a wildly popular god to send a double to live in your neighborhood!",
   "status": "done",
   "notes": ""
  },
@@ -1011,7 +1011,7 @@
   "jp": "{clear}現在{narrow}すろっと{c13:00}{wide}の {narrow}げーむでーた{wide}は{br}{c13:00}代目{c14}様率いる {c14}家{narrow}、{br}{wide}と お見受けいたしますが{sj}…{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "The game data in Slot <n:0> now appears to be Generation <n:0>, <s>-sama leading the <s> house, if I'm not mistaken...",
+  "en": "Let's see... Slot <n:0> now holds the data for Generation <n:0>, with <s>-sama leading the <s> house. Have I got that right?",
   "status": "done",
   "notes": ""
  },
@@ -1023,7 +1023,7 @@
   "jp": "{clear}この際 細かい{kata}コト{hira}には目をつぶって{br}氏神様をこの家に あげちゃいますか？{br}{c14}{end}",
   "max": 48,
   "kind": "text",
-  "en": "Let's close our eyes to the little details for now. Will you give this house a clan god?\\n<s>",
+  "en": "How about we overlook the little details this once and give this house a clan god?\\n<s>",
   "status": "done",
   "notes": ""
  },
@@ -1263,7 +1263,7 @@
   "jp": "{clear}{pause:E0}朱点童子の 呪いでしょうか{sj}…{br}{narrow}こぴー{wide}に 失敗しました{br}今一度 やり直してくださいませ{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "Could it be Shuten Doji's curse...? The copying failed. Please do it over once more",
+  "en": "Could it be Shuten Doji's curse...? The copy failed. Please try again.",
   "status": "done",
   "notes": ""
  },

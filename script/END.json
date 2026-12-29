@@ -451,7 +451,7 @@
   "jp": "　　しかし {c14} {c14}は{br}　いまだ 自分の真の力を知らず{br}その使命にも 目覚めてはいない{sj}…{end}",
   "max": 53,
   "kind": "text",
-  "en": " <s> <s>\\n still doesn't know their true power,\\nand has yet to wake to the mission...",
+  "en": " But <s> <s>\\n still knows nothing of their true power\\nor what they were born to do...",
   "status": "done",
   "notes": ""
  },
@@ -678,7 +678,7 @@
   "jp": "{br}{narrow}{c13:00}回{c14}{wide}の選考試合で{c14}{end}",
   "max": 19,
   "kind": "text",
-  "en": "No. <n:0>, <s> tournament: <s>",
+  "en": "Selection Tournament <n:0> (<s>): <s>",
   "status": "done",
   "notes": ""
  },
@@ -724,7 +724,7 @@
   "jp": "{clear}{pause:E0}{kata}クリア{hira}のお祝いに 開発{kata}スタッフ{hira}から{br}ささやかな {kata}プレゼント{hira}があります{br}{kata}メモ{hira}のご用意を！{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "To celebrate your clearing the game, there's a little present from the development staff. Get something to write with!",
+  "en": "You beat the game! The developers have a little present for you. Grab a pen and paper!",
   "status": "done",
   "notes": ""
  },
@@ -736,7 +736,7 @@
   "jp": "{clear}{pause:E0}{kata}タイトル画面{hira}で「Ｒ１ →Ｌ１ →Ｒ２{br} →Ｌ２ →{kata}スタート」{br}{hira}この順番で {kata}ボタン{hira}を押してください{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "On the title screen, press \"R1 → L1 → R2 → L2 → Start\", with the buttons in that order.",
+  "en": "On the title screen, press these buttons in order: R1 → L1 → R2 → L2 → Start.",
   "status": "done",
   "notes": ""
  },
@@ -760,7 +760,7 @@
   "jp": "{clear}{pause:E0}（{kata}クリア前{hira}の お友だちには{br}友情を壊さないためにも 当分は{br}内緒にしておいて ください{kata}ネ）{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "(As for your friends who haven't cleared it yet, do keep it a secret for now, so it doesn't wreck your friendship, okay?)",
+  "en": "(If your friends haven't beaten the game yet, keep this a secret for now... if you want to stay friends, that is!)",
   "status": "done",
   "notes": ""
  },
@@ -914,7 +914,7 @@
   "jp": "{pause:E0}{c1C:05}{pause:1D}がんばって{kata}ネ、{c1C:0F}{name:80}{name:81}様ッ！{c1C:1D}{br} {br}{x:06}{c1C:24}{pause:15}{hira}あなたの歴史は{c1C:2D} いつだって{c1C:3D}{br}{x:04}{pause:30}あなたから {c1C:43}始まるんだから！{c1C:4E}{br} {br}{x:0C}{c1C:53}{pause:0C}明日を{c1C:5A}{pause:15}{kata}バーン{pause:15}{hira}と{kata}ォ！{c1C:69}{br}{x:14}{pause:30}信{hira}じましょ！{end}",
   "max": 123,
   "kind": "text",
-  "en": "Do your best, |<clan> <name:81>-sama!|\\n \\n{x:06}|Your history| always, always|\\n{x:04}begins |with you, you know!|\\n \\n{x:0C}|Let's believe |with a BANG!|\\n{x:14}in tomorrow!",
+  "en": "You can do it, |<clan> <name:81>-sama!|\\n \\n{x:06}|Your history| will always|\\n{x:04}begin |with you!|\\n \\n{x:0C}|Tomorrow! |BANG!|\\n{x:14}Let's believe in it!",
   "status": "done",
   "notes": ""
  },
@@ -1627,7 +1627,7 @@
   "jp": "{narrow}{x:02}{narrow}みゅーじっくぷろぐらむ{end}",
   "max": 15,
   "kind": "text",
-  "en": "{x:02}Music Program",
+  "en": "{x:02}Music Programming",
   "status": "done",
   "notes": ""
  },
@@ -2806,7 +2806,7 @@
   "jp": "{narrow}{x:02}{narrow}あにめーしょん監督{end}",
   "max": 15,
   "kind": "text",
-  "en": "{x:02}Anime Director",
+  "en": "{x:02}Animation Director",
   "status": "done",
   "notes": ""
  },
@@ -2867,7 +2867,7 @@
   "jp": "{narrow}{x:02}{narrow}（さぶきゃら（芸者）でざいん）{end}",
   "max": 21,
   "kind": "text",
-  "en": "{x:02}(Side Character (Geisha) Design)",
+  "en": "{x:02}(Supporting Character Design - Geisha)",
   "status": "done",
   "notes": ""
  },
@@ -3047,7 +3047,7 @@
   "jp": "{narrow}{x:02}制作管理{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:02}Production Control",
+  "en": "{x:02}Production Management",
   "status": "done",
   "notes": ""
  },
@@ -3434,7 +3434,7 @@
   "jp": "{narrow}{x:02}{narrow}（ぷらんにんぐ・ぱーと）{end}",
   "max": 16,
   "kind": "text",
-  "en": "{x:02}(Planning Part)",
+  "en": "{x:02}(Planning Team)",
   "status": "done",
   "notes": ""
  },
@@ -3446,7 +3446,7 @@
   "jp": "{narrow}{x:02}神様{kata}クリンナップ{end}",
   "max": 14,
   "kind": "text",
-  "en": "{x:02}God Cleanup",
+  "en": "{x:02}God Artwork Cleanup",
   "status": "done",
   "notes": ""
  },
@@ -3496,7 +3496,7 @@
   "jp": "{narrow}{x:02}{narrow}（でざいん・ぱーと）{end}",
   "max": 14,
   "kind": "text",
-  "en": "{x:02}(Design Part)",
+  "en": "{x:02}(Design Team)",
   "status": "done",
   "notes": ""
  },
@@ -3520,7 +3520,7 @@
   "jp": "{narrow}{x:02}{narrow}まっぷ一枚絵加工{end}",
   "max": 17,
   "kind": "text",
-  "en": "{x:02}Map Picture Editing",
+  "en": "{x:02}Map Illustration Editing",
   "status": "done",
   "notes": ""
  },
@@ -3668,7 +3668,7 @@
   "jp": "{narrow}{x:02}戦闘{narrow}ぷれいやーきゃら{end}",
   "max": 16,
   "kind": "text",
-  "en": "{x:02}Battle Player Characters",
+  "en": "{x:02}Player Characters in Battle",
   "status": "done",
   "notes": ""
  },
@@ -3872,7 +3872,7 @@
   "jp": "{narrow}{x:02}{narrow}（ぐらふぃっく・ぱーと）{end}",
   "max": 16,
   "kind": "text",
-  "en": "{x:02}(Graphics Part)",
+  "en": "{x:02}(Graphics Team)",
   "status": "done",
   "notes": ""
  },
@@ -4042,7 +4042,7 @@
   "jp": "{narrow}{x:02}{narrow}（ぷろぐらむ・ぱーと）{end}",
   "max": 15,
   "kind": "text",
-  "en": "{x:02}(Program Part)",
+  "en": "{x:02}(Programming Team)",
   "status": "done",
   "notes": ""
  },
