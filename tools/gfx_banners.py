@@ -32,7 +32,35 @@ def cloth(canvas):
     return out
 
 
+def cells(columns, width, top, count):
+    """`count` cells of width x 24 in an atlas of `columns` a row, from row `top` down."""
+    return [(i % columns * width, top + i // columns * 24) for i in range(count)]
+
+
+# The tournament title card is one sprite a Japanese character, placed edge to edge: nine 32x24 across the top (x 16..304)
+# and four 40x24 across the bottom (x 80..240). Each English line is drawn as one strip, then cut into those cells.
+STRIPS = {288: (32, cells(4, 32, 0, 4) + cells(3, 32, 24, 3) + cells(2, 32, 48, 2)),
+          160: (40, cells(2, 40, 72, 4))}
+
+
+def title_card(image, rows):
+    from PIL import Image
+    canvas = np.zeros((image.height, image.width, 3))
+    for row in rows:
+        if not row["text"]:
+            continue
+        width = int(row["box"].split(",")[2])
+        strip = np.zeros((24, width, 3))
+        gfx.step(strip, row)
+        cell, places = STRIPS[width]
+        for i, (x, y) in enumerate(places):
+            canvas[y:y + 24, x:x + cell] = strip[:, i * cell:(i + 1) * cell]
+    return Image.fromarray(np.clip(np.round(canvas), 0, 255).astype(np.uint8), "RGB")
+
+
 def draw(name, image, rows):
+    if name == "tournament":
+        return title_card(image, rows)
     if name != "calls":
         return strokes.draw(name, image, rows)
     from PIL import Image

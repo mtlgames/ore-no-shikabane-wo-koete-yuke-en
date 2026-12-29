@@ -82,6 +82,8 @@ groups looked through by eye in `gfx.py compare`). The findings are exceptions, 
 - `town/*`, `maps/*`, `dungeons/*`, `command/growth`, `frames/*`, `labels/sale`, `screens/*`, `shops/*`: the Japanese
   strokes run into the artwork around them (rects stop at the plate), or a group's own `draw` rebuilds art behind the
   letters, so a few pixels outside the rects change.
+- `banners/tournament`: its rows are virtual 288 and 160 px strips cut into sprite cells (`gfx_banners.title_card`), so
+  `borders.py` sees ink outside its rects.
 - `frames/japan`: two half-hidden kana of the patterned paper at the lower left stay; they are background art.
 
 ## Movies and voice

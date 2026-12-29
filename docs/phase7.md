@@ -51,7 +51,9 @@
 - [x] `MARS.STR`, the boot logo sting: its Japanese design credit is re-encoded in English (`tools/marsmovie.py`,
   frames 14-49). `ALOGO.STR` holds only the kept Alfa System watermark (D13).
 - [x] Redraw borders: `tools/borders.py`, exceptions in `docs/re/graphics.md` §Redraw borders.
-- [ ] Look on screen: tournament title, title-menu labels (button glyph space on Status and Switch: seen, fine).
+- [x] Look on screen: tournament title (each sprite shows one cell of a 32 or 40 px strip: redrawn as two lines cut
+  into those cells, `gfx_banners.title_card`; seen), title-menu labels (seen, legible; thin at this size), button glyph
+  space on Status and Switch (seen, fine).
 - [x] Writes outside the allowed ranges: `tools/writes.py` (in the phase check). It found text written into
   `DUEL.DAT`, `GOZEN.DAT` and `OPEN.DAT`, which had also pointed those modules' banks at the wrong place.
 - [x] Remaining kana in the compact alphabet on screen (rows with no `en`): none reachable. The shown rows without
