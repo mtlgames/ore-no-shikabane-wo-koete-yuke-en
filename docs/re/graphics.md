@@ -66,20 +66,18 @@ and why. `tools/phase6_check.py` fails when a row has none or a picture belongs 
 | Element effect kanji | 風 土 水 火, gold and blue | `ORE1/EFF08.DAT` 0x2b7c..0x4e54 (4bpp) | 1 | `labels/wind1` `labels/earth1` `labels/water1` `labels/fire1` `labels/fire2` `labels/wind2` `labels/water2` `labels/earth2` |
 | Month dial | 一二三四五六七八九十月 | `ORE1/DMAP1.BIN` 0x83b18 (4bpp) | 9 | Roman numerals, which stack as the kanji do (X over II is 12): `labels/month` |
 | Title logo | 俺の屍を越えてゆけ (title screen) | `ORE3/TITLE.BIN` 0x1b7e4 (4bpp) | 1 | kept: ruling D5, no official English logo exists |
+| Battle status words | 封 眠 毒 混 回避 狙 逃封 | `ORE1/BTBG_D*.DAT` 0x3d400 | 28 | `effects/status` |
+| Dungeon warnings | 注意 警戒 危険 | `ORE1/DMAP*.BIN` 0x8661c | 9 | `effects/warnings` |
+| Status effect frames | 封 混 眠 | `ORE1/EFF09.DAT` 0x5428 | 1 | `effects/frames` |
+| Nine-character charm | 臨兵闘者皆陣列在前 | `ORE1/EFF05.DAT` 0x340 | 1 | romaji (D21): `effects/stones` |
+| Stat spell kanji | 攻守速避 and 29 more in three sizes | `ORE1/EFF08.DAT` 0xa8 | 1 | `effects/words` |
+| Rock carving | 復讐を遂げる日まで安らかに眠るなかれ | `ORE1/DMAP1B.DAT` 0x62e0 | 1 | `effects/rock` |
+| Signpost | 血の池地獄 / 針山地獄 | `ORE1/DMAP9.BIN` 0x9ddac | 1 | `effects/sign` |
 
 The first sweep rendered every image as 8bpp, so 4bpp lettering looked like noise. `tools/sweep4.py` renders the
 16-colour ones, and with `--grey` the 1,018 images with no palette of their own (40 sheets, all looked through on
-2026-12-30). That found these, all 4bpp greys, redrawn as group `effects` (`tools/gfx_effects.py`):
-
-| Element | Japanese | Where | Picture |
-|---|---|---|---|
-| Battle status words | 封 眠 毒 混 回避 狙 逃封 | `ORE1/BTBG_D*.DAT` 0x3d400 (28 copies) | `effects/status` |
-| Dungeon warnings | 注意 警戒 危険 | `ORE1/DMAP*.BIN` 0x8661c | `effects/warnings` |
-| Status effect frames | 封 混 眠 | `ORE1/EFF09.DAT` 0x5428 | `effects/frames` |
-| Nine-character charm | 臨兵闘者皆陣列在前 | `ORE1/EFF05.DAT` 0x340 | `effects/stones` (romaji, D21) |
-| Stat spell kanji | 攻守速避 and 29 more in three sizes | `ORE1/EFF08.DAT` 0xa8 | `effects/words` |
-| Rock carving | 復讐を遂げる日まで安らかに眠るなかれ | `ORE1/DMAP1B.DAT` 0x62e0 | `effects/rock` |
-| Signpost | 血の池地獄 / 針山地獄 | `ORE1/DMAP9.BIN` 0x9ddac | `effects/sign` |
+2026-12-30). That found 4bpp greys still in Japanese, redrawn as group `effects` (`tools/gfx_effects.py`); their rows
+are in the survey table above.
 
 Kept as they are (seen in the same sweep): seed letters and the three-character mark under one (`DMAP3B`/`3C`,
 unreadable), a plaque of three brush strokes (`DMAP4` 0xd4828) and the writing on a grave post (`DMAP6` 0x98688),

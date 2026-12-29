@@ -79,7 +79,24 @@ panel_wrap:
 @@other:
     j space_wrap
     nop
+
+; The 16x16 routine uploads whole 4 px words from x / 4: after proportional text it overwrote up to 3 px of the last
+; letter or digit. Start a full-width glyph on the next word instead (all-Japanese lines are always on one).
+; Stands in for its line-fit call; a0, a1 = 16.
+wide_align:
+    lw v0, 0x11B0(gp)           ; the window
+    nop
+    lhu v1, 0x24(v0)            ; cursor x
+    nop
+    addiu v1, v1, 3
+    srl v1, v1, 2
+    sll v1, v1, 2
+    j 0x8001AF24
+    sh v1, 0x24(v0)
 .endarea
+
+.org 0x8001B5E8                 ; the 16x16 routine's line-fit call
+    jal wide_align
 
 .org 0x80017B30                 ; the dispatcher's module load
     jal load_hook

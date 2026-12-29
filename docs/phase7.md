@@ -5,7 +5,7 @@
 - [x] Room for the longer text: stubs and per-module banks (`tools/textbank.py`, `tools/asm/bank.asm`).
 - [x] Proportional font and every redrawn picture but the credits and print plates go into the build (`tools/insert.py`).
 - [x] Home command menu: window widened to 176 px (`insert.WINDOWS`), seen on screen.
-- [ ] Look at every other menu for wrapped rows like the one the command menu had. Also fixed: the errand's equip
+- [x] Look at every other menu for wrapped rows like the one the command menu had. Also fixed: the errand's equip
   report (one item a line, six rows), the load prompt. To compose a row for its real window, add it to
   `wider-cells.tsv` under the first id that holds its Japanese (`batches.index()`).
   Clan → member → Gear ("Equip Gear") was broken (names wrapped in 96 px cells) and is fixed and seen: slots and
@@ -16,8 +16,10 @@
   was padded, so entries below it couldn't be selected: errand Sell, the Clan menu's Prepare..Rearrange; `engtext`
   pads every line and pins columns with `{x:NN}`, `tests/test_cursor.py`); sortie party pop-up (window 232 px,
   narrow row); Profile/Prepare/Pick Items/Equip Best; errand sell categories, list and bag/storehouse count;
-  Spells with its training-goal panel; the clinic. Left: Rearrange, the Union rite's own lists, the spell grid's
-  name colours (dark on dark in the shot: compare with the Japanese), the buy list again since the cursor fix.
+  Spells with its training-goal panel; the clinic.
+  Also done (2026-12-30): Rearrange (its stat panel wrapped: `{x:24}Speed`), the Union popup ("List of Gods" takes
+  the narrow font), the rite's member and god lists, the shop's buy list and compare strip (`Atk`/`Def`/`Spd`, D22).
+  The spell grid's dim names are the original's colours (seen on the Japanese disc with `work/qa/p7/jp.mcd`).
 - [x] Typing speed: `{pause:NN}` is a rate, and it was scaled the wrong way (`engtext.faster`).
 - [x] Save and load: the card header's title stays Japanese (`textbank.CARD`); a Japanese disc's save loads.
 - [x] Card header: the campaign title is the family name in full-width letters (`bank.asm`'s `card_name`); the game
@@ -50,7 +52,9 @@
 - [ ] Stat panels: columns and header grids moved for word labels. The status screen is done; the other `panel` rows
   (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
   longer wraps them or fails on their width, so each needs looking at on screen. Done since: the status screen's
-  Heart/Mind/Body by element table (`engtext.aptitudes`, seen).
+  Heart/Mind/Body by element table (`engtext.aptitudes`, seen). Seen since and right: the member stat panel
+  (Rearrange), the training-goal table (Spells), the Equip Gear stats, the battle panel. Left: the `X→Y` change rows
+  (`CMDMOD` `HP <n>→<n> ... {x:1E}Speed`), which training or a month's end shows.
 - [x] Dungeon loot reel (dungeon1 warp, keys `up up`): names take the narrow font (`insert.reel_names`), "Camphor
   Domaru" seen whole. The slot shows about 84 px and cannot widen (three span the screen): 22 of 626 item names are
   longer still ("Octagonal Side-Sickle Spear", 131 px) and are clipped there; see status "Waiting on the user".
@@ -101,6 +105,9 @@
     `PATCHES`). Still to check: the sell list, and the clan roster `KOSIN_00075C` (age column at x 64 after a
     cursor; 105 of 955 given names are over 48 px);
   - battle setup (developer screen): `Halberdier` touches `Dancer`.
+  All 57 warps were looked through again on 2026-12-30 after the wide-glyph alignment: nothing new (the developer
+  screen stays). Left here: the clan roster `KOSIN_00075C` and the hunt for other Japanese byte counts before a
+  window call.
 - [x] New-game birth date: a space after the era.
 - [x] The campaign title on the new game's fire screen: it was a column of Shift-JIS glyphs (English showed as white
   blocks); now one centred line (`insert.fire_title`). The memory card header takes the family name (D20), not the

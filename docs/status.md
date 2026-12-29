@@ -2,7 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit and check, in progress. Phases 0 through 6 passed on 2026-12-29. Open items are the boxes
+- **Phase:** 7. Insert, fit and check, in progress.
+- **Latest (2026-12-30, unattended 6):** menu-wrap box closed (Rearrange's stat panel, the Union popup, the shop's
+  compare strip fixed). A full-width glyph now starts on a 4 px word, so it no longer cuts the letter or digit before
+  it (`bank.asm`'s `wide_align`). The `effects` pictures are in the survey table (phase 6's check had been failing on
+  them). Phase 6's check, tests, `writes.py` and all 57 warps pass. Five boxes of `docs/phase7.md` are open.
+  For a Japanese comparison of a real save use `SAV=work/qa/p7/jp.mcd DISC=...`: the English save never finishes
+  loading on the Japanese disc. `explore.py` scene `save` needs about 30 `circle`s to get past a first-time talk. Phases 0 through 6 passed on 2026-12-29. Open items are the boxes
   in `docs/phase7.md` and `docs/polish.md`; the check is `tools/phase7_check.py`.
 - **Build:** `tools/build.py` makes the English disc in `build/` (smoke passes; all 56 warps boot). The whole script
   goes in through stubs and per-module text banks (`docs/re/english.md` §Room, `tools/textbank.py`,
@@ -90,8 +96,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   circle x7 (waits of 600) ends on the Trade errand menu. That save predates the name entry patch, so its 5-letter
   name shows a white box: not a fault of the present build. Never `--state-in` a state made by an older build to
   check a code change: the module in RAM is the old one.
-- **Engine limit found:** a full-width glyph drawn right after English text cuts up to 3 px off the last letter (the
-  16x16 path does not merge `vwf.asm`'s carry). Patched where seen (the equip report's `！`).
 - **Polish:** closed on 2026-12-29: real faults fixed, the rest ticked unchanged, all 31 chapters pass on the present
   text, phase 6's check and `tools/writes.py` pass. If a later text change makes `review.py verdicts` add lines, tick
   them without changing the text (no suffix on the line, or the next run adds it again) unless one is a real fault.

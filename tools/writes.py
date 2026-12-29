@@ -26,7 +26,7 @@ import vwf
 ROOT = Path(__file__).resolve().parents[1]
 DISC, DAT = ROOT / "work/disc", ROOT / "work/dat"
 # code and tables the hooks replace, as addresses: tools/asm/vwf.asm and tools/asm/bank.asm
-EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB94, 8), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x80017B30, 4),
+EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB94, 8), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x8001B5E8, 4), (0x80017B30, 4),
             (0x8001DD34, 4), (0x8002ACF0, 8), (0x80049E6C, 35 * 32), (0x80011994 + 4 * 0x1D, 4),
             (textbank.CARD_NAME, textbank.VARIANTS * 32), (textbank.GLYPHS + vwf.BASE, textbank.VARIANTS * 2),
             (0x80049E6C - textbank.STORY * 32, textbank.STORY * 32),  # panel_wrap and its glyphs' list entries

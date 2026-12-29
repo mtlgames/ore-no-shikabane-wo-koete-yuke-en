@@ -120,7 +120,7 @@
   "jp": "{x:28}└{narrow}{c13:03}{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:28}Speed <n:3>",
+  "en": "{x:24}Speed <n:3>",
   "status": "done",
   "notes": "",
   "same": "CMDMOD_000104"

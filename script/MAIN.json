@@ -10195,7 +10195,7 @@
   "jp": "│{end}",
   "max": 2,
   "kind": "text",
-  "en": "Attack",
+  "en": "  Atk",
   "status": "done",
   "notes": ""
  },
@@ -10207,7 +10207,7 @@
   "jp": "┐{end}",
   "max": 2,
   "kind": "text",
-  "en": "Defense",
+  "en": "  Def",
   "status": "done",
   "notes": ""
  },
@@ -10219,7 +10219,7 @@
   "jp": "└{end}",
   "max": 2,
   "kind": "text",
-  "en": "Speed",
+  "en": "  Spd",
   "status": "done",
   "notes": ""
  },
@@ -36203,7 +36203,7 @@
   "jp": "{x:28}└{narrow}{c13:03}{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:28}Speed <n:3>",
+  "en": "{x:24}Speed <n:3>",
   "status": "done",
   "notes": ""
  },

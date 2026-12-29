@@ -33,7 +33,9 @@ KANJI = dict(zip("①②③④⑤⑥⑦─│┌┐┘└├┬┤┴┼━┃�
 NUMBER = {"0": 3}  # {c13:00} prints as many digits as it needs
 DEVELOPER = {"CMDMOD_000BC4", "CMDMOD_000CD8", "DMAP1_066A90", "SCPS_100_0BE5CC", "SCPS_100_0BE7E4"}
 # Fixed layouts whose columns are too close for the regular font, which no width check sees (seen on screen):
-NARROW = {"MAIN_0198EC"}  # sortie party: class and Vigor under four portraits, "Halberdier" ran into "Dancer"
+NARROW = {"MAIN_0198EC",  # sortie party: class and Vigor under four portraits, "Halberdier" ran into "Dancer"
+          "MAIN_009704", "KOSIN_000330",  # the union's popup: "List of Gods" wrapped after "God"
+          "MAIN_0098C4", "MAIN_0098C8", "MAIN_0098CC"}  # the shop's compare strip: 16 px past the L1 arrow (D22)
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
 DIALOGUE = (272, 3, False)
