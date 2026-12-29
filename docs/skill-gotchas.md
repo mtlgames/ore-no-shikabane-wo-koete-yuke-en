@@ -38,3 +38,4 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` (Story pass): recordings order the lines of a talk, not the plot. Find the flag of the big reveal and list which talks test it: that gives the chapters, with proof.
 - `references/translation.md` (Story pass): show a name and its reading together even when one was shown before, or the reviewer judges the reading alone.
 - `references/translation.md` (Review): before taking or refusing a finding about `<s>`, read what the code passes. One word for "child" printed as if it were a name was wrong in two lines and right in the one that was reported.
+- `references/graphics.md` (Survey): on PS1, render every image with a 16-colour palette as 4bpp too. An 8bpp-only sweep shows 4bpp lettering as noise: 24 Japanese pictures passed the survey and were only seen in the phase-7 shots.

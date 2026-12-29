@@ -44,5 +44,12 @@
   - storehouse and travel bag: item names overlap in the three columns;
   - (fixed, seen) settings: the sound value `モノラル` (`insert.SOUND`, a table the extractor misses);
   - status: `素質`, `状態` headings and a clipped line (`le`) above the class;
-  - dungeons: the month dial reads `四月` in kanji, compare with the graphics survey;
-  - title menu scrolls and the family tree banner `一族系図` are Japanese: compare with the graphics survey.
+  - (fixed, seen) dungeon month dial: Roman numerals (`gfx/labels.tsv`);
+  - (fixed, seen) title menu scrolls, family tree banner, status screen headings: 4bpp pictures the phase-6 survey
+    missed (`docs/re/graphics.md`, `tools/sweep4.py`);
+  - item shop and medicine list: a long name runs into the price column (`Thousand-Gold C 98`);
+  - battle setup (developer screen): `Halberdier` touches `Dancer`.
+- [ ] See the other new `labels` pictures on screen (sale banner, dungeon doors, records headings, winner stamps,
+  tournament title, art and teacher labels, spell lettering); no warp showed them yet.
+- [ ] Graphics with no palette of their own: about 1,000 images not looked through for 4bpp lettering
+  (`sweep4.py` skips them); find any left by dumping VRAM on screens that still read as Japanese.

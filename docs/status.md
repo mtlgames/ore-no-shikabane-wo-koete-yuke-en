@@ -19,6 +19,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done in phase 7 so far:** the dungeon location boxes show their full names (`bank.asm`'s `measure`,
   `insert.MEASURED` and `relabel`); the story-review polish was applied and every chapter reviewed again (phase 6's
   check passes on the present text).
+- **Done last session:** 24 Japanese pictures the phase-6 survey missed (all 4bpp; found by rendering 16-colour
+  images as 4bpp, `tools/sweep4.py`) are redrawn: `gfx/labels.tsv` and `title/scroll2`. Title menu, family tree banner,
+  status headings and month dial seen in the game; phase 6's check, `writes.py`, the tests and all 56 warps pass.
+  To find what drew something on screen: `emu.py --state-in` a warp state with `lua/probes/ppudump.lua`, then match
+  the VRAM bytes against the decompressed images (a state older than the build still runs the old code).
 - **Names (done):** family and member names are stored in the game's 6-byte fields (`docs/re/english.md` §Names), show
   in English in a new game, survive save and load, and head the memory card title. Warps still show the developers'
   hard-coded family (桝田, 省治 ...): test names with a real new game (route: title, new game, up then circle picks

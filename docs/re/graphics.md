@@ -49,13 +49,26 @@ and why. `tools/phase6_check.py` fails when a row has none or a picture belongs 
 | Company credit | (有)マーズ | `ORE3/END.BIN` 0x8ebc0 | 1 | `credits/*` |
 | End-credit title | 俺の屍を越えてゆけ スタッフロール | `ORE3/END.BIN` 0x49f8c | 1 | `credits/c083` |
 | End credits | about 316 strips of headings and names (English per D3) | `ORE3/END.BIN` 0x4c7e8..0x9235c | 6 | `credits/*` |
-| Title-menu scroll labels | small kanji atlas (開始 序章 歴史 養子 分社 ...) | `ORE3/INFO.BIN` 0x38eb4 (check `TITLE.BIN` for a second copy) | 1 | `title/scroll` |
+| Title-menu scroll labels | small kanji atlas (開始 序章 歴史 養子 分社 ...) | `ORE3/INFO.BIN` 0x38eb4 (8bpp); the title menu loads its own 4bpp atlas with two more columns (主題歌 やったネ), `ORE3/TITLE.BIN` 0x1e598 | 1 | `title/scroll` `title/scroll2` |
 | Boot cards | SCE, Contrail, MARS (ゲームデザイン・シナリオ 桝田省治), Alfa System | `ORE3/LOGO.DAT` 0x24..0x490c | 2 | `title/mars`; kept: the company logo is in English already (`title/alfa`) |
 | Opening narration | 5 text cards and the date/place card | `ORE3/OPEN.BIN` 0xa2900..0xa45e0 | 2 | `title/story*` `title/date` |
 | Now loading | 現在読み込み中 | `ORE3/TITLE.BIN` 0x5fae0 | 1 | `screens/loading` |
 | Game over | 遊戯終了 | `ORE3/TITLE.BIN` 0x603dc | 1 | `screens/gameover` |
 | Portrait cards | 24 ukiyo-e style cards with lettering | `ORECD/FACE.STD` (`timscan.py`) | 1 | `faces/*` |
-| Title logo | 俺の屍を越えてゆけ (title screen) | **source not located** | ? | kept: ruling D5, no official English logo exists |
+| Status headings, new badge | 状態 能力 素質; 新 | `ORE1/CMDMOD.BIN` 0x1ee88, 0x1f6ec (4bpp) | 5-6 | `labels/headings` `labels/new` |
+| Dungeon doors | 咒 封 | `ORE1/DMAP3E.DAT` 0x143e4 (4bpp) | 2 | `labels/doors` |
+| Record headings | 読み 体力 攻撃 防御 技力 敏速 戦勝 撃破数 得意技 | `ORE2/FIELD.BIN` 0x209c4 (4bpp) | 1 | `labels/records` |
+| Tournament title, winner | 朱点童子討伐選考; 優 勝 and their glows | `ORE2/GOZEN.BIN` 0xac0b0..0xb0148 (4bpp) | 2 | `labels/contest` `labels/win1` `labels/win2` `labels/glow1` `labels/glow2` |
+| Family tree banner | 一族系図 | `ORE2/KOSIN.BIN` 0x4730c (4bpp) | 1 | `labels/familytree` |
+| Art and teacher labels | 奥義; 指導者 訓練者 | `ORE2/MAIN.BIN` 0x9df6c, 0x9e254 (4bpp) | 1 | `labels/arts` `labels/teachers` |
+| Sale banner | 大売り出し 全品割引き 一二三四 | `ORE2/MAIN.BIN` 0xd54f0 (4bpp) | 2 | `labels/sale` |
+| Spell effect lettering | 地獄極楽炎 | `ORE1/EFF02.DAT` 0x7ac4 (4bpp) | 1 | `labels/flame` |
+| Element effect kanji | 風 土 水 火, gold and blue | `ORE1/EFF08.DAT` 0x2b7c..0x4e54 (4bpp) | 1 | `labels/wind1` `labels/earth1` `labels/water1` `labels/fire1` `labels/fire2` `labels/wind2` `labels/water2` `labels/earth2` |
+| Month dial | 一二三四五六七八九十月 | `ORE1/DMAP1.BIN` 0x83b18 (4bpp) | 9 | Roman numerals, which stack as the kanji do (X over II is 12): `labels/month` |
+| Title logo | 俺の屍を越えてゆけ (title screen) | `ORE3/TITLE.BIN` 0x1b7e4 (4bpp) | 1 | kept: ruling D5, no official English logo exists |
+
+The first sweep rendered every image as 8bpp, so 4bpp lettering looked like noise. `tools/sweep4.py` renders the
+16-colour ones; images with no palette of their own (about 1,000, mostly sprites) have not been looked through.
 
 Already English: `PUSH START BUTTON`, `GAME OVER`, the SCE and Contrail cards.
 
