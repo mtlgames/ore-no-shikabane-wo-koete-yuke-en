@@ -19,7 +19,7 @@ end
 -- the home command menu (four rows, three columns); the first pick of a command plays its explanation, so circle
 -- is pressed n times to get through it
 local function home(row, col, n)
-  return "800 -;6 cross;90 -;" ..rep("6 down;45 -", row) .. rep("6 right;45 -", col) .. rep("6 circle;200 -", n)
+  return "800 -;6 cross;90 -;" .. rep("6 down;45 -", row) .. rep("6 right;45 -", col) .. rep("6 circle;200 -", n)
 end
 
 -- name -> { dispatcher value (module index << 4 | entry; nil = stay in the title module), buttons }
