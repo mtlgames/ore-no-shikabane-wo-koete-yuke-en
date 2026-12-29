@@ -11,9 +11,20 @@ import vwf
 # Immediates of window sizes the game's code holds: (module, file offset, the original instruction, the new one)
 WINDOWS = [
     ("MAIN", 0x215D4, 0x24060070, 0x240600B0),  # home command menu: 112 -> 176 px wide
+    ("MAIN", 0x2C864, 0x24060090, 0x240600B0),  # medicine list, one column: 144 -> 176 px
+    ("MAIN", 0x2C83C, 0x24060120, 0x24060138),  # medicine list, two columns: 288 -> 312 px
     # the status screen's header (name, gender, age): 80 -> 96 px, up to the portrait
     *((name, at, 0x24060050, 0x24060060) for name, at in
       (("MAIN", 0x3A16C), ("CMDMOD", 0x6224), ("CMDMOD2", 0x6268), ("KOSIN", 0xDD70), ("YOSHI", 0x62F4))),
+]
+# Format strings and column jumps the code holds as data (rows with no text): (module, file offset, old, new).
+# {x:NN} is code 07, in 4 px units.
+PATCHES = [
+    # medicine row: the name in the narrow font (code 04 moved before it), so both columns hold the longest names
+    ("MAIN", 0xC264, b"\x14\x14\x06\x14\x14\x04\x13\x06", b"\x14\x14\x06\x04\x14\x14\x13\x06"),
+    ("MAIN", 0xC274, b"\x0d\x07\x26\0", b"\x0d\x07\x27\0"),  # second column: x 152 -> 156
+    ("MAIN", 0xC278, b"\x07\x16\0", b"\x07\x20\0"),  # first column's price: x 88 -> 128
+    ("MAIN", 0xC27C, b"\x07\x3c\0", b"\x07\x46\0"),  # second column's price: x 240 -> 280
 ]
 # The same header's format, a data row: name, column 16, gender. "Male" does not fit after column 16: the row takes the
 # narrow font (code 04, one byte of the padding after it) and column 15, past the longest names.
@@ -72,6 +83,14 @@ def sound_values(modules):
             raise ValueError("sound setting values not found")
         for data in hits:
             data[:] = data.replace(old, new)
+
+
+def patches(modules):
+    for name, at, old, new in PATCHES:
+        data = next(data for path, data in modules.items() if path.name == f"{name}.BIN")
+        if data[at:at + len(old)] != old:
+            raise ValueError(f"{name} {at:#x}: not the expected bytes")
+        data[at:at + len(new)] = new
 
 
 def status_header(modules):
@@ -161,6 +180,7 @@ def stage(exe, dat):
     widen(modules)
     relabel(modules)
     sound_values(modules)
+    patches(modules)
     status_header(modules)
     captions(modules, textbank.SYMBOLS)
     nameentry.patch(modules, textbank.SYMBOLS)

@@ -13298,7 +13298,7 @@
   "jp": "薬名　　　　 値段{end}",
   "max": 13,
   "kind": "text",
-  "en": "Medicine      Price",
+  "en": "Medicine                 Price",
   "status": "done",
   "notes": ""
  },
@@ -13310,7 +13310,7 @@
   "jp": "{y:00}{x:26}薬名　　　　 値段{end}",
   "max": 17,
   "kind": "text",
-  "en": "{y:00}{x:26}Medicine      Price",
+  "en": "{y:00}{x:26}Medicine                     Price",
   "status": "done",
   "notes": ""
  },

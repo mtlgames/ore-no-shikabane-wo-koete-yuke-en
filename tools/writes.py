@@ -82,6 +82,7 @@ def main():
                 out += [(setter, 44), (epilogue, 40), (delay, 4)]
             if key in nameentry.MODULES:
                 out += nameentry.places(key, data)
+            out += [(at, len(new)) for module, at, _, new in insert.PATCHES if module == key]
             return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]
 
         exe = DISC / "SCPS_100.74"
