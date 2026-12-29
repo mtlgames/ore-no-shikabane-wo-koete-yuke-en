@@ -550,7 +550,8 @@ title_centre:
     nop
 
 ; Stands in for the list widget's print of a two-column row (insert.item_lists): the game's format puts the second
-; cell at x 96, too close in the wide windows that hold item names now. a0 = format, a1, a2 = the two cells.
+; cell at x 96, too close in the wide windows that hold item names now, and names take the narrow font (the longest is
+; 131 px in it). a0 = format, a1, a2 = the two cells.
 list_print2:
     lw t0, 0x11B0(gp)           ; the window
     nop
@@ -563,8 +564,8 @@ list_print2:
 @@go:
     j 0x8001E418
     nop
-wide_row:                       ; the game's two-column row with the second cell at x 152
-    .byte 0x0E, 0x0D, 0x20, 0x06, 0x14, 0x07, 0x26, 0x20, 0x06, 0x14, 0
+wide_row:                       ; the game's two-column row, narrow (04), with the second cell at x 152
+    .byte 0x0E, 0x0D, 0x20, 0x06, 0x04, 0x14, 0x07, 0x26, 0x20, 0x06, 0x14, 0
 .align 4
 
 ; Word wrap at run time: the printer breaks a line between glyphs, and a value the game fills in can be longer than the

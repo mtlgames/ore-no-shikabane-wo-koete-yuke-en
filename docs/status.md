@@ -119,4 +119,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   while unfocused, and an unattended run must not take the desktop's focus. Headless input works.
 - **Waiting on the user:** nothing blocking. Question: the dungeon reward reel shows about 84 px of a name and 22
   item names are longer in the smallest font (e.g. "Octagonal Side-Sickle Spear"), so their tails are clipped there
-  (whole everywhere else they were seen). Default kept: full names, clipped in the reel only.
+  (whole everywhere else they were seen). Default kept: full names, clipped in the reel only. The status screen's gear
+  page has the same limit for three of them ("Octagonal Side-Sickle Spear", "Two-Inch Machine-Gun Fire",
+  "Thousand-Flame Buckshot"): their last letters lie under the technique's circles. Default kept: full names.

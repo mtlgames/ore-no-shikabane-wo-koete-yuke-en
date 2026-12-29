@@ -37,6 +37,7 @@ WINDOWS = [
     ("KOSIN", 0x17D4, 0x24060070, 0x24060080),  # family tree "<clan> House": 112 -> 128 px
     ("INFO", 0x1AD0, 0x24060080, 0x240600B0),  # album "<clan> Clan Records": 128 -> 176 px
     ("INFO", 0x2600, 0x24060080, 0x240600B0),  # album "<clan> Clan Photos"
+    ("INFO", 0x26C8, 0x240600A0, 0x240600E0),  # family photo page title, centred: 160 -> 224 px (up to 197 px)
     # family list rows: the age column moved past the longest names, 176 -> 184 px
     ("KOSIN", 0x339C, 0x240600B0, 0x240600B8),
     ("YOSHI", 0x20E4, 0x240600B0, 0x240600B8),

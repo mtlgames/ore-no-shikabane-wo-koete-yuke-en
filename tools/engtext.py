@@ -11,6 +11,7 @@ same form, and `compose(row, en)` gives jpcodec source notation for the build.
   <clan>     the family name; <name:XX> a family member's name
 """
 import json
+import os
 import re
 from functools import cache
 from pathlib import Path
@@ -38,7 +39,8 @@ NARROW = {"MAIN_0198EC",  # sortie party: class and Vigor under four portraits, 
           "MAIN_0098C4", "MAIN_0098C8", "MAIN_0098CC",  # the shop's compare strip: 16 px past the L1 arrow (D22)
           # the 96 px member cards: a name, then Vigor or Loyalty (D23; insert.PATCHES does the name and age rows)
           "MAIN_017334", "MAIN_017340", "CMDMOD_0004D0", "CMDMOD_0004DC", "CMDMOD2_0004D0", "CMDMOD2_0004DC",
-          "DUEL_0624B4", "DUEL_0624C0"}
+          "DUEL_0624B4", "DUEL_0624C0",
+          "INFO_0003CC"}  # family photo page title: 230 px for the longest names, 197 narrow, in a 224 px window
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
 DIALOGUE = (272, 3, False)
@@ -301,7 +303,8 @@ def mark_room(text, jp, narrow):
     """A full-width blank before a later cursor mark on a line is room for the pointer, which otherwise covers the
     entry before it ("Yes No"). The English gets the same 16 px a blank, unless the line would pass the Japanese's."""
     source, lines = LINE.split(jp), LINE.split(text)
-    if len(source) != len(lines):
+    # A menu of several such rows is set in columns (below), and its window has no room to spare.
+    if len(source) != len(lines) or sum(line.count("{c06}") > 1 for line in source) != 1:
         return text
     for i, (old, line) in enumerate(zip(source, lines)):
         gaps = [len(blanks) for blanks in re.findall(r"(　*)\{c06\}", old)]
@@ -319,10 +322,17 @@ def mark_room(text, jp, narrow):
     return "\0".join(lines)
 
 
+STRESS = "Octagonal Side-Sickle Spear"  # the widest item name
+
+
 def compose(row, boxes, en):
     """English in translator form -> jpcodec source notation, ready to encode."""
     jp = row["jp"]
     en = next((make() for start, make in PLACED.items() if jp.startswith(start)), en)
+    # Width test: STRESS_ITEM=1 builds every item name as the longest one, to see each list with it. Never ship it.
+    if (os.environ.get("STRESS_ITEM") and "SCPS_100_003" <= row["id"] < "SCPS_100_006" and len(en) <= len(STRESS)
+            and not set(en) & set("<{.!?")):
+        en = STRESS
     prefix, body, suffix = split(jp)
     narrow, pages, _ = layout(row, boxes, en)
     narrow = narrow or row["id"] in NARROW
@@ -340,7 +350,7 @@ def compose(row, boxes, en):
     # Every line of a menu gets the same: up and down move between cursor marks that are at the same x, so a first line
     # padded alone leaves the rest out of reach.
     jp_lines, lines = re.split(r"\{(?:br|lf)\}", clean), text.split("\0")
-    if "{wait}" not in jp and len(jp_lines) == len(lines):
+    if "{wait}" not in jp and len(jp_lines) == len(lines) and not jp.startswith(tuple(PLACED)):
         for i, (source, line) in enumerate(zip(jp_lines, lines)):
             room = re.match(r"(?:\{[^}]*\})*(　+)", source)
             if room:

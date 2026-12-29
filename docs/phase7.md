@@ -61,13 +61,18 @@
 - [x] Dungeon loot reel (dungeon1 warp, keys `up up`): names take the narrow font (`insert.reel_names`), "Camphor
   Domaru" seen whole. The slot shows about 84 px and cannot widen (three span the screen): 22 of 626 item names are
   longer still ("Octagonal Side-Sickle Spear", 131 px) and are clipped there; see status "Waiting on the user".
-- [ ] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets. Done: the god
+- [x] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets. Done: the god
   list (`KOSIN`, seen; `YOSHI`'s copy, unseen): names in the narrow font, cost column at `x:20`, windows 184 px.
   `MAIN_00DD44` needs nothing more (the battle panel's narrow names fit 56 px).
   Also done: the status screen's equipment and technique page (seen: window 210 px, second column at x 96,
-  `bank.asm`'s `panel_wrap` squeezes what is too wide; a long equipment name still runs a few px into the technique:
-  "Octagonal Side-Sickle Spear", not seen).
-  Open: the item name cells, the family photo title, the location box's right edge for the longest name (216 px).
+  `bank.asm`'s `panel_wrap` squeezes what is too wide). Three late-game weapon names still end under the technique's
+  circles there (seen; status "Waiting on the user").
+  Item name cells: every list seen with the longest name in every row (`STRESS_ITEM=1 tools/build.py`, never ship it):
+  the storehouse's two columns now take the narrow font (`bank.asm`'s `wide_row`); shop buy, sell and gear fit.
+  Family photo title: window 160 -> 224 px, narrow (not seen: no warp's records hold a photo). Location box: it is
+  anchored at the right (`x` 3FE0) and sized from its text, so a 216 px name grows leftwards, clear of the dial.
+- [x] Status table: the Heart/Mind/Body page's first column was drawn under its numbers (the leading-blank padding
+  also hit this placed layout); fixed and seen, `tests/test_placed.py`.
 - [x] Credits roll: the `credits` strips are in the build (`tools/creditroll.py`; drawn at half width, which the game
   doubles) and the whole roll was watched on the `credits` warp.
 - [x] Print plates (`gfx_faces.patched`) into the build.
