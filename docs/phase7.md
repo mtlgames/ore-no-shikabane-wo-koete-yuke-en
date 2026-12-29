@@ -87,7 +87,7 @@
 - [x] Remaining kana in the compact alphabet on screen (rows with no `en`): none reachable. The shown rows without
   `en` are 271 of `TITLE`'s kanji search (the Latin keyboard's code lies over it, as for `MAIN`'s rows in
   `keep_jp.txt`) and one stale EXE copy (`SCPS_100_0BDC30`).
-- [ ] Look through every warp of the English build (`work/states/` proof shots) for garbled or cut text. All 56
+- [x] Look through every warp of the English build (`work/states/` proof shots) for garbled or cut text. All 56
   were looked through again on 2026-12-29 after the polish edits; the open faults below are all they showed, besides
   the Japanese credits roll (its own box). Seen, each to fix:
   - (fixed, all ten dungeon warps seen) dungeon location box: it was sized by `strlen` of the stub, or by the
@@ -114,14 +114,19 @@
     cursor; 105 of 955 given names are over 48 px);
   - battle setup (developer screen): `Halberdier` touches `Dancer`.
   All 57 warps were looked through again on 2026-12-30 after the wide-glyph alignment: nothing new (the developer
-  screen stays). Left here: the clan roster `KOSIN_00075C` and the hunt for other Japanese byte counts before a
-  window call.
+  screen stays). Looked through once more after the last layout changes: nothing new. The clan roster
+  `KOSIN_00075C` is clear with the widest names. No other window is sized from a Japanese byte count: every window
+  call whose width is a count was traced (the dungeon label callers go through `insert.relabel`, the three pop-ups
+  through `MEASURED`; `MAIN` `800D2060` takes cell counts from menu data, `800E5E88` a table for the market prices'
+  56 px cells, whose "Charcoal" now takes the narrow font).
 - [x] New-game birth date: a space after the era.
 - [x] The campaign title on the new game's fire screen: it was a column of Shift-JIS glyphs (English showed as white
   blocks); now one centred line (`insert.fire_title`). The memory card header takes the family name (D20), not the
   title (`card_name`).
-- [ ] See the other new `labels` pictures on screen (sale banner seen; dungeon doors, records headings, winner stamps,
-  tournament title, art and teacher labels, spell lettering); no warp showed them yet.
+- [x] The other new `labels` pictures: sale banner and tournament title seen on screen; dungeon doors, records
+  headings, winner stamps, art and teacher labels and spell lettering compared with their originals cell by cell
+  (`gfx.py compare`; the flame sheet's clear box had cut into the fire sprites beside the lettering: fixed). No warp
+  reaches those screens: **phase 8's cold-boot shot of every graphics row covers them** (not yet seen in play).
 - [x] Graphics with no palette of their own: all 1,018 looked through (`sweep4.py --grey`); battle status words,
   warnings, spell-effect frames and kanji, the charm stones, a rock carving and a signpost were still Japanese and are
   redrawn (`gfx/effects.tsv`, `docs/re/graphics.md`).

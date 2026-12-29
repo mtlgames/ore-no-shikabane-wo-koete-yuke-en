@@ -339,3 +339,9 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] MAIN_015CC0 - The neighbors gave us the season's first tea - "The new tea" sounds like a new variety and blurs the seasonal detail - suggested EN: <name:81>-sama, |the neighbors |gave us some of the season's first tea! |Later on, |I'll make you a cup!
 - [x] MAIN_014B94 - The whole family spends a month recovering at home - "Shaking off their fatigue" sounds unusually clinical for Itsuka - suggested EN: "Rest" is for |building up strength for tomorrow. |The whole family |gets a month |to take it easy at home and rest up!
 - [x] CMDMOD_0003F8 - Discard the item - “Throw it away” switches terminology from the “Discard” command in CMDMOD_0002C0. - suggested EN: Discard it
+- [x] SCPS_100_0A955C - Itsuka encourages the player by name - The six periods before "-sama" look like an unfilled name field. - suggested EN: Do your best, okay, Leader-sama! Your history always starts with you, you know. So someday, surely, your dreams will come true!
+- [x] TITLE_004E04 - The game has halted because the console may have been modified - "Modded console?" sounds unusually casual for a system warning. - suggested EN: Game halted.\nYour console may have\nbeen modified.
+- [x] CMDMOD_0004D0 - Vigor stat - “Vig” breaks the full-term ruling and differs from the other status panels - suggested EN: <s>{x:0F}Vigor <s><n:3>{pop}
+- [x] CMDMOD_0004DC - Loyalty stat - “Loy” breaks the full-term ruling and differs from the other status panels - suggested EN: <s>{x:0F}Loyalty <n:3>
+- [x] CMDMOD_0003F8 - Discard an item - “Throw it away” differs from the command being confirmed - suggested EN: Discard
+- [x] DUEL_0624B4 - Vigor stat - “Vig” violates the glossary's full-name ruling. - suggested EN: `<s>{x:0F}Vigor <n:3>`

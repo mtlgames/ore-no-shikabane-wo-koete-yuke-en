@@ -40,6 +40,7 @@ NARROW = {"MAIN_0198EC",  # sortie party: class and Vigor under four portraits, 
           # the 96 px member cards: a name, then Vigor or Loyalty (D23; insert.PATCHES does the name and age rows)
           "MAIN_017334", "MAIN_017340", "CMDMOD_0004D0", "CMDMOD_0004DC", "CMDMOD2_0004D0", "CMDMOD2_0004DC",
           "DUEL_0624B4", "DUEL_0624C0",
+          "SCPS_100_0522EC",  # "Charcoal" in the market prices' 56 px cells
           "INFO_0003CC"}  # family photo page title: 230 px for the longest names, 197 narrow, in a 224 px window
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
