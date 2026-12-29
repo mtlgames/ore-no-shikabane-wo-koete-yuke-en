@@ -49,6 +49,13 @@ def controls(source):
             if c not in ("{br}", "{lf}") and not c.startswith("{pause:")]
 
 
+def test_longer_english_types_faster():
+    assert engtext.faster(0x08, 3) == 0x18
+    assert engtext.faster(0x10, 4) == 0x50  # 64 = 16 << 2, past the five-bit range
+    assert engtext.faster(0x50, 1) == 0x50
+    assert engtext.faster(0xE0, 3) == 0xE0  # the player's own setting
+
+
 def test_compose_keeps_every_control_code():
     wrong = []
     for row, boxes in ROWS:

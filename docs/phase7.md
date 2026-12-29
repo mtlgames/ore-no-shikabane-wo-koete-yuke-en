@@ -6,12 +6,13 @@
 - [x] Proportional font and every redrawn picture but the credits and print plates go into the build (`tools/insert.py`).
 - [x] Home command menu: window widened to 176 px (`insert.WINDOWS`), seen on screen.
 - [ ] Look at every other menu for wrapped rows like the one the command menu had.
-- [ ] Home greeting on the English disc finishes later than on the Japanese one: at frame 6300 of the `menu_save` warp
-  it was still typing, in the Japanese run it was done by 6000, and in one `home` run it stood at "this mon" from 6800
-  to 6830. So the warp's first press lands during typing, the menu routes miss their item, `menu_save` writes no save
-  and `check_debug.py` on the English disc fails its save load (56 of 56 scenes boot). Find out why first (voice sync
-  groups against the scaled pauses, `engtext.compose`; or a stall in the stubbed string), then fix the text or the
-  warp's waits. `warp.lua`'s waits must keep passing on the Japanese disc (phase 2's check).
+- [x] Typing speed: `{pause:NN}` is a rate, and it was scaled the wrong way (`engtext.faster`).
+- [x] Save and load: the card header's title stays Japanese (`textbank.CARD`); a Japanese disc's save loads.
+- [ ] Card header in English. The campaign title in it shows as `※` in the console's card manager: the game's
+  compact-to-Shift-JIS conversion has no entries for ASCII now. Map ASCII to full-width there, and decide whether the
+  game name can be written full-width too (32 characters for the whole title) without refusing a Japanese save.
+- [ ] Other strings code copies byte for byte instead of printing (stubs break them): find them among the `sjis`
+  literals.
 - [ ] Family names (14 letters) and member names: buffer sizes, storage, surname window, family tree.
 - [ ] Latin name entry in place of the kana pages and kanji search. Until then every name on screen is Japanese.
 - [ ] Values filled in at run time that push a line past its window.

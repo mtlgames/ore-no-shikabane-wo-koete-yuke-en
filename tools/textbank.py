@@ -30,6 +30,10 @@ FIXED = ("spell", "deity", "adoption", "keyboard")
 # Rows that are variables, not text: a two-byte word the modules load with lh (nothing takes its address). Writing
 # English over it crashed the home module. It was the only row referenced by loads alone.
 NOT_TEXT = {"SCPS_100_051D50"}
+# The memory card header's title and the game name in it: code copies these byte for byte into the save, which the
+# console's card manager shows (Shift-JIS only) and the load screen compares. A stub or ASCII there breaks both.
+CARD = {"TITLE_004D60", "TITLE_004D88", "DUEL_06246C", "MAIN_0193DC", "MAIN_019404", "END_00069C", "END_0006C4",
+        "YOSHI_0015D4", "YOSHI_0015FC"}
 MODULES = ("TITLE", "FIELD", "GOZEN", "MAIN", "BTL", "TOWN", "INFO", "OPEN", "KOSIN", *(f"DMAP{i}" for i in range(1, 10)),
            "DMAP0", "YOSHI", "DINTER", "MAIN2", "END", "DUEL")  # the dispatcher's order
 OVERLAYS = {**{f"DMAP{i}": ("BTLMOD", "CMDMOD") for i in range(10)}, "GOZEN": ("BTLMOD2", "CMDMOD2")}
@@ -93,7 +97,7 @@ class Script:
         starts = [int(r["id"].rsplit("_", 1)[1], 16) for r in rows]
         for i, row in enumerate(rows):
             at = starts[i]
-            if row["status"] == "data" or row["id"] in NOT_TEXT or key == EXE and at >= HI or row["kind"] == "keyboard":
+            if row["status"] == "data" or row["id"] in NOT_TEXT | CARD or key == EXE and at >= HI or row["kind"] == "keyboard":
                 continue
             source = self.by_id[row["same"]] if row.get("same") and not row["en"] else row
             if not source["en"]:

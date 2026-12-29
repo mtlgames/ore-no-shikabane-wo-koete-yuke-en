@@ -5,6 +5,8 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-ps1.md`: when most strings outgrow their slots, leave a call code in each slot (the interpreter already nests strings for name inserts) and put the text in a per-overlay bank taken off the top of the data heap; no pointer has to be found.
 - `references/pipeline.md` (Extract): a "string" every reference to which is a `lui` + load is a variable. One kana-looking halfword in small data passed roundtrip and coverage, and crashed the game once translated.
 - `references/emulator-qa.md`: a variant-build script that calls a `ProcessPoolExecutor` build needs a `__main__` guard on Windows, or each worker runs the whole build.
+- `references/platform-ps1.md`: strings that code copies byte for byte (memory card header title, BIOS calls) must never become a stub or other engine code; the symptom here was "couldn't load the data" for every save.
+- `references/translation.md`: a text-speed code may be a rate (units per frame), not a delay; check the print loop before scaling it for longer English.
 - `references/setup.md`: the PCSX-Redux GUI keyboard check needs real window focus, so an unattended run can't do it (same finding in sibling repos); `emu.py --selfcheck` proves headless input only.
 - `references/platform-ps1.md`: check the disc for developer files (`*.SYM`, `*.MAP`); this one ships them, from a slightly different build, so align functions by size (`tools/sym.py --retail`) instead of trusting addresses.
 - `references/platform-ps1.md`: `dumpsxiso`'s extracted `.STR` files have no sector headers and `ffmpeg` rejects them; copy the raw 2352-byte sectors from the `.bin` (`tools/rawcut.py`).

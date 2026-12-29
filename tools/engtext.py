@@ -213,6 +213,18 @@ def jp_cells(text):
     return max(1, len(re.sub(r"\{[^}]*\}|[ 　]", "", text)))
 
 
+def faster(code, factor):
+    """A speed code (`{pause:NN}`) typing `factor` times as fast. The byte is a rate, not a delay: (NN & 0x1F) <<
+    (NN >> 5) is added each frame and a character prints per 0x80 (print loop, 0x8001E504). NN >= 0xE0 is the
+    player's own message speed."""
+    if code >= 0xE0:
+        return code
+    rate, shift = max(1.0, ((code & 0x1F) << (code >> 5)) * factor), 0
+    while round(rate) > 0x1F and shift < 6:
+        rate, shift = rate / 2, shift + 1
+    return shift << 5 | min(0x1F, round(rate))
+
+
 def compose(row, boxes, en):
     """English in translator form -> jpcodec source notation, ready to encode."""
     jp = row["jp"]
@@ -225,7 +237,7 @@ def compose(row, boxes, en):
         text += (turns[i] if i < len(turns) else "{wait}{clear}") + "\0".join(lines)
     if "%" not in jp:
         text = text.replace("%", "[25]")  # a printed percent sign, not the start of a printf format
-    # Speed codes are frames per character. English has more characters for the same speech, so shorten them.
+    # English has more characters for the same speech, so speed codes go up by the same factor.
     clean = FONT_CODES.sub("", body)
     marks = list(syncs(body))
     pieces_jp = re.split("|".join(map(re.escape, sorted(set(marks), key=len, reverse=True))), clean) if marks else [clean]
@@ -234,14 +246,8 @@ def compose(row, boxes, en):
     def speed(codes, i):
         if i >= len(pieces_jp) or i >= len(pieces_en):
             return codes
-        ratio = jp_cells(pieces_jp[i]) / jp_cells(pieces_en[i])
-
-        def scaled(m):
-            value = int(m[1], 16)
-            if value >= 0xE0:
-                return m[0]
-            return "{pause:%02X}" % min(0x1F, max(1, round((value & 0x1F) * ratio)))
-        return re.sub(r"\{pause:(\w\w)\}", scaled, codes)
+        factor = jp_cells(pieces_en[i]) / jp_cells(pieces_jp[i])
+        return re.sub(r"\{pause:(\w\w)\}", lambda m: "{pause:%02X}" % faster(int(m[1], 16), factor), codes)
 
     out = speed(prefix, 0)
     for i, piece in enumerate(pieces_en):

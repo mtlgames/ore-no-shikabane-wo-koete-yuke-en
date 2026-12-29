@@ -26,7 +26,7 @@ codes `0x00-0xA0`). Decoder: `tools/gametext.py`.
 | `09` | 0 | returns 3: wait for button (end of page) |
 | `0A` | 0 | clear window |
 | `0B` | 0 | nothing |
-| `0C` | 1 | timed pause (guess), skipped when a flag is set |
+| `0C` | 1 | typing speed `{pause:NN}`, a rate: `(NN & 0x1F) << (NN >> 5)` per frame, one character per `0x80`; `NN >= 0xE0` is the player's setting; skipped when a flag is set |
 | `0D` | 0 | newline |
 | `0E` / `0F` | 1 / 0 | push colour / pop |
 | `10`, `11`, `13`, `15`, `17`, `18`, `1C` | 1 | `1C` stores a byte (guess: voice sync); others call helpers |
