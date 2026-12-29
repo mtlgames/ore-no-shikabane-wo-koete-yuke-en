@@ -58,6 +58,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Latest (2026-12-30, unattended 3):** all palette-less images looked through: Japanese battle status words,
   warnings, effect kanji, charm stones, a rock carving and a signpost redrawn (`gfx/effects.tsv`; not yet seen in the
   game). Status screen: the equipment/technique page and the Heart/Mind/Body table fit (seen).
+- **Latest (2026-12-30, unattended 4):** reward reel names in the narrow font; Equip Gear screen stacked in one column
+  (`insert.gear_screen`, seen with the real save); `explore.py`'s keys now start at the proof frame (`PRESS_AT`): its
+  earlier sheets had pressed before the screen was up, so don't trust what they seemed to show. Battle: the command
+  box covering the panel's HP labels is the original's layout. All warps, tests and `writes.py` pass.
+- **Real-save screens:** `play.py DIR --rom build/oreshika_en.cue --sav work/saves/en_newgame.mcd --wait 4500`, then
+  `start circle right circle*6` (gap 90, wait 900), `circle*4` (wait 1200), `circle*6` (gap 150, wait 900) ends on the
+  member portraits: `circle` opens Status/Gear/Spells, `right circle` is Gear; `cross` twice goes home. In resumed
+  sessions some d-pad presses don't register; in warps the d-pad works.
 - **Looking past a warp's last screen:** `tools/debug/explore.py JOBS.tsv OUT` (name, scene, keys; a shot after each
   press; `DISC=` for the original disc). `menu_family` then `triangle` switches the status screen's pages.
 - **Room in the EXE:** `bank.asm`'s first two areas have about 8 bytes each. `panel_wrap` has its own 448-byte area

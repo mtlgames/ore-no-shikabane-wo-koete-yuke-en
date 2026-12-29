@@ -102,10 +102,14 @@ if SCENE and not scene then error("warp.lua: no scene " .. tostring(SCENE), 0) e
 local driving = scene ~= nil or MODE ~= nil
 local want = MODE or (scene and scene[1])
 
+local queued = 0 -- frames of route given so far
 local function press(route)
   for step in (route or ""):gmatch("[^;]+") do
     local n, spec = step:match("^%s*(%d+)%s+(%S+)")
-    if n then L.press(spec, tonumber(n)) end
+    if n then
+      L.press(spec, tonumber(n))
+      queued = queued + tonumber(n)
+    end
   end
 end
 
@@ -205,7 +209,10 @@ L.on_frame(function(n)
       ffi.copy(PCSX.getMemPtr() + tonumber(at, 16) % 0x200000, raw, #raw)
     end
     L.log("WARP " .. tostring(SCENE or want) .. " frame " .. n)
+    queued = 0
     press(scene and scene[2])
+    -- PRESS_AT: hold PRESS back until that frame (explore.py, whose shots are counted from the proof frame)
+    if PRESS_AT and PRESS_AT > n + queued then press((PRESS_AT - n - queued) .. " -") end
     press(PRESS)
   end
   if SCENE_FLAG then

@@ -40,6 +40,7 @@ def run(job, out, frames):
     with (folder / "run.txt").open("w", encoding="utf8") as log:
         code = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "emu.py", os.environ.get("DISC", "build/oreshika_en.cue"), "--out",
                                str(folder), "--script", "tools/debug/warp.lua", "--var", f"SCENE='{scene}'", "--var",
+                               f"PRESS_AT={frames[scene]}", "--var",
                                f"PRESS='{';'.join(press)}'", "--frames", str(at + 10), "--shots",
                                ",".join(map(str, shots))], cwd=ROOT, stdout=log, stderr=subprocess.STDOUT).returncode
     images = [folder / f"f{n:06d}.png" for n in shots]

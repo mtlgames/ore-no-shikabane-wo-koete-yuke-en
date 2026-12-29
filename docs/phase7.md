@@ -8,6 +8,10 @@
 - [ ] Look at every other menu for wrapped rows like the one the command menu had. Also fixed: the errand's equip
   report (one item a line, six rows), the load prompt. To compose a row for its real window, add it to
   `wider-cells.tsv` under the first id that holds its Japanese (`batches.index()`).
+  Clan → member → Gear ("Equip Gear") was broken (names wrapped in 96 px cells) and is fixed and seen: slots and
+  candidates in one column (`insert.gear_screen`; DUEL's and CMDMOD's copies unseen). No warp reaches it, so look at
+  other screens behind the warps the same way: Spells, sortie preparation (Profile/Prepare/Pick Items/Equip Best),
+  the sell list, training goals (`CMDMOD_00010C`), Union, the clinic.
 - [x] Typing speed: `{pause:NN}` is a rate, and it was scaled the wrong way (`engtext.faster`).
 - [x] Save and load: the card header's title stays Japanese (`textbank.CARD`); a Japanese disc's save loads.
 - [x] Card header: the campaign title is the family name in full-width letters (`bank.asm`'s `card_name`); the game
