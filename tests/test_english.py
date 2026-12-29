@@ -61,6 +61,8 @@ def test_compose_keeps_every_control_code():
     wrong = []
     for row, boxes in ROWS:
         got, want = controls(engtext.compose(row, boxes, row["en"])), controls(row["jp"])
+        if row["jp"].startswith(tuple(engtext.PLACED)):  # the composer places every cell of these itself
+            got = [c for c in got if c != "{x:}"]
         if sorted(got) != sorted(want):
             wrong.append(row["id"])
     assert not wrong, f"{len(wrong)} of {len(ROWS)}: {wrong[:20]}"

@@ -12,7 +12,8 @@ import vwf
 
 # Immediates of window sizes the game's code holds: (module, file offset, the original instruction, the new one)
 WINDOWS = [
-    ("MAIN", 0x215D4, 0x24060070, 0x240600B0),  # home command menu: 112 -> 176 px wide    ("MAIN", 0x2C864, 0x24060090, 0x240600B0),  # medicine list, one column: 144 -> 176 px
+    ("MAIN", 0x215D4, 0x24060070, 0x240600B0),  # home command menu: 112 -> 176 px wide
+    ("MAIN", 0x2C864, 0x24060090, 0x240600B0),  # medicine list, one column: 144 -> 176 px
     ("MAIN", 0x2C83C, 0x24060120, 0x24060138),  # medicine list, two columns: 288 -> 312 px
     ("MAIN", 0x24E10, 0x240600A0, 0x24060108),  # shop's buy list: 160 -> 264 px (the price column moved)
     ("MAIN", 0x382C4, 0x24070040, 0x24070060),  # equip report, one item a line: 4 -> 6 rows

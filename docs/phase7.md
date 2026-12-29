@@ -39,12 +39,17 @@
   game's own per-glyph wrap already did.
 - [ ] Stat panels: columns and header grids moved for word labels. The status screen is done; the other `panel` rows
   (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
-  longer wraps them or fails on their width, so each needs looking at on screen.
+  longer wraps them or fails on their width, so each needs looking at on screen. Done since: the status screen's
+  Heart/Mind/Body by element table (`engtext.aptitudes`, seen).
+- [ ] Dungeon loot reel (dungeon1 warp, keys `triangle circle circle`): "Camphor Domaru" loses its last letter in
+  the reel's box; it needs the narrow font or closer letters there.
 - [ ] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets. Done: the god
   list (`KOSIN`, seen; `YOSHI`'s copy, unseen): names in the narrow font, cost column at `x:20`, windows 184 px.
   `MAIN_00DD44` needs nothing more (the battle panel's narrow names fit 56 px).
-  Open: the status screen's techniques (104 px; a long filled name is about 130 narrow), the family photo title, the
-  location box's right edge for the longest name (216 px).
+  Also done: the status screen's equipment and technique page (seen: window 210 px, second column at x 96,
+  `bank.asm`'s `panel_wrap` squeezes what is too wide; a long equipment name still runs a few px into the technique:
+  "Octagonal Side-Sickle Spear", not seen).
+  Open: the item name cells, the family photo title, the location box's right edge for the longest name (216 px).
 - [x] Credits roll: the `credits` strips are in the build (`tools/creditroll.py`; drawn at half width, which the game
   doubles) and the whole roll was watched on the `credits` warp.
 - [x] Print plates (`gfx_faces.patched`) into the build.

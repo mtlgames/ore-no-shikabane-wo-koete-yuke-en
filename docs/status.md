@@ -55,8 +55,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   tournament bracket); the new game's fire screen shows the campaign title on one centred line (`insert.fire_title`);
   the memory card header takes the family name; the tournament title card reads right. `vwf.asm` sends every English
   glyph to the interpreter's `0x8001EB94`, not `0x8001ECA8`: hook there.
-- **Room in the EXE is nearly gone:** `bank.asm`'s two areas have 12 bytes each; new code needs trimming or another
-  free range.
+- **Latest (2026-12-30, unattended 3):** all palette-less images looked through: Japanese battle status words,
+  warnings, effect kanji, charm stones, a rock carving and a signpost redrawn (`gfx/effects.tsv`; not yet seen in the
+  game). Status screen: the equipment/technique page and the Heart/Mind/Body table fit (seen).
+- **Looking past a warp's last screen:** `tools/debug/explore.py JOBS.tsv OUT` (name, scene, keys; a shot after each
+  press; `DISC=` for the original disc). `menu_family` then `triangle` switches the status screen's pages.
+- **Room in the EXE:** `bank.asm`'s first two areas have about 8 bytes each. `panel_wrap` has its own 448-byte area
+  (over 14 story kanji of the 16x16 font) with room left; 8 more unused glyphs lie at `0x80049B4C` (256 bytes).
 - **Next:** the open boxes of `docs/phase7.md`: stat panels (battle, training goals, equipment change), wider cells
   (status techniques first), then the rest. To see deeper screens, add `--var "PRESS='6 circle;150 -;...'"` to a warp
   and look at `--shot-every` frames: that is how the bracket and title faults showed, which no warp's last shot had.

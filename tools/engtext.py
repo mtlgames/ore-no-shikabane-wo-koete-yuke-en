@@ -230,9 +230,24 @@ def faster(code, factor):
     return shift << 5 | min(0x1F, round(rate))
 
 
+def aptitudes():
+    """The status screen's table of Heart, Mind and Body by element, in columns ({x:NN}: 4 px units). The Japanese
+    lines up on equal-width kanji; the English words differ in width, so every cell is placed."""
+    lines = ["{x:0A}Heart{x:18}Mind{x:28}Body"]  # right of the box's own "Ability" title
+    for code, word in (("01", "Fire"), ("07", "Water"), ("05", "Air"), ("03", "Earth")):
+        lines.append("".join("{x:%s}{color:%s}%s{pop}{x:%s}<n:4>" % (at, code, word, value)
+                             for at, value in (("04", "0B"), ("14", "1B"), ("24", "2B"))))
+    return "\\n".join(lines)
+
+
+# layouts the composer places itself, by the Japanese they start with
+PLACED = {"{clear}　　　　① 　　② 　　③{br}": aptitudes}
+
+
 def compose(row, boxes, en):
     """English in translator form -> jpcodec source notation, ready to encode."""
     jp = row["jp"]
+    en = next((make() for start, make in PLACED.items() if jp.startswith(start)), en)
     prefix, body, suffix = split(jp)
     narrow, pages, _ = layout(row, boxes, en)
     br = "{lf}" if row["kind"] == "sjis" else "{br}"
