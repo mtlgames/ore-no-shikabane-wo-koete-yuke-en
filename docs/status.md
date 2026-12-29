@@ -2,18 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon, not started. Phase 0 (setup) passed on 2026-12-29. No build yet.
-- **Done:** Repo wired (hooks, `rom.sha1`, instructions, rulings D1-D8). PCSX-Redux qa-3, the SCPH-5500 BIOS, mkpsxiso,
-  xdelta3 and armips are in `tools/`. `emu.py --selfcheck` passed on the original disc: it boots, input reaches the
-  game, Lua runs. `python -X utf8 tools/doctor_check.py` is the phase-0 check.
-- **Seen so far on the original disc:** Cold boot shows the SCE, Contrail, MARS and Alfa System logos, then a fiction
-  notice, then the title from about frame 3900. Start opens a menu of five hanging scrolls with vertical Japanese labels
-  (開始, 序章, 歴史, 養子, 分社).
-  Circle on the first one opens a second menu of two scrolls, and circle on its first one starts a new game, which opens
-  by asking for the player's sex in a text box. Japanese drawn as graphics so far: the MARS credit card, the title logo
-  and the scroll labels; whether the fiction notice is text or a picture is not known. Start the phase-1 survey with these.
-- **Next:** Phase 1: unpack the disc with dumpsxiso (relative `-x`), look for earlier patches and docs, then text
-  encoding, pointers, compression and the graphics-text survey into `docs/re/`.
+- **Phase:** 2. Debug tool, not started. Phases 0 (setup) and 1 (recon) passed on 2026-12-29. No build yet.
+- **Done:** Recon in `docs/re/` (index: `README.md`). Text is a single-byte kana set plus SJIS kanji, uncompressed, in
+  the EXE and the `.BIN` modules (load base `0x800B79F0`); decoder `tools/gametext.py`. Images are an LZ format
+  (`tools/lzx.py`, `tools/imgscan.py`); the Japanese-art list is in `docs/re/graphics.md`. `tools/sym.py --retail`
+  names EXE functions from the disc's own symbol file. `python -X utf8 tools/recon_check.py` is the phase-1 check.
+- **Next:** Phase 2, the debug tool. Start with the developer menu left in the game: the EXE tail above `0x800B79F0`
+  opens with a `DEBUG MENU`, and `DEVMOD.BIN` / `DEVMOD` text exists; find what calls it (symbols `debsw_menu`,
+  `tools/sym.py debsw|debug`) before writing warps of your own. Title menu: Start at frame 4500, circle twice for a new
+  game (route in `tools/routes/boot.txt` reaches the menu).
+- **Open for later phases:** the title logo's source is not located; the `0x80`-prefixed placeholder in `MAIN.BIN`
+  strings is unexplained; module bases other than `TITLE.BIN` are inferred, not checked in RAM; sprite palettes in the
+  sweep are often wrong (4bpp shown as 8bpp).
 - **Open bugs:** none.
 - **Not checked:** Keyboard input in the PCSX-Redux window (`tools/pcsx/pcsx-redux.exe`). Its window ignores posted keys
   while unfocused, and an unattended run must not take the desktop's focus. Headless input works.

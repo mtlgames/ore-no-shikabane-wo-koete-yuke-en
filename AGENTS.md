@@ -16,6 +16,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Original disc: `rom/Ore no Shikabane wo Koete Yuke (Japan).bin` + `.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). One MODE2/2352 track.
 - Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (release `qa-3`, https://github.com/mtlgames/pcsx-redux/releases/download/qa-3/pcsx-redux-qa-f22bab49-win64.zip; gitignored; default settings), BIOS `tools/bios/scph5500.bin`. Also `tools/mkpsxiso/` (v2.30), `tools/xdelta3/` (v3.1.0), `tools/armips/` (v0.11.0). Refetch with `tools/skill.py fetch_emu.py pcsx|psx-bios|mkpsxiso|xdelta3|armips`; versions in `tools/*/SOURCE.txt`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
+- Disc trees (gitignored): `work/disc/` (dumpsxiso), `work/dat/` (`tools/oredat.py unpack work/dat`); commands in `docs/re/disc.md`.
 - Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings

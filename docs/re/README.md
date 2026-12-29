@@ -12,5 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-
-None yet: phase 1 writes the first notes.
+| [disc.md](disc.md) | unpacking, archives, modules, load addresses, free space, developer symbols | phase 1; module bases partly guessed |
+| [text.md](text.md) | encoding, control codes, fonts, pointers | encoding verified on screen |
+| [graphics.md](graphics.md) | image and LZ formats, survey of Japanese drawn as graphics, movies | decompressor only; title logo not located |
+| [prior-work.md](prior-work.md) | earlier patches and tools | none found |
