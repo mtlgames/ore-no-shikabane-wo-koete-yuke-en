@@ -19,11 +19,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done in phase 7 so far:** the dungeon location boxes show their full names (`bank.asm`'s `measure`,
   `insert.MEASURED` and `relabel`); the story-review polish was applied and every chapter reviewed again (phase 6's
   check passes on the present text).
-- **Next:** the other faults seen on screen (last box in `docs/phase7.md`: god list heading `ment` and the status
-  screen's `le` are probably a Japanese byte count in the code), names and the name entry, then the other layouts.
+- **Next:** the other faults seen on screen (last box in `docs/phase7.md`: storehouse columns, status screen, clan god
+  names, title scrolls, family tree banner), names and the name entry (a design to check in `docs/re/english.md` item 2),
+  then the other layouts. God list heading and the sound setting are fixed.
   All 56 warps and a save then load pass on the English disc; `tools/writes.py` is clean. A passing warp only says
   the scene was reached: look at the proof shots.
-- **Polish:** the last review rounds left 69 unticked Minor lines in `docs/polish.md`. Settle them once, near the end of
+- **Polish:** the last review rounds left 72 unticked Minor lines in `docs/polish.md`. Settle them once, near the end of
   phase 7: turn down matters of taste, because each changed line costs another review round, which adds new ones.
   Ticking without a text change ends the loop. After changing a movie caption run `tools/captions.py pace`.
 - **Traps:** a boot crash at `pc 80000098` came from writing English over an EXE word that is a variable

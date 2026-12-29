@@ -45,7 +45,8 @@ def controls(source):
     """Codes that act on the game. Fonts and breaks belong to the layout; text speed changes between two voice sync
     points are dropped on purpose, because the next sync point brings the text back in time."""
     source = engtext.FONT_CODES.sub("", source)
-    return [c for c in re.findall(r"\{[^}]*\}|%[-+#0-9]*[a-zA-Z]", source)
+    return ["{x:}" if c.startswith("{x:") else c  # a column may move: English columns are wider
+            for c in re.findall(r"\{[^}]*\}|%[-+#0-9]*[a-zA-Z]", source)
             if c not in ("{br}", "{lf}") and not c.startswith("{pause:")]
 
 

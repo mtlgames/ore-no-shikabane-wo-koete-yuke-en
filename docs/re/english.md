@@ -64,6 +64,13 @@ a long string leaves a stub in its own place, and the interpreter follows it as 
    Find the size of the name buffer at the start of the save structure (selector 80) and of the member name (selector
    81/82, up to 54 px) before choosing how to store them: a preset index with a lookup is the way out if they are short.
    The surname window and the family tree were measured at 48 and 40 px: widen them.
+   Read from the disassembly (not yet tried): in the save structure the family name is at +4 and the head's given name
+   at +0xC (member records: +0x12). The entry screen is `TITLE` `800C2F08(dest, random names, prompt)`; its random
+   pick (`800C4EA8`) `sprintf`s a name from a pointer table and cuts it at **6 bytes** (`sb zero, 6`). So a preset
+   can't be stored as letters. One way that fits: store the 5-byte stub `1B a b c 00`, pointing at a name table kept at
+   a fixed resident address in every build (a `1A` bank stub or a moving tail would break saves; `TITLE`'s surname rows
+   become `1A` stubs today, which is that bug). Check first that no code draws a name without the interpreter. Typed
+   names would then be at most 6 letters.
 3. **Name entry:** replace the kana pages and the kanji search with one Latin keyboard, upper and lower case. The
    kanji-search rows in `script/keep_jp.txt` disappear with it. One of its keys, へ, is "to" in the script, because the
    adoption and branch-shrine ceremonies print the same string.

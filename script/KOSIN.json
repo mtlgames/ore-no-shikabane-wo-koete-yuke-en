@@ -461,7 +461,7 @@
   "jp": "　神様名{x:1A}奉納点 属{end}",
   "max": 18,
   "kind": "text",
-  "en": " God{x:1A}Devotion Element",
+  "en": " God{x:14}Devotion Element",
   "status": "done",
   "notes": ""
  },

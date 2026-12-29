@@ -52,6 +52,20 @@ def widen(modules):
             raise ValueError(f"no module {name}")
 
 
+# A table the extractor misses (the sound setting's values, in CMDMOD and its copies): 16x16 font, katakana. The
+# English drops the 05 02 prefix, so it draws in the menu's proportional font like ON and OFF beside it.
+SOUND = [(b"\x05\x02\xbd\xc3\xda\xb5\0\0", b"Stereo\0\0"), (b"\x05\x02\xd3\xc9\xd7\xd9\0\0", b"Mono\0\0\0\0")]
+
+
+def sound_values(modules):
+    for old, new in SOUND:
+        hits = [data for path, data in modules.items() if path.suffix == ".BIN" and old in data]
+        if not hits:
+            raise ValueError("sound setting values not found")
+        for data in hits:
+            data[:] = data.replace(old, new)
+
+
 def stage(exe, dat):
     spots = pilot.pictures()
     count = sum(map(len, spots.values()))
@@ -71,6 +85,7 @@ def stage(exe, dat):
     sizes = textbank.install(image, modules)
     widen(modules)
     relabel(modules)
+    sound_values(modules)
     faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives
     faces.write_bytes(gfx_faces.patched(faces.read_bytes()))
     exe.write_bytes(image)
