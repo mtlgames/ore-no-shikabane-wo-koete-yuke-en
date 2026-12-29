@@ -31,16 +31,14 @@
   other callers of the BIOS kanji font (`MAIN` `800EB2BC`, `TITLE` `800C4FA4`) read save data.
 - [x] Family and member names: stored in the 6-byte fields (`tools/namecode.py`, `re/english.md` §Names); seen in a
   new game, its save and the load screen.
-- [ ] Name widths. Test with the widest pool names planted in a warp: `tools/debug/longnames.py SCENE..` (shots in
+- [x] Name widths. Test with the widest pool names planted in a warp: `tools/debug/longnames.py SCENE..` (shots in
   `work/qa/names/`). Done and seen: clan headers (family list, tree, album records; photos unseen), family list rows
   (and `YOSHI`'s copy, unseen), battle panel (narrow names, window 232 px), tree "To <name>" box, the tree's name copy
-  that stopped after 5 bytes. Still open:
-  - (fixed, seen) tree portrait labels, 48 px: a name too long for one is drawn with its letters a pixel closer
-    (`bank.asm`'s `space_wrap`);
-  - a space after "Your surname:" / "Your given name:" if the box allows;
-  - (fixed, seen) tournament bracket team names: windows widened (`insert.WINDOWS`, `GOZEN`), narrow font, closer
-    letters when still too long;
-  - `MAIN`'s own member lists.
+  that stopped after 5 bytes; tree portrait labels, 48 px (a name too long is drawn with its letters a pixel closer,
+  `bank.asm`'s `space_wrap`); tournament bracket team names (windows widened, narrow font); a space after "Your
+  surname:" / "Your given name:"; `MAIN`'s member cards (name and age in the narrow font, `insert.PATCHES`; Vigor and
+  Loyalty as `Vig`/`Loy`, D23; those two pages unseen) and the sortie pop-up's 48 px name labels (same as the tree's).
+  The clan roster `KOSIN_00075C` was checked with the widest names: the age column is clear of them.
 - [x] Latin name entry in place of the kana pages and kanji search (`re/english.md` §Name entry): seen in a new game
   (long surname, Delete, Auto, intro) and in `MAIN`'s copy.
 - [x] Check the warps' default family (桝田, 省治, ...): the developer's names, hard-coded in the warps only; a real

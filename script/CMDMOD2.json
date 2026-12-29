@@ -637,7 +637,7 @@
   "jp": "{clear}{c14}{x:0E}┬{c14}{narrow}{c13:03}{pop}{end}",
   "max": 11,
   "kind": "text",
-  "en": "<s>{x:0E}Vigor <s><n:3>{pop}",
+  "en": "<s>{x:0F}Vig <s><n:3>{pop}",
   "status": "done",
   "notes": "",
   "same": "CMDMOD_0004D0"
@@ -648,7 +648,7 @@
   "jp": "{clear}{c14}{x:0E}┴{narrow}{c13:03}{end}",
   "max": 9,
   "kind": "text",
-  "en": "<s>{x:0E}Loyalty <n:3>",
+  "en": "<s>{x:0F}Loy <n:3>",
   "status": "done",
   "notes": "",
   "same": "CMDMOD_0004DC"

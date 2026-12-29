@@ -83,6 +83,13 @@ PATCHES = [
     ("KOSIN", 0x78C, b"\x20\x14\x06\x14\x07\x1c\x04\x13\x05", b"\x20\x14\x06\x04\x14\x07\x20\x13\x05"),
     ("YOSHI", 0x13F0, b"\x0e\x0d\x06\x14\x07\x1c\x04\x13\x05", b"\x0e\x0d\x06\x04\x14\x07\x20\x13\x05"),
 ]
+# The member cards (96 px): name, or name and age. The row takes the narrow font (code 04) and the age moves from x 48 to
+# x 60, past the widest names (the cards' Vigor and Loyalty rows are text: "{narrow}<s>{x:0F}Vig ...").
+PATCHES += [(name, at, old, new) for name, base in
+            (("MAIN", 0x17328), ("CMDMOD", 0x4C4), ("CMDMOD2", 0x4C4), ("DUEL", 0x624A8))
+            for at, old, new in (
+                (base, b"\x0a\x14\0\0", b"\x0a\x04\x14\0"),
+                (base + 4, b"\x0a\x14\x07\x0c\x14\0\0\0", b"\x0a\x04\x14\x07\x0f\x14\0\0"))]
 # The same header's format, a data row: name, column 16, gender. "Male" does not fit after column 16: the row takes the
 # narrow font (code 04, one byte of the padding after it) and column 15, past the longest names.
 HEADER = (b"\x0a\x14\x07\x10\x14\x0d\x20\x14\0\0", b"\x0a\x04\x14\x07\x0f\x14\x0d\x20\x14\0")
@@ -165,7 +172,8 @@ def sound_values(modules):
 
 def patches(modules):
     for name, at, old, new in PATCHES:
-        data = next(data for path, data in modules.items() if path.name == f"{name}.BIN")
+        file = name if "." in name else f"{name}.BIN"
+        data = next(data for path, data in modules.items() if path.name == file)
         if data[at:at + len(old)] != old:
             raise ValueError(f"{name} {at:#x}: not the expected bytes")
         data[at:at + len(new)] = new

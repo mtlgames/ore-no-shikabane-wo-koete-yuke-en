@@ -571,8 +571,8 @@ wide_row:                       ; the game's two-column row with the second cell
 ; room the composer kept. At each space, measure the word after it (into what 14, 13, 18 and the stubs insert) and
 ; break there when it does not fit. Stands in for the interpreter's call of moji816_put; a0 = the character.
 ; s0 = read pointer, s1 = pixels, s2 = narrow offset, s3 = the next {c14} argument's slot, s4 = return stack depth.
-; The family tree's portrait labels are 48 px (KOSIN, module 8): a name too long for one in the narrow font is drawn
-; with every letter a pixel closer (a1 = TIGHT tells moji816_put), decided at its first letter.
+; The portrait labels of the family tree (KOSIN, module 8) and of MAIN (module 3) are 48 px: a name too long for one in
+; the narrow font is drawn with every letter a pixel closer (a1 = TIGHT tells moji816_put), decided at its first letter.
 TIGHT equ 0x54490001
 space_wrap:
     lw t2, 0x11B0(gp)           ; the window
@@ -599,6 +599,8 @@ space_wrap:
     sll t0, t0, 12
     addu t0, t0, t6             ; module and width in one
     li t1, 8 << 12 | 48
+    beq t0, t1, @@ours
+    li t1, 3 << 12 | 48         ; MAIN's name labels over the portraits (the sortie pop-up)
     beq t0, t1, @@ours
     li t1, 2 << 12 | 104
     beq t0, t1, @@ours

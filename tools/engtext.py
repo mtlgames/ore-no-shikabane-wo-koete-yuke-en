@@ -35,7 +35,10 @@ DEVELOPER = {"CMDMOD_000BC4", "CMDMOD_000CD8", "DMAP1_066A90", "SCPS_100_0BE5CC"
 # Fixed layouts whose columns are too close for the regular font, which no width check sees (seen on screen):
 NARROW = {"MAIN_0198EC",  # sortie party: class and Vigor under four portraits, "Halberdier" ran into "Dancer"
           "MAIN_009704", "KOSIN_000330",  # the union's popup: "List of Gods" wrapped after "God"
-          "MAIN_0098C4", "MAIN_0098C8", "MAIN_0098CC"}  # the shop's compare strip: 16 px past the L1 arrow (D22)
+          "MAIN_0098C4", "MAIN_0098C8", "MAIN_0098CC",  # the shop's compare strip: 16 px past the L1 arrow (D22)
+          # the 96 px member cards: a name, then Vigor or Loyalty (D23; insert.PATCHES does the name and age rows)
+          "MAIN_017334", "MAIN_017340", "CMDMOD_0004D0", "CMDMOD_0004DC", "CMDMOD2_0004D0", "CMDMOD2_0004DC",
+          "DUEL_0624B4", "DUEL_0624C0"}
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
 DIALOGUE = (272, 3, False)

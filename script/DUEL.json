@@ -8079,7 +8079,7 @@
   "jp": "{clear}{c14}{x:0E}┬{narrow}{c13:03}{end}",
   "max": 9,
   "kind": "text",
-  "en": "<s>{x:0E}Vigor <n:3>",
+  "en": "<s>{x:0F}Vig <n:3>",
   "status": "done",
   "notes": ""
  },
@@ -8089,7 +8089,7 @@
   "jp": "{clear}{c14}{x:0E}┴{narrow}{c13:03}{end}",
   "max": 9,
   "kind": "text",
-  "en": "<s>{x:0E}Loyalty <n:3>",
+  "en": "<s>{x:0F}Loy <n:3>",
   "status": "done",
   "notes": ""
  },

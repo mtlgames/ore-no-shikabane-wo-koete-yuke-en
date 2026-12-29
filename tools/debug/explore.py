@@ -1,6 +1,7 @@
 """Warp to scenes, press further buttons and shoot after every wait, to look at screens no warp's last shot shows.
 
     python -X utf8 tools/debug/explore.py JOBS.tsv [OUTDIR]        env DISC: another disc (the original, to compare)
+                                                              env LONG=1: warps with the widest family names
 
 A job line: name<TAB>scene<TAB>keys. Keys are space-separated button names, one press each (cross circle triangle
 square up down left right l1 r1 start select), "-" just waits. Every press is followed by a wait and a shot.
@@ -15,6 +16,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+
+from longnames import poke
 
 ROOT = Path(__file__).resolve().parents[2]
 WAIT = 120
@@ -49,6 +52,8 @@ def run(job, out, frames):
     how = ["--sav", os.environ.get("SAV", "work/saves/en_newgame.mcd"), "--route-str", ";".join(lead + press)] if lead \
         else ["--script", "tools/debug/warp.lua", "--var", f"SCENE='{scene}'", "--var", f"PRESS_AT={start}", "--var",
               f"PRESS='{';'.join(press)}'"]
+    if os.environ.get("LONG") and not lead:  # the widest names the game can give (longnames.py)
+        how += ["--var", f"POKE='{poke()}'"]
     with (folder / "run.txt").open("w", encoding="utf8") as log:
         code = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "emu.py",
                                os.environ.get("DISC", "build/oreshika_en.cue"), "--out", str(folder), *how, "--frames",
