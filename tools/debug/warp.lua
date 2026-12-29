@@ -6,6 +6,8 @@
 --   --var "PRESS='...'"      route steps to press after the scene's own ("6 circle;200 -")
 --   --var "VIEW='ORE2/MAIN.BIN:0x11f80,SCPS_100.74:0x45ea7'"  with SCENE='viewer': show those strings in the
 --                            home dialogue box, one page per circle press (FILE:OFFSET under work/dat or work/disc)
+--   --var "POKE='80062144:1D8A93,...'"  bytes written to RAM as the scene is entered (ADDRESS:HEX, a NUL added):
+--                            long names for width checks (tools/debug/longnames.py)
 --   scene_states.py also passes SCENE_FLAG/SCENE_VAL: the dispatcher byte the scene must end in.
 local ffi = require("ffi")
 
@@ -198,6 +200,10 @@ L.on_frame(function(n)
   -- the title scenes are "reached" once Start is pressed; the others once the dispatcher takes the wanted value
   if not warped and (want and patched and mode == want or not want and n >= 4506) then
     warped = true
+    for at, hex in (POKE or ""):gmatch("(%x+):(%x+)") do
+      local raw = hex:gsub("%x%x", function(pair) return string.char(tonumber(pair, 16)) end) .. "\0"
+      ffi.copy(PCSX.getMemPtr() + tonumber(at, 16) % 0x200000, raw, #raw)
+    end
     L.log("WARP " .. tostring(SCENE or want) .. " frame " .. n)
     press(scene and scene[2])
     press(PRESS)

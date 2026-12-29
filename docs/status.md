@@ -41,10 +41,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   boot); leading blanks of menu labels keep their 16 px (`Gene Info`); redraw borders checked (`tools/borders.py`); all
   56 warps passed before the blank fix and their shots were looked through (`tools/warpsheet.py`): nothing new.
   The `氏神` god-list entries are warp-only data.
-- **Next:** the open boxes of `docs/phase7.md`: name widths (`KOSIN_00075C`, surnames in
-  `MAIN_017D94`), stat panels, wider cells, then the rest. `OPEN`'s movie after name entry has not been seen.
+- **Latest (2026-12-30):** byte-copy audit closed (the console-modified halt screen is full-width English). Name
+  widths mostly done (`docs/phase7.md` has what is left); long names are tested with `tools/debug/longnames.py`, which
+  plants them in RAM through `warp.lua`'s `POKE`. All 56 warps, `writes.py`, tests and phase 6's check pass; the warp
+  shots were looked through (nothing new). `MAIN_017D94` is a developer info screen.
+- **Next:** the open boxes of `docs/phase7.md`: the rest of name widths, stat panels, wider cells, then the rest.
+  `OPEN`'s movie after name entry has not been seen.
   A passing warp only says the scene was reached: look at the proof shots. `work/qa/p7/jp/` holds the Japanese
   disc's shots of the family, items, shop and restore menus to compare.
+- **Finding a window:** a print resets the font, so `{narrow}` must open each string. To find who makes a window or
+  prints a row, hook `0x80021CA4` (x, y, w, h) or `0x8001E418` (string) under `emu.py --debugger` and log `ra`.
 - **Reaching menus with real stock:** the warps' first-month data leaves shop lists empty. Load
   `work/saves/en_newgame.mcd` from the title (4500, start, circle, right, circle x4, 1500), then cross, down, down,
   circle x7 (waits of 600) ends on the Trade errand menu. That save predates the name entry patch, so its 5-letter

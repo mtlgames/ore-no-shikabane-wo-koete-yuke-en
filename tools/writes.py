@@ -89,6 +89,9 @@ def main():
             if key in nameentry.MODULES:
                 out += nameentry.places(key, data)
             out += [(at, len(new)) for module, at, _, new in insert.PATCHES if module == key]
+            if key:  # the battle panel: its name row and its window's width
+                out += [(m.start(), 8) for m in re.finditer(re.escape(insert.NAME_ROW[0]), data)]
+                out += [(at, 4) for at in insert.panel_places(data)]
             if key:
                 out += [(at, 4) for places in insert.item_list_places(data) for at in places]
             return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]

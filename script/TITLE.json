@@ -20501,7 +20501,7 @@
   "jp": "強制終了しました。{lf}本体が改造されている{lf}おそれがあります。{end}",
   "max": 58,
   "kind": "sjis",
-  "en": "The game has been halted. This console may have been modified.",
+  "en": "Game halted.\\nModded\\nconsole?",
   "status": "done",
   "notes": ""
  },

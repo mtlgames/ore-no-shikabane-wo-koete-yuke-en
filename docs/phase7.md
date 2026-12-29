@@ -12,15 +12,22 @@
 - [x] Save and load: the card header's title stays Japanese (`textbank.CARD`); a Japanese disc's save loads.
 - [x] Card header: the campaign title is the family name in full-width letters (`bank.asm`'s `card_name`); the game
   name stays Japanese (D20).
-- [ ] Other strings code copies byte for byte instead of printing (stubs break them): find them among the `sjis`
-  literals. Plain string copies are safe (a stub is a null-terminated string the printer follows); only fixed-length
-  copies and per-character readers can break. A scan of which function gets each `sjis` literal (2026-12-30) left
-  these unread: `80106CD4`, `801318D4`, `8001D330`, `800C2F08`, `8004195C`, `800243F4`, `800E9248`, and the
-  single-caller ones.
+- [x] Other strings code copies byte for byte instead of printing (stubs break them). The receivers of the stubbed
+  `sjis` literals are the printer (`8001E418`), the debug `FntPrint` wrapper (`8001DCD0`), the movie, dungeon-label and
+  name-entry routines already patched, and one per-character reader: `TITLE`'s halt screen for a modified console
+  (`800C8174`), now short full-width English in place (`textbank.FULLWIDTH`; no emulator run shows that screen). The
+  other callers of the BIOS kanji font (`MAIN` `800EB2BC`, `TITLE` `800C4FA4`) read save data.
 - [x] Family and member names: stored in the 6-byte fields (`tools/namecode.py`, `re/english.md` §Names); seen in a
   new game, its save and the load screen.
-- [ ] Name widths: surname window, family tree, member lists with the longest names (`Shichihonmatsu`), and a space
-  after "Your surname:" / "Your given name:" if the box allows.
+- [ ] Name widths. Test with the widest pool names planted in a warp: `tools/debug/longnames.py SCENE..` (shots in
+  `work/qa/names/`). Done and seen: clan headers (family list, tree, album records; photos unseen), family list rows
+  (and `YOSHI`'s copy, unseen), battle panel (narrow names, window 232 px), tree "To <name>" box, the tree's name copy
+  that stopped after 5 bytes. Still open:
+  - tree portrait labels are 48 px of the portrait's texture, now narrow: the 26 of 955 given names wider than that
+    wrap, and only the second line shows. A 32 px tall window would show both (`800231D8`'s `a3`, EXE, shared with
+    `CMDMOD` and `MAIN` sprite labels);
+  - a space after "Your surname:" / "Your given name:" if the box allows;
+  - `MAIN`'s own member lists, tournament team names.
 - [x] Latin name entry in place of the kana pages and kanji search (`re/english.md` §Name entry): seen in a new game
   (long surname, Delete, Auto, intro) and in `MAIN`'s copy.
 - [x] Check the warps' default family (桝田, 省治, ...): the developer's names, hard-coded in the warps only; a real

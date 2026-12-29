@@ -320,3 +320,7 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] SCPS_100_0A903C - Equipment and its conditions - “for” makes the equipment requirement label unnecessarily vague - suggested EN: `<s> gear, requirements: <s>`
 - [x] SCPS_100_0BD464 - Six-character Secret Art name - “Characters” is more precise than “Letters” for a text-entry limit - suggested EN: Secret Art Name, 6 Characters
 - [x] SCPS_100_0BE3BC - Cannon firing - The same sound is called “Cannon Fires” at SCPS_100_0BDD4C - suggested EN: Cannon Fires
+- [x] TITLE_0006A8 - Era, year, month and day - Removing the date labels makes the Japanese year-first order ambiguous to American players - suggested EN: %s {c06}Year %2d {c06}Month %2d {c06}Day %2d
+- [x] TITLE_0006C0 - Era, year, month and day - The alternate date display has the same ambiguity - suggested EN: %s Year %2d Month %2d Day %2d
+- [x] TITLE_004E04 - The game has halted because the console may have been modified - "Modded console?" sounds unusually casual for a system warning - suggested EN: Game halted.\nThe console may have\nbeen modified.
+- [x] KOSIN_000AD8 - Choosing by looks usually works out - "That's mostly all it takes" makes the callback to Itsuka's matchmaking advice less clear - suggested EN: One's a god and one's human, |but they're still a man and a woman. |Picking by looks |usually works out just fine, you know. |Yep, |nothing to worry about!

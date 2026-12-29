@@ -45,6 +45,10 @@ UNDER = {"BTLMOD": (), "CMDMOD": ("BTLMOD",), "BTLMOD2": (), "CMDMOD2": ("BTLMOD
 ROOM = {"TITLE": 0xE000, "FIELD": 0x40000, "MAIN": 0x23000, "MAIN2": 0x20000, "DMAP": 0xA800}
 
 
+# Screens whose own routine reads Shift-JIS two bytes a character (the BIOS font): full-width English, in place.
+# TITLE's halt screen (800C8174) is shown on a console its anti-modification check rejects.
+FULLWIDTH = {"TITLE_004E04"}
+WIDE = {**{c: c + 0xFEE0 for c in range(0x21, 0x7F)}, 0x20: 0x3000}
 POOLS = ("MAIN", "TITLE")  # the modules with the random name pools
 GLYPHS = 0x80048804 - 0x8000F800 + 2 * 61  # the 16x16 font's character list, from its first kanji variant
 VARIANTS = 88
@@ -115,7 +119,12 @@ class Script:
             source = self.by_id[row["same"]] if row.get("same") and not row["en"] else row
             if not source["en"]:
                 continue
-            raw = self.codec.encode(engtext.compose(row, engtext.row_boxes(row), source["en"]), row["kind"] == "sjis")
+            if row["id"] in FULLWIDTH:
+                raw = source["en"].replace("\\n", "\n").translate(WIDE).encode("cp932") + b"\0"
+                if len(raw) > row["max"] + 1:
+                    raise ValueError(f"{row['id']}: {len(raw)} bytes, this screen has {row['max'] + 1}")
+            else:
+                raw = self.codec.encode(engtext.compose(row, engtext.row_boxes(row), source["en"]), row["kind"] == "sjis")
             room = row["max"] + 1
             if row["kind"] not in FIXED:
                 room = max(room, (at + room + 3 & ~3) - at)

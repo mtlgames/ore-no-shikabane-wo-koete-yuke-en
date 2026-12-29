@@ -221,7 +221,7 @@
   "jp": "{y:08}{x:08}{name:80}家{end}",
   "max": 8,
   "kind": "text",
-  "en": "{y:08}{x:08}<clan> House",
+  "en": "{y:08}{x:01}<clan> House",
   "status": "done",
   "notes": ""
  },
@@ -689,7 +689,7 @@
   "jp": "{c14}{c06}{c14}{x:10}{narrow}{c13:02}才{c13:02}{kata}ヶ月{wide}　{c14}{end}",
   "max": 20,
   "kind": "text",
-  "en": "<s>{c06}<s>{x:10}<n:2> yr <n:2> mo <s>",
+  "en": "<s>{c06}<s>{x:15}<n:2> yr <n:2> mo <s>",
   "status": "done",
   "notes": ""
  },

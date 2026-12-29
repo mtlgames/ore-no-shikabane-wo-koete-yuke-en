@@ -20,7 +20,23 @@ WINDOWS = [
     # the status screen's header (name, gender, age): 80 -> 96 px, up to the portrait
     *((name, at, 0x24060050, 0x24060060) for name, at in
       (("MAIN", 0x3A16C), ("CMDMOD", 0x6224), ("CMDMOD2", 0x6268), ("KOSIN", 0xDD70), ("YOSHI", 0x62F4))),
+    # headers with the family name, up to "Shichihonmatsu" (82 px):
+    ("KOSIN", 0x335C, 0x24060050, 0x24060080),  # family list "<clan> Clan": 80 -> 128 px
+    ("YOSHI", 0x20B0, 0x24060050, 0x24060080),  # its copy at the adoption
+    ("KOSIN", 0x17D4, 0x24060070, 0x24060080),  # family tree "<clan> House": 112 -> 128 px
+    ("INFO", 0x1AD0, 0x24060080, 0x240600B0),  # album "<clan> Clan Records": 128 -> 176 px
+    ("INFO", 0x2600, 0x24060080, 0x240600B0),  # album "<clan> Clan Photos"
+    # family list rows: the age column moved past the longest names, 176 -> 184 px
+    ("KOSIN", 0x339C, 0x240600B0, 0x240600B8),
+    ("YOSHI", 0x20E4, 0x240600B0, 0x240600B8),
+    # the family tree copies each name before drawing its label and stops after 5 bytes (slti v0,v0,5): "Sakura"
+    # lost its last letter and coded names their end. The copy's buffer holds 10 bytes.
+    ("KOSIN", 0x1EEC, 0x28420005, 0x28420007),
+    ("KOSIN", 0x2B74, 0x24060050, 0x24060070),  # family tree "To <name>" box: 80 -> 112 px
 ]
+# The battle panel prints a column a member (56 px apart): its name row, {y:20}<s><s>{c06}<s>, takes the narrow font
+# (code 04, in the string's padding) before the name, so that given names fit.
+NAME_ROW = (b"\x08\x20\x14\x14\x06\x14\0\0", b"\x08\x20\x14\x14\x06\x04\x14\0")
 # Format strings and column jumps the code holds as data (rows with no text): (module, file offset, old, new).
 # {x:NN} is code 07, in 4 px units.
 PATCHES = [
@@ -31,6 +47,10 @@ PATCHES = [
     ("MAIN", 0xC27C, b"\x07\x3c\0", b"\x07\x46\0"),  # second column's price: x 240 -> 280
     # equip report: the second item of a pair starts a line ({br}) instead of at x 104, which English names pass
     ("MAIN", 0x17200, b"\x07\x1a\x14\0", b"\x0d\x14\0\0"),
+    # family tree portrait labels, {name} and {colour}{name}: the narrow font (code 04), as the label is 48 px of the
+    # portrait's own texture
+    ("KOSIN", 0x3A4, b"\x14\x14\0\0", b"\x04\x14\x14\0"),
+    ("KOSIN", 0x3A8, b"\x14\0\0\0", b"\x04\x14\0\0"),
     # the "！" appended to each name there: a full-width glyph starts on a 4 px word and cuts the letter before it
     ("MAIN", 0x17294, b"\x81\x49\0", b"!\0\0"),
 ]
@@ -153,6 +173,42 @@ def status_header(modules):
         data[at:at + len(new)] = new
 
 
+def name_rows(modules):
+    old, new = NAME_ROW
+    count = 0
+    for path, data in modules.items():
+        if path.suffix == ".BIN":
+            count += data.count(old)
+            data[:] = data.replace(old, new)
+    if not count:
+        raise ValueError("no battle name row found")
+    print(f"battle name rows set narrow: {count}")
+
+
+# Its window, x centred, y 176, 216 x 48 px: 232 wide, so the fourth column holds its name too. Every copy of the
+# call: li a0,0x1000 / li a1,0xb0 / li a2,0xd8 / li a3,0x30.
+PANEL_WIDTH, PANEL_WIDER, PANEL_NEAR = 0x240600D8, 0x240600E8, (0x240500B0, 0x24070030)
+
+
+def panel_places(data):
+    """Offsets of the width in the battle panel's window call."""
+    return [at for at in range(20, len(data) - 23, 4) if unpack_from("<I", data, at)[0] == PANEL_WIDTH
+            and all(word in unpack_from("<11I", data, at - 20) for word in PANEL_NEAR)]
+
+
+def panel_window(modules):
+    count = 0
+    for path, data in modules.items():
+        if path.suffix != ".BIN":
+            continue
+        for at in panel_places(data):
+            pack_into("<I", data, at, PANEL_WIDER)
+            count += 1
+    if not count:
+        raise ValueError("no battle panel window found")
+    print(f"battle panel windows widened: {count}")
+
+
 CAPTIONERS = ("OPEN", "DINTER")  # the movie modules, each with its own caption printer
 GETFONT = 0x8001B54C
 # sw ra,0x14(sp) and friends of the printer's setter: keep the string, after measuring where to start
@@ -233,6 +289,8 @@ def stage(exe, dat):
     patches(modules)
     item_lists(modules, textbank.SYMBOLS)
     status_header(modules)
+    name_rows(modules)
+    panel_window(modules)
     captions(modules, textbank.SYMBOLS)
     creditroll.place(modules)
     nameentry.patch(modules, textbank.SYMBOLS)
