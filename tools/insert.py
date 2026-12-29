@@ -2,6 +2,7 @@
 from struct import pack_into, unpack_from
 
 import gfx_faces
+import nameentry
 import pilot
 import textbank
 import vwf
@@ -86,6 +87,7 @@ def stage(exe, dat):
     widen(modules)
     relabel(modules)
     sound_values(modules)
+    nameentry.patch(modules, textbank.SYMBOLS)
     faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives
     faces.write_bytes(gfx_faces.patched(faces.read_bytes()))
     exe.write_bytes(image)

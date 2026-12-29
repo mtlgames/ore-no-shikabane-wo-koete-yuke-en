@@ -20107,7 +20107,7 @@
   "jp": "{clear}{pause:0A}次は{c1C:08}{pause:11}あなたの{c1C:0D}{pause:10}苗字を{pause:7A} {c1C:12}{pause:0A}入力{c1C:17}{pause:15}してください{br}{c1C:29}{pause:0C}苗字の{c1C:2E}{pause:0C}入力は{pause:7A} {c1C:37}{pause:0E}これ１回{c1C:3D}{pause:11}だけです{pause:7A}{narrow}、{br}{c1C:4A}{pause:0C}面倒{wide}でも {c1C:53}{pause:0A}正確に{c1C:5A}{pause:10}漢字で{c1C:5E}{pause:12}お願いします{wait}{end}",
   "max": 130,
   "kind": "text",
-  "en": "Next, |please |enter |your |surname. |You only |get to |enter it |once, |so even if it's a bother, |please |write it correctly |in kanji.",
+  "en": "Next, |please |enter |your |surname. |You only |get to |enter it |once, |so even if it's a bother, |please |spell it |with care.",
   "status": "done",
   "notes": ""
  },

@@ -1,0 +1,100 @@
+"""The Latin name entry: three letter grids in place of the kana pages and the kanji search (tools/asm/entry.asm).
+
+The entry screen is in TITLE (the family's names) and MAIN (the babies'). See docs/re/english.md §Name entry.
+"""
+import subprocess
+import tempfile
+from pathlib import Path
+from struct import pack_into, unpack_from
+
+import namecode
+from textrefs import BASE
+
+ROOT = Path(__file__).resolve().parents[1]
+MODULES = {
+    "TITLE": dict(DRAW=0x800C3464, MENU_KANJI=0x800C30D8, MENU_WINDOW=0x800C2FAC, FULL=0x800C3218,
+                  DEST=0x80150A98, POS=0x80150AA0),
+    "MAIN": dict(DRAW=0x800E977C, MENU_KANJI=0x800E9420, MENU_WINDOW=0x800E92E8, FULL=0x800E9560,
+                 DEST=0x8016B744, POS=0x8016B74C),
+}
+# The pages, by the grid routine's argument: the menu's かな passes 1, カナ 0, and 漢字 now 2.
+PAGES = (("abcdefghijklm", "nopqrstuvwxyz"), ("ABCDEFGHIJKLM", "NOPQRSTUVWXYZ"), ("0123456789", "-'"))
+PADDED = b"%s\x81\x40\x81\x40\0"
+CELLS = 32 # per page in the table: page_table shifts by 6
+# What the patched places held: (offset from a module address, the word) - the same in both modules, or the build stops
+EXPECTED = {("DRAW", 0x3C): 0x8FBF0010, ("DRAW", 0x248): 0x27BDFFE8, ("DRAW", 0x41C): 0x27BDFFD0,
+            ("DRAW", 0xBDC): 0x27BDFFD8, ("MENU_WINDOW", 0): 0x24060018, ("FULL", 0): 0x28420006}
+# TITLE picks the surname's menu and check by comparing the prompt with "あなたの", which the English does not start
+# with: compare its address with the surname prompt's instead.
+SURNAME = 0x800B7F0C
+SURNAME_TESTS = (0x800C2FE0, 0x800C326C)
+SURNAME_OLD = (0x3C05800C, 0x24A5A90C, 0x0C010657, 0x24060008)  # lui/addiu a1, jal strncmp, a2 = 8
+SURNAME_NEW = (0x3C05800B, 0x24A57F0C, 0x02C51026, 0x00000000)  # a1 = SURNAME, v0 = s6 ^ a1
+
+
+def pages():
+    """pages.asm: the cells of each page (two bytes each, the grid's lookup) and the strings that print them."""
+    tables, strings, lines = [], [], []
+    for page, rows in enumerate(PAGES):
+        cells = "".join(rows)
+        if len(cells) > CELLS:
+            raise ValueError("page too big")
+        tables.append(b"".join(bytes([0, ord(c)]) for c in cells).ljust(2 * CELLS, b"\0"))
+        # {color:0F}, then per cell {c06}letter and two spaces (the printer here takes no column codes)
+        strings.append(b"\x0e\x0f" + b"\x0d".join(
+            b"".join(b"\x06" + c.encode() + b"  " for c in row) for row in rows) + b"\0")
+    def data(raw):
+        return ".byte " + ",".join(str(b) for b in raw)
+
+    lines += [".align 4", "tables:"] + [data(t) for t in tables]
+    lines += [".align 4", "grids:", ".word grid0,grid1,grid2"]
+    for i, string in enumerate(strings):
+        lines += [f"grid{i}:", data(string)]
+    return "\n".join(lines) + "\n"
+
+
+def word(data, address):
+    return unpack_from("<I", data, address - BASE)[0]
+
+
+def patch(modules, symbols):
+    """Patch TITLE and MAIN in {path: bytearray}; symbols are bank.asm's (name_decode, name_units)."""
+    armips = next((ROOT / "tools/armips").rglob("armips.exe"))
+    done = set()
+    for path, data in modules.items():
+        key = path.stem
+        if path.suffix != ".BIN" or key not in MODULES:
+            continue
+        at = MODULES[key]
+        for (name, offset), old in EXPECTED.items():
+            if word(data, at[name] + offset) != old:
+                raise ValueError(f"{key} {at[name] + offset:#x}: not the expected instruction")
+        defines = {**at, "NAME_DECODE": symbols["name_decode"], "UNITS_AT": symbols["name_units"],
+                   "UNIT_COUNT": len(namecode.UNITS)}
+        with tempfile.TemporaryDirectory(dir=ROOT / "work") as tmp:
+            image = Path(tmp) / "module.bin"
+            image.write_bytes(data)
+            (Path(tmp) / "pages.asm").write_text(pages(), encoding="ascii")
+            args = [armips, ROOT / "tools/asm/entry.asm", "-erroronwarning", "-root", tmp,
+                    "-strequ", "MODFILE", "module.bin"]
+            for name, value in defines.items():
+                args += ["-equ", name, f"0x{value:X}"]
+            run = subprocess.run(args, capture_output=True, text=True)
+            if run.returncode:
+                raise ValueError(run.stdout + run.stderr)
+            data[:] = image.read_bytes()
+        if key == "TITLE":
+            for test in SURNAME_TESTS:
+                offset = test - BASE
+                if unpack_from("<4I", data, offset) != SURNAME_OLD:
+                    raise ValueError(f"TITLE {test:#x}: not the surname test")
+                pack_into("<4I", data, offset, *SURNAME_NEW)
+        # The random pick prints "%s" and two full-width blanks and cuts at 6 bytes: after a coded name the first
+        # blank's 81 reads as one more unit.
+        padded = data.find(PADDED)
+        if padded < 0 or data.find(PADDED, padded + 1) >= 0:
+            raise ValueError(f"{key}: the random name's format is not there once")
+        data[padded:padded + len(PADDED)] = b"%s".ljust(len(PADDED), b"\0")
+        done.add(key)
+    if done != set(MODULES):
+        raise ValueError(f"name entry: only {sorted(done)} found")

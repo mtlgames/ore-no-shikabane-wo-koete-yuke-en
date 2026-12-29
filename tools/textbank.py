@@ -55,6 +55,9 @@ CARD_COPY = bytes.fromhex("0000a2900000000018004010213880003f8109349e980834")
 OVERLAY = 180224# bytes of the swappable region at the start of a DMAP or GOZEN module
 
 
+SYMBOLS = {}  # bank.asm's labels, filled by hooks()
+
+
 def digits(n, count=2):
     """n in base 254, as bytes that are neither 0 nor '%'."""
     out = []
@@ -166,10 +169,14 @@ def hooks(exe):
         image.write_bytes(exe)
         (Path(tmp) / "units.bin").write_bytes(namecode.table())
         done = subprocess.run([armips, ROOT / "tools/asm/bank.asm", "-erroronwarning", "-strequ", "EXEFILE", "exe.bin",
-                               "-root", tmp], capture_output=True, text=True)
+                               "-root", tmp, "-sym", "bank.sym"], capture_output=True, text=True)
         if done.returncode:
             raise ValueError(done.stdout + done.stderr)
         exe[:] = image.read_bytes()
+        for line in (Path(tmp) / "bank.sym").read_text().splitlines():
+            address, _, label = line.partition(" ")
+            if label.strip():  # the file ends with a lone ^Z
+                SYMBOLS[label.strip().lower()] = int(address, 16)
     for i in range(VARIANTS):  # the kanji variants' glyphs are code now: no character may select them
         at = GLYPHS + 2 * i
         if exe[at:at + 2] == b"\0\0":
