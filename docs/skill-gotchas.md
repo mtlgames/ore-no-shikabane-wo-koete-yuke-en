@@ -39,3 +39,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` (Story pass): show a name and its reading together even when one was shown before, or the reviewer judges the reading alone.
 - `references/translation.md` (Review): before taking or refusing a finding about `<s>`, read what the code passes. One word for "child" printed as if it were a name was wrong in two lines and right in the one that was reported.
 - `references/graphics.md` (Survey): on PS1, render every image with a 16-colour palette as 4bpp too. An 8bpp-only sweep shows 4bpp lettering as noise: 24 Japanese pictures passed the survey and were only seen in the phase-7 shots.
+- `references/platform-ps1.md`: armips is case-insensitive, so a `-equ` name collides with a label spelled the same in lower case; the error is "Parse error '0x...'" at the label.
+- `references/emulator-qa.md`: PCSX-Redux `--debugger` ignores a pc written from an exec hook, and a patched instruction restored by the game's own code was still run as patched. To call a function from a state, patch a jump to a stub that guards itself with a flag.

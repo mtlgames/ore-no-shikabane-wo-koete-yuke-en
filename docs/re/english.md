@@ -70,16 +70,26 @@ that only the Japanese kanji search offered. `textbank.names` packs the pools' s
 The memory card title is built by a converter copied in `MAIN`, `TITLE`, `END`, `YOSHI`, which wants Shift-JIS; all
 jump to `card_name` now, which writes the title's first word (the family name) in full-width, 11 characters at most.
 
+## Name entry (`tools/nameentry.py`, `tools/asm/entry.asm`; seen in a new game and in `MAIN`'s copy)
+
+The screen is in `TITLE` (family names, entry `800C2F08(dest, random names, prompt)`) and in `MAIN` (births and renames,
+`800E9248`); the routines behind it are the same code `0x26318` apart. Its menu reads 123 / ABC / abc / Auto / Delete /
+Clear / Done: the first three open grids through the kana grid's routine (cells: 2 bytes each, grid string of
+`{c06}letter` and two spaces). Typing keeps `dest` in the stored form all the time (coded when past 6 letters, refused
+with the error sound when 5 units cannot spell it), so drawing, the random pick, the checks and the copy are the game's.
+The code lies over the kanji search (`800C3880-800C4040`), which nothing reaches now.
+
+Traps: the prompt is compared with "あなたの" to pick the surname's menu (patched to compare addresses); the random
+pick printed `%s` and two full-width blanks cut at 6 bytes (patched to `%s`: after a coded name the blank's `81` read as
+one more unit). `tools/debug/entry.lua` opens `MAIN`'s copy from a `home` state.
+
 ## To do in phase 7
 
 1. (done, see above)
 2. (stored: §Names) **Name widths:** family names are up to 14 letters (`Shichihonmatsu`, 70 px), members 11; the
    surname window and the family tree were measured at 48 and 40 px: widen them.
-3. **Name entry:** the entry screen is `TITLE` `800C2F08(dest, random names, prompt)`, its random pick `800C4EA8`;
-   `MAIN` has its own copy (births). Replace the kana pages and the kanji search with one Latin keyboard, upper and lower
-   case, writing `namecode.encode`'s forms. The
-   kanji-search rows in `script/keep_jp.txt` disappear with it. One of its keys, へ, is "to" in the script, because the
-   adoption and branch-shrine ceremonies print the same string.
+3. (done: §Name entry) The kana page へ is "to" in the script, because the adoption and branch-shrine ceremonies print
+   the same string.
 4. **Values longer than their reserve** (a long item name in a sentence) can push a line past the window: wrap at run
    time, or check every filled combination.
 5. **Credits:** some strips of the roll are wider than the Japanese; their draw size and x position come from code in

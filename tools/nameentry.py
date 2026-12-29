@@ -24,12 +24,12 @@ CELLS = 32 # per page in the table: page_table shifts by 6
 # What the patched places held: (offset from a module address, the word) - the same in both modules, or the build stops
 EXPECTED = {("DRAW", 0x3C): 0x8FBF0010, ("DRAW", 0x248): 0x27BDFFE8, ("DRAW", 0x41C): 0x27BDFFD0,
             ("DRAW", 0xBDC): 0x27BDFFD8, ("MENU_WINDOW", 0): 0x24060018, ("FULL", 0): 0x28420006}
-# TITLE picks the surname's menu and check by comparing the prompt with "あなたの", which the English does not start
-# with: compare its address with the surname prompt's instead.
-SURNAME = 0x800B7F0C
-SURNAME_TESTS = (0x800C2FE0, 0x800C326C)
-SURNAME_OLD = (0x3C05800C, 0x24A5A90C, 0x0C010657, 0x24060008)  # lui/addiu a1, jal strncmp, a2 = 8
-SURNAME_NEW = (0x3C05800B, 0x24A57F0C, 0x02C51026, 0x00000000)  # a1 = SURNAME, v0 = s6 ^ a1
+# The surname's menu (and in TITLE its check) is picked by comparing the prompt with "あなたの", which the English does
+# not start with: compare the prompt's address with the surname prompt's instead. Per module, at each test:
+# lui/addiu a1, jal strncmp, a2 = 8  ->  lui/addiu a1 = the surname prompt, v0 = prompt register ^ a1, nop
+_TITLE = ((0x3C05800C, 0x24A5A90C, 0x0C010657, 0x24060008), (0x3C05800B, 0x24A57F0C, 0x02C51026, 0))  # $s6
+_MAIN = ((0x3C05800C, 0x24A56DB8, 0x0C010657, 0x24060008), (0x3C05800D, 0x24A5F838, 0x02051026, 0))  # $s0
+SURNAME_TESTS = {"TITLE": ((0x800C2FE0, 0x800C326C), _TITLE), "MAIN": ((0x800E931C,), _MAIN)}
 
 
 def pages():
@@ -51,6 +51,19 @@ def pages():
     for i, string in enumerate(strings):
         lines += [f"grid{i}:", data(string)]
     return "\n".join(lines) + "\n"
+
+
+def places(key, data):
+    """[(offset, bytes)] that patch() writes in the unpatched module `key` (tools/writes.py)."""
+    at = MODULES[key]
+    draw = at["DRAW"]
+    # entry.asm's .org places: from the draw routine (offset, instructions), then the module's own
+    spans = [(draw + 0x3C, 2), (draw + 0xCC, 1), (draw + 0xF4, 1), (draw + 0x58, 5), (draw + 0x198, 1),
+             (draw + 0x248, 2), (draw + 0x300, 2), (draw + 0x320, 2), (draw + 0x398, 2), (at["FULL"], 1),
+             (at["MENU_KANJI"], 2), (at["MENU_WINDOW"], 1), (draw + 0xBDC + 0x1C, 1), (draw + 0xBDC + 0x24, 2),
+             (draw + 0xBDC + 0x64, 2), (draw + 0x41C, (0xBDC - 0x41C) // 4)]
+    spans += [(test, 4) for test in SURNAME_TESTS[key][0]]
+    return [(a - BASE, 4 * n) for a, n in spans] + [(data.index(PADDED), len(PADDED))]
 
 
 def word(data, address):
@@ -83,12 +96,12 @@ def patch(modules, symbols):
             if run.returncode:
                 raise ValueError(run.stdout + run.stderr)
             data[:] = image.read_bytes()
-        if key == "TITLE":
-            for test in SURNAME_TESTS:
-                offset = test - BASE
-                if unpack_from("<4I", data, offset) != SURNAME_OLD:
-                    raise ValueError(f"TITLE {test:#x}: not the surname test")
-                pack_into("<4I", data, offset, *SURNAME_NEW)
+        tests, (old, new) = SURNAME_TESTS[key]
+        for test in tests:
+            offset = test - BASE
+            if unpack_from("<4I", data, offset) != old:
+                raise ValueError(f"{key} {test:#x}: not the surname test")
+            pack_into("<4I", data, offset, *new)
         # The random pick prints "%s" and two full-width blanks and cuts at 6 bytes: after a coded name the first
         # blank's 81 reads as one more unit.
         padded = data.find(PADDED)
