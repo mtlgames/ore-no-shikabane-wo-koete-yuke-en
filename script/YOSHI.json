@@ -7,8 +7,8 @@
   "jp": "{clear}{pause:E0}本日はお日柄も よろしいようで{narrow}、{br}{wide}これより 養子縁組の儀を{br}執り行いたいと 存じます{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "On this most auspicious of days, it is my honor to conduct the Rite of Adoption",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "jp": "{clear}{pause:E0}儀式に先立ち{br}ご両家の相性を 占います{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Before the ceremony, I shall divine how well your two houses are matched",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "jp": "{clear}{pause:E0}まずは{narrow}すろっと１{wide}の {narrow}ろーど{wide}からです{narrow}、{br}めもりーかーど{wide}に さわらないように{br}しばし ご歓談くださいませ{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "First comes loading from Slot 1. Please don't touch the Memory Card, and do enjoy a little chat for the moment",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "jp": "{clear}{pause:E0}次は{narrow}すろっと２{wide}を {narrow}ろーど{wide}いたします{br}{narrow}めもりーかーど{wide}に お手を触れぬよう{br}もう少しだけ お待ちください{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Next, I shall load Slot 2. Please keep your hands off the Memory Card and wait just a little longer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "jp": "{clear}{pause:E0}養子縁組の儀{narrow}、{br}今一度　{wide}お試しになりますか？{br}{c14}{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Would you like to try the Rite of Adoption once again?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "jp": "{clear}{pause:E0}では これをもちまして{br}本日の 養子縁組の儀{narrow}、{br}{wide}お開きと させていただきます{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And with that, today's Rite of Adoption is hereby brought to a close",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "jp": "{clear}{pause:E0}ご両家の 変わらぬ{br}友好と繁栄を 心より{br}{kata}バーン{hira}と{kata}ォ！ {hira}お祈り申し上げます{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "For the unchanging friendship and prosperity of both your houses, I pray from the bottom of my heart, with a BANG!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "jp": "{clear}{pause:E0}では養子を お出しになるご一族の{br}{narrow}めもりーかーど{wide}を {narrow}すろっと１{wide}へ{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, the Memory Card of the clan sending out the adoptee goes in Slot 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "jp": "{clear}{pause:E0}養子を受け入れる ご一族の{br}{narrow}めもりーかーど{wide}を {narrow}すろっと２{wide}へ{br}静粛に お差し込みくださいませ{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And the Memory Card of the clan receiving the adoptee goes in Slot 2. Please insert it quietly and solemnly",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "jp": "{clear}{pause:E0}{narrow}げーむでーた{wide}を {narrow}ろーど{wide}いたします{br}ご両家とも 準備はよろしいですか？{br}{c14}{end}",
   "max": 47,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I shall now load the game data. Are both houses ready?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "jp": "から{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "from",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "jp": "　{c06}養　子{br}　{c06}説　明{br}　{c06}やめる{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {c06}Adoption\\n {c06}Explanation\\n {c06}Quit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "jp": "{kata}スロット{c13:00}{br}{c14}一族{br}{y:08}{x:18}{wide}{hira}{c14}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Slot <n:0>\\n<s> Clan\\n{y:08}{x:18}<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "jp": "{clear}{pause:E0}他家の血を 入れることで{br}一族に 新しい息吹を加えること{narrow}、{br}{wide}それが「養子」の目的です{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bringing in another house's blood to breathe new life into the clan: that is the purpose of \"adoption\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "jp": "{clear}{pause:E0}もしかして 養子を出すと{br}大切な家族が いなくなると{narrow}、{br}{wide}ご心配だったり しますか？{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Are you worried, by any chance, that if you send someone off for adoption, you'll lose a precious member of the family?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "jp": "{clear}{pause:E0}比叡に伝わる 子秘移{narrow}（こぴー）{wide}の{br}転生術を用いますから 大丈夫{narrow}、{br}万事{kata}{wide}バーン{hira}と{kata}ォ！ {hira}お任せください{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We use the art of rebirth handed down on Mt. Hiei, the \"Kopii,\" so it's fine! Leave it all to me, with a BANG!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "jp": "{clear}{kata}スロット{c13:00} 読{hira}み込み中{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Loading Slot <n:0>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "jp": "{clear}あ{kata}ッ{sj}… {hira}こらこら！{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Hey, hey, hey!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "jp": "{clear}{kata}イツ花{hira}の目を盗んで{br}{narrow}すろっと{c13:00}{wide}の {narrow}めもりーかーど{wide}を{br}差し替えました{kata}ネ！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "You waited till Itsuka wasn't looking and swapped the Memory Card in Slot <n:0>, didn't you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{clear}現在{narrow}すろっと{c13:00}{wide}の {narrow}げーむでーた{wide}は{br}{c13:00}代目{c14}様率いる {c14}家{narrow}、{br}{wide}と お見受けいたしますが{sj}…{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The game data in Slot <n:0> now appears to be Generation <n:0>, <s>-sama leading the <s> house, if I'm not mistaken...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "jp": "{clear}最初からやるのも 面倒くさいですし{kata}ィ{br}養子{hira}の送り先は この家でいいです{kata}ネ？{br}{c14}{end}",
   "max": 52,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Starting all over would be a pain, sooo is this house okay as the place to send your adoptee?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "jp": "{clear}{narrow}すろっと１{wide}に{br}{narrow}めもりーかーど{wide}がないと{narrow}、養子{wide}を{br}送り出すことは できません{sj}…{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Without a Memory Card in Slot 1, we can't send anyone off to be adopted...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "jp": "{clear}{narrow}すろっと２{wide}に {narrow}めもりーかーど{wide}がないと{narrow}、{br}養子{wide}を お迎えできません{br}路頭に迷われたら 大変です！{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Without a Memory Card in Slot 2, we can't welcome the adoptee. They'd be out on the street, and that would be awful!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "jp": "{clear}{narrow}すろっと{c13:00}{wide}に {narrow}めもりーかーど{wide}を{br}ちゃ～んと 差してください{kata}ネ！{br}{c14}{end}",
   "max": 41,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Please put a Memory Card in Slot <n:0>, and dooo it properly, okay?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "jp": "{clear}拝見しましたところ{narrow}、すろっと{c13:00}{wide}の{br}{narrow}ろーど{wide}に 失敗したようです{sj}…{br}ご愁傷様で ございます{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "From what I've seen, it appears loading Slot <n:0> has failed... My deepest condolences",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "jp": "{clear}{narrow}すろっと{c13:00}{wide}へ {narrow}めもりーかーど{wide}を{br}正しく差してください{br}{c14}{end}",
   "max": 36,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Please insert the Memory Card in Slot <n:0> properly\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "jp": "{clear}{narrow}すろっと{c13:00}{wide}の {narrow}めもりーかーど{wide}には{br}『俺の屍～』の {narrow}げーむでーた{wide}が{br}見当たりませんけど{kata}ォ{sj}…{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I don't see any 'Oreshika' game data on the Memory Card in Slot <n:0>, though...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "jp": "{clear}{narrow}すろっと１{wide}に 養子を出す{br}ご家族の {narrow}げーむでーた{wide}がある{br}{narrow}めもりーかーど{wide}を 差してください{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "In Slot 1, please insert the Memory Card with the game data of the family giving up a child for adoption",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "jp": "{clear}{narrow}すろっと２{wide}に 養子を迎える{br}ご家族の {narrow}げーむでーた{wide}がある{br}{narrow}めもりーかーど{wide}を 差してください{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "In Slot 2, please insert the Memory Card with the game data of the family welcoming the adoptee",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "jp": "{clear}{pause:E0}この養子縁組{narrow}、白紙{wide}になさいますか？{br}{c14}{end}",
   "max": 30,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shall we call this adoption off, as if it never happened?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "jp": "{clear}{pause:E0}お喜びください！{br}またとない 良縁のようです∥{br}てことで{kata}ェ{narrow}、始{hira}{wide}めまーす{wait}{end}",
   "max": 48,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rejoice! It seems this is a match in a million!! Sooo, let's get started!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "jp": "{clear}{pause:E0}ご両家には 前世よりの{br}ただならぬ因縁がある{narrow}、{wide}と出ました{br}さて それでは{sj}…{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The divination says your two houses share an uncommon bond from a previous life. And now, then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{clear}{pause:E0}「ご両家の未来は 昇る陽のごとし」{br}そう占いに 出ましたよ！{br}さ～てと∥{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"The future of both houses is like the rising sun.\" That's what the divination says! Aaand now!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,8 +449,8 @@
   "jp": "{clear}{pause:E0}申し上げにくいのですが{narrow}、{br}占{wide}いでは ご両家の相性は今ひとつ{narrow}、{br}{wide}でも気を取り直して 参りましょう{kata}ネ{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "This is hard to say, but the divination calls your two houses a so-so match. Still, chins up, and on we go, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,8 +461,8 @@
   "jp": "{name:80}一族{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<clan> Clan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,8 +473,8 @@
   "jp": "{clear}{pause:E0}どなたの分身を{br}養子に 送り出されますか？{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Whose double will you be sending off for adoption?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,8 +485,8 @@
   "jp": "{clear}{pause:E0}{c14}様{sj}… おやめください∥{br}当主様が 養子に行かれるなんて{br}世間体が 悪いですよ{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>-sama... Please don't!! The clan leader, going off to be adopted? Think how that would look!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,8 +497,8 @@
   "jp": "{clear}{pause:E0}{c14}様で よろしいです{kata}ネ？{br}{c14}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "So it's <s>-sama, right?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,8 +509,8 @@
   "jp": "{clear}{pause:E0}ほかに 養子に出向かれる方は{br}いらっしゃいますか？{br}{c14}{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Will anyone else be going off for adoption?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,8 +521,8 @@
   "jp": "{clear}{pause:E0}では念のため {narrow}すろっと２{wide}を{br}今一度{narrow}ろーど{wide}し{narrow}、{c14}様{wide}の{br}ご養子先を 確認いたします{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Then just to be sure, I'll load Slot 2 once more and confirm the house where <s>-sama will be adopted",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,8 +533,8 @@
   "jp": "{clear}{pause:E0}支障なきようなら{narrow}、{c14}様{wide}の分身を{br}{narrow}すろっと２{wide}の{narrow}めもりーかーど{wide}へ {narrow}せーぶ{wide}します{kata}ネ？{br}{c14}{end}",
   "max": 58,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "If all is well, I'll save <s>-sama's double to the Slot 2 Memory Card, okay?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
   "jp": "{clear}{pause:E0}この国では{narrow}、すろっと１{wide}と{br}{narrow}すろっと２間{wide}での 同姓の養子縁組は{br}禁止されております{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "In this land, adoption between Slot 1 and Slot 2 is forbidden for families of the same surname",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,8 +557,8 @@
   "jp": "{clear}{pause:E0}だって{kata}ズル{hira}する人{narrow}、多{wide}い{kata}ン{hira}だもん{sj}…{br}てことで{kata}ェ{narrow}、趣旨{hira}{wide}をご理解のうえ{br}ご了承くださいませ{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Because sooo many people cheat, you know... So please understand the reason and accept it",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,8 +569,8 @@
   "jp": "{clear}{pause:E0}{c14}様と 瓜ふたつの方が{br}{c14}家にも いらっしゃいます{br}養子を送ることは できません{kata}ネ{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The <s>-sama we'd send has a spitting image in the <s> house already. We can't do the adoption, I'm afraid",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,8 +581,8 @@
   "jp": "{clear}{pause:E0}残念ながら 現在{c14}様の{br}屋敷には 養子を受け入れる{br}部屋の余裕が ございません{sj}…{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry to say <s>-sama's residence has no room to spare right now to take in an adoptee...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{clear}{pause:E0}養子縁組の儀は 日を改めまして{br}またの機会に いたしましょう{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Let's hold the Rite of Adoption on another day, when the next chance comes along",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,8 +605,8 @@
   "jp": "{clear}{pause:E0}既に {c14}家の歴史書は{br}いっぱいに なっています{br}養子の受け入れは できません{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The <s> house's history book is already full. It can't take in an adoptee",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,8 +617,8 @@
   "jp": "{clear}{pause:E0}養子縁組の儀は おあきらめください{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Please give up on the Rite of Adoption",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,8 +629,8 @@
   "jp": "{clear}ただ今{narrow}、{c14}様{wide}の分身が{br}{narrow}すろっと２{wide}を目指して 出立∥{br}{narrow}めもりーかーど{wide}には 触れないで{kata}ネ{end}",
   "max": 60,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>-sama's double has just set out for Slot 2!! Don't touch the Memory Card now, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,8 +641,8 @@
   "jp": "{clear}{kata}スロット{c13:00} 書{hira}き込み中{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Writing to Slot <n:0>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,8 +653,8 @@
   "jp": "{clear}{pause:E0}{c14}様の消息が 途絶えました{sj}…{br}{narrow}こぴー{wide}に 失敗したようです{br}今一度 やり直してくださいませ{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We've lost all word of <s>-sama... It seems the copying failed. Please do it over once more",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,8 +665,8 @@
   "jp": "{clear}{pause:E0}{c14}様{narrow}、すろっと２{wide}の{br}{narrow}めもりーかーど{wide}に 無事到着！{br}{narrow}せーぶ{wide}も 終了しました{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>-sama has arrived safely at the Memory Card in Slot 2! The save is finished, too",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,8 +677,8 @@
   "jp": "{color:0D}　詳細情報{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} Details",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,8 +689,8 @@
   "jp": "{clear}{pause:E0}やおよろずの神の おん前にて{br}分社の式典の 開催を{br}ここに 宣言いたしま～す！{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Before the eight million gods, I hereby declare the branch shrine ceremony ooopen!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,8 +701,8 @@
   "jp": "{clear}{pause:E0}では最初に 分社式典の成功を願って{br}ご両家で お祈りを捧げましょう{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Then first, let both houses offer a prayer for the success of the branch shrine ceremony",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,8 +713,8 @@
   "jp": "{clear}{pause:E0}まず{narrow}すろっと１{wide}を {narrow}ろーど{wide}いたします{br}皆様{narrow}、めもりーかーど{wide}に 触れぬよう{br}合掌し{narrow}、{wide}お待ちくださいませ{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "To begin, I shall load Slot 1. Everyone, please don't touch the Memory Card: join your hands in prayer and wait",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,8 +725,8 @@
   "jp": "{clear}{pause:E0}続きまして {narrow}すろっと２{wide}の{narrow}ろーど{wide}です{br}お祈りを 捧げつつ{br}今しばらく お待ちください{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Next comes loading Slot 2. Keep offering up your prayers, and please wait a little while longer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,8 +737,8 @@
   "jp": "{clear}{pause:E0}はい{kata}ッ{narrow}、{hira}{wide}お祈り終わり{kata}ィ！{br}氏神様{hira}も 降臨されたご様子ですし{kata}ィ{br}バーン{hira}と{kata}ォ！ 分社{hira}に移りまーす{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Riiight, prayers over! Looks like the clan god has come down to us, too, so let's move to the branch shrine, with a BANG!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{clear}{pause:E0}分社の式典{narrow}、{br}今一度　{wide}お試しになりますか？{br}{c14}{end}",
   "max": 36,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Would you like to try the branch shrine ceremony once again?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,8 +761,8 @@
   "jp": "{clear}{pause:E0}やおよろずの神の 厚いご加護を賜り{narrow}、{br}本日{wide}の式典が とどこおりなく{br}進みましたことに 感謝いたします{wait}{end}",
   "max": 68,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Blessed with the generous protection of the eight million gods, today's ceremony has gone off without a hitch, and we give thanks",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,8 +773,8 @@
   "jp": "{clear}{pause:E0}では これをもちまして{br}分社の式典を{br}お開きと させていただきます{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And with that, the branch shrine ceremony is hereby brought to a close",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,8 +785,8 @@
   "jp": "{clear}{pause:E0}では氏神様を お送りになるご一族の{br}{narrow}めもりーかーど{wide}を {narrow}すろっと１{wide}へ{wait}{end}",
   "max": 47,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, the Memory Card of the clan sending its clan god goes in Slot 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,8 +797,8 @@
   "jp": "{clear}{pause:E0}氏神様をお迎えする ご一族の{br}{narrow}めもりーかーど{wide}を {narrow}すろっと２{wide}へ{br}厳かに お差し込みくださいませ{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And the Memory Card of the clan welcoming the clan god goes in Slot 2. Please insert it with all due reverence",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,8 +809,8 @@
   "jp": "{clear}{pause:E0}{narrow}げーむでーた{wide}を {narrow}ろーど{wide}いたします{br}ご両家とも 準備はよろしいですか？{br}{c14}{end}",
   "max": 47,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I shall now load the game data. Are both houses ready?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,8 +821,8 @@
   "jp": "から{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "from",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,8 +857,8 @@
   "jp": "　{c06}分　社{br}　{c06}説　明{br}　{c06}やめる{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {c06}Branch Shrine\\n {c06}Explanation\\n {c06}Quit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,8 +881,8 @@
   "jp": "{kata}スロット{c13:00}{br}{c14}一族{br}{y:08}{x:18}{wide}{hira}{c14}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Slot <n:0>\\n<s> Clan\\n{y:08}{x:18}<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -893,8 +893,8 @@
   "jp": "{clear}{pause:E0}“分社”って なじみのない{br}言葉だと 思う{kata}ン{hira}で{kata}ェ{br}簡単{hira}に ご説明いたしま～す！{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"Branch shrine\" isn't a word you hear every day, I'd think, sooo let me give you a quick explanation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{clear}{pause:E0}たとえば日本中にある 八幡様！{br}大分の辛嶋さん{kata}チ{hira}の 総本宮を除く{br}１０万社は {kata}ナント{hira}すべて分社！{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Take the Hachiman-sama shrines all over Japan! Apart from the head shrine at the Karashima place in Oita, all 100,000 are branch shrines!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,8 +917,8 @@
   "jp": "{clear}{pause:E0}もっと身近な例では あちこちの{br}結婚式場の かわいい祠にお住まいの{br}出雲や伊勢の神様たちも 分社です{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Closer to home, the gods of Izumo and Ise who live in those cute little shrines at wedding halls everywhere are branch shrines, too",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,8 +929,8 @@
   "jp": "{clear}{pause:E0}つまり“分社”は平たく言えば{narrow}、{br}人気爆発{wide}の神様の分身に ご近所まで{br}お引っ越し いただく{kata}コト！{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "So to put it plainly, a \"branch shrine\" is when you ask the double of a smash-hit god to move into your neighborhood!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,8 +941,8 @@
   "jp": "{clear}{pause:E0}ちなみに分身だからって お力は{br}大本と {kata}ゼンゼン変{hira}わりません{br}さ{kata}ッ{hira}すが 神様です{kata}ネ∥{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, being a double doesn't make their power any different from the original's. Not one bit! That's a god for you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -953,8 +953,8 @@
   "jp": "{clear}{pause:E0}{narrow}すろっと１{wide}の{c14}家は 新興の一族{narrow}、{br}未{wide}だ おひとかたの氏神様も{br}お奉りになられていない ご様子です{wait}{end}",
   "max": 68,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The <s> house in Slot 1 is a clan on the rise, and it seems not even one clan god is enshrined there yet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -975,8 +975,8 @@
   "jp": "{clear}{kata}スロット{c13:00} 読{hira}み込み中{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Loading Slot <n:0>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -987,8 +987,8 @@
   "jp": "{clear}あ{kata}ッ{sj}… {hira}こらこら！{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Hey, hey, hey!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -999,8 +999,8 @@
   "jp": "{clear}{kata}イツ花{hira}の目を盗んで{br}{narrow}すろっと{c13:00}{wide}の {narrow}めもりーかーど{wide}を{br}差し替えました{kata}ネ！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "You waited till Itsuka wasn't looking and swapped the Memory Card in Slot <n:0>, didn't you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1011,8 +1011,8 @@
   "jp": "{clear}現在{narrow}すろっと{c13:00}{wide}の {narrow}げーむでーた{wide}は{br}{c13:00}代目{c14}様率いる {c14}家{narrow}、{br}{wide}と お見受けいたしますが{sj}…{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The game data in Slot <n:0> now appears to be Generation <n:0>, <s>-sama leading the <s> house, if I'm not mistaken...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1023,8 +1023,8 @@
   "jp": "{clear}この際 細かい{kata}コト{hira}には目をつぶって{br}氏神様をこの家に あげちゃいますか？{br}{c14}{end}",
   "max": 48,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Let's close our eyes to the little details for now. Will you give this house a clan god?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{clear}{narrow}すろっと{c13:00}{wide}に{br}{narrow}めもりーかーど{wide}が なければ{narrow}、{br}分社{wide}の式典は 成り立ちません{sj}…{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "If there's no Memory Card in Slot <n:0>, we can't hold the branch shrine ceremony...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1047,8 +1047,8 @@
   "jp": "{clear}{narrow}すろっと{c13:00}{wide}に {narrow}めもりーかーど{wide}を{br}ちゃ～んと 差してください{kata}ネ！{br}{c14}{end}",
   "max": 41,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Please put a Memory Card in Slot <n:0>, and dooo it properly, okay?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1059,8 +1059,8 @@
   "jp": "{clear}拝見しましたところ{narrow}、すろっと{c13:00}{wide}の{br}{narrow}ろーど{wide}に 失敗したようです{sj}…{br}ご愁傷様で ございます{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "From what I've seen, it appears loading Slot <n:0> has failed... My deepest condolences",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1071,8 +1071,8 @@
   "jp": "{clear}{narrow}すろっと{c13:00}{wide}へ {narrow}めもりーかーど{wide}を{br}正しく差してください{br}{c14}{end}",
   "max": 36,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Please insert the Memory Card in Slot <n:0> properly\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1083,8 +1083,8 @@
   "jp": "{clear}{narrow}すろっと{c13:00}{wide}の {narrow}めもりーかーど{wide}には{br}『俺の屍～』の {narrow}げーむでーた{wide}が{br}見当たりませんけど{kata}ォ{sj}…{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I don't see any 'Oreshika' game data on the Memory Card in Slot <n:0>, though...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1095,8 +1095,8 @@
   "jp": "{clear}{narrow}すろっと１{wide}に 氏神様をお送りできる{br}{narrow}げーむでーた{wide}がある {narrow}めもりーかーど{wide}を{br}差してくださいませ{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "In Slot 1, please insert a Memory Card with game data that has a clan god to send",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1107,8 +1107,8 @@
   "jp": "{clear}{narrow}すろっと２{wide}に 氏神様をお迎えできる{br}{narrow}げーむでーた{wide}がある {narrow}めもりーかーど{wide}を{br}差してくださいませ{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "In Slot 2, please insert a Memory Card with game data that can welcome a clan god",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1119,8 +1119,8 @@
   "jp": "{clear}{pause:E0}この分社は 中止なさいますか？{br}{c14}{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shall we call off this branch shrine?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1131,8 +1131,8 @@
   "jp": "神様名{x:1A}奉納点 属{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "God{x:1A}Devotion Element",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1143,8 +1143,8 @@
   "jp": "{clear}{pause:E0}どちらの 氏神様を{br}分社なさいますか？{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Which clan god will you give a branch shrine?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1155,8 +1155,8 @@
   "jp": "{clear}{pause:E0}{c14}様で よろしいです{kata}ネ？{br}{c14}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "So it's <s>-sama, right?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1167,8 +1167,8 @@
   "jp": "{clear}{pause:E0}ほかに 分社される氏神様は{br}おいでになりますか？{br}{c14}{end}",
   "max": 34,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Will any other clan god be getting a branch shrine?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1179,8 +1179,8 @@
   "jp": "{clear}{pause:E0}では{c14}様が お乗りになる{br}おみこしを しつらえる間をお借りし{br}{narrow}すろっと２{wide}の{narrow}めもりーかーど{wide}を 再確認します{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Then while we fix up the portable shrine <s>-sama will ride in, I'll check the Memory Card in Slot 2 again",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1191,8 +1191,8 @@
   "jp": "{clear}{pause:E0}万障なければ{narrow}、{c14}様{wide}の分社を{br}{narrow}すろっと２{wide}の{narrow}めもりーかーど{wide}へ {narrow}せーぶ{wide}します{kata}ネ？{br}{c14}{end}",
   "max": 56,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "If all is well, I'll save <s>-sama's branch shrine to the Slot 2 Memory Card, okay?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1203,8 +1203,8 @@
   "jp": "{clear}{pause:E0}{c14}様は 既に{br}{c14}家にも 奉られておいでです{br}新たな分社は できかねます{wait}{end}",
   "max": 46,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>-sama is already enshrined in the <s> house, too. We can't set up a new branch shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1215,8 +1215,8 @@
   "jp": "{clear}{pause:E0}{c14}家は 既に{c13:00}柱のご立派な{br}氏神様を お奉りになられており{br}十分なご加護を 賜っておいでです{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The <s> house already has <n:0> splendid clan gods enshrined, and enjoys all the divine protection it needs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1227,8 +1227,8 @@
   "jp": "{clear}{pause:E0}これ以上 氏神様をお招きになるのは{br}かえって 災いの元となるでしょう{br}新たな分社は あきらめてください{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Inviting any more clan gods would only bring trouble down on you. Please give up on a new branch shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1239,8 +1239,8 @@
   "jp": "{clear}ただ今{narrow}、{c14}様{wide}の{br}おみこしが {narrow}すろっと２{wide}へ出立∥{br}{narrow}めもりーかーど{wide}には 触れないで{kata}ネ{end}",
   "max": 54,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>-sama's portable shrine has just set out for Slot 2!! Don't touch the Memory Card now, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1251,8 +1251,8 @@
   "jp": "{clear}{kata}スロット{c13:00} 書{hira}き込み中{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Writing to Slot <n:0>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1263,8 +1263,8 @@
   "jp": "{clear}{pause:E0}朱点童子の 呪いでしょうか{sj}…{br}{narrow}こぴー{wide}に 失敗しました{br}今一度 やり直してくださいませ{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Could it be Shuten Doji's curse...? The copying failed. Please do it over once more",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1275,8 +1275,8 @@
   "jp": "{clear}{pause:E0}{c14}様の ご神体、{br}{narrow}すろっと２{wide}の {narrow}めもりーかーど{wide}へご到着！{br}{narrow}せーぶ{wide}も 終了しました{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>-sama's sacred image has arrived at the Memory Card in Slot 2! The save is finished, too",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1287,8 +1287,8 @@
   "jp": "{color:0D}　遺伝情報{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} Gene Info",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1311,8 +1311,8 @@
   "jp": "{c14}{c06}{c14}{x:10}{narrow}{c13:02}才{c13:02}{kata}ヶ月{wide}　{c14}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>{c06}<s>{x:10}<n:2> yr <n:2> mo <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1359,8 +1359,8 @@
   "jp": " 母系遺伝子{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Maternal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1371,8 +1371,8 @@
   "jp": " 父系遺伝子{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Paternal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1383,8 +1383,8 @@
   "jp": "{clear}{c14}{br}{narrow}{c14}{br}交神回数{narrow}{c13:04}{br}　　　奉納点{br}{narrow}{c13:09}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>\\n<s>\\nUnions<n:4>\\n   Devotion\\n<n:9>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1455,8 +1455,8 @@
   "jp": "{br} 親{narrow}：{c14}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Parent: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1515,8 +1515,8 @@
   "jp": "{color:07}{wide}装備なし{pop}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:07}Unequipped{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1527,8 +1527,8 @@
   "jp": "オレシカ・体験版{end}",
   "max": 16,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Oreshika Demo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1539,8 +1539,8 @@
   "jp": "俺屍{sj}・体験版{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oreshika Demo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1549,8 +1549,8 @@
   "jp": "俺の屍を越えてゆけ{end}",
   "max": 18,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Ore no Shikabane wo Koete Yuke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1573,8 +1573,8 @@
   "jp": "%s{sj}：%s{sj}　第%D章{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "%s: %s, Chapter %D",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1598,8 +1598,8 @@
   "jp": "では改めまして{sj}…{narrow}、若輩者{wide}ですが{br}これより 養子縁組の仲人をば{br}相勤めさせて いただきます{end}",
   "max": 59,
   "kind": "adoption",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, once again... I may be young and green, but allow me to act as go-between for this adoption",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1611,8 +1611,8 @@
   "jp": "では 分社の本儀へと{br}移らせていただきます{end}",
   "max": 27,
   "kind": "adoption",
-  "en": "",
-  "status": "todo",
+  "en": "Now allow me to move on to the main rite of the branch shrine",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -15,7 +15,7 @@ gfx/<group>.tsv, one drawing step per row, applied top to bottom (empty cell = d
   box     x,y,w,h: where the text goes (and what is cleared)
   clear   how the Japanese goes first: `#rrggbb` fill, `inpaint` (from the surroundings), `none`; default #000000
   text    English; \\n breaks lines; empty = only clear
-  font    boku (brush), bold (condensed sans), ark12, ark10 (pixel fonts, never smoothed); default bold
+  font    brush, bold (condensed sans), ark12, ark10 (pixel fonts, never smoothed); default bold
   size    pixels; empty = the largest that fits the box
   fill, stroke   #rrggbb; stroke empty = none, else 1 px (`2:#rrggbb` for 2 px)
   align   l c r + t m b, e.g. `lt`; default `cm`
@@ -39,7 +39,7 @@ GFX = ROOT / "gfx"
 JP = ROOT / "work/gfx/jp"
 COLUMNS = ["group", "name", "file", "offset", "width", "height", "bpp", "palette", "copies"]
 STEP = ["name", "box", "clear", "text", "font", "size", "fill", "stroke", "align", "xscale", "rotate"]
-FONTS = {"boku": "YujiBoku-latin.ttf", "bold": "ArchivoNarrow-Bold.ttf"}
+FONTS = {"brush": "KaushanScript-Regular.ttf", "bold": "ArchivoNarrow-Bold.ttf"}
 CHUNK = 0xFF00
 
 

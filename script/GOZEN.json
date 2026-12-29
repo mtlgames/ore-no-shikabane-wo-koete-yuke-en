@@ -19,8 +19,8 @@
   "jp": "先手を 取った！{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Your party gets the first strike!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "jp": "背後から 敵襲∥{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Enemies attack from behind!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "jp": "{clear}Ｅ　{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "E ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "jp": "敵を一掃∥ 完全勝利∥{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "All slain!! Total victory!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "jp": "敵の大将を 討ち取った∥{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Enemy captain slain!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "jp": "敵を蹴散らした∥{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Enemies scattered!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "jp": "無事に逃げ出した{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Escaped safely",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "何とか逃げ延びた{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Barely got away",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "jp": "敵全員逃げた{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "All enemies fled",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "jp": "謎{narrow}（継続中）{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mystery (Ongoing)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "jp": "哀れ{name:80}一族{narrow}、{br}京{wide}へと敗走{sj}…{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The poor <clan> clan flees in defeat to the capital...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "jp": "先頭のキャラをリーダーにします。{lf}{end}",
   "max": 33,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "First one becomes leader.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,8 +390,8 @@
   "jp": "封印{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Seal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "jp": "混乱{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Confusion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "jp": "眠り{end}",
   "max": 4,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Sleep",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "jp": "毒{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Poison",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,8 +442,8 @@
   "jp": "試作２０{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 20",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,8 +455,8 @@
   "jp": "変身後{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Transformed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "jp": "試作１８{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 18",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,8 +481,8 @@
   "jp": "試作１７{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 17",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,8 +494,8 @@
   "jp": "試作１６{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 16",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,8 +507,8 @@
   "jp": "試作１５{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 15",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,8 +520,8 @@
   "jp": "試作１４{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 14",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,8 +533,8 @@
   "jp": "試作１３{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 13",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,8 +546,8 @@
   "jp": "試作１２{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 12",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "jp": "試作１１{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 11",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,8 +572,8 @@
   "jp": "試作１０{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 10",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,8 +585,8 @@
   "jp": "試作０９{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 09",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,8 +598,8 @@
   "jp": "試作０８{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 08",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "jp": "試作０７{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 07",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,8 +624,8 @@
   "jp": "試作０６{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 06",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,8 +637,8 @@
   "jp": "試作０５{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 05",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,8 +650,8 @@
   "jp": "試作０４{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 04",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,8 +663,8 @@
   "jp": "試作０３{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 03",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,8 +676,8 @@
   "jp": "試作０２{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 02",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,8 +689,8 @@
   "jp": "試作０１{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Prototype 01",
+  "status": "done",
   "notes": ""
  },
  {
@@ -702,8 +702,8 @@
   "jp": "分裂屋{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Splitter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "jp": "土鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Earth Oni",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,8 +730,8 @@
   "jp": "風鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Wind Oni",
+  "status": "done",
   "notes": ""
  },
  {
@@ -743,8 +743,8 @@
   "jp": "水鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Water Oni",
+  "status": "done",
   "notes": ""
  },
  {
@@ -756,8 +756,8 @@
   "jp": "火鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Oni",
+  "status": "done",
   "notes": ""
  },
  {
@@ -769,8 +769,8 @@
   "jp": "経験値{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Experience",
+  "status": "done",
   "notes": ""
  },
  {
@@ -782,8 +782,8 @@
   "jp": "かたいコウレツ{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Hard Back Row",
+  "status": "done",
   "notes": ""
  },
  {
@@ -795,8 +795,8 @@
   "jp": "かたいゼンレツ{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Hard Front Row",
+  "status": "done",
   "notes": ""
  },
  {
@@ -808,8 +808,8 @@
   "jp": "かたいボス{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Hard Boss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -902,8 +902,8 @@
   "jp": "よわいボス{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Weak Boss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -915,8 +915,8 @@
   "jp": "さんす゛のわたし{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanzu no Watashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -928,8 +928,8 @@
   "jp": "三途の渡し{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Sanzu Ferryman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,8 +941,8 @@
   "jp": "た゛つえは゛あ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Datsueba",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,8 +954,8 @@
   "jp": "脱衣婆{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Datsueba",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   "jp": "ふつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Futsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -993,8 +993,8 @@
   "jp": "みつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mitsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1019,8 +1019,8 @@
   "jp": "いつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Itsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1045,8 +1045,8 @@
   "jp": "むつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mutsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1071,8 +1071,8 @@
   "jp": "ひつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hitsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1097,8 +1097,8 @@
   "jp": "ななつか゛み{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nanatsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1123,8 +1123,8 @@
   "jp": "よつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yotsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1149,8 +1149,8 @@
   "jp": "あしゅら{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ashura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1175,8 +1175,8 @@
   "jp": "やつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yatsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1188,8 +1188,8 @@
   "jp": "八ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Yatsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1203,8 +1203,8 @@
   "jp": "しゅてんと゛うし゛{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shuten Doji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,8 +1231,8 @@
   "jp": "らいて゛んこ゛ろう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raiden Goro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1244,8 +1244,8 @@
   "jp": "雷電五郎{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raiden Goro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1257,8 +1257,8 @@
   "jp": "たちかせ゛こ゛ろう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tachikaze Goro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,8 +1270,8 @@
   "jp": "太刀風五郎{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tachikaze Goro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1283,8 +1283,8 @@
   "jp": "おおえのすてまるみき゛{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oe no Sutemaru Migi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1296,8 +1296,8 @@
   "jp": "大江ノ捨丸右{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Oe no Sutemaru Right",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1309,8 +1309,8 @@
   "jp": "おおえのすてまるひた゛り{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oe no Sutemaru Hidari",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,8 +1322,8 @@
   "jp": "大江ノ捨丸左{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Oe no Sutemaru Left",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1335,8 +1335,8 @@
   "jp": "おおえのすてまるなか{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oe no Sutemaru Naka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1348,8 +1348,8 @@
   "jp": "大江ノ捨丸中{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Oe no Sutemaru Center",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1361,8 +1361,8 @@
   "jp": "あかねこおなつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Akaneko Onatsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,8 +1387,8 @@
   "jp": "あか゛らしんのう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Agara Shinno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1413,8 +1413,8 @@
   "jp": "こおりのおうし゛{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kori no Oji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1441,8 +1441,8 @@
   "jp": "かたはのおこ゛う{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kataha no Ogo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1469,8 +1469,8 @@
   "jp": "くひ゛つりおこん{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kubitsuri Okon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,8 +1495,8 @@
   "jp": "おおた゛こ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Odako",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1508,8 +1508,8 @@
   "jp": "大八手{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Giant Octopus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1521,8 +1521,8 @@
   "jp": "おおむかて゛{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Omukade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1534,8 +1534,8 @@
   "jp": "大百足{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Giant Centipede",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1547,8 +1547,8 @@
   "jp": "あか゛らふういんそ゛う{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Agara Fuinzo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1560,8 +1560,8 @@
   "jp": "アガラ封印像{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Sealed Agara Statue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1573,8 +1573,8 @@
   "jp": "さんしきと゛く゛うき{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanshiki Doguki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1586,8 +1586,8 @@
   "jp": "参式土偶器{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Clay Doll Type 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1599,8 +1599,8 @@
   "jp": "にしきと゛く゛うき{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nishiki Doguki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1612,8 +1612,8 @@
   "jp": "弐式土偶器{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Clay Doll Type 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1625,8 +1625,8 @@
   "jp": "いちしきと゛く゛うき{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ichishiki Doguki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1638,8 +1638,8 @@
   "jp": "壱式土偶器{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Clay Doll Type 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,8 +1651,8 @@
   "jp": "せ゛ろしきと゛く゛うき{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Zeroshiki Doguki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1664,8 +1664,8 @@
   "jp": "零式土偶器{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Clay Doll Type 0",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1677,8 +1677,8 @@
   "jp": "なるか゛みこたろう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Narugami Kotaro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,8 +1690,8 @@
   "jp": "鳴神小太郎{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Narugami Kotaro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1705,8 +1705,8 @@
   "jp": "ひた゛りかいな{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hidari Kaina",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1720,8 +1720,8 @@
   "jp": "左カイナ{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Left Arm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1735,8 +1735,8 @@
   "jp": "みき゛かいな{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Migi Kaina",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1750,8 +1750,8 @@
   "jp": "右カイナ{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Right Arm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1763,8 +1763,8 @@
   "jp": "うらみあし{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Urami Ashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1776,8 +1776,8 @@
   "jp": "恨み足{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Vengeful Leg",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1789,8 +1789,8 @@
   "jp": "つるか゛のまなひめ{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuruga no Manahime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1815,8 +1815,8 @@
   "jp": "いなりのこし゛ろう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Inari no Kojiro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1841,8 +1841,8 @@
   "jp": "しちてんさいはっき{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shichitensai Hakki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1854,8 +1854,8 @@
   "jp": "七天斎八起{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shichitensai Hakki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "jp": "かんきのまいＤ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kanki no Mai D",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1880,8 +1880,8 @@
   "jp": "歓喜の舞D{end}",
   "max": 9,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Dance of Joy D",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1893,8 +1893,8 @@
   "jp": "かんきのまいＣ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kanki no Mai C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1906,8 +1906,8 @@
   "jp": "歓喜の舞C{end}",
   "max": 9,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Dance of Joy C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1919,8 +1919,8 @@
   "jp": "かんきのまいＢ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kanki no Mai B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1932,8 +1932,8 @@
   "jp": "歓喜の舞B{end}",
   "max": 9,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Dance of Joy B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1945,8 +1945,8 @@
   "jp": "かんきのまいＡ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kanki no Mai A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1958,8 +1958,8 @@
   "jp": "歓喜の舞A{end}",
   "max": 9,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Dance of Joy A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1973,8 +1973,8 @@
   "jp": "いしさ゛るて゛んえもん{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ishizaru Denemon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1988,8 +1988,8 @@
   "jp": "石猿田衛門{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ishizaru Denemon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2001,8 +2001,8 @@
   "jp": "ふとりにおう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Futori Nio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2014,8 +2014,8 @@
   "jp": "太り仁王{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Fat Nio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2027,8 +2027,8 @@
   "jp": "やせにおう{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yase Nio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2040,8 +2040,8 @@
   "jp": "痩せ仁王{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Thin Nio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2053,8 +2053,8 @@
   "jp": "なそ゛{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nazo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2066,8 +2066,8 @@
   "jp": "謎{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mystery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2126,8 +2126,8 @@
   "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
   "max": 43,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}\\n{c06}Attack <s>{c06} Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2164,8 +2164,8 @@
   "jp": "{color:0D}{c06}道具{br}{c06}装備{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Items\\n{c06}Equip",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2188,8 +2188,8 @@
   "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Clan Leader's Ring' is the mark of the <clan> clan's leader! It can't be taken off until the day a new leader takes over.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2200,8 +2200,8 @@
   "jp": "装飾品{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Accessory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2212,8 +2212,8 @@
   "jp": "頭部防具{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Head Armor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2224,8 +2224,8 @@
   "jp": "胴体防具{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Body Armor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2236,8 +2236,8 @@
   "jp": "武器{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Weapon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2248,8 +2248,8 @@
   "jp": "{c14}は {c14}を{br}{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2260,8 +2260,8 @@
   "jp": "解除した{wait}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Removed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2272,8 +2272,8 @@
   "jp": "『{c14}』に変更{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Changed to '<s>'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2345,8 +2345,8 @@
   "jp": "{c06}自動{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Auto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2357,8 +2357,8 @@
   "jp": "{c06}全体{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}All",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2369,8 +2369,8 @@
   "jp": "{c06}敵全体{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}All Enemies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2381,8 +2381,8 @@
   "jp": "{c06}敵前列{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Enemy Front",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2410,8 +2410,8 @@
   "jp": "{c06}敵前列{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Enemy Front",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2422,8 +2422,8 @@
   "jp": "{c06}敵後列{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Enemy Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2432,8 +2432,8 @@
   "jp": "{c06}謎{br}{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Mystery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2444,8 +2444,8 @@
   "jp": "{c06}味方全体{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}All Allies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2509,8 +2509,8 @@
   "jp": "{color:05}毒{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:05}Poison",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2521,8 +2521,8 @@
   "jp": "{color:0B}眠{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0B}Sleep",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2533,8 +2533,8 @@
   "jp": "{color:07}乱{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:07}Confused",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2545,8 +2545,8 @@
   "jp": "{color:0F}封{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}Sealed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2557,8 +2557,8 @@
   "jp": "{color:0A}影{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0A}Pinned",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2605,8 +2605,8 @@
   "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The divine parent of <s> is in a distant land and can't be summoned!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2677,8 +2677,8 @@
   "jp": "{c14}は術を修得していない{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> hasn't learned any spells",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2833,8 +2833,8 @@
   "jp": "{color:0D}{c06}単独{br}{c06}併せ{br}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Solo\\n{c06}Unison",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2845,8 +2845,8 @@
   "jp": "{x:08}{color:0D}{c15:02}状態  {end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{x:08}{color:0D}{c15:02}Status ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2857,8 +2857,8 @@
   "jp": "{x:08}{color:0D}{c15:02}状態{x:28}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{x:08}{color:0D}{c15:02}Status{x:28}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2895,8 +2895,8 @@
   "jp": "{c14}{c15:02}陣形{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>{c15:02}Formation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2955,8 +2955,8 @@
   "jp": "{y:00}{x:28}{c15:06}{c14}当主{kata}ノ指輪{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:00}{x:28}{c15:06}<s>Clan Leader's Ring",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2991,8 +2991,8 @@
   "jp": "現在の状態を 詳しく確認{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "View status in detail",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3003,8 +3003,8 @@
   "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Swap rows (no turn used)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3015,8 +3015,8 @@
   "jp": "{c14}{br}{x:28}健康度{narrow}{c13:02}{wide}～{narrow}{c13:02}／{c13:03}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>\\n{x:28}Vigor <n:2>-<n:2>/<n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3027,8 +3027,8 @@
   "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ancestral blow (1 a raid)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3039,8 +3039,8 @@
   "jp": "{color:0D}{c06}後列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Go to Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3051,8 +3051,8 @@
   "jp": "{color:0D}{c06}前列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Go to Front",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3063,8 +3063,8 @@
   "jp": "{c06}勝ち{br}{c06}{narrow}ＨＰ１{br}{c06}負{wide}け{br}{c06}親神{br}{c06}復活{br}{c06}{kata}パス{br}{c06}逃{hira}げ{end}",
   "max": 39,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Win\\n{c06}HP 1\\n{c06}Lose\\n{c06}God Parent\\n{c06}Revive\\n{c06}Pass\\n{c06}Flee",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3073,8 +3073,8 @@
   "jp": "{lf}ここでは処理出来ない{end}",
   "max": 21,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Can't be done here",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3085,8 +3085,8 @@
   "jp": "地形効果　（火　%d）（土　%d）（風　%d）（水　%d）{clear}{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Terrain effect (Fire %d) (Earth %d) (Air %d) (Water %d)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3097,8 +3097,8 @@
   "jp": "{c14}の 攻撃力を増加{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raises the attack power of <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3109,8 +3109,8 @@
   "jp": "{c14}を 行動不能に{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Leaves <s> unable to act",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3121,8 +3121,8 @@
   "jp": "{c14}に 体力の半分を移譲{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gives half of the user's HP to <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3133,8 +3133,8 @@
   "jp": "{c14}に 強風{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Strong wind against <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3145,8 +3145,8 @@
   "jp": "{c14}に ３連発{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Three shots in a row at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3157,8 +3157,8 @@
   "jp": "{c14}に 必殺の蹴り{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Deadly kick at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3169,8 +3169,8 @@
   "jp": "{c14}に 捨て身の一撃{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Reckless, all-out blow at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3181,8 +3181,8 @@
   "jp": "“気”を溜めて 攻守の力を増加{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ki: attack and defense up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3193,8 +3193,8 @@
   "jp": "自陣への攻撃を 無効に{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nullify attacks on party",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3205,8 +3205,8 @@
   "jp": "{c14}に 特攻の一撃{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suicidal charge at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3217,8 +3217,8 @@
   "jp": "自分への攻撃を 無効に{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nullify attacks on self",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3229,8 +3229,8 @@
   "jp": "敵陣に走る 強烈な閃光{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fierce flash hits foes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3241,8 +3241,8 @@
   "jp": "{c14}に“気”を放つ{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Unleashes 'ki' at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3253,8 +3253,8 @@
   "jp": "{c14}に 続けて発砲{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fires again and again at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3265,8 +3265,8 @@
   "jp": "{c14}に 水を噴射{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sprays water at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3277,8 +3277,8 @@
   "jp": "{c14}に 火炎放射{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shoots flames at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3289,8 +3289,8 @@
   "jp": "{c14}に 混乱{kata}ダメージ{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Deals confusing damage to <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3301,8 +3301,8 @@
   "jp": "{c14}に 気絶{kata}ダメージ{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Deals stunning damage to <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3313,8 +3313,8 @@
   "jp": "{c14}を 完全粉砕{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Utterly crushes <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3325,8 +3325,8 @@
   "jp": "{c14}に 地震で大{kata}ダメージ{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Earthquake deals heavy damage to <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3337,8 +3337,8 @@
   "jp": "{c14}に {kata}ダメージ反射{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Reflects damage back at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3349,8 +3349,8 @@
   "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Poison: lasting damage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3361,8 +3361,8 @@
   "jp": "衝撃波が 敵陣を襲う{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shock wave hits enemies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3373,8 +3373,8 @@
   "jp": "敵前列を 素早く２度なぎ払う{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sweep enemy front twice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3385,8 +3385,8 @@
   "jp": "{c14}を 貫く一線の矢{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "A single arrow flies straight through <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3397,8 +3397,8 @@
   "jp": "敵陣に 燃え拡がる炎{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fire spreads among foes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3409,8 +3409,8 @@
   "jp": "{c14}に ３連の矢{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Three arrows in a row at <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3421,8 +3421,8 @@
   "jp": "敵陣に降り注ぐ 無数の矢{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Countless arrows on foes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3433,8 +3433,8 @@
   "jp": "{c14}に {kata}ダメージ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Damages <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3445,8 +3445,8 @@
   "jp": "{c14}を 切り裂く風{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Slashing wind against <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3457,8 +3457,8 @@
   "jp": "{c14}に 大{kata}ダメージ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Deals heavy damage to <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3469,8 +3469,8 @@
   "jp": "{c14}に 即座に報復{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Takes instant revenge on <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3481,8 +3481,8 @@
   "jp": "{clear}奥義「{c14}何もしない」{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Secret Art \"<s> does nothing\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3493,8 +3493,8 @@
   "jp": "{clear}{c14}の奥義「{c14}」{br}{c14}∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> uses Secret Art \"<s>\"! <s>!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3505,8 +3505,8 @@
   "jp": "{clear}奥義「{c14}制作中」{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Secret Art \"<s> in production\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3517,8 +3517,8 @@
   "jp": "{clear}{c14}は、未定義処理をした{wait}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> performs an undefined action",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3529,8 +3529,8 @@
   "jp": "{clear}そして、{c14}に{br}貫通した{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And it goes right through to <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3541,8 +3541,8 @@
   "jp": "は 骨片を吐いた{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "spits bone shards",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3553,8 +3553,8 @@
   "jp": "の {kata}カマイタチ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "sends a razor wind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3565,8 +3565,8 @@
   "jp": "の 鋭い爪{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "strikes with sharp claws",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3577,8 +3577,8 @@
   "jp": "の 矛が一閃{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "flashes a spear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3589,8 +3589,8 @@
   "jp": "の 攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "attacks",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3601,8 +3601,8 @@
   "jp": "の 連続攻撃{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "attacks again and again",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3613,8 +3613,8 @@
   "jp": "の 扇が舞う{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "whirls a fan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3625,8 +3625,8 @@
   "jp": "の 引っ掻き{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "scratches",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3637,8 +3637,8 @@
   "jp": "の 剣がうなる{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "swings a howling sword",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3649,8 +3649,8 @@
   "jp": "の 必殺の突き{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "makes a deadly thrust",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3661,8 +3661,8 @@
   "jp": "、地獄の投げ輪{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "throws a ring from hell",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3673,8 +3673,8 @@
   "jp": "の げんこつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "throws a punch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3685,8 +3685,8 @@
   "jp": "の 昇天蹴り{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "kicks to high heaven",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3697,8 +3697,8 @@
   "jp": "の 剣が踊る{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "dances with a sword",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3709,8 +3709,8 @@
   "jp": "の 爪が切り裂く{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "slashes with claws",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3721,8 +3721,8 @@
   "jp": "の 狂った光{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "gives off a mad light",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3733,8 +3733,8 @@
   "jp": "{clear}{c14}{c14}∥{br}{c14}{hira}に {kata}ダメージ∥{wait}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> <s>!! <s> takes damage!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3745,8 +3745,8 @@
   "jp": "敵前列{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Enemy Front Row",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3757,8 +3757,8 @@
   "jp": "敵後列{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Enemy Back Row",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3769,8 +3769,8 @@
   "jp": "敵全員{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "All Enemies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3781,8 +3781,8 @@
   "jp": "仲間前列{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Allied Front Row",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3793,8 +3793,8 @@
   "jp": "仲間後列{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Allied Back Row",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3805,8 +3805,8 @@
   "jp": "仲間全員{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "All Allies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3817,8 +3817,8 @@
   "jp": "おかしな{kata}ターゲット{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Strange Target",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3829,8 +3829,8 @@
   "jp": "自分{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Self",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3841,8 +3841,8 @@
   "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> falls back to the back row",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3853,8 +3853,8 @@
   "jp": "{clear}{c14}は 前列に進み出た{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> steps up to the front row",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3877,8 +3877,8 @@
   "jp": "大逆転{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Great Reversal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3889,8 +3889,8 @@
   "jp": "力溜め{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Gather Strength",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3901,8 +3901,8 @@
   "jp": "自爆{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Self-Destruct",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3913,8 +3913,8 @@
   "jp": "持逃大{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Grab and Run Large",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3925,8 +3925,8 @@
   "jp": "持逃中{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Grab and Run Medium",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3937,8 +3937,8 @@
   "jp": "持逃小{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Grab and Run Small",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3949,8 +3949,8 @@
   "jp": "盗逃大{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Steal and Run Large",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3961,8 +3961,8 @@
   "jp": "盗逃小{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Steal and Run Small",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3973,8 +3973,8 @@
   "jp": "背水の陣{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Last Stand",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3985,8 +3985,8 @@
   "jp": "撤退命令{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Retreat Order",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3997,8 +3997,8 @@
   "jp": "集中攻撃指示{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Focused Attack Order",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4009,8 +4009,8 @@
   "jp": "合体{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Merge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4021,8 +4021,8 @@
   "jp": "分裂{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Split",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4033,8 +4033,8 @@
   "jp": "援軍別{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Reinforcements Other",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4045,8 +4045,8 @@
   "jp": "援軍大{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Reinforcements Large",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4057,8 +4057,8 @@
   "jp": "援軍小{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Reinforcements Small",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4070,8 +4070,8 @@
   "jp": "変身{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Transform",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4082,8 +4082,8 @@
   "jp": "{clear}{c14}は、未定義怪物処理をした{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> performs an undefined monster action",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4094,8 +4094,8 @@
   "jp": "{clear}{c14}は 笑っている{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> is laughing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4106,8 +4106,8 @@
   "jp": "{clear}{c14}は 何もしない{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> does nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4118,8 +4118,8 @@
   "jp": "{c14}は 自爆∥{br}{c14}に {kata}ダメージ∥{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> self-destructs!! <s> takes damage!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4130,8 +4130,8 @@
   "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を盗んで逃げた！{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> steals '<s>' and runs away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4142,8 +4142,8 @@
   "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を持ち逃げした！{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> grabs '<s>' and runs away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4167,8 +4167,8 @@
   "jp": "{c14}は{narrow}、{br}敵{wide}の宝全部を 持ち逃げした！{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> grabs all the enemy treasure and runs away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4179,8 +4179,8 @@
   "jp": "{c14}は{br}集中攻撃作戦を 指示した{wait}{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> orders the party to focus its attacks",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4191,8 +4191,8 @@
   "jp": "{c14}は{br}撤退命令作戦を 指示した{wait}{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> orders the party to retreat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4203,8 +4203,8 @@
   "jp": "{c14}は{br}背水の陣作戦を 指示した{wait}{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> orders the party to make a last stand",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4215,8 +4215,8 @@
   "jp": "{c14}は{br}{c14}の 力を吸収∥{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> absorbs the strength of <s>!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4227,8 +4227,8 @@
   "jp": "{c14}は{narrow}、{br}{wide}２体に分裂∥{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> splits in two!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4239,8 +4239,8 @@
   "jp": "{c14}の『大逆転』∥{br}前後列が 入れ換えられた∥{wait}{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> uses 'Great Reversal'!! The front and back rows trade places!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4251,8 +4251,8 @@
   "jp": "{c14}の影縫い！{br}{c14}を 釘付けに∥{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> uses Shadow Stitch! <s> is pinned to the spot!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4263,8 +4263,8 @@
   "jp": "{c14}は{br}力を 溜めはじめた∥{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> begins gathering strength!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4276,8 +4276,8 @@
   "jp": "{c14}の『変身』∥{br}敵陣に {c14}が出現∥{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> uses 'Transform'!! <s> appears in the enemy ranks!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4289,8 +4289,8 @@
   "jp": "{c14}は 援軍を呼んだ∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> calls for reinforcements!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4301,8 +4301,8 @@
   "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}始{wide}め∥{wait}{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> starts a unison casting of '<s>'!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4313,8 +4313,8 @@
   "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> casts '<s>' in unison: caster No. <n:0>!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4325,8 +4325,8 @@
   "jp": "{clear}{c14}の術 『{c14}』∥{br}{wide}{c13:00}人併せて 効果{c13:00}倍∥{wait}{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> casts '<s>'!! Casters in unison: <n:0>, effect x<n:0>!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4349,8 +4349,8 @@
   "jp": "{clear}%s反撃設定{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "%s counterattack set",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4361,8 +4361,8 @@
   "jp": "{clear}{c14}は 退却出来ない！{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> can't retreat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4373,8 +4373,8 @@
   "jp": "{clear}{c14}は 退却した{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> retreats",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4385,8 +4385,8 @@
   "jp": "逃げられない{wait}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "There's no escape",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4397,8 +4397,8 @@
   "jp": "{c14}は 引波の御守を使った∥{br}仲間全員{narrow}、退却∥{wait}{end}",
   "max": 37,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> uses the Ebb Tide Amulet!! The whole party retreats!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4409,8 +4409,8 @@
   "jp": "{clear}{c14}は 退却準備{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> gets ready to retreat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4421,8 +4421,8 @@
   "jp": "{clear}{c14}は{c14}{c14}をかばった{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> <s>covers <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4457,8 +4457,8 @@
   "jp": "{clear}しかし{c14}は、{br} {c14}に守られている{wait}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "But <s> is protected by <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4469,8 +4469,8 @@
   "jp": "{clear}{c14}は 守りに徹した{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> concentrates on defense",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4481,8 +4481,8 @@
   "jp": "{clear}{c14}の式神が、{c14}を襲う{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The shikigami of <s> attacks <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4491,8 +4491,8 @@
   "jp": "{clear}{c14}は、未定義道具処理をした{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> performs an undefined item action",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4503,8 +4503,8 @@
   "jp": "母親{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mother",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4515,8 +4515,8 @@
   "jp": "父親{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Father",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4527,8 +4527,8 @@
   "jp": "剣士４{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fencer 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4539,8 +4539,8 @@
   "jp": "剣士３{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fencer 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4551,8 +4551,8 @@
   "jp": "剣士２{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fencer 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4563,8 +4563,8 @@
   "jp": "阿倍{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4695,8 +4695,8 @@
   "jp": "男{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Male",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4707,8 +4707,8 @@
   "jp": "女{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Female",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4971,8 +4971,8 @@
   "jp": "{c14}に{c14}猛毒の{kata}ダメージ∥{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> takes <s> deadly poison damage!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5007,8 +5007,8 @@
   "jp": "{c14}は 行動不能{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> can't act",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5017,8 +5017,8 @@
   "jp": "{c14}は 行動再開！{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> can act again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5029,8 +5029,8 @@
   "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The seal on the spells of <s> is broken",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5042,8 +5042,8 @@
   "jp": "{c14}は、{br} 混乱している{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> is confused",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5052,8 +5052,8 @@
   "jp": "{c14}は、{br} 混乱が解けた{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> is no longer confused",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5064,8 +5064,8 @@
   "jp": "{c14}は、{br} 能力転写が解けた{wait}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The copied abilities of <s> wear off",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5184,8 +5184,8 @@
   "jp": "前列で {end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "from the front row ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5196,8 +5196,8 @@
   "jp": "後列で {end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "from the back row ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5208,8 +5208,8 @@
   "jp": "{narrow}（前）{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "(Front)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5220,8 +5220,8 @@
   "jp": "{narrow}（後）{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "(Back)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5232,8 +5232,8 @@
   "jp": "やる気無し{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "No motivation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5244,8 +5244,8 @@
   "jp": "{color:03}退却準備{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:03}Get ready to retreat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5256,8 +5256,8 @@
   "jp": "{color:03}{c14}を 防御{br}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:03}Defend <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5268,8 +5268,8 @@
   "jp": "{color:03}防御して様子を見る{br}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:03}Defend and see what happens",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5280,8 +5280,8 @@
   "jp": "{color:0D}{c14}に 攻撃{br}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}Attack <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5293,8 +5293,8 @@
   "jp": "{color:0D}{c14}に 攻撃{c14}{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}Attack <s> <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5305,8 +5305,8 @@
   "jp": "{color:01}{c14}の併せ {c13:00}人目{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:01}Join <s> in unison, caster No. <n:0>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5317,8 +5317,8 @@
   "jp": "{color:03}{c14}に {c14}{br}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:03}On <s>: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5330,8 +5330,8 @@
   "jp": "{color:03}{c14}に {c14}{c14}{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:03}On <s>: <s> <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5342,8 +5342,8 @@
   "jp": "{color:03}防御に専念する{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:03}Concentrate on defending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5354,8 +5354,8 @@
   "jp": "{color:03}{c14}を かばう{br}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:03}Cover <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5366,8 +5366,8 @@
   "jp": "謎{br}{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mystery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5402,8 +5402,8 @@
   "jp": "{c14}に {c14}{x:34}{color:0D}{narrow}{c13:02}／{c13:03}{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "On <s>: <s>{x:34}{color:0D}<n:2>/<n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5414,8 +5414,8 @@
   "jp": "{color:09}{c14}に {c14}{br}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:09}On <s>: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5486,8 +5486,8 @@
   "jp": "{color:0D}{c15:04}無し{x:12}{c15:04}逃げ{br}{c15:04}ＡＩ判断{x:12}{c15:04}自分攻撃{br}{end}",
   "max": 36,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c15:04}None{x:12}{c15:04}Flee\\n{c15:04}AI Decides{x:12}{c15:04}Attack Self",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5498,8 +5498,8 @@
   "jp": "{color:0D}{c15:08}{kata}リーダー持{hira}ち逃げ{br}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c15:08}Leader Grabs and Runs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5548,8 +5548,8 @@
   "jp": "援軍{narrow}：{c14}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Reinforcements: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5560,8 +5560,8 @@
   "jp": "変身{narrow}：{c14}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Transform: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5572,8 +5572,8 @@
   "jp": "変身２{narrow}：{c14}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Transform 2: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5594,8 +5594,8 @@
   "jp": "{narrow}{x:1E}{c13:01}／８{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{x:1E}<n:1>/8",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5606,8 +5606,8 @@
   "jp": "無し{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "None",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5618,8 +5618,8 @@
   "jp": "攻撃{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5630,8 +5630,8 @@
   "jp": "通常１{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5642,8 +5642,8 @@
   "jp": "通常２{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5654,8 +5654,8 @@
   "jp": "通常３{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5666,8 +5666,8 @@
   "jp": "通常４{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5678,8 +5678,8 @@
   "jp": "通常１止{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal 1 Stop",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5690,8 +5690,8 @@
   "jp": "通常２止{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal 2 Stop",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5702,8 +5702,8 @@
   "jp": "通常３止{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal 3 Stop",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5714,8 +5714,8 @@
   "jp": "通常４止{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal 4 Stop",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5726,8 +5726,8 @@
   "jp": "骨吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bone Spit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5738,8 +5738,8 @@
   "jp": "真空波{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Vacuum Wave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5750,8 +5750,8 @@
   "jp": "竜巻{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tornado",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5762,8 +5762,8 @@
   "jp": "鋭い爪{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sharp Claws",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5774,8 +5774,8 @@
   "jp": "落雷{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Lightning Bolt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5786,8 +5786,8 @@
   "jp": "矛一閃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Spear Flash",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5798,8 +5798,8 @@
   "jp": "大地震{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Great Earthquake",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5810,8 +5810,8 @@
   "jp": "指攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Finger Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5822,8 +5822,8 @@
   "jp": "連続攻{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Repeated Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5834,8 +5834,8 @@
   "jp": "冷凍{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Freeze",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5846,8 +5846,8 @@
   "jp": "扇攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fan Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5858,8 +5858,8 @@
   "jp": "お色気{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sex Appeal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5870,8 +5870,8 @@
   "jp": "黒猫攻{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Black Cat Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5882,8 +5882,8 @@
   "jp": "手招き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Beckon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5894,8 +5894,8 @@
   "jp": "傷なめ{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Lick Wounds",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5906,8 +5906,8 @@
   "jp": "剣攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sword Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5918,8 +5918,8 @@
   "jp": "槍攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Spear Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5930,8 +5930,8 @@
   "jp": "投げ輪{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ring Throw",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5942,8 +5942,8 @@
   "jp": "殴る{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Punch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5954,8 +5954,8 @@
   "jp": "{kata}ゲップ{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Burp",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5966,8 +5966,8 @@
   "jp": "重い尻{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Heavy Rump",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5978,8 +5978,8 @@
   "jp": "爪攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Claw Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5990,8 +5990,8 @@
   "jp": "狂気光{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mad Light",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6002,8 +6002,8 @@
   "jp": "{narrow}（無{wide}し{narrow}）{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "(None)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6014,8 +6014,8 @@
   "jp": "接吻{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kiss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6026,8 +6026,8 @@
   "jp": "大変身{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Great Transformation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6038,8 +6038,8 @@
   "jp": "昇天蹴{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Heaven Kick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6050,8 +6050,8 @@
   "jp": "霊剣薙ぎ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Spirit Sword Sweep",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6062,8 +6062,8 @@
   "jp": "術封の呪い{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Curse of Sealed Spells",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6074,8 +6074,8 @@
   "jp": "混乱の呪い{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Curse of Confusion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6086,8 +6086,8 @@
   "jp": "火吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Breath",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6098,8 +6098,8 @@
   "jp": "氷吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ice Breath",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6110,8 +6110,8 @@
   "jp": "煙吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Smoke Breath",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6122,8 +6122,8 @@
   "jp": "岩吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rock Spit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6206,8 +6206,8 @@
   "jp": "{color:0F}{kata}ハズレ{br}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}No Prize",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6266,8 +6266,8 @@
   "jp": "{clear}{wait}戦利品決定{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{page}Loot decided",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6314,8 +6314,8 @@
   "jp": "{lf}スロット連続{lf}{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Slot Streak",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6326,8 +6326,8 @@
   "jp": "{lf}スロット連続2{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Slot Streak 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6338,8 +6338,8 @@
   "jp": "%s は、{end}",
   "max": 7,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "%s:",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6350,8 +6350,8 @@
   "jp": "入手済み{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Already Owned",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6360,8 +6360,8 @@
   "jp": "種別不明{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Unknown Type",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6372,8 +6372,8 @@
   "jp": "{sj}Ｏ{sj}Ｋ{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "OK",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6384,8 +6384,8 @@
   "jp": "{color:01}★{color:0F}が３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Three {color:01}★{color:0F}! Glory x<n:0>!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6396,8 +6396,8 @@
   "jp": "３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Three alike! Glory x<n:0>!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6421,8 +6421,8 @@
   "jp": "{clear}{c14}は{narrow}、死地{wide}を脱した！{br}現体力１{narrow}、現技力{wide}０{narrow}、健康度{wide}０{end}",
   "max": 44,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> escapes the jaws of death! HP now 1, MP now 0, Vigor 0",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6493,8 +6493,8 @@
   "jp": "{clear}成長終了{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Growth Complete\\n{x:0E}<n:5>\\nHP <n:3>/<n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6505,8 +6505,8 @@
   "jp": "{clear}次の成長まで{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Until Next Growth\\n{x:0E}<n:5>\\nHP <n:3>/<n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6553,8 +6553,8 @@
   "jp": "{clear}{color:0F}{c14}は{narrow}、奥義{wide}を{br}編み出した！{br}ひと呼んで{sj}…{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}<s> has devised a Secret Art! It shall be known as...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6577,8 +6577,8 @@
   "jp": "{clear}{color:0F}{c14}は ついに{br}幻の奥義を{br}自力で 修得∥{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}At long last, <s> has mastered a legendary Secret Art unaided!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6589,8 +6589,8 @@
   "jp": "{clear} {br}『{c14}』{br}　ここに復活∥{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " \\n'<s>'\\n lives again!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6613,8 +6613,8 @@
   "jp": "{clear}戦勝点 奉納点獲得{br}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Glory and Devotion earned",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6637,8 +6637,8 @@
   "jp": "{y:20}戦勝点    {narrow}{c13:07}{br}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:20}Glory        <n:7>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6649,8 +6649,8 @@
   "jp": "{y:38}奉納点    {narrow}{c13:07}{br}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:38}Devotion    <n:7>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6661,8 +6661,8 @@
   "jp": "{y:50}戦利品{br}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:50}Loot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6685,8 +6685,8 @@
   "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:98}Free in travel bag   <n:2>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6697,8 +6697,8 @@
   "jp": "{y:B0}所持金  {narrow}{c13:07}両{br}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:B0}Money  <n:7> ryo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6707,8 +6707,8 @@
   "jp": "ＥＬＥＭＥＮＴ　ＥＲＲＯＲ{clear}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "ELEMENT ERROR",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6719,8 +6719,8 @@
   "jp": "{clear}{c14}は、未定義呪文処理をした{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> performs an undefined spell action",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6731,8 +6731,8 @@
   "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The spells of <s> are sealed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6743,8 +6743,8 @@
   "jp": "{clear}{c14}は、{c14}を使った{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> uses <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6755,8 +6755,8 @@
   "jp": "{clear}{c14}の術「{c14}」∥{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> casts \"<s>\"!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6767,8 +6767,8 @@
   "jp": "の {c14}を減少∥{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "'s <s> drops!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6779,8 +6779,8 @@
   "jp": "の {c14}を増加∥{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "'s <s> rises!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6791,8 +6791,8 @@
   "jp": "の ？？{wait}{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ": ??",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6803,8 +6803,8 @@
   "jp": "に {kata}ダメージ∥{wait}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ": damage taken!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6815,8 +6815,8 @@
   "jp": "の 体力回復∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "'s HP recovers!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6825,8 +6825,8 @@
   "jp": "の 技力回復∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "'s MP recovers!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6837,8 +6837,8 @@
   "jp": "の 技力奪取∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "'s MP is stolen!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6849,8 +6849,8 @@
   "jp": "に 技力譲渡∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ": MP received!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6861,8 +6861,8 @@
   "jp": "攻撃力{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6871,8 +6871,8 @@
   "jp": "防御力{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Defense",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6881,8 +6881,8 @@
   "jp": "敏速性{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Speed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6893,8 +6893,8 @@
   "jp": "命中率{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Accuracy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6903,8 +6903,8 @@
   "jp": "回避率{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Evasion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6913,8 +6913,8 @@
   "jp": "技の火{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mind Fire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6925,8 +6925,8 @@
   "jp": "技の土{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mind Earth",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6935,8 +6935,8 @@
   "jp": "技の風{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mind Air",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6945,8 +6945,8 @@
   "jp": "技の水{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mind Water",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6957,8 +6957,8 @@
   "jp": "全部の技{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "All Mind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6967,8 +6967,8 @@
   "jp": "何？{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6979,8 +6979,8 @@
   "jp": "に 猛毒∥{wait}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ": deadly poison!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6989,8 +6989,8 @@
   "jp": "に 強風∥{wait}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ": strong wind!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6999,8 +6999,8 @@
   "jp": "の 術を封印∥{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "'s spells are sealed!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7011,8 +7011,8 @@
   "jp": "を 行動不能に∥{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ": unable to act!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7021,8 +7021,8 @@
   "jp": "を 混乱に∥{wait}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ": thrown into confusion!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7031,8 +7031,8 @@
   "jp": "を 釘付けに∥{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": ": pinned to the spot!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7041,8 +7041,8 @@
   "jp": "の 状態は正常に∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "'s condition returns to normal!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7053,8 +7053,8 @@
   "jp": "の 力を転写∥{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "'s power is copied!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7075,8 +7075,8 @@
   "jp": "{clear}{c14}は 当主{kata}ノ指輪{hira}を{br}天に掲げた{wait}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> raises the Clan Leader's Ring to the heavens",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7111,8 +7111,8 @@
   "jp": "{c14}は『{c14}』を使った！{br}『{c14}』降臨∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> uses '<s>'! '<s>' descends!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7123,8 +7123,8 @@
   "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
   "max": 34,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> gathers 'ki' and prepares the Secret Art '<s>'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7135,8 +7135,8 @@
   "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\" goes on! Enemies take fire damage!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7147,8 +7147,8 @@
   "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
   "max": 34,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> gathers 'ki' and prepares the Secret Art '<s>'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7159,8 +7159,8 @@
   "jp": "無敵設定{clear}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Invincibility set",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7195,8 +7195,8 @@
   "jp": "{clear}{c14}の 竜巻攻撃∥{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> attacks with a tornado!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7207,8 +7207,8 @@
   "jp": "{clear}{c14}の 落雷攻撃∥{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> attacks with lightning!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7219,8 +7219,8 @@
   "jp": "{clear}{c14}の 大地震∥{br}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> causes a great earthquake!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7231,8 +7231,8 @@
   "jp": "{clear}{c14}の 冷凍攻撃∥{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> attacks with freezing cold!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7243,8 +7243,8 @@
   "jp": "{clear}{c14}の 色仕掛け∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> turns on the charm!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7255,8 +7255,8 @@
   "jp": "{clear}{c14}の 手招き！{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> beckons!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7267,8 +7267,8 @@
   "jp": "{clear}{c14}は 傷をなめた{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> licks the wound",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7279,8 +7279,8 @@
   "jp": "{clear}{c14}の くさい息！{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> lets out a stinking breath!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7291,8 +7291,8 @@
   "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> lands a hip attack!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7315,8 +7315,8 @@
   "jp": "{clear}{c14}の 呪い攻撃∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> attacks with a curse!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7327,8 +7327,8 @@
   "jp": "岩{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "rocks",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7339,8 +7339,8 @@
   "jp": "煙{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "smoke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7351,8 +7351,8 @@
   "jp": "氷{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "ice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7363,8 +7363,8 @@
   "jp": "炎{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "flames",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7375,8 +7375,8 @@
   "jp": "{clear}{c14}は {c14}を吐いた∥{br}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> spews <s>!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7387,8 +7387,8 @@
   "jp": "{clear}お輪は 自らの命を託した！{br}全員の体力技力を 全回復∥{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Orin entrusts you with her own life! Everyone's HP and MP are fully restored!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7399,8 +7399,8 @@
   "jp": "{clear}{c14}{narrow}、死{wide}の接吻！{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> gives the kiss of death!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7411,8 +7411,8 @@
   "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The true form of <s> is revealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7483,8 +7483,8 @@
   "jp": "取り敢えず敵リーダー決定{lf}{end}",
   "max": 25,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Enemy leader set for now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7555,8 +7555,8 @@
   "jp": "{name:80}一族よ 棄権するのか？{br}{color:0D}{x:04}{c06}は　い{x:18}{c06}いいえ{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<clan> clan, do you withdraw?\\n{color:0D}{x:04}{c06}Yes{x:18}{c06}No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7567,8 +7567,8 @@
   "jp": "おりん{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Orin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7591,8 +7591,8 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Genzo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7615,8 +7615,8 @@
   "jp": "{clear}%s　復活{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "%s revived",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7625,8 +7625,8 @@
   "jp": "{lf}神様復活はdmapで{end}",
   "max": 17,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Revive gods in dmap",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7635,8 +7635,8 @@
   "jp": "復帰済み{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Already restored",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7671,8 +7671,8 @@
   "jp": "%sは欠損神では無い{end}",
   "max": 18,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "%s is not a missing god",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7732,8 +7732,8 @@
   "jp": "呪{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Cursed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7744,8 +7744,8 @@
   "jp": "%sは装備混乱{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "%s: equipment confusion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7756,8 +7756,8 @@
   "jp": "%d両入手{clear}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Got %d ryo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7768,8 +7768,8 @@
   "jp": "ガマに効果的{lf}{end}",
   "max": 13,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Strong against toads",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7780,8 +7780,8 @@
   "jp": "女性に効果的{lf}{end}",
   "max": 13,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Strong against women",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7792,8 +7792,8 @@
   "jp": "ヲロチに効果的{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Strong against Orochi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7804,8 +7804,8 @@
   "jp": "ヌエに効果的{lf}{end}",
   "max": 13,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Strong against Nue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7816,8 +7816,8 @@
   "jp": "毒の追加効果{lf}{end}",
   "max": 13,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Added poison effect",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7828,8 +7828,8 @@
   "jp": "混乱の追加効果{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Added confusion effect",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7840,8 +7840,8 @@
   "jp": "眠りの追加効果{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Added sleep effect",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7852,8 +7852,8 @@
   "jp": "封印の追加効果{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Added sealing effect",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7864,8 +7864,8 @@
   "jp": "円山町愚連隊{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Maruyamacho Hooligans",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7876,8 +7876,8 @@
   "jp": "茶屋町自治会{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Chayamachi Residents",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7888,8 +7888,8 @@
   "jp": "京極町内会{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku Town Council",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7900,8 +7900,8 @@
   "jp": "本願院選抜{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Honganin All-Stars",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7912,8 +7912,8 @@
   "jp": "洛楽倶楽部{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raku-Raku Easy Club",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7924,8 +7924,8 @@
   "jp": "太秦剣友会{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa Swordplay Club",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7936,8 +7936,8 @@
   "jp": "池田本家代表{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ikeda Main House",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7948,8 +7948,8 @@
   "jp": "桃組{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Peach Class",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7960,8 +7960,8 @@
   "jp": "同志舎拳闘会{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Doshisha Boxing Club",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7972,8 +7972,8 @@
   "jp": "向日町決起隊{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mukomachi Uprising",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7984,8 +7984,8 @@
   "jp": "一番星特攻隊{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "First Star Kamikazes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7996,8 +7996,8 @@
   "jp": "白百合互助会{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "White Lily Aid Society",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8008,8 +8008,8 @@
   "jp": "下鴨遊撃隊{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo Commandos",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8020,8 +8020,8 @@
   "jp": "石火矢保存会{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Old Cannon Society",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8032,8 +8032,8 @@
   "jp": "三十三間会{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanjusangen Society",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8044,8 +8044,8 @@
   "jp": "あさひ突撃隊{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Asahi Shock Troops",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8056,8 +8056,8 @@
   "jp": "桜花攻撃班{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Cherry Blossom Raiders",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8068,8 +8068,8 @@
   "jp": "大原野魔術団{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oharano Magic Troupe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8080,8 +8080,8 @@
   "jp": "ぽんと自警団{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ponto Vigilantes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8092,8 +8092,8 @@
   "jp": "京阪傭兵組合{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Keihan Mercenary Union",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8104,8 +8104,8 @@
   "jp": "戻橋警護隊{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Modoribashi Guards",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8116,8 +8116,8 @@
   "jp": "伏見道場代表{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi Dojo Delegates",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8128,8 +8128,8 @@
   "jp": "比影山僧兵軍{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mt. Hiei Warrior Monks",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8140,8 +8140,8 @@
   "jp": "毘沙門会{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon Society",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8152,8 +8152,8 @@
   "jp": "立命冠三本槍{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ritsumeikan 3 Spears",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8164,8 +8164,8 @@
   "jp": "誠心女子有志{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Seishin Girl Volunteers",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8176,8 +8176,8 @@
   "jp": "憂国舞踏団{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Patriotic Dance Troupe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8188,8 +8188,8 @@
   "jp": "帝都防衛軍{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Capital Defense Force",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8200,8 +8200,8 @@
   "jp": "朱雀門守備隊{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzaku Gate Garrison",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8212,8 +8212,8 @@
   "jp": "金太郎本舗{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kintaro Main Store",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8224,8 +8224,8 @@
   "jp": "卜部渡辺連合{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Urabe-Watanabe League",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8236,8 +8236,8 @@
   "jp": "頼満一党{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yorimitsu's Gang",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8248,8 +8248,8 @@
   "jp": "阿部晴明社中{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe no Seimei & Co.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8260,8 +8260,8 @@
   "jp": "{name:80}一族{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<clan> Clan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8332,8 +8332,8 @@
   "jp": "{clear}{pause:E0}ではこれより 決勝戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We shall now hold the final, <s> versus <s>! Both sides, come forth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8344,8 +8344,8 @@
   "jp": "{clear}{pause:E0}ではこれより ３位決定戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We shall now hold the match for third place, <s> versus <s>! Both sides, come forth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8356,8 +8356,8 @@
   "jp": "{clear}{pause:E0}ではこれより １回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We shall now hold the first round match, <s> versus <s>! Both sides, come forth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8368,8 +8368,8 @@
   "jp": "{clear}{pause:E0}ではこれより ２回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We shall now hold the second round match, <s> versus <s>! Both sides, come forth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8380,8 +8380,8 @@
   "jp": "{clear}{pause:E0}ではこれより ３回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We shall now hold the third round match, <s> versus <s>! Both sides, come forth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8418,8 +8418,8 @@
   "jp": "{clear}{pause:E0}ではこれをもって 春の{br}「朱点童子公式討伐隊 選考試合」{br}第{c13:00}回大会の 閉幕を宣言する！{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We hereby declare the spring \"Selection Tournament for the Official Shuten Doji Raiding Party\", No. <n:0>, closed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8430,8 +8430,8 @@
   "jp": "{clear}{pause:E0}ではこれをもって 夏の{br}「朱点童子公式討伐隊 選考試合」{br}第{c13:00}回大会の 閉幕を宣言する！{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We hereby declare the summer \"Selection Tournament for the Official Shuten Doji Raiding Party\", No. <n:0>, closed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8442,8 +8442,8 @@
   "jp": "{clear}{pause:E0}皆の者{narrow}、大儀{wide}であった！{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Well done, one and all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8454,8 +8454,8 @@
   "jp": "{clear}{pause:E0}皆の者{narrow}、{wide}ご苦労であった{br}今晩はゆるりと 休むがよい{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "You have all labored well. Take your ease and rest tonight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8466,8 +8466,8 @@
   "jp": "{clear}{pause:E0}今日{narrow}、公式討伐隊{wide}に 選ばれた者より{br}１日でも早く 朗報が届くことを{br}心待ちにしておるぞよ！{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We eagerly await good tidings, even one day sooner, from those chosen today for the official raiding party!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8476,8 +8476,8 @@
   "jp": "{clear}{pause:E0}これからも 日々の精進を忘れず{br}おのが技を磨くことを{br}皆の者に 強く希望するぞよ{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "It is Our earnest wish that all of you continue your daily training, and keep polishing your skills.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8488,8 +8488,8 @@
   "jp": "{clear}{pause:E0}決勝進出には 及ばなかったものの{br}「{name:80}一族」の力{narrow}、捨{wide}て難し∥{br}よって特別公認討伐隊に 任命する{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "You fell short of the final, but the might of the \"<clan> Clan\" is too good to waste!! We name you a specially approved raiding party.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8500,8 +8500,8 @@
   "jp": "{clear}{pause:E0}ついては「{name:80}一族」には{br}支度金と３位入賞の賞品を 遣わすぞ{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Accordingly, We grant the \"<clan> Clan\" funds for the journey, and the prize for third place.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8512,8 +8512,8 @@
   "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、次{wide}の機会には{br}上位入賞を 目指すがよい！{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<clan> Clan\", next time, aim for a place among the winners!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8524,8 +8524,8 @@
   "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、{br}{wide}さらなる精進を 期待しておるぞ{wait}{end}",
   "max": 36,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<clan> Clan\", We look forward to seeing you train harder still.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8536,8 +8536,8 @@
   "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、{br}勝負{wide}は時の運{narrow}、{wide}されど運も実力のうち{br}次回には 万全の力で臨むがよい{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<clan> Clan\", victory hangs on luck, yet luck is a skill too. Next time, come at your very best.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8548,8 +8548,8 @@
   "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、{br}{wide}そちたちは ようするに力不足じゃ！{br}出直して参れ{wait}{end}",
   "max": 47,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<clan> Clan\", in short, you are simply too weak! Go home and start over.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8560,8 +8560,8 @@
   "jp": "{clear}{pause:E0}「{name:80}一族」か{sj}…{br}名前は覚えておくぞよ{wait}{end}",
   "max": 29,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The \"<clan> Clan\", is it... We shall remember the name.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8572,8 +8572,8 @@
   "jp": "{clear}{pause:E0}惨敗も惜敗も 負けは負けじゃ{br}そのこと 肝に銘じておくがよいぞ{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Crushing or narrow, a defeat is a defeat. Engrave that upon your hearts.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8584,8 +8584,8 @@
   "jp": "{clear}{pause:E0}もっと上まで行くかと 思うたが{br}わしの{kata}メガネ違{hira}いで あったかな{sj}…{br}残念至極じゃ{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We thought you would go further, but perhaps We misjudged you... A great pity indeed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8596,8 +8596,8 @@
   "jp": "{clear}{pause:E0}これが あの源太とお輪の子孫の{br}実力とは 信じたくないの{kata}ォ{sj}…{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We would rather not believe that this is all the descendants of that Genta and Orin can do...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8608,8 +8608,8 @@
   "jp": "{clear}{pause:E0}{c14}{narrow}、{br}{wide}{hira}{c14}{narrow}、{br}最後{wide}まで よく戦ったぞよ！{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>, <s>, you fought well to the very end!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8620,8 +8620,8 @@
   "jp": "{clear}{pause:E0}では第{c13:00}回 春の{br}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And now, for spring tournament No. <n:0>,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8632,8 +8632,8 @@
   "jp": "{clear}{pause:E0}では第{c13:00}回 夏の{br}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And now, for summer tournament No. <n:0>,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8644,8 +8644,8 @@
   "jp": "{pause:E0}「朱点童子公式討伐隊 選考試合」{br}最終結果の発表じゃ！{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "the final results of the \"Selection Tournament for the Official Shuten Doji Raiding Party\"!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8656,8 +8656,8 @@
   "jp": "{clear}{pause:E0}さあ「{name:80}一族」よ{narrow}、近{wide}う寄れ！{br}支度金と 優勝の賞品を{br}取らせようぞ！{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Now, \"<clan> Clan\", come closer! We shall give you funds for the journey and the champion's prize!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8668,8 +8668,8 @@
   "jp": "{clear}{pause:E0}さあ「{name:80}一族」よ{narrow}、{br}支度金{wide}と準優勝の賞品を 授けるぞよ{wait}{end}",
   "max": 45,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Now, \"<clan> Clan\", We bestow on you funds for the journey and the runner-up's prize.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8680,8 +8680,8 @@
   "jp": "{clear}{pause:E0}最後に {kata}シ烈{hira}な試合を制し{br}頂点を極めし者に 惜しみない拍手を！{br}優勝は{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…〆{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Last of all, unstinting applause for those who won through deadly bouts to stand at the summit! The champion is.....................!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8692,8 +8692,8 @@
   "jp": "{color:0A}優　勝{br}　　{c14}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0A}Champion\\n <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8704,8 +8704,8 @@
   "jp": "{clear}{pause:E0}{c14}じゃ！{wait}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8716,8 +8716,8 @@
   "jp": "{clear}{pause:E0}「{c14}」{kata}アッパレ{hira}じゃ∥{br}その力があれば 朱点打倒も近いな！{br}期待しておるぞよ{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\", splendid!! With such might, the fall of Shuten must be near! We expect great things of you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8728,8 +8728,8 @@
   "jp": "{clear}{pause:E0}「{c14}」∥{br}そちたちの力で 今年こそ京に平和を{br}取り戻してくれい∥ 頼むぞ{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\"!! With your might, bring peace back to the capital this very year!! We are counting on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8740,8 +8740,8 @@
   "jp": "{clear}{pause:E0}「{c14}」見事である∥{br}しかし優勝に 満足することなかれ{narrow}、{br}終着点{wide}は 朱点童子打倒なるぞよ∥{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\", magnificent!! But do not rest content with this title. Your journey ends when Shuten Doji falls!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8752,8 +8752,8 @@
   "jp": "{clear}{pause:E0}「{c14}」おめでとう∥{br}朱点童子を討ち果たした あかつきには{br}望みのほうびを とらせようぞ∥{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\", congratulations!! On the day you strike down Shuten Doji, We shall grant you any reward you desire!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8764,8 +8764,8 @@
   "jp": "{clear}{pause:E0}「{c14}」ようやったな∥{br}きっとそちたちなら 朱点童子打倒を{br}果たしてくれるであろう！{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\", well done indeed!! We are sure that you will be the ones to bring down Shuten Doji!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8776,8 +8776,8 @@
   "jp": "{clear}{pause:E0}「{c14}」{kata}アッパレ{hira}じゃ∥{br}都の未来は そちたちの働きいかんに{br}かかっておる！ 頑張ってくれい{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\", splendid!! The future of the capital rests upon your deeds! Do your utmost.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8788,8 +8788,8 @@
   "jp": "{clear}{pause:E0}「{c14}」∥{br}次に会うときは 朱点童子の首を{br}土産に持って参れ！ 頼んだぞよ{wait}{end}",
   "max": 53,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\"!! When next we meet, bring Us the head of Shuten Doji as a souvenir! We are counting on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8800,8 +8800,8 @@
   "jp": "{clear}{pause:E0}「{c14}」おめでとう∥{br}今よいは勝利の美酒に酔い{narrow}、明日{wide}からは{br}朱点童子打倒に まい進するがよい！{wait}{end}",
   "max": 68,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\", congratulations!! Get drunk on the wine of victory tonight, and from tomorrow, press on to the fall of Shuten Doji!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8812,8 +8812,8 @@
   "jp": "{clear}{pause:E0}「{c14}」{br}筆頭公式討伐隊の 任を命ず！{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\", We appoint you the foremost official raiding party!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8824,8 +8824,8 @@
   "jp": "{clear}{pause:E0}準優勝は{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…〆{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The runner-up is.....................!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8836,8 +8836,8 @@
   "jp": "{color:0A}準優勝{br}　　{c14}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0A}Runner-Up\\n <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8848,8 +8848,8 @@
   "jp": "{clear}{pause:E0}「{c14}」∥{br}試合で 出し切れなかった力は{br}朱点童子討伐に 向けるがよい！{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\"!! Whatever strength you could not show in the match, turn it upon Shuten Doji!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8860,8 +8860,8 @@
   "jp": "{clear}{pause:E0}「{c14}」∥{br}決勝戦は 見ごたえがあったぞよ！{br}討伐隊として 力を振るってくれい{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\"!! The final was well worth watching! Now wield that might as a raiding party.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8872,8 +8872,8 @@
   "jp": "{clear}{pause:E0}「{c14}」∥{br}朱点の首を挙げた者こそ 真の勝者！{br}討伐隊として 頑張ってくれい{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\"!! The true victor is whoever takes Shuten's head! Do your utmost as a raiding party.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8882,8 +8882,8 @@
   "jp": "{clear}{pause:E0}「{c14}」∥{br}準優勝とはいえ 実力は十二分！{br}討伐隊としての活躍 期待しておるぞ{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\"!! Runner-up you may be, but your might is more than ample! We look forward to your deeds as a raiding party.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8894,8 +8894,8 @@
   "jp": "{clear}{pause:E0}「{c14}」に{br}公式討伐隊の任を命ず！{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "\"<s>\", We appoint you an official raiding party!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8906,8 +8906,8 @@
   "jp": "{clear}{pause:E0}賞品は この中より{br}望みの物を {c13:00}つ選ぶがよい{wait}{end}",
   "max": 34,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "For your prize, choose <n:0> of these, whichever you desire.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8918,8 +8918,8 @@
   "jp": "{clear}{pause:E0}なに？ 「賞品はもういらぬ」とな{narrow}、{br}本心{wide}から 申しておるのじゃな？{br}{c14}{end}",
   "max": 45,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "What? \"No more prizes for us\", you say? Do you truly mean that? <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8930,8 +8930,8 @@
   "jp": "{clear}{pause:E0}賞品は この中より{br}望みの物を {c13:00}つ選ぶがよい{end}",
   "max": 33,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "For your prize, choose <n:0> of these, whichever you desire.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8942,8 +8942,8 @@
   "jp": "{clear}{pause:E0}あと４つ選べるぞ{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "You may choose four more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8954,8 +8954,8 @@
   "jp": "{clear}{pause:E0}さ{kata}ッ{narrow}、残{hira}{wide}りは３つ{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Come now, three left.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8966,8 +8966,8 @@
   "jp": "{clear}{pause:E0}あと ふたつじゃぞ{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Two more to go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8976,8 +8976,8 @@
   "jp": "{clear}{pause:E0}最後のひとつじゃ 慎重にな{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "This is the last one. Choose with care.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9000,8 +9000,8 @@
   "jp": "{clear}{pause:E0}支度金{narrow}{c13:00}両{wide}を頂戴した！{wait}{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Received <n:0> ryo in funds for the journey!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9012,8 +9012,8 @@
   "jp": "賞金総額　%d{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Total Prize Money %d",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9024,8 +9024,8 @@
   "jp": "{clear}{pause:E0}見事一本勝ちを収めた{br}「{name:80}一族」には{br}“一本勝ち賞”をくれてやろう！{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "To the \"<clan> Clan\", who won so finely with a single blow, We shall give the \"Single Blow Prize\"!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9036,8 +9036,8 @@
   "jp": "{clear}金一封{c13:00}両を頂戴した！{wait}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Received a gift of <n:0> ryo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9048,8 +9048,8 @@
   "jp": "{clear}{pause:E0}次の試合に向け 準備はよろしいか{narrow}、{br}体力回復、棄権{wide}の申請など行うかな？{br}{c14}{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Are you ready for the next match? Do you wish to restore your HP, or perhaps apply to withdraw? <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9060,8 +9060,8 @@
   "jp": "{clear}{pause:E0}なお敗者 {name:80}一族は{br}参加賞を 受け取った後{br}すみやかに立ち去るがよい！{wait}{end}",
   "max": 52,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "As for the losers, the <clan> Clan shall collect their prize for taking part, then leave at once!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9072,8 +9072,8 @@
   "jp": "く゛れんたいへい{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gurentai Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9084,8 +9084,8 @@
   "jp": "愚連隊丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hooligans C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9096,8 +9096,8 @@
   "jp": "く゛れんたいおつ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gurentai Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9108,8 +9108,8 @@
   "jp": "愚連隊乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hooligans B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9120,8 +9120,8 @@
   "jp": "く゛れんたいこう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gurentai Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9132,8 +9132,8 @@
   "jp": "愚連隊甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hooligans A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9144,8 +9144,8 @@
   "jp": "く゛れんたいたいしょう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gurentai Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9156,8 +9156,8 @@
   "jp": "愚連隊大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hooligans Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9168,8 +9168,8 @@
   "jp": "ちゃやまちおつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Chayamachi Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9180,8 +9180,8 @@
   "jp": "茶屋町乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Chayamachi B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9192,8 +9192,8 @@
   "jp": "ちゃやまちこう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Chayamachi Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9204,8 +9204,8 @@
   "jp": "茶屋町甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Chayamachi A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9216,8 +9216,8 @@
   "jp": "ちゃやまちたいしょう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Chayamachi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9228,8 +9228,8 @@
   "jp": "茶屋町大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Chayamachi Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9240,8 +9240,8 @@
   "jp": "きょうこ゛くへい{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9252,8 +9252,8 @@
   "jp": "京極丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9264,8 +9264,8 @@
   "jp": "きょうこ゛くおつ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9276,8 +9276,8 @@
   "jp": "京極乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9288,8 +9288,8 @@
   "jp": "きょうこ゛くこう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9300,8 +9300,8 @@
   "jp": "京極甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9312,8 +9312,8 @@
   "jp": "きょうこ゛くたいしょう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9324,8 +9324,8 @@
   "jp": "京極大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kyogoku Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9336,8 +9336,8 @@
   "jp": "ほんか゛んいんおつ{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Honganin Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9348,8 +9348,8 @@
   "jp": "本願院乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Honganin B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9360,8 +9360,8 @@
   "jp": "ほんか゛んいんこう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Honganin Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9372,8 +9372,8 @@
   "jp": "本願院甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Honganin A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9384,8 +9384,8 @@
   "jp": "ほんか゛んいんたいしょう{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Honganin Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9396,8 +9396,8 @@
   "jp": "本願院大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Honganin Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9408,8 +9408,8 @@
   "jp": "らくらくおつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rakuraku Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9420,8 +9420,8 @@
   "jp": "洛楽乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raku-Raku Easy B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9432,8 +9432,8 @@
   "jp": "らくらくこう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rakuraku Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9444,8 +9444,8 @@
   "jp": "洛楽甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raku-Raku Easy A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9456,8 +9456,8 @@
   "jp": "らくらくたいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rakuraku Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9468,8 +9468,8 @@
   "jp": "洛楽大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raku-Raku Easy Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9480,8 +9480,8 @@
   "jp": "うす゛まさへい{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9492,8 +9492,8 @@
   "jp": "太泰丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9504,8 +9504,8 @@
   "jp": "うす゛まさおつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9516,8 +9516,8 @@
   "jp": "太泰乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9528,8 +9528,8 @@
   "jp": "うす゛まさこう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9540,8 +9540,8 @@
   "jp": "太泰甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9552,8 +9552,8 @@
   "jp": "うす゛まさたいしょう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9564,8 +9564,8 @@
   "jp": "太泰大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Uzumasa Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9576,8 +9576,8 @@
   "jp": "いけた゛こう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ikeda Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9588,8 +9588,8 @@
   "jp": "池田甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ikeda A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9600,8 +9600,8 @@
   "jp": "いけた゛たいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ikeda Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9612,8 +9612,8 @@
   "jp": "池田大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ikeda Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9624,8 +9624,8 @@
   "jp": "ももく゛みへい{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Momogumi Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9636,8 +9636,8 @@
   "jp": "桃組丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Peach Class C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9648,8 +9648,8 @@
   "jp": "ももく゛みおつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Momogumi Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9660,8 +9660,8 @@
   "jp": "桃組乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Peach Class B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9672,8 +9672,8 @@
   "jp": "ももく゛みこう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Momogumi Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9684,8 +9684,8 @@
   "jp": "桃組甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Peach Class A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9696,8 +9696,8 @@
   "jp": "ももく゛みたいしょう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Momogumi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9708,8 +9708,8 @@
   "jp": "桃組大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Peach Class Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9720,8 +9720,8 @@
   "jp": "けんとうかいおつ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kentokai Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9732,8 +9732,8 @@
   "jp": "拳闘会乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Boxing Club B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9744,8 +9744,8 @@
   "jp": "けんとうかいこう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kentokai Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9756,8 +9756,8 @@
   "jp": "拳闘会甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Boxing Club A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9768,8 +9768,8 @@
   "jp": "けんとうかいたいしょう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kentokai Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9780,8 +9780,8 @@
   "jp": "拳闘会大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Boxing Club Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9792,8 +9792,8 @@
   "jp": "むこうまちおつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mukomachi Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9804,8 +9804,8 @@
   "jp": "向日町乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mukomachi B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9816,8 +9816,8 @@
   "jp": "むこうまちこう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mukomachi Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9828,8 +9828,8 @@
   "jp": "向日町甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mukomachi A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9840,8 +9840,8 @@
   "jp": "むこうまちたいしょう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mukomachi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9852,8 +9852,8 @@
   "jp": "向日町大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mukomachi Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9864,8 +9864,8 @@
   "jp": "いちは゛んほ゛しへい{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ichibanboshi Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9876,8 +9876,8 @@
   "jp": "一番星丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "First Star C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9888,8 +9888,8 @@
   "jp": "いちは゛んほ゛しおつ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ichibanboshi Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9900,8 +9900,8 @@
   "jp": "一番星乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "First Star B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9912,8 +9912,8 @@
   "jp": "いちは゛んほ゛しこう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ichibanboshi Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9924,8 +9924,8 @@
   "jp": "一番星甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "First Star A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9936,8 +9936,8 @@
   "jp": "いちは゛んほ゛したいしょう{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ichibanboshi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9948,8 +9948,8 @@
   "jp": "一番星大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "First Star Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9960,8 +9960,8 @@
   "jp": "こ゛し゛ょかいへい{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gojokai Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9972,8 +9972,8 @@
   "jp": "互助会丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Aid Society C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9984,8 +9984,8 @@
   "jp": "こ゛し゛ょかいおつ{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gojokai Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9996,8 +9996,8 @@
   "jp": "互助会乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Aid Society B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10008,8 +10008,8 @@
   "jp": "こ゛し゛ょかいこう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gojokai Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10020,8 +10020,8 @@
   "jp": "互助会甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Aid Society A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10032,8 +10032,8 @@
   "jp": "こ゛し゛ょかいたいしょう{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gojokai Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10044,8 +10044,8 @@
   "jp": "互助会大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Aid Society Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10056,8 +10056,8 @@
   "jp": "しもか゛もへい{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10068,8 +10068,8 @@
   "jp": "下鴨丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10080,8 +10080,8 @@
   "jp": "しもか゛もおつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10092,8 +10092,8 @@
   "jp": "下鴨乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10104,8 +10104,8 @@
   "jp": "しもか゛もこう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10116,8 +10116,8 @@
   "jp": "下鴨甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10128,8 +10128,8 @@
   "jp": "しもか゛もたいしょう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10140,8 +10140,8 @@
   "jp": "下鴨大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shimogamo Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10152,8 +10152,8 @@
   "jp": "いしひやおつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ishihiya Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10164,8 +10164,8 @@
   "jp": "石火矢乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Old Cannon B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10176,8 +10176,8 @@
   "jp": "いしひやこう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ishihiya Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10188,8 +10188,8 @@
   "jp": "石火矢甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Old Cannon A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10200,8 +10200,8 @@
   "jp": "いしひやたいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ishihiya Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10212,8 +10212,8 @@
   "jp": "石火矢大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Old Cannon Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10224,8 +10224,8 @@
   "jp": "さんし゛ゅうさんおつ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanjusan Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10236,8 +10236,8 @@
   "jp": "三十三乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanjusan B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10248,8 +10248,8 @@
   "jp": "さんし゛ゅうさんこう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanjusan Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10260,8 +10260,8 @@
   "jp": "三十三甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanjusan A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10272,8 +10272,8 @@
   "jp": "さんし゛ゅうさんたいしょう{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanjusan Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10284,8 +10284,8 @@
   "jp": "三十三大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanjusan Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10296,8 +10296,8 @@
   "jp": "あさひおつ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Asahi Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10308,8 +10308,8 @@
   "jp": "あさひ乙{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Asahi B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10320,8 +10320,8 @@
   "jp": "あさひこう{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Asahi Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10332,8 +10332,8 @@
   "jp": "あさひ甲{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Asahi A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10344,8 +10344,8 @@
   "jp": "あさひたいしょう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Asahi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10356,8 +10356,8 @@
   "jp": "あさひ大将{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Asahi Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10368,8 +10368,8 @@
   "jp": "おうかおつ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oka Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10380,8 +10380,8 @@
   "jp": "桜花乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Cherry Blossom B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10392,8 +10392,8 @@
   "jp": "おうかこう{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oka Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10404,8 +10404,8 @@
   "jp": "桜花甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Cherry Blossom A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10416,8 +10416,8 @@
   "jp": "おうかたいしょう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oka Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10428,8 +10428,8 @@
   "jp": "桜花大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Cherry Blossom Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10440,8 +10440,8 @@
   "jp": "まし゛ゅつた゛んおつ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Majutsudan Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10452,8 +10452,8 @@
   "jp": "魔術団乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Magic Troupe B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10464,8 +10464,8 @@
   "jp": "まし゛ゅつた゛んこう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Majutsudan Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10476,8 +10476,8 @@
   "jp": "魔術団甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Magic Troupe A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10488,8 +10488,8 @@
   "jp": "まし゛ゅつた゛んたいしょう{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Majutsudan Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10500,8 +10500,8 @@
   "jp": "魔術団大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Magic Troupe Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10512,8 +10512,8 @@
   "jp": "ほ゜んとおつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ponto Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10524,8 +10524,8 @@
   "jp": "ぽんと乙{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Ponto B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10536,8 +10536,8 @@
   "jp": "ほ゜んとこう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ponto Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10548,8 +10548,8 @@
   "jp": "ぽんと甲{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Ponto A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10560,8 +10560,8 @@
   "jp": "ほ゜んとたいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ponto Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10572,8 +10572,8 @@
   "jp": "ぽんと大将{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Ponto Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10584,8 +10584,8 @@
   "jp": "ようへいへい{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yohei Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10596,8 +10596,8 @@
   "jp": "傭兵丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mercenaries C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10608,8 +10608,8 @@
   "jp": "ようへいおつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yohei Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10620,8 +10620,8 @@
   "jp": "傭兵乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mercenaries B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10632,8 +10632,8 @@
   "jp": "ようへいこう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yohei Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10644,8 +10644,8 @@
   "jp": "傭兵甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mercenaries A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10656,8 +10656,8 @@
   "jp": "ようへいたいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yohei Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10668,8 +10668,8 @@
   "jp": "傭兵大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mercenaries Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10680,8 +10680,8 @@
   "jp": "もと゛りは゛しおつ{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Modoribashi Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10692,8 +10692,8 @@
   "jp": "戻橋乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Modoribashi B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10704,8 +10704,8 @@
   "jp": "もと゛りは゛しこう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Modoribashi Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10716,8 +10716,8 @@
   "jp": "戻橋甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Modoribashi A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10728,8 +10728,8 @@
   "jp": "もと゛りは゛したいしょう{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Modoribashi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10740,8 +10740,8 @@
   "jp": "戻橋大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Modoribashi Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10752,8 +10752,8 @@
   "jp": "ふしみへい{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10764,8 +10764,8 @@
   "jp": "伏見丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10776,8 +10776,8 @@
   "jp": "ふしみおつ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10788,8 +10788,8 @@
   "jp": "伏見乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10800,8 +10800,8 @@
   "jp": "ふしみこう{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10812,8 +10812,8 @@
   "jp": "伏見甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10824,8 +10824,8 @@
   "jp": "ふしみたいしょう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10836,8 +10836,8 @@
   "jp": "伏見大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fushimi Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10848,8 +10848,8 @@
   "jp": "ひえいさ゛んへい{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hieizan Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10860,8 +10860,8 @@
   "jp": "比影山丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hieizan C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10872,8 +10872,8 @@
   "jp": "ひえいさ゛んおつ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hieizan Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10884,8 +10884,8 @@
   "jp": "比影山乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hieizan B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10896,8 +10896,8 @@
   "jp": "ひえいさ゛んこう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hieizan Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10908,8 +10908,8 @@
   "jp": "比影山甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hieizan A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10920,8 +10920,8 @@
   "jp": "ひえいさ゛んたいしょう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hieizan Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10932,8 +10932,8 @@
   "jp": "比影山大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hieizan Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10944,8 +10944,8 @@
   "jp": "ひ゛しゃもんへい{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10956,8 +10956,8 @@
   "jp": "毘沙門丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10968,8 +10968,8 @@
   "jp": "ひ゛しゃもんおつ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10980,8 +10980,8 @@
   "jp": "毘沙門乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10992,8 +10992,8 @@
   "jp": "ひ゛しゃもんこう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11004,8 +11004,8 @@
   "jp": "毘沙門甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11016,8 +11016,8 @@
   "jp": "ひ゛しゃもんたいしょう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11028,8 +11028,8 @@
   "jp": "毘沙門大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bishamon Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11040,8 +11040,8 @@
   "jp": "りつめいかんおつ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ritsumeikan Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11052,8 +11052,8 @@
   "jp": "立命冠乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ritsumeikan B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11064,8 +11064,8 @@
   "jp": "りつめいかんこう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ritsumeikan Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11076,8 +11076,8 @@
   "jp": "立命冠甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ritsumeikan A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11088,8 +11088,8 @@
   "jp": "りつめいかんたいしょう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ritsumeikan Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11100,8 +11100,8 @@
   "jp": "立命冠大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ritsumeikan Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11112,8 +11112,8 @@
   "jp": "せいしんおつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Seishin Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11124,8 +11124,8 @@
   "jp": "誠心乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Seishin B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11136,8 +11136,8 @@
   "jp": "せいしんこう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Seishin Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11148,8 +11148,8 @@
   "jp": "誠心甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Seishin A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11160,8 +11160,8 @@
   "jp": "せいしんたいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Seishin Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11172,8 +11172,8 @@
   "jp": "誠心大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Seishin Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11184,8 +11184,8 @@
   "jp": "ふ゛とうた゛んへい{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Butodan Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11196,8 +11196,8 @@
   "jp": "舞踏団丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Dance Troupe C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11208,8 +11208,8 @@
   "jp": "ふ゛とうた゛んおつ{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Butodan Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11220,8 +11220,8 @@
   "jp": "舞踏団乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Dance Troupe B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11232,8 +11232,8 @@
   "jp": "ふ゛とうた゛んこう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Butodan Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11244,8 +11244,8 @@
   "jp": "舞踏団甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Dance Troupe A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11256,8 +11256,8 @@
   "jp": "ふ゛とうた゛んたいしょう{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Butodan Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11268,8 +11268,8 @@
   "jp": "舞踏団大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Dance Troupe Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11280,8 +11280,8 @@
   "jp": "ほ゛うえいく゛んへい{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Boeigun Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11292,8 +11292,8 @@
   "jp": "防衛軍丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Defense Force C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11304,8 +11304,8 @@
   "jp": "ほ゛うえいく゛んおつ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Boeigun Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11316,8 +11316,8 @@
   "jp": "防衛軍乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Defense Force B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11328,8 +11328,8 @@
   "jp": "ほ゛うえいく゛んこう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Boeigun Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11340,8 +11340,8 @@
   "jp": "防衛軍甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Defense Force A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11352,8 +11352,8 @@
   "jp": "ほ゛うえいく゛んたいしょう{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Boeigun Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11364,8 +11364,8 @@
   "jp": "防衛軍大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Defense Force Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11376,8 +11376,8 @@
   "jp": "すさ゛くもんへい{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzakumon Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11388,8 +11388,8 @@
   "jp": "朱雀門丙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzakumon C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11400,8 +11400,8 @@
   "jp": "すさ゛くもんおつ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzakumon Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11412,8 +11412,8 @@
   "jp": "朱雀門乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzakumon B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11424,8 +11424,8 @@
   "jp": "すさ゛くもんこう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzakumon Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11436,8 +11436,8 @@
   "jp": "朱雀門甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzakumon A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11448,8 +11448,8 @@
   "jp": "すさ゛くもんたいしょう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzakumon Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11460,8 +11460,8 @@
   "jp": "朱雀門大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzakumon Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11472,8 +11472,8 @@
   "jp": "きんたろうおつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kintaro Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11484,8 +11484,8 @@
   "jp": "金太郎乙{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kintaro B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11496,8 +11496,8 @@
   "jp": "きんたろうこう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kintaro Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11508,8 +11508,8 @@
   "jp": "金太郎甲{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kintaro A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11520,8 +11520,8 @@
   "jp": "きんたろうたいしょう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kintaro Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11532,8 +11532,8 @@
   "jp": "金太郎大将{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kintaro Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11544,8 +11544,8 @@
   "jp": "れんこ゛うおつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rengo Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11556,8 +11556,8 @@
   "jp": "連合乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Alliance B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11568,8 +11568,8 @@
   "jp": "れんこ゛うこう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rengo Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11580,8 +11580,8 @@
   "jp": "連合甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Alliance A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11592,8 +11592,8 @@
   "jp": "れんこ゛うたいしょう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rengo Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11604,8 +11604,8 @@
   "jp": "連合大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Alliance Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11616,8 +11616,8 @@
   "jp": "よりみつおつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yorimitsu Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11628,8 +11628,8 @@
   "jp": "頼満乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yorimitsu B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11640,8 +11640,8 @@
   "jp": "よりみつこう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yorimitsu Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11652,8 +11652,8 @@
   "jp": "頼満甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yorimitsu A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11664,8 +11664,8 @@
   "jp": "よりみつたいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yorimitsu Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11676,8 +11676,8 @@
   "jp": "頼満大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yorimitsu Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11688,8 +11688,8 @@
   "jp": "あへ゛のへい{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe no Hei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11700,8 +11700,8 @@
   "jp": "阿部丙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11712,8 +11712,8 @@
   "jp": "あへ゛のおつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe no Otsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11724,8 +11724,8 @@
   "jp": "阿部乙{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11736,8 +11736,8 @@
   "jp": "あへ゛のこう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe no Ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11748,8 +11748,8 @@
   "jp": "阿部甲{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11760,8 +11760,8 @@
   "jp": "あへ゛のせいめい{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe no Seimei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11772,8 +11772,8 @@
   "jp": "阿部晴明{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Abe no Seimei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11784,8 +11784,8 @@
   "jp": "{clear}『{c14}』を頂戴した！{br}だが携帯袋は満杯{narrow}、何{wide}か捨てますか？{br}{c14}{end}",
   "max": 43,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Received '<s>'! But the travel bag is full. Throw something away? <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11796,8 +11796,8 @@
   "jp": "{clear}『{c14}』を辞退しますか？{br}{c14}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Decline '<s>'? <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11808,8 +11808,8 @@
   "jp": "{clear}『{c14}』を頂戴した！{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Received '<s>'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11820,8 +11820,8 @@
   "jp": "{clear}{pause:E0}ここに集めたものは いずれも{br}その道の達人！ 日ごろ鍛えし腕前{br}存分に競い合うがよかろう{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "All those gathered here are masters of their art! Pit the skills you hone each day against one another to your hearts' content.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11832,8 +11832,8 @@
   "jp": "{clear}{pause:E0}では第{c13:00}回 春の{br}「朱点童子公式討伐隊 選考試合」{br}開催を宣言する！！{wait}{end}",
   "max": 60,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We hereby declare the spring \"Selection Tournament for the Official Shuten Doji Raiding Party\", No. <n:0>, open!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11844,8 +11844,8 @@
   "jp": "{clear}{pause:E0}正々堂々の 悔いなき戦いを{br}出場者全員に希望するぞよ{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We wish all who take part a fair fight, and one without regrets.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11856,8 +11856,8 @@
   "jp": "{clear}{pause:E0}ではこれより 夏の{br}「朱点童子公式討伐隊 選考試合」{br}第{c13:00}回大会を 開催する！{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We now open the summer \"Selection Tournament for the Official Shuten Doji Raiding Party\", No. <n:0>!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11868,8 +11868,8 @@
   "jp": "{clear}{pause:E0}まずは組合せの発表じゃ！{wait}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "First, We announce the pairings!",
+  "status": "done",
   "notes": ""
  }
 ]

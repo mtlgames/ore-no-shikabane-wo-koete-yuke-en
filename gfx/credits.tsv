@@ -1,0 +1,318 @@
+name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
+c083			Ore no Shikabane wo Koete Yuke\nStaff Roll		19			c		
+c085			< CAST >					l		
+c086			Kitsuto					l		
+c087			Itsuka					l		
+c088			Narration & Genta (Father)					l		
+c089			Orin (Mother)					l		
+c090			Shuten Doji (Ogre)					l		
+c091			Voice from Heaven & Young Woman					l		
+c092			Gods & Last Words					l		
+c093			< STAFF >					l		
+c094			General Director, Script & Game Design					l		
+c095			[MARS]					l		
+c096			Project Management					l		
+c097			Character Design					l		
+c098			Program Part					l		
+c099			Character Events					l		
+c100			Dungeon Program					l		
+c101			Narration Sync					l		
+c102			Main Program					l		
+c103			Union, Adoption & History					l		
+c104			Tournament, Soul Return & Clan God Rites					l		
+c105			Graphic Part					l		
+c106			Dungeon Maps					l		
+c107			Map Characters					l		
+c108			System Data					l		
+c109			Battle Player Characters					l		
+c110			Battle Monster Characters					l		
+c111			Battle Backgrounds					l		
+c112			Field Map					l		
+c113			Spell & Secret Art Effects					l		
+c114			Town Map					l		
+c115			Map Illustration Processing					l		
+c116			Festival Characters					l		
+c117			Design Part					l		
+c118			Monster Design					l		
+c119			Boss Design					l		
+c120			God Art Cleanup					l		
+c121			Planning Part					l		
+c122			Dungeon Design					l		
+c123			Various Specs & Odd Jobs					l		
+c124			God & Monster Data					l		
+c125			System Design Assistant					l		
+c126			Special Thanks					l		
+c127			[Contrail]					l		
+c128			[Fellow]					l		
+c129			Management Unit					l		
+c130			Production Supervisor					l		
+c131			Production Management					l		
+c132			Coordinator					l		
+c133			[MARS Fellow]					l		
+c134			Face Graphics					l		
+c135			Paint & Color Design					l		
+c136			[Visual Workshop]					l		
+c137			Digital Processing					l		
+c138			Drawing					l		
+c139			[Studio Gash]					l		
+c140			Side Character (Geisha) Design					l		
+c141			Key Animation					l		
+c142			[Studio Kagemichi]					l		
+c143			[P.P.M]					l		
+c144			< ANIMATION STAFF >					l		
+c145			Anime Director					l		
+c146			Direction					l		
+c147			Animation Director					l		
+c148			In-Between Animation					l		
+c149			In-Between Check					l		
+c150			Color Design					l		
+c151			Color Coordination					l		
+c152			Finishing					l		
+c153			Background Art					l		
+c154			Photography					l		
+c155			Film Editing					l		
+c156			Video Editing					l		
+c157			Film Developing					l		
+c158			Sound Director					l		
+c159			Recording					l		
+c160			Sound Effects					l		
+c161			Recording Studio					l		
+c162			Sound Production					l		
+c163			Animation Producer					l		
+c164			Production Manager					l		
+c165			General Supervisor					l		
+c166			Animation Production					l		
+c167			< MUSIC STAFF >					l		
+c168			Music					l		
+c169			Arrangement & Sound Production					l		
+c170			Recording & Mixing Engineer					l		
+c171			Music Producer					l		
+c172			"Hana"					l		
+c173			Lyrics & Music					l		
+c174			Arrangement					l		
+c175			Piano & Vocals					l		
+c176			Acoustic Guitar					l		
+c177			Acoustic Bass					l		
+c178			Percussion					l		
+c179			"Staff Roll"					l		
+c180			Lyrics					l		
+c181			Lead					l		
+c182			And Everyone Else					l		
+c183			Music Coordination					l		
+c184			Music Programming					l		
+c185			[Riverside Music]					l		
+c186			Sound Driver Programmer					l		
+c187			[SCEI]					l		
+c188			Sound Tool Programmer					l		
+c189			Sound Director & Sound Effects					l		
+c190			Sound Producer					l		
+c191			< SCEI STAFF >					l		
+c192			Debugging					l		
+c193			Promotion					l		
+c194			Sales Promotion					l		
+c195			Package Design					l		
+c196			Manual Production					l		
+c197			Supervisor					l		
+c198			Assistant Producer					l		
+c199			Producer					l		
+c200			Executive Producer					l		
+c201			Planning					l		
+c202			Development					l		
+c203			Produced by					l		
+c204			Production & Copyright					l		
+c205			Orin (Mother)					l		
+c206			Production & Copyright					l		
+c207			[Soytzer Music]					l		
+c208			Package Coordinator					l		
+c209			[SMC]					l		
+c210			Promotion					l		
+c211			Minami Takayama					c		
+c212			Konami Yoshida					c		
+c213			Yusaku Yara					c		
+c214			Mami Koyama					c		
+c215			Kenyu Horiuchi					c		
+c216			Michiko Neya					c		
+c217			Isshin Chiba					c		
+c218			Toshiyuki Morikawa					c		
+c219			Miki Narahashi					c		
+c220			Kumi Sakuma					c		
+c221			Shoji Masuda					c		
+c222			Tetsuya Sasaki					c		
+c223			Makoto Sajima					c		
+c224			Masayuki Akazawa					c		
+c225			Masashi Yamauchi					c		
+c226			Hideki Watanabe					c		
+c227			Takuya Yasuda					c		
+c228			Hiroshi Hasegawa					c		
+c229			Keiji Nakanishi					c		
+c230			Kazutaka Katoku					c		
+c231			Takeharu Shima					c		
+c232			Takeshi Sakurai					c		
+c233			Miki Sonoda					c		
+c234			Yohei Ariyoshi					c		
+c235			Takeshi Maeda					c		
+c236			Kyosuke Onoue					c		
+c237			Megumi Ueno					c		
+c238			Makoto Tsukino					c		
+c239			Koji Hisatomi					c		
+c240			Toshinari Miyauchi					c		
+c241			Emi Akahoshi					c		
+c242			Naoya Yamada					c		
+c243			Tatsuya Nagata					c		
+c244			Kenichi Koga					c		
+c245			Rika Kawamoto					c		
+c246			Tomoya Ohara					c		
+c247			Mami Fujikawa					c		
+c248			Junko Kimura					c		
+c249			Masaaki Kokubu					c		
+c250			Naoki Suda					c		
+c251			Katsuya Kira					c		
+c252			Toru Osa					c		
+c253			Yuji Iwata					c		
+c254			Tsuyoshi Nagano					c		
+c255			Toshio Hashizume					c		
+c256			Kazunori Tsukatani					c		
+c257			Naoki Inoue					c		
+c258			Hiroyuki Matsuo					c		
+c259			Masaaki Sugino					c		
+c260			Tetsunori Iwami					c		
+c261			Inugami (Yaboso)					c		
+c262			Takafumi Eguchi					c		
+c263			Hirotsugu Kondo					c		
+c264			Yoshiyasu Fujisawa					c		
+c265			Taicho					c		
+c266			Mana Suzuki					c		
+c267			Miyuki Kaneda					c		
+c268			Kimiaki Sato					c		
+c269			Hiroki Watanabe					c		
+c270			Ako Tarama					c		
+c271			Hiroto Tanaka					c		
+c272			Jin Nagashima					c		
+c273			Minetaka Hotta					c		
+c274			Katsuya Kira					c		
+c275			Kazuki Shibata					c		
+c276			Yumiko Ezaki					c		
+c277			Yoshito Kuwa					c		
+c278			Takatoshi Abe					c		
+c279			Tomohiro Nishikawa					c		
+c280			Hiroyuki Saito					c		
+c281			Tatsuro Arai					c		
+c282			Yusei Kawada					c		
+c283			Ikuo Tama					c		
+c284			Masaki Tanaka					c		
+c285			Ryuji Kumano					c		
+c286			Mitsuo Kusakabe					c		
+c287			Shigeru Yamazaki					c		
+c288			Miyuki Shimabukuro					c		
+c289			Akihiro Kanayama					c		
+c290			Yutaka Kawasuji					c		
+c291			Kenzo Koizumi					c		
+c292			Takashi Asakura					c		
+c293			Keiichi Ichikawa					c		
+c294			Masayuki Takagi					c		
+c295			Yoshihiro Taniguchi					c		
+c296			Yuko Kiyoshima					c		
+c297			Saori Tomita					c		
+c298			Junko Nakata					c		
+c299			Kayoko Wakayama					c		
+c300			Toshie Kawasuji					c		
+c301			Shindo Production					c		
+c302			Easy Film					c		
+c303			MI					c		
+c304			Sunshine Corporation					c		
+c305			Martha					c		
+c306			HEE WON CORPORATION					c		
+c307			Keiko Ogimori					c		
+c308			Kazuko Sato					c		
+c309			Natsuko Takio					c		
+c310			Kazumi Hasegawa					c		
+c311			Aki Watanabe					c		
+c312			Kazumi Yamazaki					c		
+c313			Yukiko Eida					c		
+c314			Koji Abe					c		
+c315			Trans Arts					c		
+c316			Kazushi Torigoe					c		
+c317			Yasuyuki Kuroki					c		
+c318			Falcon					c		
+c319			Tobic					c		
+c320			Toei Chemical					c		
+c321			Noriyoshi Matsuura					c		
+c322			Mitsuyoshi Maruyama					c		
+c323			Katsumi Ito					c		
+c324			GEN					c		
+c325			Gen					c		
+c326			Noriko Nishimiya					c		
+c327			Takayuki Otani					c		
+c328			Masayoshi Ozaki					c		
+c329			Studio Zain					c		
+c330			Ryoko Kihara					c		
+c331			Kazuhiko Toyama					c		
+c332			Shigeru Okabe					c		
+c333			Ryogen Kihara					c		
+c334			Gokigen Band					c		
+c335			Hiroki Miyano					c		
+c336			Yukihiro Takao					c		
+c337			Masatoshi Kainuma					c		
+c338			Kazuki Yao (Special Guest)					c		
+c339			Makoto Ishii					c		
+c340			The Celebrated\nParty Orchestra					c		
+c341			Akihiko Shimizu					c		
+c342			Takehiro Kawabe					c		
+c343			Tomoyuki Hoshi					c		
+c344			Shoichi Ueda					c		
+c345			Masamichi Seki					c		
+c346			Takashi Fujisawa					c		
+c347			Junichi Akatsuka					c		
+c348			Satoshi Uchida					c		
+c349			Daisuke Okinaka					c		
+c350			Aiko Komatsu					c		
+c351			Akiko Nakamura					c		
+c352			Yuji Watanabe					c		
+c353			Shoko Abe					c		
+c354			Miki Arai					c		
+c355			Mika Endo					c		
+c356			Emi Okubo					c		
+c357			Eriko Ogawa					c		
+c358			Maki Kono					c		
+c359			Hirokazu Konno					c		
+c360			Atsushi Sakai					c		
+c361			Ryoso Sakamoto					c		
+c362			Motoi Sasaki					c		
+c363			Yuki Sato					c		
+c364			Takashi Shimomo					c		
+c365			Hiroyuki Nagai					c		
+c366			Kentaro Hareyama					c		
+c367			Daisuke Hirowatari					c		
+c368			Sumi Fuji					c		
+c369			Yukari Furuta					c		
+c370			Keiji Yoshimura					c		
+c371			OOOO					c		
+c372			Naofumi Masuyama					c		
+c373			Toshiyuki Miyata					c		
+c374			Yukio Nagasaki					c		
+c375			Satoshi Tsuihiji					c		
+c376			Takahiro Kaneko					c		
+c377			Akira Sato					c		
+c378			MARS Ltd.					c		
+c379			Alfa System Co., Ltd.					c		
+c380			Contrail Co., Ltd.					c		
+c381			Sony Computer Entertainment Inc.					c		
+c382			Masaaki Kaneko					c		
+c383			Satsuki Akimoto					c		
+c384			Ryuichi Haga					c		
+c385			Sachinko Abe					c		
+c386			Chunta Komatsu					c		
+c387			Takako Fujita					c		
+c388			Masakazu Yamada					c		
+c389			Koji Ota					c		
+c390			Tatsuo Shimada					c		
+c391			Misato Takahashi					c		
+c392			Manabu Endo					c		
+c393			Hiroshi Ishikawa					c		
+c394			Yukiko Miyoshi					c		
+c395			Hironori Komiya					c		
+c396			Eijiro Mori					c		
+c397			Hiroe Suzuki					c		
+c398			Masashi Saeki					c		
+c399			Tsukasa Komuro					c		
+c400			Mitsuhide Yamaguchi					c		

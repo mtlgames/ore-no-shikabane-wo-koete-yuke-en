@@ -19,8 +19,8 @@
   "jp": "ごめんネ！{tab}{end}",
   "max": 11,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "I'm sorry!{tab}",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000014"
  },
@@ -44,8 +44,8 @@
   "jp": "{color:0D}{c06}状態　{c06}装備{br}{c06} 術 　{c06}道具{br}{c06}陣形　{c06}予定{br}{c06}設定　{c06}棄権{end}",
   "max": 49,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Status {c06}Equip\\n{c06} Spells {c06}Items\\n{c06}Formation {c06}Schedule\\n{c06}Settings {c06}Withdraw",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "jp": "{br}　　成長まで{narrow}{c13:05}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " To Grow<n:5>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0000E0"
  },
@@ -95,8 +95,8 @@
   "jp": "{br}　　成長終了{narrow}{c13:05}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " Grown<n:5>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0000F0"
  },
@@ -133,8 +133,8 @@
   "jp": "{clear}　　現在→続行{x:1E}│{narrow}{c13:03}→{c14}{c13:03}{pop}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "  Now→Continue{x:1E}│<n:3>→<s><n:3>{pop}",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00010C"
  },
@@ -235,8 +235,8 @@
   "jp": "棄権しても 今月は経過します{br}試合を途中「棄権」しますか？{br}{x:08}{c14}{end}",
   "max": 45,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The month still passes if you withdraw.\\nWithdraw partway through the match?\\n{x:08}<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "jp": "{color:05}毒{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:05}Poison",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00022C"
  },
@@ -260,8 +260,8 @@
   "jp": "{color:03}遅{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:03}Slow",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000234"
  },
@@ -273,8 +273,8 @@
   "jp": "{color:07}乱{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:07}Confused",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00023C"
  },
@@ -286,8 +286,8 @@
   "jp": "{color:0D}暗{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}Dark",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000244"
  },
@@ -299,8 +299,8 @@
   "jp": "{color:0B}眠{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0B}Sleep",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00024C"
  },
@@ -312,8 +312,8 @@
   "jp": "奉納点{narrow}{c13:08}{wide}　{br}携帯袋空き{narrow}{c13:04}個{br}所持金{narrow}{c13:08}両{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Devotion <n:8> Free in travel bag <n:4> Money <n:8> ryo",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000254"
  },
@@ -325,8 +325,8 @@
   "jp": "{clear}　これでも一所懸命{narrow}、{br}整理中{wide}な{kata}ン{hira}ですってば！{br}{x:10}{narrow}{c13:04}{end}",
   "max": 40,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " I'm sorting as hard as I can,\\nyou know! I really am!\\n{x:10}<n:4>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00027C"
  },
@@ -363,8 +363,8 @@
   "jp": "{color:0D}{c06}使　う　{c06}整　理　{c06}捨てる{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c06}Use  {c06}Sort  {c06}Discard",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0002C0"
  },
@@ -376,8 +376,8 @@
   "jp": "{color:0D}{c06}自分で{br}{c06}強い順{br}{c06}多い順{br}{c06}{narrow}５０音順{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c06}Manual\\n{c06}Power\\n{c06}Count\\n{c06}Name",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0003B8"
  },
@@ -389,8 +389,8 @@
   "jp": "「{c14}」を{c14}{br}{x:06}よろしいですか？{br}{x:06}{c14}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "\"<s>\": <s>\\n{x:06}Is that all right?\\n{x:06}<s>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0003D8"
  },
@@ -402,8 +402,8 @@
   "jp": "渡します{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Hand it over",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0003F0"
  },
@@ -415,8 +415,8 @@
   "jp": "捨てます{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Throw it away",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0003F8"
  },
@@ -428,8 +428,8 @@
   "jp": " 携帯袋{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " Travel Bag",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000400"
  },
@@ -525,8 +525,8 @@
   "jp": " 携帯袋{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " Travel Bag",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00045C"
  },
@@ -538,8 +538,8 @@
   "jp": "蔵内{narrow}{c13:02}個{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "In storehouse: <n:2>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000464"
  },
@@ -551,8 +551,8 @@
   "jp": "携帯{narrow}{c13:02}個{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "In travel bag: <n:2>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000470"
  },
@@ -600,8 +600,8 @@
   "jp": "{color:09}装備を外す{pop}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:09}Remove Equipment{pop}",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0004B4"
  },
@@ -698,8 +698,8 @@
   "jp": "{br} 親{narrow}：{c14}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " Parent: <s>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000500"
  },
@@ -761,8 +761,8 @@
   "jp": "{color:07}{wide}装備なし{pop}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:07}Unequipped{pop}",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_000604"
  },
@@ -1027,8 +1027,8 @@
   "jp": "{br}②┳    {color:03}{narrow}＋１５０{pop}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "②┳    {color:03}+150{pop}",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0006D4"
  },
@@ -1040,8 +1040,8 @@
   "jp": "{br}②┳    {color:09}{narrow}－１５０{x:00}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "②┳    {color:09}-150{x:00}",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0006E8"
  },
@@ -1116,8 +1116,8 @@
   "jp": "{clear}{y:28}{x:08}{color:0F}［携帯袋／蔵］{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:28}{x:08}{color:0F}[Travel Bag/Storehouse]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1128,8 +1128,8 @@
   "jp": "{pause:E0}『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Clan Leader's Ring' is the mark of the <clan> clan's leader! It can't be taken off until the day a new leader takes over.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1140,8 +1140,8 @@
   "jp": "{pause:E0}携帯袋 満杯のため{br}外した装備を入れる 空きなし{narrow}、{br}装備{wide}を外すには 道具の処分が必要{wait}{end}",
   "max": 66,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The travel bag is full, so there's no room for the equipment you remove. To take it off, you need to get rid of some items.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,8 +1152,8 @@
   "jp": "周囲の敵の動きが しばらく混乱{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Confuses nearby enemies' movements for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1164,8 +1164,8 @@
   "jp": "周囲の敵の数を 半減する{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Halves the number of nearby enemies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1176,8 +1176,8 @@
   "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効にする{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Disables the traps on nearby treasure chests and the like",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1188,8 +1188,8 @@
   "jp": "周囲の敵の動きが しばらく停止{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Stops nearby enemies in their tracks for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1200,8 +1200,8 @@
   "jp": "周囲の敵の動きが 一瞬だけ停止{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Stops nearby enemies in their tracks for just an instant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1212,8 +1212,8 @@
   "jp": "敵の接近を しばらく防ぐ{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Keeps enemies from coming near for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1224,8 +1224,8 @@
   "jp": "周囲の敵の動きが しばらく遅鈍{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Slows nearby enemies down for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1236,8 +1236,8 @@
   "jp": "長時間{narrow}、移動速度{wide}が増加{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raises movement speed for a long time",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1248,8 +1248,8 @@
   "jp": "わずかの間{narrow}、移動速度{wide}が増加{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Raises movement speed for a short time",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1260,8 +1260,8 @@
   "jp": "敵や宝箱の位置を しばらく表示{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shows where enemies and treasure chests are for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1272,8 +1272,8 @@
   "jp": "迷宮の構造を しばらく表示{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shows the layout of the labyrinth for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1284,8 +1284,8 @@
   "jp": "地形の{kata}ダメージ{hira}を しばらく無効に{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nullifies damage from terrain for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1294,8 +1294,8 @@
   "jp": "{c14}は {c14}の術を{br}まだ 修得していない{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> hasn't learned the spell <s> yet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1306,8 +1306,8 @@
   "jp": "{c14}は ②─が足りなくて{br}{c14}の術を 使えない{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> doesn't have enough ②─ to use the spell <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1318,8 +1318,8 @@
   "jp": "戦闘中にのみ 効果を発揮{wait}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Only works during battle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1330,8 +1330,8 @@
   "jp": "{c14}の術は 移動中に使用{narrow}、{br}今{wide}は 使えない{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> is a spell for use on the move. It can't be used now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1425,8 +1425,8 @@
   "jp": "{hira}遅い{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Slow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1437,8 +1437,8 @@
   "jp": "{wide}普通{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Normal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1449,8 +1449,8 @@
   "jp": "{hira}速い{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fast",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1461,8 +1461,8 @@
   "jp": "{wide}最速{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fastest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1473,8 +1473,8 @@
   "jp": "{wide}{hira}どっぷり{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Immersive",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1485,8 +1485,8 @@
   "jp": "{wide}{hira}じっくり{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Thorough",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1497,8 +1497,8 @@
   "jp": "{wide}{hira}しっかり{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Steady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1509,8 +1509,8 @@
   "jp": "{wide}{hira}あっさり{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Light",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1521,8 +1521,8 @@
   "jp": "{clear}{color:0F} 　　　設定{br}{color:0D}{c06}{kata}サウンド：{c14}{br}{c06}会話表示：{c14}{br}{c06}戦闘表示：{c14}{br}{c06}{narrow}ナレーション{wide}　：{c14}{br}{wide}{kata}{c06}モード　：{c14}{end}",
   "max": 69,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}    Settings\\n{color:0D}{c06}Sound: <s>\\n{c06}Dialogue: <s>\\n{c06}Battle: <s>\\n{c06}Narration: <s>\\n{c06}Mode: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1533,8 +1533,8 @@
   "jp": "{clear}{color:0D}{c06}{narrow}ＤＥＢＵＧ　ＭＥＮＵ　　　　　　{c14}{br}{c06}ＰＲＩＮＴ　　　　　　　　　　　{c14}{br}{c06}ＰＲＯＧ　ＲＥＡＤ　ＦＲＯＭ　　{c14}{br}{c06}ＤＡＴＡ　ＲＥＡＤ　ＦＲＯＭ　　{c14}{br}{c06}ＰＲＯＣＥＳＳ　ＭＥＴＥＲ　　　{c14}{br}{c06}ＰＯＬＬＨＯＳＴ　　　　　　　　{c14}{br}{c06}ＶＲＡＭ　ＶＩＥＷ　　　　　　　{c14}{br}{c06}ＢＡＴＴＬＥ　ＤＥＢＵＧ　　　　{c14}{br}{c06}ＭＥＭＯＲＹ　ＣＨＥＣＫ　　　　{c14}{br}{c06}ＳＥＴＧＲＡＰＨＤＥＢＵＧ　　　{c13:02}{br}{c06}ＤＳＳＥＴＤＥＢＵＧ　　　　　　{c13:02}{br}{c06}ＳＯＵＮＤ　ＣＨＥＣＫ{br}{c06}ＦＬＡＧ　ＣＨＥＣＫ{end}",
   "max": 239,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}DEBUG <s>\\n{c06}PRINT <s>\\n{c06}PROG <s>\\n{c06}DATA <s>\\n{c06}METER <s>\\n{c06}HOST <s>\\n{c06}VRAM <s>\\n{c06}BATTLE <s>\\n{c06}RAM <s>\\n{c06}SETGRAPHDEBUG <n:2>\\n{c06}DSSETDEBUG <n:2>\\n{c06}SOUND CHECK\\n{c06}FLAG CHECK",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1545,8 +1545,8 @@
   "jp": "{clear}{color:0D}{c06}蛇１ {c13:01} {c06}蛇２ {c13:01} {c06}蛇３ {c13:01} {c06}蛇４ {c13:01} {br}{c06}蛇５ {c13:01} {c06}蛇６ {c13:01} {c06}蛇７ {c13:01} {c06}蛇８ {c13:01} {br}{c06}仁王 {c13:01} {c06}猿　 {c13:01} {c06}でぶ {c13:01} {c06}象　 {c13:01} {br}{c06}天女 {c13:01} {c06}達磨 {c13:01} {c06}風雷 {c13:01} {c06}３狐 {c13:01} {br}{c06}お紺 {c13:01} {c06}人魚 {c13:01} {c06}氷皇 {c13:01} {c06}骨足 {c13:01} {br}{c06}骨手 {c13:01} {c06}骨王 {c13:01} {c06}鳴神 {c13:01} {c06}赤猫 {c13:01} {br}{c06}土小 {c13:01} {c06}土大 {c13:01} {c06}魔神 {c13:01} {c06}渡婆 {c13:01} {br}{c06}百足 {c13:01} {c06}蛸　 {c13:01} {c06}朱点 {c13:01} {end}",
   "max": 274,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Snake 1 <n:1> {c06}Snake 2 <n:1> {c06}Snake 3 <n:1> {c06}Snake 4 <n:1> \\n{c06}Snake 5 <n:1> {c06}Snake 6 <n:1> {c06}Snake 7 <n:1> {c06}Snake 8 <n:1> \\n{c06}Nio <n:1> {c06}Monkey <n:1> {c06}Fatso <n:1> {c06}Elephant <n:1> \\n{c06}Maiden <n:1> {c06}Daruma <n:1> {c06}Goros <n:1> {c06}3 Foxes <n:1> \\n{c06}Okon <n:1> {c06}Mermaid <n:1> {c06}Ice <n:1> {c06}Leg <n:1> \\n{c06}Arm <n:1> {c06}Bones <n:1> {c06}Narugami <n:1> {c06}Cat <n:1> \\n{c06}Doll S <n:1> {c06}Doll L <n:1> {c06}Demon <n:1> {c06}Ferry <n:1> \\n{c06}Centipede <n:1> {c06}Octopus <n:1> {c06}Shuten <n:1> ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1557,8 +1557,8 @@
   "jp": "{clear}{color:0D}{c06}猿　 {c13:01} {c06}３狐 {c13:01} {c06}達磨 {c13:01} {c06}氷皇 {c13:01} {br}{c06}風雷 {c13:01} {c06}人魚 {c13:01} {c06}お紺 {c13:01} {c06}天女 {c13:01} {br}{c06}赤猫 {c13:01} {c06}鳴神 {c13:01} {c06}骨王 {c13:01} {c06}魔神 {c13:01} {br}{c06}百足 {c13:01} {c06}蛸　 {c13:01} {end}",
   "max": 128,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Monkey <n:1> {c06}3 Foxes <n:1> {c06}Daruma <n:1> {c06}Ice <n:1> \\n{c06}Goros <n:1> {c06}Mermaid <n:1> {c06}Okon <n:1> {c06}Maiden <n:1> \\n{c06}Cat <n:1> {c06}Narugami <n:1> {c06}Bones <n:1> {c06}Demon <n:1> \\n{c06}Centipede <n:1> {c06}Octopus <n:1> ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1569,8 +1569,8 @@
   "jp": "{clear}{color:0D}{c06}剣士　 {c13:01}{br}{c06}弓使い {c13:01}{br}{c06}薙刀士 {c13:01}{br}{c06}壊し屋 {c13:01}{br}{c06}大筒士 {c13:01}{br}{c06}槍使い {c13:01}{br}{c06}拳法家 {c13:01}{br}{c06}踊り屋 {c13:01}{end}",
   "max": 85,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Fencer <n:1>\\n{c06}Archer <n:1>\\n{c06}Halberdier <n:1>\\n{c06}Wrecker <n:1>\\n{c06}Gunner <n:1>\\n{c06}Lancer <n:1>\\n{c06}Martial Artist <n:1>\\n{c06}Dancer <n:1>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1665,8 +1665,8 @@
   "jp": "{c14}{narrow}（全部）{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> (All)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1689,8 +1689,8 @@
   "jp": " {c15:03}{c14}{narrow}（全部）{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {c15:03}<s> (All)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1701,8 +1701,8 @@
   "jp": "{sj}Ｂ{sj}Ｕ{sj}Ｇ{sj}０{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "BUG 0",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1713,8 +1713,8 @@
   "jp": "開発版{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Development Version",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1725,8 +1725,8 @@
   "jp": "{sj}Ｓ{sj}Ｅ{sj}Ｏ{sj}Ｆ{sj}Ｆ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "SE Off",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1737,8 +1737,8 @@
   "jp": "体験版{sj}３{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Demo Version 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1749,8 +1749,8 @@
   "jp": "体験版{sj}２{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Demo Version 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1761,8 +1761,8 @@
   "jp": "体験版{sj}１{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Demo Version 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1773,8 +1773,8 @@
   "jp": "製品版{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Retail Version",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1785,8 +1785,8 @@
   "jp": "{clear}{color:0D}{c15:07}{kata}ボス打倒フラグ{br}{c15:06}ボス打倒回数{br}{c15:03}指南書　{c15:02}昇天{br}{c15:07}{narrow}ＨＥＬＰ　ＤＥＢＵＧ　{c14}{br}{c15:07}姿絵　ＤＥＢＵＧ　{c14}{br}{c15:07}復興　ＤＥＢＵＧ　{c14}{br}{c15:07}鬼録　ＤＥＢＵＧ　{c14}{br}{c15:03}巻物{wide}１ {c15:03}巻物２{br}{c15:07}○{narrow}ボタン・リピート　{c14}{br}{c15:07}{c14}{end}",
   "max": 142,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c15:07}Boss Defeat Flags\\n{c15:06}Boss Defeat Counts\\n{c15:03}Manuals {c15:02}Ascension\\n{c15:07}Help <s>\\n{c15:07}Portrait <s>\\n{c15:07}Rebuild <s>\\n{c15:07}Oni Records <s>\\n{c15:03}Scroll 1 {c15:03}Scroll 2\\n{c15:07}○Repeat <s>\\n{c15:07}<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1797,8 +1797,8 @@
   "jp": "{narrow}ＯＮ{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "On",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1809,8 +1809,8 @@
   "jp": "{narrow}ＯＦＦ{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Off",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1821,8 +1821,8 @@
   "jp": "ＰＣ{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "PC",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1833,8 +1833,8 @@
   "jp": "ＣＤ{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "CD",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1845,8 +1845,8 @@
   "jp": "{clear}{color:0D}{c06}大筒士発射音 {c14}{wide}{br}{c06}爆発{kata}ヒット音 {c14}{br}{c06}{narrow}エンカウント太鼓　　　{c14}{end}",
   "max": 50,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D}{c06}Gunfire <s>\\n{c06}Blast <s>\\n{c06}Drum <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1857,8 +1857,8 @@
   "jp": "{clear}{c06}{kata}アイテム{br}{c06}所持金{narrow}{c13:08}{br}{c06}奉納点{narrow}{c13:08}{br}{c06}{wide}レベルアップ{br}{narrow}{c13:03}{c13:03}{c13:03}{c13:03}{br}{c06}ＤＥＢＳＷ{end}",
   "max": 55,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Items\\n{c06}Money <n:8>\\n{c06}Devotion <n:8>\\n{c06}Level Up\\n<n:3><n:3><n:3><n:3>\\n{c06}DEBSW",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1869,8 +1869,8 @@
   "jp": "{c06}装備{br}{c06}道具{br}{c06}名品{br}{c06}巻物{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Equipment\\n{c06}Items\\n{c06}Masterpieces\\n{c06}Scrolls",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1929,8 +1929,8 @@
   "jp": "ごめんネ！{tab}{end}",
   "max": 11,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry!{tab}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1977,8 +1977,8 @@
   "jp": "　どなたを 隊長に{br}任命なさいますか？{wait}{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Whom will you appoint as captain?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1989,8 +1989,8 @@
   "jp": "討伐隊の並びを{br}入れ替えます{br}入れ替える２人を{br}選んでください{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "This changes the order of the raiding party. Please choose the two members to swap.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2001,8 +2001,8 @@
   "jp": "　前列後列の 変更指示を{br}○{kata}ボタン{hira}で お願いします{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Please use the ○ button to give your orders for the front and back rows.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2025,8 +2025,8 @@
   "jp": "③の{color:03}⑦{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "③ {color:03}⑦{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2037,8 +2037,8 @@
   "jp": "③の{color:05}⑥{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "③ {color:05}⑥{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2049,8 +2049,8 @@
   "jp": "③の{color:07}⑤{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "③ {color:07}⑤{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2061,8 +2061,8 @@
   "jp": "③の{color:01}④{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "③ {color:01}④{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2073,8 +2073,8 @@
   "jp": "②の{color:03}⑦{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "② {color:03}⑦{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2085,8 +2085,8 @@
   "jp": "②の{color:05}⑥{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "② {color:05}⑥{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2097,8 +2097,8 @@
   "jp": "②の{color:07}⑤{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "② {color:07}⑤{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2109,8 +2109,8 @@
   "jp": "②の{color:01}④{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "② {color:01}④{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2121,8 +2121,8 @@
   "jp": "①の{color:03}⑦{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "① {color:03}⑦{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2133,8 +2133,8 @@
   "jp": "①の{color:05}⑥{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "① {color:05}⑥{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2145,8 +2145,8 @@
   "jp": "①の{color:07}⑤{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "① {color:07}⑤{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2157,8 +2157,8 @@
   "jp": "①の{color:01}④{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "① {color:01}④{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2169,8 +2169,8 @@
   "jp": "{br}周囲の敵の動きが しばらく停止∥{wait}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nearby enemies stop in their tracks for a while!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2181,8 +2181,8 @@
   "jp": "{br}周囲の敵の動きが しばらく混乱∥{wait}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nearby enemies move in confusion for a while!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2193,8 +2193,8 @@
   "jp": "{br}周囲の宝箱などの{kata}ワナ{hira}が 無効に∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The traps on nearby treasure chests and the like are disabled!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2205,8 +2205,8 @@
   "jp": "{br}敵は しばらく接近できない∥{wait}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Enemies can't come near for a while!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2217,8 +2217,8 @@
   "jp": "{br}周囲の敵の数が 半減∥{wait}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The number of nearby enemies is halved!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2229,8 +2229,8 @@
   "jp": "{br}最寄りの進入口まで 瞬時撤退∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Instant withdrawal to the nearest entrance!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2241,8 +2241,8 @@
   "jp": "{br}移動速度が しばらく倍加∥{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Movement speed doubles for a while!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2253,8 +2253,8 @@
   "jp": "{br}周囲の敵の動きが しばらく遅鈍に∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nearby enemies slow down for a while!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2265,8 +2265,8 @@
   "jp": "{br}迷宮の構造が しばらく判明∥{wait}{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The layout of the labyrinth is revealed for a while!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2277,8 +2277,8 @@
   "jp": "{br}地形の{kata}ダメージ{hira}を しばらく無効に∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Damage from terrain is nullified for a while!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2289,8 +2289,8 @@
   "jp": "{br}今月の経過時間が 過去へ逆流∥{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The time spent this month flows back into the past!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2301,8 +2301,8 @@
   "jp": "{br}次回戦闘の 戦勝点{narrow}・奉納点{wide}が倍に∥{wait}{end}",
   "max": 33,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Glory and Devotion from the next battle are doubled!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2313,8 +2313,8 @@
   "jp": "{br}{c14}の {c14}を{c13:00}増加∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>'s <s> rises by <n:0>!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00130C"
  },
@@ -2338,8 +2338,8 @@
   "jp": "『{c14}』を 使いますか？{br}{x:08}{c14}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Use '<s>'?\\n{x:08}<s>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001408"
  },
@@ -2351,8 +2351,8 @@
   "jp": "{clear}{name:82}は『{c14}』を使った！{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<name:82> uses '<s>'!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00141C"
  },
@@ -2364,8 +2364,8 @@
   "jp": "{clear}『{c14}』は 割れてしまった{sj}…{wait}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'<s>' has shattered...",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00142C"
  },
@@ -2377,8 +2377,8 @@
   "jp": "{br}{c14}の 健康度全快∥{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The Vigor of <s> is fully restored!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001440"
  },
@@ -2390,8 +2390,8 @@
   "jp": "{br}{c14}の健康度を {narrow}{c13:00}回復∥{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> recovers <n:0> Vigor!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001454"
  },
@@ -2403,8 +2403,8 @@
   "jp": "{br}{c14}の 体力全快∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The HP of <s> is fully restored!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00146C"
  },
@@ -2416,8 +2416,8 @@
   "jp": "{br}{c14}の体力 {narrow}{c13:00}回復∥{wait}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> recovers <n:0> HP!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00147C"
  },
@@ -2429,8 +2429,8 @@
   "jp": "{br}{c14}の 技力全快∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The MP of <s> is fully restored!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001490"
  },
@@ -2442,8 +2442,8 @@
   "jp": "{br}{c14}の技力 {narrow}{c13:00}回復∥{wait}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> recovers <n:0> MP!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0014A0"
  },
@@ -2455,8 +2455,8 @@
   "jp": "{br}{c14}の 状態は正常に∥{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The condition of <s> returns to normal!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0014B4"
  },
@@ -2542,8 +2542,8 @@
   "jp": "{c14}の 現在の健康度{narrow}{c13:00}{br}{c14}{wide}の術は 使えない{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "With <s>'s Vigor now at <n:0>, the spell <s> can't be used",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0016CC"
  },
@@ -2555,8 +2555,8 @@
   "jp": "{br}迷宮の構造が しばらく判明∥{wait}{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The layout of the labyrinth is revealed for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0016EC"
  },
@@ -2568,8 +2568,8 @@
   "jp": "{br}敵と宝箱の位置が しばらく判明∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The locations of enemies and treasure chests are revealed for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001704"
  },
@@ -2581,8 +2581,8 @@
   "jp": "{br}敵は しばらく接近できない∥{wait}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Enemies can't come near for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001720"
  },
@@ -2594,8 +2594,8 @@
   "jp": "{br}移動速度が しばらく増加∥{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Movement speed rises for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001738"
  },
@@ -2607,8 +2607,8 @@
   "jp": "{br}移動速度が しばらく倍加∥{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Movement speed doubles for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001750"
  },
@@ -2620,8 +2620,8 @@
   "jp": "{br}周囲の敵の動きが しばらく遅鈍に∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nearby enemies slow down for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001768"
  },
@@ -2633,8 +2633,8 @@
   "jp": "{br}周囲の敵の数が 半減∥{wait}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The number of nearby enemies is halved!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001784"
  },
@@ -2646,8 +2646,8 @@
   "jp": "{br}周囲の宝箱などの{kata}ワナ{hira}が 無効に∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The traps on nearby treasure chests and the like are disabled!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00179C"
  },
@@ -2659,8 +2659,8 @@
   "jp": "{br}周囲の敵の動きが 瞬間的に停止∥{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nearby enemies stop in their tracks for an instant!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0017B8"
  },
@@ -2672,8 +2672,8 @@
   "jp": "{br}周囲の敵の動きが しばらく停止∥{wait}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nearby enemies stop in their tracks for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0017D8"
  },
@@ -2685,8 +2685,8 @@
   "jp": "{br}周囲の敵が しばらく混乱∥{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nearby enemies are confused for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0017F4"
  },
@@ -2698,8 +2698,8 @@
   "jp": "{br}地形の{kata}ダメージ{hira}が しばらく無効に∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Damage from terrain has no effect for a while!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_00180C"
  },
@@ -2711,8 +2711,8 @@
   "jp": "{c14}は『{c14}』の{br}術を 使いますか？{br}{x:04}{c14}{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Should <s> use the\\nspell '<s>'?\\n{x:04}<s>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0018E4"
  },
@@ -2724,8 +2724,8 @@
   "jp": "{clear}{c14}の術『{c14}』！{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> casts '<s>'!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001900"
  },
@@ -2737,8 +2737,8 @@
   "jp": "{br}{c14}の技力 {narrow}{c13:00}低下、{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> loses <n:0> MP,",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001950"
  },
@@ -2750,8 +2750,8 @@
   "jp": "{br}{c14}の健康度 {narrow}{c13:00}低下、{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> loses <n:0> Vigor,",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001964"
  },
@@ -2763,8 +2763,8 @@
   "jp": "全員の体力{narrow}、万全∥{br}{wide}これ以上の回復は できません{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Everyone's HP is in perfect shape!! No further recovery is possible",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001978"
  },
@@ -2776,8 +2776,8 @@
   "jp": "全員とも正常∥{br}状態に 憂いなし∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Everyone's normal!! Not a thing wrong with anyone's condition!!",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0019A0"
  },
@@ -2789,8 +2789,8 @@
   "jp": "周囲の敵の動きが しばらく停止{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Stops nearby enemies in their tracks for a while",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0019BC"
  },
@@ -2802,8 +2802,8 @@
   "jp": "周囲の敵の動きが しばらく混乱{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Confuses nearby enemies' movements for a while",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0019D4"
  },
@@ -2815,8 +2815,8 @@
   "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効に{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Disables traps on nearby treasure chests and such",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_0019EC"
  },
@@ -2828,8 +2828,8 @@
   "jp": "敵の接近を しばらく防ぐ{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Keeps enemies from coming near for a while",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001A04"
  },
@@ -2841,8 +2841,8 @@
   "jp": "周囲の敵の数を 半減する{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Halves the number of nearby enemies",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001A18"
  },
@@ -2854,8 +2854,8 @@
   "jp": "最寄りの進入口へ 瞬時に戻る{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Returns you instantly to the nearest entrance",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001A2C"
  },
@@ -2867,8 +2867,8 @@
   "jp": "仲間の移動速度を しばらく大増加{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Greatly raises the party's speed for a while",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001A44"
  },
@@ -2880,8 +2880,8 @@
   "jp": "周囲の敵の動きが しばらく遅鈍{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Slows nearby enemies down for a while",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001A60"
  },
@@ -2893,8 +2893,8 @@
   "jp": "迷宮の構造を しばらく表示{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Shows the layout of the labyrinth for a while",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001A78"
  },
@@ -2906,8 +2906,8 @@
   "jp": "今月：{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "This month:",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B00"
  },
@@ -2919,8 +2919,8 @@
   "jp": "{c13:00}月{narrow}：{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Month <n:0>:",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B08"
  },
@@ -2932,8 +2932,8 @@
   "jp": "{br}大江山開門{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The gates of Mt. Oe open",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B10"
  },
@@ -2943,8 +2943,8 @@
   "jp": "{br}大江山閉門{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The gates of Mt. Oe close",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B1C"
  },
@@ -2956,8 +2956,8 @@
   "jp": "{br}春の討伐隊選考試合{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Spring Raiding Party Selection Tournament",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B28"
  },
@@ -2967,8 +2967,8 @@
   "jp": "{br}夏の討伐隊選考試合{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Summer Raiding Party Selection Tournament",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B3C"
  },
@@ -2980,8 +2980,8 @@
   "jp": "{br}特になし{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nothing in particular",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B50"
  },
@@ -2993,8 +2993,8 @@
   "jp": "{br}市中の各店{narrow}、棚卸{wide}し{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Stocktaking at every shop in the city",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B58"
  },
@@ -3006,8 +3006,8 @@
   "jp": "訓練{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "training",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B6C"
  },
@@ -3019,8 +3019,8 @@
   "jp": "自習{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "self-study",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B74"
  },
@@ -3032,8 +3032,8 @@
   "jp": "指導{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "teaching",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B7C"
  },
@@ -3045,8 +3045,8 @@
   "jp": "休養{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "resting",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B84"
  },
@@ -3058,8 +3058,8 @@
   "jp": "{br}{c14}様{narrow}、{c14}中{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>-sama: <s>",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B8C"
  },
@@ -3071,8 +3071,8 @@
   "jp": "{br}{c14}討伐強化月間{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>: Raid Campaign Month",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001B98"
  },
@@ -3084,8 +3084,8 @@
   "jp": "{br}{c14}様{narrow}、実戦部隊編入{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>-sama joins the fighting force",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001BA8"
  },
@@ -3097,8 +3097,8 @@
   "jp": "{br}{c14}様{narrow}、元服{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>-sama comes of age",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001BBC"
  },
@@ -3110,8 +3110,8 @@
   "jp": "{br}{c14}様のお子{narrow}、来訪予定{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The child of <s>-sama is due to arrive",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001BC8"
  },
@@ -3123,8 +3123,8 @@
   "jp": "{br}増築完了{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "House extension completed",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001BDC"
  },
@@ -3136,8 +3136,8 @@
   "jp": "{br}相場品”{c14}”精算{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Settlement of market goods \"<s>\"",
+  "status": "done",
   "notes": "",
   "same": "CMDMOD_001BE8"
  }

@@ -70,6 +70,23 @@ Unison (command) | 進言 proposal, advice | 蔵 storehouse | 術者 caster | �
 | 反魂の儀 | Rite of Soul Return | | | |
 | 当主ノ指輪 | Clan Leader's Ring | | | |
 | 朱ノ首輪 | Vermilion Collar | | | |
+| 氏神様 | clan god | | no -sama after a common noun | |
+| 隊長 | captain | | leader of a raiding party; 当主 is the Clan Leader | |
+| 実戦部隊 | fighting force / fighters | | | |
+| 討伐強化月間 | Raid Campaign Month | | | |
+| 公共部門 | Public Works | | | |
+| 個人情報 | Profile | | command | |
+| 最強装備 | Equip Best / strongest gear | | command | |
+| 鬼録 | Oni Records | | | |
+| 会心の一撃 | critical hit | | | |
+| 姿絵屋 | portrait shop | | | |
+| 恨み足 | Vengeful Leg | | | |
+| 封印像 | Sealed Agara Statue / Sealed Statue | | | |
+| 土偶器 | Clay Doll | | | |
+| 胎の間 | Womb Chamber | | | |
+| 三途の川 | Sanzu River | | | |
+| 選抜試合 / 選考会 | Selection Tournament / tournament / selection / trials | | | |
+| 千枚漬 | Senmaizuke | | pickle | |
 | ヲロチ / オロチ | Orochi | | | |
 | ダメージ | damage | | | |
 | スロット | Slot | | memory card slot | |

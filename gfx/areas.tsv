@@ -1,0 +1,73 @@
+name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
+palace	8,4,68,211	strokes:90:4								
+palace	42,19,34,154	band								
+palace	42,24,34,144	none	Shuten Palace	brush		#ffffff	#101010	cm		90
+palace	84,186,234,28	strokes:140:3								
+palace	80,180,234,34	none	Mt. Oe	brush	23	#ffffff	#000000	rm		
+palace	90,218,228,21	#000000								
+maiden	8,4,58,211	strokes:90:4								
+maiden	30,13,36,201	band								
+maiden	30,18,36,191	none	Maiden's Shrine	brush		#ffffff	#101010	cm		90
+maiden	84,186,234,28	strokes:140:3								
+maiden	80,180,234,34	none	Soyokuin Temple	brush	23	#ffffff	#000000	rm		
+maiden	90,218,228,21	#000000								
+kujuro	8,4,69,211	strokes:90:4								
+kujuro	39,17,38,148	band								
+kujuro	39,22,38,138	none	Kujuro Tower	brush		#ffffff	#101010	cm		90
+kujuro	84,186,234,28	strokes:140:3								
+kujuro	80,180,234,34	none	Kujuro Tower	brush	23	#ffffff	#000000	rm		
+kujuro	90,218,228,21	#000000								
+inari	8,4,69,211	strokes:90:4								
+inari	41,11,36,203	band								
+inari	41,16,36,193	none	Inari Palace	brush		#ffffff	#101010	cm		90
+inari	84,186,234,28	strokes:140:3								
+inari	80,180,234,34	none	Torii Senmangu Shrine	brush	23	#ffffff	#000000	rm		
+inari	90,218,228,21	#000000								
+ice	8,4,72,211	strokes:90:4								
+ice	39,19,41,187	band								
+ice	39,24,41,177	none	Eternal Ice Cavern	brush		#ffffff	#101010	cm		90
+ice	84,186,234,28	strokes:140:3								
+ice	80,180,234,34	none	Oblivion Waterway	brush	23	#ffffff	#000000	rm		
+ice	90,218,228,21	#000000								
+hakkotsu	8,4,73,211	strokes:90:4								
+hakkotsu	46,23,35,149	band								
+hakkotsu	46,28,35,139	none	Hakkotsu Castle	brush		#ffffff	#101010	cm		90
+hakkotsu	84,186,234,28	strokes:140:3								
+hakkotsu	80,180,234,34	none	Hakkotsu Castle	brush	23	#ffffff	#000000	rm		
+hakkotsu	90,218,228,21	#000000								
+redyears	8,4,68,211	strokes:90:4								
+redyears	43,14,33,187	band								
+redyears	43,19,33,177	none	Hall of Red Years	brush		#ffffff	#101010	cm		90
+redyears	84,186,234,28	strokes:140:3								
+redyears	80,180,234,34	none	Crimson Lotus Shrine	brush	23	#ffffff	#000000	rm		
+redyears	90,218,228,21	#000000								
+golden	8,4,72,211	strokes:90:4								
+golden	41,26,39,147	band								
+golden	41,31,39,137	none	Golden Hall	brush		#ffffff	#101010	cm		90
+golden	84,186,234,28	strokes:140:3								
+golden	80,180,234,34	none	Tomb of the Prince	brush	23	#ffffff	#000000	rm		
+golden	90,218,228,21	#000000								
+sai	8,4,66,211	strokes:90:4								
+sai	38,16,36,189	band:#b87c68								
+sai	38,21,36,179	none	Sai Riverbank	brush		#ffffff	#101010	cm		90
+sai	84,186,234,28	strokes:140:3								
+sai	80,180,234,34	none	Hell Tour	brush	23	#ffffff	#000000	rm		
+sai	90,218,228,21	#000000								
+needles	8,4,69,211	strokes:90:4								
+needles	33,11,44,203	band								
+needles	33,16,44,193	none	Frozen Hell of Needles	brush		#ffffff	#101010	cm		90
+needles	84,186,234,28	strokes:140:3								
+needles	80,180,234,34	none	Hell Tour	brush	23	#ffffff	#000000	rm		
+needles	90,218,228,21	#000000								
+blood	8,4,71,211	strokes:90:4								
+blood	38,11,41,203	band:#a49478								
+blood	38,16,41,193	none	Hell of Blood	brush		#ffffff	#101010	cm		90
+blood	84,186,234,28	strokes:140:3								
+blood	80,180,234,34	none	Hell Tour	brush	23	#ffffff	#000000	rm		
+blood	90,218,228,21	#000000								
+shura	8,4,68,211	strokes:90:4								
+shura	37,16,39,188	band								
+shura	37,21,39,178	none	Tower of Shura	brush		#ffffff	#101010	cm		90
+shura	84,186,234,28	strokes:140:3								
+shura	80,180,234,34	none	Hell Tour	brush	23	#ffffff	#000000	rm		
+shura	90,218,228,21	#000000								

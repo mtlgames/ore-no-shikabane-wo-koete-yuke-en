@@ -7,8 +7,8 @@
   "jp": "お仕事に お戻りです{kata}ネ？{br}{x:04}{c14}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "You're heading back to work, right?\\n{x:04}<s>",
+  "status": "done",
   "notes": ""
  },
  {

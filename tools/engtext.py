@@ -23,17 +23,20 @@ STRUCT = re.compile(STRUCT_CODES.pattern + r"|^　|\{br\}[　 ]")
 TOKEN = re.compile(r"<(?:s|clan|n:\d+|name:[0-9A-F]{2})>|\{[^}\n]*\}|\||%[-+ #0]*\d*l?[dDiuxXscp]|\[[0-9A-F]{2}\]")
 SYMBOL = re.compile("[①-⑳─-╿→←↑↓★☆○●◎△▲▽▼□■◇◆∞♪]")
 NUMBER = {"0": 3}  # {c13:00} prints as many digits as it needs
+DEVELOPER = {"CMDMOD_000BC4", "CMDMOD_000CD8", "DMAP1_066A90", "SCPS_100_0BE5CC", "SCPS_100_0BE7E4"}
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
 DIALOGUE = (272, 3, False)
 BOXES = {
     "portrait": DIALOGUE, "message": DIALOGUE, "question": DIALOGUE, "help-body": DIALOGUE,
     "help-index": (128, 1, True), "caption": (300, 2, False), "credit-role": (84, 1, True),
-    "credit-name": (216, 1, True), "credit-studio": (240, 1, True), "memorial": (168, 1, True),
-    "chapter": (160, 1, True), "month": (48, 1, True), "home-grid": (160, 9, True), "choice": (240, 9, True),
+    "credit-name": (216, 1, True), "credit-studio": (240, 1, True), "memorial": (176, 1, True),
+    "chapter": (200, 1, True),  # 160 on screen; both names are counted at 72 px instead of their 52
+ "month": (48, 1, True), "home-grid": (160, 9, True), "choice": (240, 9, True),
     "settings": (144, 9, True), "shop-choice": (208, 9, True), "shop-header": (288, 2, True),
     "shop-type": (80, 9, True), "shop-tab": (96, 9, True), "fund": (80, 1, True), "money": (160, 9, True),
-    "key-command": (24, 9, True), "key-grid": (256, 9, True), "key-label": (24, 1, True),
+    "key-command": (40, 9, True),  # 24 px of text; the cursor's 16 sit left of the rail
+ "key-grid": (256, 9, True), "key-label": (24, 1, True),
     "name-prompt": (112, 1, True), "surname": (52, 1, True), "member": (52, 1, True), "tree": (52, 1, True),
     "roster": (72, 1, True), "roster-info": (96, 9, True), "god": (128, 1, True), "status": (68, 9, True),
     "field-status": (240, 9, True), "inventory": (84, 1, True), "equipment": (84, 1, True), "skill": (96, 1, True),
@@ -128,10 +131,29 @@ def wrap(text, limit, narrow=False):
     return lines
 
 
+def jp_pixels(jp):
+    """The widest line of the Japanese as the game draws it: 16 px a character, 8 px a half-width one."""
+    widest = 0
+    for line in re.split(r" / |\\n|\n|\{page\}", view_text(jp)):
+        if "{x:" in line:
+            continue  # placed by coordinates
+        filled = sum(allowance(m[0]) for m in TOKEN.finditer(line))
+        width = filled + sum(8 if c.isascii() else 16 for c in TOKEN.sub("", line).rstrip(" 　"))
+        widest = max(widest, width if filled else min(width, 304))  # over the screen: the values are shorter
+    return widest
+
+
+def developer(row):
+    """Debug menus no player can open: translated, but not held to a width."""
+    bank, _, at = row["id"].rpartition("_")
+    return row["id"] in DEVELOPER or bank == "SCPS_100" and 0xA86F0 <= int(at, 16) <= 0xA94D4
+
+
 def layout(row, boxes, en):
     """(narrow, pages of lines, problems) for the English in its tightest box."""
     limits = [BOXES[b] for b in boxes]
     limit, rows = min(l[0] for l in limits), min(l[1] for l in limits)
+    limit = max(limit, jp_pixels(row["jp"]))  # a box holds at least its own Japanese
     may_narrow = all(l[2] for l in limits)
     fixed = structured(row["jp"])
     best = None
@@ -156,7 +178,7 @@ def layout(row, boxes, en):
                     continue  # absolute columns: checked on screen
                 if w > max(limit, 0):
                     bad.append(f"{w} px, line has {limit}: {line!r}")
-        if not bad:
+        if not bad or developer(row):
             return narrow, pages, []
         best = narrow, pages, bad
     return best

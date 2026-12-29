@@ -31,8 +31,8 @@
   "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大所帯∥{br}これ以上 ご家族を増やされますと{br}お部屋の数が 足りなくなります{wait}{end}",
   "max": 70,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The <clan> house is a big household of <n:0> right now!! If you add any more to the family, we'll run out of rooms",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "jp": "{clear}{pause:E0}残念ですが 今回の交神の儀は{br}見送ってくださいませ{wait}{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "It's a shame, but please let this Rite of Divine Union go by",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "jp": "{clear}{pause:E0}いい大工さんを 探しておきますから{narrow}、{br}{wide}お金を貯めて 来年あたり{br}{kata}バーン{hira}と{kata}ォ！ 増築{hira}しましょ{wait}{end}",
   "max": 64,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I'll look around for a good carpenter, so let's save up, and next year or so we'll build an extension, with a BANG!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大家族∥{br}これ以上 人が増えると{br}{kata}バーン{hira}と{kata}ォ！ 床{hira}が抜けちゃうかも{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The <clan> house is a big family of <n:0> right now!! Any more people and the floor might give way with a BANG!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "jp": "{clear}{pause:E0}そんなことになったら 大変です{br}てことで{kata}ェ{narrow}、今回{hira}{wide}の交神の儀は{br}ご容赦くださいませ{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And wouldn't that be a disaster? Sooo, I must beg you to excuse us from this Rite of Divine Union",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "jp": "{clear}{pause:E0}今でも{name:80}家は {c13:00}名の大所帯∥{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Even now, the <clan> house is a big household of <n:0>!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "jp": "{clear}{pause:E0}毎朝 お便所の前は大行列{narrow}、{br}{wide}お風呂は おひとり５分まで{narrow}、{br}空気{wide}の薄さも感じる 今日この頃{sj}…{wait}{end}",
   "max": 72,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Every morning there's a huge line for the toilet, baths are 5 minutes a head, and these days even the air feels thin...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "jp": "{clear}{pause:E0}といった事情が あります{kata}ン{hira}で{kata}ェ{narrow}、{br}{wide}イツ花{hira}は 今回の交神の儀には{br}「断固反た～い！」でございまーす{wait}{end}",
   "max": 69,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "And that's how things are, sooo on the matter of this Rite of Divine Union, Itsuka is \"firmly oppooosed!\" Yes indeed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{clear}{pause:E0}{name:81}様！ 来月あたり{br}新しいご家族が いらっしゃるのを{br}お忘れな{kata}ン{hira}じゃ ありませんか？{wait}{end}",
   "max": 56,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<name:81>-sama! A new family member is arriving next month or so. You haven't gone and forgotten, have you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "jp": "{clear}{pause:E0}お部屋を空けて お迎えの用意を{br}しておかなければ なりません{wait}{end}",
   "max": 40,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "We have to clear out a room and get everything ready to welcome them",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "jp": "{clear}{pause:E0}今回の 交神の儀は{br}{kata}スッパリキッパリ{br}{hira}おあきらめ くださいませ{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "As for this Rite of Divine Union, please give it up, clean and simple, once and for all",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大所帯∥{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The <clan> house is a big household of <n:0> right now!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "jp": "{clear}{pause:E0}来月あたり おいでになるはずの{br}お子様を 加えると{narrow}、{br}{wide}お部屋の数が 足りなくなります{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Count the child who should be joining us next month or so, and we won't have enough rooms",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "jp": "{clear}{pause:E0}とりあえず 今回の交神の儀は{br}{kata}バーン{hira}と{kata}ォ！ 先{hira}に延ばしたほうが{br}よろしいかと 存じます{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "For now, I do believe it would be best to put off this Rite of Divine Union, with a BANG!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "jp": "{color:0D}　{c06}　実行{br}　{c06}神様一覧{br}　{c06} 家系図{end}",
   "max": 30,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} {c06} Proceed\\n {c06}List of Gods\\n {c06} Family Tree",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "jp": "{y:08}{x:08}{name:80}家{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:08}{x:08}<clan> House",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "jp": "{color:0D}　情報{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} Info",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "jp": "{color:0D}　中心{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} Center",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "jp": "{color:0D}　{c14}へ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} To <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "jp": "{clear}奉納点{narrow}{c13:07}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Devotion <n:7>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "jp": "{name:80}一族{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<clan> Clan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "jp": "{c14}様は まだ元服されていません{br}期待のほどは お察ししますが{narrow}、{br}次{wide}の{c13:00}月まで お待ちくださいませ{wait}{end}",
   "max": 61,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>-sama hasn't come of age yet. I can guess how eager you are, but please wait until Month <n:0> comes around",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "jp": "{clear}{pause:E0}あ{kata}ッ〆 {c14}様{hira}ってば{narrow}、今月{wide}は{br}{c14}様の訓練に 専念される{br}ご予定じゃ ありませんでしたっけ？{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oh!? <s>-sama, weren't you planning to devote this month to training <s>-sama?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "jp": "{clear}{pause:E0}でもま{kata}ァ{narrow}、私{hira}{wide}も着替えちゃいましたし{kata}ィ{br}訓練{hira}をやめて 交神の儀になさいます？{br}{c14}{end}",
   "max": 56,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "But oh well, I've already gotten changed... Drop the training and hold the Rite of Divine Union?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "jp": "{clear}{pause:E0}{sj}…ってことな{kata}ン{hira}で{kata}ェ{narrow}、{br}{c14}様{hira}{wide}は 自習に{br}{kata}バーン{hira}と{kata}ォ！ {hira}お励みください{kata}ネ{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "...So that's how it is, <s>-sama! Throw yourself into studying on your own, with a BANG!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{clear}{pause:E0}{sj}…ってことな{kata}ン{hira}で{kata}ェ{narrow}、{br}{c14}様{hira}{wide}は おひとりで{kata}シコシコ{br}自習{hira}に お励みくださいまし{kata}ネ！{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "...So that's how it is, <s>-sama! Please go plug away at your studies, all by your lonesome!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,8 +449,8 @@
   "jp": "{color:0D}　詳細情報{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} Details",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,8 +461,8 @@
   "jp": "　神様名{x:1A}奉納点 属{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " God{x:1A}Devotion Element",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,8 +497,8 @@
   "jp": "{pause:E0}{c14}様は 今{narrow}、{br}天界{wide}に お姿がありません{wait}{end}",
   "max": 29,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>-sama is nowhere to be seen in heaven right now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,8 +509,8 @@
   "jp": "{pause:E0}{c14}様を 降ろすには{br}奉納点が {kata}チョッピリ足{hira}りません{wait}{end}",
   "max": 36,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "To call down <s>-sama, you're just a teensy bit short on Devotion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,8 +521,8 @@
   "jp": "{color:0D}　遺伝情報{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} Gene Info",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,8 +533,8 @@
   "jp": "{name:80} {c14}{x:1C}{c14}{br}{narrow}{c13:02}才{c13:02}{kata}ヶ月{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> <clan>{x:1C}<s>\\n<n:2> yr <n:2> mo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
   "jp": "{c14}{x:1C}{c14}{br}奉納点{narrow}{c13:06}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>{x:1C}<s>\\nDevotion <n:6>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,8 +557,8 @@
   "jp": "このおふた方です{kata}ネ？{br}{x:02}{c14}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "These two, right?\\n{x:02}<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,8 +569,8 @@
   "jp": "{color:0D}　{c06}一族を 選び直す{br}　{c06}神様を 選び直す{br}　{c06}交神の儀を 中止{end}",
   "max": 47,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0D} {c06}Change Member\\n {c06}Change God\\n {c06}No Rite of Union",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,8 +689,8 @@
   "jp": "{c14}{c06}{c14}{x:10}{narrow}{c13:02}才{c13:02}{kata}ヶ月{wide}　{c14}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>{c06}<s>{x:10}<n:2> yr <n:2> mo <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,8 +737,8 @@
   "jp": "{clear}{pause:09}太照天昼子{pause:7A}{narrow}、{c1C:12}{pause:0A}実{wide}は{c1C:17}{pause:11}{kata}カマトト{hira}で{br}{c1C:1D}{pause:0C}大嘘つきかも{sj}… {c1C:30}{pause:10}それでも信じますか？{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Taishoten Hiruko, |you know, |might just be playing innocent. |She could be a big fat liar... |Do you trust her even so?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{clear}{pause:0C}昼子様を選んで {c1C:0D}{pause:0C}後悔してる方{pause:7A}{narrow}、{br}{c1C:1B}{pause:0A}既{wide}に１０７名{pause:7A}{narrow}、{c1C:2F}{pause:11}覚悟{wide}はよろしいですか{pause:7A}？{end}",
   "max": 70,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "People who picked Hiruko-sama |and regretted it: |107 already. |Are you prepared for that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,8 +761,8 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:10}敬語もまともに使えないし{br}{c1C:20}{pause:0A}喋り方も{c1C:29}{pause:0E}変だとか{sj}… {c1C:39}{pause:0E}問題ないですか{pause:7A}？{end}",
   "max": 69,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hiruko-sama |can't even manage polite speech, |and they say the way she talks |is weird, too... |Is that no problem?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,8 +773,8 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:0D}女のくせに{c1C:14}{pause:11}とっても{c1C:19}{pause:0C}大雑把{pause:7A}！{br}{c1C:28}{pause:13}{kata}ホント{hira}に{pause:7A} {pause:13}そんな方で{c1C:33}{pause:12}よろしいですか{pause:7A}？{end}",
   "max": 78,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hiruko-sama is, |for a woman, |just sooo |sloppy! |Are you really all right |with somebody like that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,8 +785,8 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:0F}ああ見えて意外と{br}{c1C:17}{pause:17}{kata}オッチョコチョイ{hira}との{c1C:20}{pause:05}噂{pause:7A}{narrow}、{c1C:29}{pause:0F}{wide}いいですか{pause:7A}？{end}",
   "max": 66,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hiruko-sama |may not look it, but |she's quite the scatterbrain, |or so I hear. |Is that okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,8 +797,8 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:13}風邪を引かないだけが{br}{c1C:18}{pause:11}取り柄らしいですよ{pause:7A}{narrow}、{c1C:2B}{pause:10}{wide}いい{kata}ン{hira}ですか{pause:7A}？{end}",
   "max": 64,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hiruko-sama's |one good point |is that she never catches cold, they say. |You're okay with that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,8 +809,8 @@
   "jp": "{clear}{pause:0B}{c14}様で{pause:7A} {c1C:09}{pause:10}よろしいです{kata}ネ{pause:7A}？{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "So it's <s>-sama, |right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,8 +821,8 @@
   "jp": "{clear}{pause:0B}太照天昼子様を{c1C:0E}{pause:0A}選ぶと {c1C:18}{pause:10}{kata}イツ花{hira}の踊りは{br}{c1C:22}{pause:11}ご覧になれませんけど{pause:7A}{narrow}、{c1C:34}{pause:11}{wide}いいですか{pause:7A}？{end}",
   "max": 73,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "If it's Taishoten Hiruko-sama |you choose, |you won't get to see |Itsuka's dance, though. |Is that okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,8 +833,8 @@
   "jp": "{clear}{pause:0A}地に{c1C:08}{pause:0E}救い主を 遣わしたまえ{wait}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Unto the earth, |send down a savior, we pray",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,8 +845,8 @@
   "jp": "{clear}{pause:0E}この子に {c1C:0B}{pause:0C}朱点を討つ力を{wait}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Grant this child |the power to slay Shuten",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,8 +857,8 @@
   "jp": "{clear}{pause:0C}よい子が {c1C:0A}{pause:11}生まれますように{wait}{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "May a good child |be born to us",
+  "status": "done",
   "notes": ""
  },
  {
@@ -869,8 +869,8 @@
   "jp": "{clear}{pause:0E}では{narrow}、{c1C:09}{pause:0E}参{wide}ります{wait}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, |here I go",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,8 +881,8 @@
   "jp": "{clear}{pause:11}そのときが来たら{pause:7A}{narrow}、{c1C:0D}{pause:05}私{pause:7A}　{c1C:12}{pause:1A}{wide}ちょこ{kata}ッ{hira}と{br}{c1C:17}{pause:0C}神様の{c1C:1C}{pause:12}{kata}トコ{hira}へ戻って{pause:7A} {c1C:24}{pause:15}お連れします{pause:7A}{narrow}、{br}{c1C:31}{pause:10}名前{wide}を{pause:7A} {c1C:36}{pause:13}考えておいてください{kata}ネ{wait}{end}",
   "max": 110,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "When the time comes, |I'll |just pop back |to the gods' |place |and bring the child home to you. |So think up a name |and have it ready, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -893,8 +893,8 @@
   "jp": "{clear}{pause:09}神様も{c1C:08}{pause:30}「{kata}ホイ{hira}よ！」{c1C:0F}{pause:14}ってわけには{br}さすがにいかないようで{narrow}、{c1C:25}{pause:10}{wide}お子様に{br}会えるのは {c1C:33}{pause:0C}今から数{kata}ヶ月後{hira}です{wait}{end}",
   "max": 84,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Even for the gods, |it's not like they can go \"Here ya go!\" |just like that, it seems. |You'll meet your child |a few months from now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{clear}{pause:0B}神と人間でも {c1C:0D}{pause:0D}しょせんは男と女です{br}{c1C:24}{pause:12}だいたいは そんな感じで{br}{c1C:33}{pause:13}うまくいきますって{narrow}、{c1C:40}{pause:0E}{wide}はい{pause:5A}{narrow}、{c1C:44}{pause:0A}大丈夫{wide}！{wait}{end}",
   "max": 87,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "God and human, maybe, |but in the end it's just a man and a woman. |That's more or less how it goes, |so it'll all work out. |Yep, |you'll be fine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,8 +917,8 @@
   "jp": "{clear}{pause:0E}どの{c1C:03}{pause:0A}神様と{c1C:09}{pause:0E}交わるか {c1C:12}{pause:11}迷ったら{br}時間が 惜しいです{narrow}、{br}{c1C:29}{pause:0A}{wide}この際 {c1C:30}{pause:15}顔で決めちゃいましょ！{wait}{end}",
   "max": 77,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Which |god |should you pair up with? |If you can't decide, you're wasting precious time. |So why not |just pick by looks!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,8 +929,8 @@
   "jp": " 母系遺伝子{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Maternal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,8 +941,8 @@
   "jp": " 父系遺伝子{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Paternal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -953,8 +953,8 @@
   "jp": "{clear}{c14}{br}{narrow}{c14}{br}交神回数{narrow}{c13:04}{br}　　　奉納点{br}{narrow}{c13:05}／{c13:06}{end}",
   "max": 34,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>\\n<s>\\nUnions<n:4>\\n   Devotion\\n<n:5>/<n:6>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1025,8 +1025,8 @@
   "jp": "{br} 親{narrow}：{c14}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Parent: <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1085,8 +1085,8 @@
   "jp": "{color:07}{wide}装備なし{pop}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:07}Unequipped{pop}",
+  "status": "done",
   "notes": ""
  },
  {

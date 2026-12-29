@@ -19,8 +19,8 @@
   "jp": "先手を 取った！{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Your party gets the first strike!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000020"
  },
@@ -32,8 +32,8 @@
   "jp": "背後から 敵襲∥{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Enemies attack from behind!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000030"
  },
@@ -80,8 +80,8 @@
   "jp": "{clear}Ｅ　{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "E ",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00006C"
  },
@@ -214,8 +214,8 @@
   "jp": "敵を一掃∥ 完全勝利∥{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "All slain!! Total victory!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0000F8"
  },
@@ -227,8 +227,8 @@
   "jp": "敵の大将を 討ち取った∥{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Enemy captain slain!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000110"
  },
@@ -240,8 +240,8 @@
   "jp": "敵を蹴散らした∥{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Enemies scattered!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000124"
  },
@@ -253,8 +253,8 @@
   "jp": "無事に逃げ出した{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Escaped safely",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000134"
  },
@@ -266,8 +266,8 @@
   "jp": "何とか逃げ延びた{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Barely got away",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000144"
  },
@@ -279,8 +279,8 @@
   "jp": "敵全員逃げた{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "All enemies fled",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000150"
  },
@@ -292,8 +292,8 @@
   "jp": "謎{narrow}（継続中）{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mystery (Ongoing)",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00015C"
  },
@@ -306,8 +306,8 @@
   "jp": "哀れ{name:80}一族{narrow}、{br}京{wide}へと敗走{sj}…{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The poor <clan> clan flees in defeat to the capital...",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000168"
  },
@@ -319,8 +319,8 @@
   "jp": "{c14}{wide}{hira}を{c14}討ち取った∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>: <s>slain!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000180"
  },
@@ -357,8 +357,8 @@
   "jp": "八{kata}ツ髪・朱点童子{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Yatsugami, Shuten Doji",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00019C"
  },
@@ -370,8 +370,8 @@
   "jp": "大八手{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Giant Octopus",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0001AC"
  },
@@ -383,8 +383,8 @@
   "jp": "大百足{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Giant Centipede",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0001B4"
  },
@@ -396,8 +396,8 @@
   "jp": "三途の渡し・脱衣婆{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ferryman and Datsueba",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0001BC"
  },
@@ -435,8 +435,8 @@
   "jp": "{kata}アガラ封印像{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sealed Agara Statue",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0001E0"
  },
@@ -448,8 +448,8 @@
   "jp": "土偶器４体{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Four Clay Dolls",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0001EC"
  },
@@ -487,8 +487,8 @@
   "jp": "鳴神小太郎{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Narugami Kotaro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000208"
  },
@@ -526,8 +526,8 @@
   "jp": "右{kata}カイナ・左カイナ{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Right Arm and Left Arm",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000228"
  },
@@ -539,8 +539,8 @@
   "jp": "恨み足{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Vengeful Leg",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000238"
  },
@@ -643,8 +643,8 @@
   "jp": "太刀風五郎・雷電五郎{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Tachikaze & Raiden Goro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000290"
  },
@@ -656,8 +656,8 @@
   "jp": "七天斎八起{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Shichitensai Hakki",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0002A4"
  },
@@ -695,8 +695,8 @@
   "jp": "歓喜の舞４体{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Four Dances of Joy",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0002C4"
  },
@@ -721,8 +721,8 @@
   "jp": "石猿田衛門{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ishizaru Denemon",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0002DC"
  },
@@ -734,8 +734,8 @@
   "jp": "痩せ仁王・太り仁王{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Thin Nio and Fat Nio",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0002E8"
  },
@@ -747,8 +747,8 @@
   "jp": "{kata}ボス{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Boss",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0002F8"
  },
@@ -847,8 +847,8 @@
   "jp": "先頭のキャラをリーダーにします。{lf}{end}",
   "max": 33,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "First one becomes leader.",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004A4"
  },
@@ -861,8 +861,8 @@
   "jp": "封印{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Seal",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004C8"
  },
@@ -875,8 +875,8 @@
   "jp": "混乱{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Confusion",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004D0"
  },
@@ -889,8 +889,8 @@
   "jp": "眠り{end}",
   "max": 4,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Sleep",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004D8"
  },
@@ -903,8 +903,8 @@
   "jp": "毒{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Poison",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004E0"
  },
@@ -917,8 +917,8 @@
   "jp": "試作２０{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 20",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004E4"
  },
@@ -931,8 +931,8 @@
   "jp": "変身後{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Transformed",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004EC"
  },
@@ -945,8 +945,8 @@
   "jp": "試作１８{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 18",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004F4"
  },
@@ -959,8 +959,8 @@
   "jp": "試作１７{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 17",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0004FC"
  },
@@ -973,8 +973,8 @@
   "jp": "試作１６{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 16",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000504"
  },
@@ -987,8 +987,8 @@
   "jp": "試作１５{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 15",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00050C"
  },
@@ -1001,8 +1001,8 @@
   "jp": "試作１４{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 14",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000514"
  },
@@ -1015,8 +1015,8 @@
   "jp": "試作１３{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 13",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00051C"
  },
@@ -1029,8 +1029,8 @@
   "jp": "試作１２{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 12",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000524"
  },
@@ -1043,8 +1043,8 @@
   "jp": "試作１１{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 11",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00052C"
  },
@@ -1057,8 +1057,8 @@
   "jp": "試作１０{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 10",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000534"
  },
@@ -1071,8 +1071,8 @@
   "jp": "試作０９{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 09",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00053C"
  },
@@ -1085,8 +1085,8 @@
   "jp": "試作０８{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 08",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000544"
  },
@@ -1099,8 +1099,8 @@
   "jp": "試作０７{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 07",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00054C"
  },
@@ -1113,8 +1113,8 @@
   "jp": "試作０６{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 06",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000554"
  },
@@ -1127,8 +1127,8 @@
   "jp": "試作０５{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 05",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00055C"
  },
@@ -1141,8 +1141,8 @@
   "jp": "試作０４{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 04",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000564"
  },
@@ -1155,8 +1155,8 @@
   "jp": "試作０３{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 03",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00056C"
  },
@@ -1169,8 +1169,8 @@
   "jp": "試作０２{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 02",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000574"
  },
@@ -1183,8 +1183,8 @@
   "jp": "試作０１{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Prototype 01",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00057C"
  },
@@ -1197,8 +1197,8 @@
   "jp": "分裂屋{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Splitter",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000584"
  },
@@ -1211,8 +1211,8 @@
   "jp": "土鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Earth Oni",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00058C"
  },
@@ -1227,8 +1227,8 @@
   "jp": "風鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Wind Oni",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000594"
  },
@@ -1241,8 +1241,8 @@
   "jp": "水鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Water Oni",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00059C"
  },
@@ -1255,8 +1255,8 @@
   "jp": "火鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fire Oni",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0005A4"
  },
@@ -1269,8 +1269,8 @@
   "jp": "経験値{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Experience",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0005AC"
  },
@@ -1283,8 +1283,8 @@
   "jp": "かたいコウレツ{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Hard Back Row",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0005B4"
  },
@@ -1297,8 +1297,8 @@
   "jp": "かたいゼンレツ{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Hard Front Row",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0005C4"
  },
@@ -1311,8 +1311,8 @@
   "jp": "かたいボス{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Hard Boss",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0005D4"
  },
@@ -1406,8 +1406,8 @@
   "jp": "よわいボス{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Weak Boss",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0005E4"
  },
@@ -1420,8 +1420,8 @@
   "jp": "さんす゛のわたし{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sanzu no Watashi",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0005F0"
  },
@@ -1434,8 +1434,8 @@
   "jp": "三途の渡し{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Sanzu Ferryman",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0005FC"
  },
@@ -1448,8 +1448,8 @@
   "jp": "た゛つえは゛あ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Datsueba",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000608"
  },
@@ -1462,8 +1462,8 @@
   "jp": "脱衣婆{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Datsueba",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000610"
  },
@@ -1476,8 +1476,8 @@
   "jp": "ふつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Futsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000618"
  },
@@ -1504,8 +1504,8 @@
   "jp": "みつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mitsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000628"
  },
@@ -1532,8 +1532,8 @@
   "jp": "いつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Itsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000638"
  },
@@ -1560,8 +1560,8 @@
   "jp": "むつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mutsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000648"
  },
@@ -1588,8 +1588,8 @@
   "jp": "ひつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Hitsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000658"
  },
@@ -1616,8 +1616,8 @@
   "jp": "ななつか゛み{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nanatsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000668"
  },
@@ -1644,8 +1644,8 @@
   "jp": "よつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Yotsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000678"
  },
@@ -1672,8 +1672,8 @@
   "jp": "あしゅら{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ashura",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000688"
  },
@@ -1700,8 +1700,8 @@
   "jp": "やつか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Yatsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000698"
  },
@@ -1714,8 +1714,8 @@
   "jp": "八ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Yatsugami",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0006A0"
  },
@@ -1730,8 +1730,8 @@
   "jp": "しゅてんと゛うし゛{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Shuten Doji",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0006A8"
  },
@@ -1760,8 +1760,8 @@
   "jp": "らいて゛んこ゛ろう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Raiden Goro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0006C0"
  },
@@ -1774,8 +1774,8 @@
   "jp": "雷電五郎{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Raiden Goro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0006CC"
  },
@@ -1788,8 +1788,8 @@
   "jp": "たちかせ゛こ゛ろう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Tachikaze Goro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0006D8"
  },
@@ -1802,8 +1802,8 @@
   "jp": "太刀風五郎{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Tachikaze Goro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0006E4"
  },
@@ -1816,8 +1816,8 @@
   "jp": "おおえのすてまるみき゛{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Oe no Sutemaru Migi",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0006F0"
  },
@@ -1830,8 +1830,8 @@
   "jp": "大江ノ捨丸右{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Oe no Sutemaru Right",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0006FC"
  },
@@ -1844,8 +1844,8 @@
   "jp": "おおえのすてまるひた゛り{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Oe no Sutemaru Hidari",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00070C"
  },
@@ -1858,8 +1858,8 @@
   "jp": "大江ノ捨丸左{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Oe no Sutemaru Left",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00071C"
  },
@@ -1872,8 +1872,8 @@
   "jp": "おおえのすてまるなか{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Oe no Sutemaru Naka",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00072C"
  },
@@ -1886,8 +1886,8 @@
   "jp": "大江ノ捨丸中{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Oe no Sutemaru Center",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000738"
  },
@@ -1900,8 +1900,8 @@
   "jp": "あかねこおなつ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Akaneko Onatsu",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000748"
  },
@@ -1928,8 +1928,8 @@
   "jp": "あか゛らしんのう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Agara Shinno",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00075C"
  },
@@ -1956,8 +1956,8 @@
   "jp": "こおりのおうし゛{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kori no Oji",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000774"
  },
@@ -1986,8 +1986,8 @@
   "jp": "かたはのおこ゛う{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kataha no Ogo",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00078C"
  },
@@ -2016,8 +2016,8 @@
   "jp": "くひ゛つりおこん{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kubitsuri Okon",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0007A4"
  },
@@ -2044,8 +2044,8 @@
   "jp": "おおた゛こ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Odako",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0007C0"
  },
@@ -2058,8 +2058,8 @@
   "jp": "大八手{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Giant Octopus",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0007C8"
  },
@@ -2072,8 +2072,8 @@
   "jp": "おおむかて゛{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Omukade",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0007D0"
  },
@@ -2086,8 +2086,8 @@
   "jp": "大百足{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Giant Centipede",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0007D8"
  },
@@ -2100,8 +2100,8 @@
   "jp": "あか゛らふういんそ゛う{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Agara Fuinzo",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0007E0"
  },
@@ -2114,8 +2114,8 @@
   "jp": "アガラ封印像{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Sealed Agara Statue",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0007EC"
  },
@@ -2128,8 +2128,8 @@
   "jp": "さんしきと゛く゛うき{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sanshiki Doguki",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0007FC"
  },
@@ -2142,8 +2142,8 @@
   "jp": "参式土偶器{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Clay Doll Type 3",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000808"
  },
@@ -2156,8 +2156,8 @@
   "jp": "にしきと゛く゛うき{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nishiki Doguki",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000814"
  },
@@ -2170,8 +2170,8 @@
   "jp": "弐式土偶器{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Clay Doll Type 2",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000820"
  },
@@ -2184,8 +2184,8 @@
   "jp": "いちしきと゛く゛うき{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ichishiki Doguki",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00082C"
  },
@@ -2198,8 +2198,8 @@
   "jp": "壱式土偶器{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Clay Doll Type 1",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000838"
  },
@@ -2212,8 +2212,8 @@
   "jp": "せ゛ろしきと゛く゛うき{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Zeroshiki Doguki",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000844"
  },
@@ -2226,8 +2226,8 @@
   "jp": "零式土偶器{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Clay Doll Type 0",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000850"
  },
@@ -2240,8 +2240,8 @@
   "jp": "なるか゛みこたろう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Narugami Kotaro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00085C"
  },
@@ -2254,8 +2254,8 @@
   "jp": "鳴神小太郎{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Narugami Kotaro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000868"
  },
@@ -2270,8 +2270,8 @@
   "jp": "ひた゛りかいな{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Hidari Kaina",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000874"
  },
@@ -2286,8 +2286,8 @@
   "jp": "左カイナ{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Left Arm",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00087C"
  },
@@ -2302,8 +2302,8 @@
   "jp": "みき゛かいな{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Migi Kaina",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000888"
  },
@@ -2318,8 +2318,8 @@
   "jp": "右カイナ{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Right Arm",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000890"
  },
@@ -2332,8 +2332,8 @@
   "jp": "うらみあし{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Urami Ashi",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00089C"
  },
@@ -2346,8 +2346,8 @@
   "jp": "恨み足{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Vengeful Leg",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0008A4"
  },
@@ -2360,8 +2360,8 @@
   "jp": "つるか゛のまなひめ{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Tsuruga no Manahime",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0008AC"
  },
@@ -2388,8 +2388,8 @@
   "jp": "いなりのこし゛ろう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Inari no Kojiro",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0008C8"
  },
@@ -2416,8 +2416,8 @@
   "jp": "しちてんさいはっき{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Shichitensai Hakki",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0008E4"
  },
@@ -2430,8 +2430,8 @@
   "jp": "七天斎八起{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Shichitensai Hakki",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0008F0"
  },
@@ -2444,8 +2444,8 @@
   "jp": "かんきのまいＤ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kanki no Mai D",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0008FC"
  },
@@ -2458,8 +2458,8 @@
   "jp": "歓喜の舞D{end}",
   "max": 9,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Dance of Joy D",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000904"
  },
@@ -2472,8 +2472,8 @@
   "jp": "かんきのまいＣ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kanki no Mai C",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000910"
  },
@@ -2486,8 +2486,8 @@
   "jp": "歓喜の舞C{end}",
   "max": 9,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Dance of Joy C",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000918"
  },
@@ -2500,8 +2500,8 @@
   "jp": "かんきのまいＢ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kanki no Mai B",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000924"
  },
@@ -2514,8 +2514,8 @@
   "jp": "歓喜の舞B{end}",
   "max": 9,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Dance of Joy B",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00092C"
  },
@@ -2528,8 +2528,8 @@
   "jp": "かんきのまいＡ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kanki no Mai A",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000938"
  },
@@ -2542,8 +2542,8 @@
   "jp": "歓喜の舞A{end}",
   "max": 9,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Dance of Joy A",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000940"
  },
@@ -2558,8 +2558,8 @@
   "jp": "いしさ゛るて゛んえもん{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ishizaru Denemon",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00094C"
  },
@@ -2574,8 +2574,8 @@
   "jp": "石猿田衛門{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ishizaru Denemon",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000958"
  },
@@ -2588,8 +2588,8 @@
   "jp": "ふとりにおう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Futori Nio",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000964"
  },
@@ -2602,8 +2602,8 @@
   "jp": "太り仁王{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Fat Nio",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00096C"
  },
@@ -2616,8 +2616,8 @@
   "jp": "やせにおう{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Yase Nio",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000978"
  },
@@ -2630,8 +2630,8 @@
   "jp": "痩せ仁王{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Thin Nio",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000980"
  },
@@ -2644,8 +2644,8 @@
   "jp": "なそ゛{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nazo",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00098C"
  },
@@ -2658,8 +2658,8 @@
   "jp": "謎{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mystery",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000990"
  },
@@ -2719,8 +2719,8 @@
   "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
   "max": 43,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}\\n{c06}Attack <s>{c06} Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0009AC"
  },
@@ -2758,8 +2758,8 @@
   "jp": "{color:0D}{c06}道具{br}{c06}装備{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c06}Items\\n{c06}Equip",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0009F8"
  },
@@ -2783,8 +2783,8 @@
   "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The 'Clan Leader's Ring' is the mark of the <clan> clan's leader! It can't be taken off until the day a new leader takes over.",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000A20"
  },
@@ -2796,8 +2796,8 @@
   "jp": "装飾品{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Accessory",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000A5C"
  },
@@ -2809,8 +2809,8 @@
   "jp": "頭部防具{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Head Armor",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000A64"
  },
@@ -2822,8 +2822,8 @@
   "jp": "胴体防具{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Body Armor",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000A70"
  },
@@ -2835,8 +2835,8 @@
   "jp": "武器{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Weapon",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000A7C"
  },
@@ -2848,8 +2848,8 @@
   "jp": "{c14}は {c14}を{br}{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>: <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000A84"
  },
@@ -2861,8 +2861,8 @@
   "jp": "解除した{wait}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Removed",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000A8C"
  },
@@ -2874,8 +2874,8 @@
   "jp": "『{c14}』に変更{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Changed to '<s>'",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000A94"
  },
@@ -2949,8 +2949,8 @@
   "jp": "{c06}自動{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}Auto",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000B14"
  },
@@ -2962,8 +2962,8 @@
   "jp": "{c06}全体{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}All",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000B1C"
  },
@@ -2975,8 +2975,8 @@
   "jp": "{c06}敵全体{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}All Enemies",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000B24"
  },
@@ -2988,8 +2988,8 @@
   "jp": "{c06}敵前列{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}Enemy Front",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000B2C"
  },
@@ -3018,8 +3018,8 @@
   "jp": "{c06}敵前列{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}Enemy Front",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000B38"
  },
@@ -3031,8 +3031,8 @@
   "jp": "{c06}敵後列{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}Enemy Back",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000B44"
  },
@@ -3042,8 +3042,8 @@
   "jp": "{c06}謎{br}{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}Mystery",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000B50"
  },
@@ -3055,8 +3055,8 @@
   "jp": "{c06}味方全体{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}All Allies",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000B58"
  },
@@ -3123,8 +3123,8 @@
   "jp": "{color:05}毒{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:05}Poison",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000BA8"
  },
@@ -3136,8 +3136,8 @@
   "jp": "{color:0B}眠{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0B}Sleep",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000BB0"
  },
@@ -3149,8 +3149,8 @@
   "jp": "{color:07}乱{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:07}Confused",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000BB8"
  },
@@ -3162,8 +3162,8 @@
   "jp": "{color:0F}封{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0F}Sealed",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000BC0"
  },
@@ -3175,8 +3175,8 @@
   "jp": "{color:0A}影{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0A}Pinned",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000BC8"
  },
@@ -3226,8 +3226,8 @@
   "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The divine parent of <s> is in a distant land and can't be summoned!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000BEC"
  },
@@ -3300,8 +3300,8 @@
   "jp": "{c14}は術を修得していない{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> hasn't learned any spells",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000C34"
  },
@@ -3459,8 +3459,8 @@
   "jp": "{color:0D}{c06}単独{br}{c06}併せ{br}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c06}Solo\\n{c06}Unison",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000C88"
  },
@@ -3472,8 +3472,8 @@
   "jp": "{x:08}{color:0D}{c15:02}状態  {end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{x:08}{color:0D}{c15:02}Status ",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000C98"
  },
@@ -3485,8 +3485,8 @@
   "jp": "{x:08}{color:0D}{c15:02}状態{x:28}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{x:08}{color:0D}{c15:02}Status{x:28}",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000CA8"
  },
@@ -3524,8 +3524,8 @@
   "jp": "{c14}{c15:02}陣形{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>{c15:02}Formation",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000CC0"
  },
@@ -3585,8 +3585,8 @@
   "jp": "{y:00}{x:28}{c15:06}{c14}当主{kata}ノ指輪{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{y:00}{x:28}{c15:06}<s>Clan Leader's Ring",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000CE8"
  },
@@ -3622,8 +3622,8 @@
   "jp": "現在の状態を 詳しく確認{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "View status in detail",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000D24"
  },
@@ -3635,8 +3635,8 @@
   "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Swap rows (no turn used)",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000D38"
  },
@@ -3648,8 +3648,8 @@
   "jp": "{c14}{br}{x:28}健康度{narrow}{c13:02}{wide}～{narrow}{c13:02}／{c13:03}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>\\n{x:28}Vigor <n:2>-<n:2>/<n:3>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000D54"
  },
@@ -3661,8 +3661,8 @@
   "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ancestral blow (1 a raid)",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000D6C"
  },
@@ -3674,8 +3674,8 @@
   "jp": "{color:0D}{c06}後列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c06}Go to Back",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000DA4"
  },
@@ -3687,8 +3687,8 @@
   "jp": "{color:0D}{c06}前列に移動{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c06}Go to Front",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000DB4"
  },
@@ -3700,8 +3700,8 @@
   "jp": "{c06}勝ち{br}{c06}{narrow}ＨＰ１{br}{c06}負{wide}け{br}{c06}親神{br}{c06}復活{br}{c06}{kata}パス{br}{c06}逃{hira}げ{end}",
   "max": 39,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{c06}Win\\n{c06}HP 1\\n{c06}Lose\\n{c06}God Parent\\n{c06}Revive\\n{c06}Pass\\n{c06}Flee",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000DC4"
  },
@@ -3711,8 +3711,8 @@
   "jp": "{lf}ここでは処理出来ない{end}",
   "max": 21,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Can't be done here",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000E40"
  },
@@ -3724,8 +3724,8 @@
   "jp": "地形効果　（火　%d）（土　%d）（風　%d）（水　%d）{clear}{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Terrain effect (Fire %d) (Earth %d) (Air %d) (Water %d)",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000E58"
  },
@@ -3737,8 +3737,8 @@
   "jp": "{c14}の 攻撃力を増加{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Raises the attack power of <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000E80"
  },
@@ -3750,8 +3750,8 @@
   "jp": "{c14}を 行動不能に{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Leaves <s> unable to act",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000E90"
  },
@@ -3763,8 +3763,8 @@
   "jp": "{c14}に 体力の半分を移譲{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Gives half of the user's HP to <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000EA0"
  },
@@ -3776,8 +3776,8 @@
   "jp": "{c14}に 強風{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Strong wind against <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000EB4"
  },
@@ -3789,8 +3789,8 @@
   "jp": "{c14}に ３連発{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Three shots in a row at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000EBC"
  },
@@ -3802,8 +3802,8 @@
   "jp": "{c14}に 必殺の蹴り{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Deadly kick at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000EC8"
  },
@@ -3815,8 +3815,8 @@
   "jp": "{c14}に 捨て身の一撃{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Reckless, all-out blow at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000ED4"
  },
@@ -3828,8 +3828,8 @@
   "jp": "“気”を溜めて 攻守の力を増加{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ki: attack and defense up",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000EE4"
  },
@@ -3841,8 +3841,8 @@
   "jp": "自陣への攻撃を 無効に{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nullify attacks on party",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000EFC"
  },
@@ -3854,8 +3854,8 @@
   "jp": "{c14}に 特攻の一撃{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Suicidal charge at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F10"
  },
@@ -3867,8 +3867,8 @@
   "jp": "自分への攻撃を 無効に{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nullify attacks on self",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F20"
  },
@@ -3880,8 +3880,8 @@
   "jp": "敵陣に走る 強烈な閃光{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fierce flash hits foes",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F34"
  },
@@ -3893,8 +3893,8 @@
   "jp": "{c14}に“気”を放つ{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Unleashes 'ki' at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F48"
  },
@@ -3906,8 +3906,8 @@
   "jp": "{c14}に 続けて発砲{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fires again and again at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F54"
  },
@@ -3919,8 +3919,8 @@
   "jp": "{c14}に 水を噴射{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sprays water at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F60"
  },
@@ -3932,8 +3932,8 @@
   "jp": "{c14}に 火炎放射{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Shoots flames at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F6C"
  },
@@ -3945,8 +3945,8 @@
   "jp": "{c14}に 混乱{kata}ダメージ{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Deals confusing damage to <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F78"
  },
@@ -3958,8 +3958,8 @@
   "jp": "{c14}に 気絶{kata}ダメージ{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Deals stunning damage to <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F88"
  },
@@ -3971,8 +3971,8 @@
   "jp": "{c14}を 完全粉砕{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Utterly crushes <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000F98"
  },
@@ -3984,8 +3984,8 @@
   "jp": "{c14}に 地震で大{kata}ダメージ{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Earthquake deals heavy damage to <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000FA4"
  },
@@ -3997,8 +3997,8 @@
   "jp": "{c14}に {kata}ダメージ反射{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Reflects damage back at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000FB4"
  },
@@ -4010,8 +4010,8 @@
   "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Poison: lasting damage",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000FC4"
  },
@@ -4023,8 +4023,8 @@
   "jp": "衝撃波が 敵陣を襲う{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Shock wave hits enemies",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000FDC"
  },
@@ -4036,8 +4036,8 @@
   "jp": "敵前列を 素早く２度なぎ払う{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sweep enemy front twice",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_000FF0"
  },
@@ -4049,8 +4049,8 @@
   "jp": "{c14}を 貫く一線の矢{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "A single arrow flies straight through <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001008"
  },
@@ -4062,8 +4062,8 @@
   "jp": "敵陣に 燃え拡がる炎{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fire spreads among foes",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001018"
  },
@@ -4075,8 +4075,8 @@
   "jp": "{c14}に ３連の矢{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Three arrows in a row at <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001028"
  },
@@ -4088,8 +4088,8 @@
   "jp": "敵陣に降り注ぐ 無数の矢{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Countless arrows on foes",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001034"
  },
@@ -4101,8 +4101,8 @@
   "jp": "{c14}に {kata}ダメージ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Damages <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001048"
  },
@@ -4114,8 +4114,8 @@
   "jp": "{c14}を 切り裂く風{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Slashing wind against <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001054"
  },
@@ -4127,8 +4127,8 @@
   "jp": "{c14}に 大{kata}ダメージ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Deals heavy damage to <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001060"
  },
@@ -4140,8 +4140,8 @@
   "jp": "{c14}に 即座に報復{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Takes instant revenge on <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00106C"
  },
@@ -4153,8 +4153,8 @@
   "jp": "{clear}奥義「{c14}何もしない」{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Secret Art \"<s> does nothing\"",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00107C"
  },
@@ -4166,8 +4166,8 @@
   "jp": "{clear}{c14}の奥義「{c14}」{br}{c14}∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> uses Secret Art \"<s>\"! <s>!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00108C"
  },
@@ -4179,8 +4179,8 @@
   "jp": "{clear}奥義「{c14}制作中」{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Secret Art \"<s> in production\"",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00109C"
  },
@@ -4192,8 +4192,8 @@
   "jp": "{clear}{c14}は、未定義処理をした{wait}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> performs an undefined action",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001110"
  },
@@ -4205,8 +4205,8 @@
   "jp": "{clear}そして、{c14}に{br}貫通した{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "And it goes right through to <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0012F8"
  },
@@ -4218,8 +4218,8 @@
   "jp": "は 骨片を吐いた{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "spits bone shards",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001308"
  },
@@ -4231,8 +4231,8 @@
   "jp": "の {kata}カマイタチ{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "sends a razor wind",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001314"
  },
@@ -4244,8 +4244,8 @@
   "jp": "の 鋭い爪{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "strikes with sharp claws",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001320"
  },
@@ -4257,8 +4257,8 @@
   "jp": "の 矛が一閃{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "flashes a spear",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001328"
  },
@@ -4270,8 +4270,8 @@
   "jp": "の 攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "attacks",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001334"
  },
@@ -4283,8 +4283,8 @@
   "jp": "の 連続攻撃{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "attacks again and again",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00133C"
  },
@@ -4296,8 +4296,8 @@
   "jp": "の 扇が舞う{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "whirls a fan",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001348"
  },
@@ -4309,8 +4309,8 @@
   "jp": "の 引っ掻き{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "scratches",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001354"
  },
@@ -4322,8 +4322,8 @@
   "jp": "の 剣がうなる{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "swings a howling sword",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001360"
  },
@@ -4335,8 +4335,8 @@
   "jp": "の 必殺の突き{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "makes a deadly thrust",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00136C"
  },
@@ -4348,8 +4348,8 @@
   "jp": "、地獄の投げ輪{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "throws a ring from hell",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001378"
  },
@@ -4361,8 +4361,8 @@
   "jp": "の げんこつ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "throws a punch",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001384"
  },
@@ -4374,8 +4374,8 @@
   "jp": "の 昇天蹴り{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "kicks to high heaven",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00138C"
  },
@@ -4387,8 +4387,8 @@
   "jp": "の 剣が踊る{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "dances with a sword",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001398"
  },
@@ -4400,8 +4400,8 @@
   "jp": "の 爪が切り裂く{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "slashes with claws",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0013A4"
  },
@@ -4413,8 +4413,8 @@
   "jp": "の 狂った光{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "gives off a mad light",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0013B0"
  },
@@ -4426,8 +4426,8 @@
   "jp": "{clear}{c14}{c14}∥{br}{c14}{hira}に {kata}ダメージ∥{wait}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> <s>!! <s> takes damage!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0013BC"
  },
@@ -4439,8 +4439,8 @@
   "jp": "敵前列{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Enemy Front Row",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001484"
  },
@@ -4452,8 +4452,8 @@
   "jp": "敵後列{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Enemy Back Row",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00148C"
  },
@@ -4465,8 +4465,8 @@
   "jp": "敵全員{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "All Enemies",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001494"
  },
@@ -4478,8 +4478,8 @@
   "jp": "仲間前列{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Allied Front Row",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00149C"
  },
@@ -4491,8 +4491,8 @@
   "jp": "仲間後列{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Allied Back Row",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0014A8"
  },
@@ -4504,8 +4504,8 @@
   "jp": "仲間全員{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "All Allies",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0014B4"
  },
@@ -4517,8 +4517,8 @@
   "jp": "おかしな{kata}ターゲット{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Strange Target",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0014C0"
  },
@@ -4530,8 +4530,8 @@
   "jp": "自分{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Self",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0014CC"
  },
@@ -4543,8 +4543,8 @@
   "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> falls back to the back row",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001510"
  },
@@ -4556,8 +4556,8 @@
   "jp": "{clear}{c14}は 前列に進み出た{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> steps up to the front row",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001520"
  },
@@ -4582,8 +4582,8 @@
   "jp": "大逆転{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Great Reversal",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00153C"
  },
@@ -4595,8 +4595,8 @@
   "jp": "力溜め{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Gather Strength",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001544"
  },
@@ -4608,8 +4608,8 @@
   "jp": "自爆{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Self-Destruct",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00154C"
  },
@@ -4621,8 +4621,8 @@
   "jp": "持逃大{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Grab and Run Large",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001554"
  },
@@ -4634,8 +4634,8 @@
   "jp": "持逃中{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Grab and Run Medium",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00155C"
  },
@@ -4647,8 +4647,8 @@
   "jp": "持逃小{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Grab and Run Small",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001564"
  },
@@ -4660,8 +4660,8 @@
   "jp": "盗逃大{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Steal and Run Large",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00156C"
  },
@@ -4673,8 +4673,8 @@
   "jp": "盗逃小{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Steal and Run Small",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001574"
  },
@@ -4686,8 +4686,8 @@
   "jp": "背水の陣{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Last Stand",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00157C"
  },
@@ -4699,8 +4699,8 @@
   "jp": "撤退命令{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Retreat Order",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001588"
  },
@@ -4712,8 +4712,8 @@
   "jp": "集中攻撃指示{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Focused Attack Order",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001594"
  },
@@ -4725,8 +4725,8 @@
   "jp": "合体{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Merge",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0015A4"
  },
@@ -4738,8 +4738,8 @@
   "jp": "分裂{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Split",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0015AC"
  },
@@ -4751,8 +4751,8 @@
   "jp": "援軍別{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Reinforcements Other",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0015B4"
  },
@@ -4764,8 +4764,8 @@
   "jp": "援軍大{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Reinforcements Large",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0015BC"
  },
@@ -4777,8 +4777,8 @@
   "jp": "援軍小{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Reinforcements Small",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0015C4"
  },
@@ -4791,8 +4791,8 @@
   "jp": "変身{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Transform",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0015CC"
  },
@@ -4804,8 +4804,8 @@
   "jp": "{clear}{c14}は、未定義怪物処理をした{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> performs an undefined monster action",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0015D8"
  },
@@ -4817,8 +4817,8 @@
   "jp": "{clear}{c14}は 笑っている{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> is laughing",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001640"
  },
@@ -4830,8 +4830,8 @@
   "jp": "{clear}{c14}は 何もしない{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> does nothing",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00164C"
  },
@@ -4843,8 +4843,8 @@
   "jp": "{c14}は 自爆∥{br}{c14}に {kata}ダメージ∥{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> self-destructs!! <s> takes damage!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001658"
  },
@@ -4856,8 +4856,8 @@
   "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を盗んで逃げた！{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> steals '<s>' and runs away!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001670"
  },
@@ -4869,8 +4869,8 @@
   "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を持ち逃げした！{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> grabs '<s>' and runs away!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001688"
  },
@@ -4895,8 +4895,8 @@
   "jp": "{c14}は{narrow}、{br}敵{wide}の宝全部を 持ち逃げした！{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> grabs all the enemy treasure and runs away!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0016A4"
  },
@@ -4908,8 +4908,8 @@
   "jp": "{c14}は{br}集中攻撃作戦を 指示した{wait}{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> orders the party to focus its attacks",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0016C0"
  },
@@ -4921,8 +4921,8 @@
   "jp": "{c14}は{br}撤退命令作戦を 指示した{wait}{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> orders the party to retreat",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0016DC"
  },
@@ -4934,8 +4934,8 @@
   "jp": "{c14}は{br}背水の陣作戦を 指示した{wait}{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> orders the party to make a last stand",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0016F8"
  },
@@ -4947,8 +4947,8 @@
   "jp": "{c14}は{br}{c14}の 力を吸収∥{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> absorbs the strength of <s>!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001710"
  },
@@ -4960,8 +4960,8 @@
   "jp": "{c14}は{narrow}、{br}{wide}２体に分裂∥{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> splits in two!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001724"
  },
@@ -4973,8 +4973,8 @@
   "jp": "{c14}の『大逆転』∥{br}前後列が 入れ換えられた∥{wait}{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> uses 'Great Reversal'!! The front and back rows trade places!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001738"
  },
@@ -4986,8 +4986,8 @@
   "jp": "{c14}の影縫い！{br}{c14}を 釘付けに∥{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> uses Shadow Stitch! <s> is pinned to the spot!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00175C"
  },
@@ -4999,8 +4999,8 @@
   "jp": "{c14}は{br}力を 溜めはじめた∥{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> begins gathering strength!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001774"
  },
@@ -5013,8 +5013,8 @@
   "jp": "{c14}の『変身』∥{br}敵陣に {c14}が出現∥{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> uses 'Transform'!! <s> appears in the enemy ranks!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001788"
  },
@@ -5027,8 +5027,8 @@
   "jp": "{c14}は 援軍を呼んだ∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> calls for reinforcements!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0017A8"
  },
@@ -5040,8 +5040,8 @@
   "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}始{wide}め∥{wait}{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> starts a unison casting of '<s>'!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0017B8"
  },
@@ -5053,8 +5053,8 @@
   "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> casts '<s>' in unison: caster No. <n:0>!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0017D0"
  },
@@ -5066,8 +5066,8 @@
   "jp": "{clear}{c14}の術 『{c14}』∥{br}{wide}{c13:00}人併せて 効果{c13:00}倍∥{wait}{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> casts '<s>'!! Casters in unison: <n:0>, effect x<n:0>!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0017EC"
  },
@@ -5091,8 +5091,8 @@
   "jp": "{clear}%s反撃設定{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "%s counterattack set",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001824"
  },
@@ -5104,8 +5104,8 @@
   "jp": "{clear}{c14}は 退却出来ない！{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> can't retreat!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001830"
  },
@@ -5117,8 +5117,8 @@
   "jp": "{clear}{c14}は 退却した{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> retreats",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001844"
  },
@@ -5130,8 +5130,8 @@
   "jp": "逃げられない{wait}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "There's no escape",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001850"
  },
@@ -5143,8 +5143,8 @@
   "jp": "{c14}は 引波の御守を使った∥{br}仲間全員{narrow}、退却∥{wait}{end}",
   "max": 37,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> uses the Ebb Tide Amulet!! The whole party retreats!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00185C"
  },
@@ -5156,8 +5156,8 @@
   "jp": "{clear}{c14}は 退却準備{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> gets ready to retreat",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001884"
  },
@@ -5169,8 +5169,8 @@
   "jp": "{clear}{c14}は{c14}{c14}をかばった{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> <s>covers <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001894"
  },
@@ -5206,8 +5206,8 @@
   "jp": "{clear}しかし{c14}は、{br} {c14}に守られている{wait}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "But <s> is protected by <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0018A8"
  },
@@ -5219,8 +5219,8 @@
   "jp": "{clear}{c14}は 守りに徹した{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> concentrates on defense",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0018BC"
  },
@@ -5232,8 +5232,8 @@
   "jp": "{clear}{c14}の式神が、{c14}を襲う{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The shikigami of <s> attacks <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0018EC"
  },
@@ -5243,8 +5243,8 @@
   "jp": "{clear}{c14}は、未定義道具処理をした{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> performs an undefined item action",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0018FC"
  },
@@ -5256,8 +5256,8 @@
   "jp": "母親{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mother",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0019F4"
  },
@@ -5269,8 +5269,8 @@
   "jp": "父親{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Father",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0019FC"
  },
@@ -5282,8 +5282,8 @@
   "jp": "剣士４{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fencer 4",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001A04"
  },
@@ -5295,8 +5295,8 @@
   "jp": "剣士３{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fencer 3",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001A0C"
  },
@@ -5308,8 +5308,8 @@
   "jp": "剣士２{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fencer 2",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001A14"
  },
@@ -5321,8 +5321,8 @@
   "jp": "阿倍{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Abe",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001A1C"
  },
@@ -5462,8 +5462,8 @@
   "jp": "男{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Male",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001A78"
  },
@@ -5475,8 +5475,8 @@
   "jp": "女{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Female",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001A7C"
  },
@@ -5749,8 +5749,8 @@
   "jp": "{c14}に{c14}猛毒の{kata}ダメージ∥{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> takes <s> deadly poison damage!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001F4C"
  },
@@ -5786,8 +5786,8 @@
   "jp": "{c14}は 行動不能{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> can't act",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001F68"
  },
@@ -5797,8 +5797,8 @@
   "jp": "{c14}は 行動再開！{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> can act again!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001F78"
  },
@@ -5810,8 +5810,8 @@
   "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The seal on the spells of <s> is broken",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001F88"
  },
@@ -5824,8 +5824,8 @@
   "jp": "{c14}は、{br} 混乱している{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> is confused",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001F9C"
  },
@@ -5835,8 +5835,8 @@
   "jp": "{c14}は、{br} 混乱が解けた{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> is no longer confused",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001FAC"
  },
@@ -5848,8 +5848,8 @@
   "jp": "{c14}は、{br} 能力転写が解けた{wait}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The copied abilities of <s> wear off",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_001FBC"
  },
@@ -5974,8 +5974,8 @@
   "jp": "前列で {end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "from the front row ",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002040"
  },
@@ -5987,8 +5987,8 @@
   "jp": "後列で {end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "from the back row ",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002048"
  },
@@ -6000,8 +6000,8 @@
   "jp": "{narrow}（前）{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "(Front)",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002050"
  },
@@ -6013,8 +6013,8 @@
   "jp": "{narrow}（後）{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "(Back)",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002058"
  },
@@ -6026,8 +6026,8 @@
   "jp": "やる気無し{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "No motivation",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002060"
  },
@@ -6039,8 +6039,8 @@
   "jp": "{color:03}退却準備{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:03}Get ready to retreat",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00206C"
  },
@@ -6052,8 +6052,8 @@
   "jp": "{color:03}{c14}を 防御{br}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:03}Defend <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002078"
  },
@@ -6065,8 +6065,8 @@
   "jp": "{color:03}防御して様子を見る{br}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:03}Defend and see what happens",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002084"
  },
@@ -6078,8 +6078,8 @@
   "jp": "{color:0D}{c14}に 攻撃{br}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}Attack <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002098"
  },
@@ -6092,8 +6092,8 @@
   "jp": "{color:0D}{c14}に 攻撃{c14}{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}Attack <s> <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0020A4"
  },
@@ -6105,8 +6105,8 @@
   "jp": "{color:01}{c14}の併せ {c13:00}人目{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:01}Join <s> in unison, caster No. <n:0>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0020B0"
  },
@@ -6118,8 +6118,8 @@
   "jp": "{color:03}{c14}に {c14}{br}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:03}On <s>: <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0020C0"
  },
@@ -6132,8 +6132,8 @@
   "jp": "{color:03}{c14}に {c14}{c14}{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:03}On <s>: <s> <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0020C8"
  },
@@ -6145,8 +6145,8 @@
   "jp": "{color:03}防御に専念する{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:03}Concentrate on defending",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0020D4"
  },
@@ -6158,8 +6158,8 @@
   "jp": "{color:03}{c14}を かばう{br}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:03}Cover <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0020E4"
  },
@@ -6171,8 +6171,8 @@
   "jp": "謎{br}{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mystery",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0020F0"
  },
@@ -6208,8 +6208,8 @@
   "jp": "{c14}に {c14}{x:34}{color:0D}{narrow}{c13:02}／{c13:03}{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "On <s>: <s>{x:34}{color:0D}<n:2>/<n:3>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0021DC"
  },
@@ -6221,8 +6221,8 @@
   "jp": "{color:09}{c14}に {c14}{br}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:09}On <s>: <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0021EC"
  },
@@ -6295,8 +6295,8 @@
   "jp": "{color:0D}{c15:04}無し{x:12}{c15:04}逃げ{br}{c15:04}ＡＩ判断{x:12}{c15:04}自分攻撃{br}{end}",
   "max": 36,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c15:04}None{x:12}{c15:04}Flee\\n{c15:04}AI Decides{x:12}{c15:04}Attack Self",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002550"
  },
@@ -6308,8 +6308,8 @@
   "jp": "{color:0D}{c15:08}{kata}リーダー持{hira}ち逃げ{br}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c15:08}Leader Grabs and Runs",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002578"
  },
@@ -6359,8 +6359,8 @@
   "jp": "援軍{narrow}：{c14}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Reinforcements: <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002598"
  },
@@ -6372,8 +6372,8 @@
   "jp": "変身{narrow}：{c14}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Transform: <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025A0"
  },
@@ -6385,8 +6385,8 @@
   "jp": "変身２{narrow}：{c14}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Transform 2: <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025A8"
  },
@@ -6408,8 +6408,8 @@
   "jp": "{narrow}{x:1E}{c13:01}／８{br}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{x:1E}<n:1>/8",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025B8"
  },
@@ -6421,8 +6421,8 @@
   "jp": "無し{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "None",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025C4"
  },
@@ -6434,8 +6434,8 @@
   "jp": "攻撃{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025C8"
  },
@@ -6447,8 +6447,8 @@
   "jp": "通常１{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Normal 1",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025D0"
  },
@@ -6460,8 +6460,8 @@
   "jp": "通常２{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Normal 2",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025D8"
  },
@@ -6473,8 +6473,8 @@
   "jp": "通常３{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Normal 3",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025E0"
  },
@@ -6486,8 +6486,8 @@
   "jp": "通常４{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Normal 4",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025E8"
  },
@@ -6499,8 +6499,8 @@
   "jp": "通常１止{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Normal 1 Stop",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025F0"
  },
@@ -6512,8 +6512,8 @@
   "jp": "通常２止{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Normal 2 Stop",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0025F8"
  },
@@ -6525,8 +6525,8 @@
   "jp": "通常３止{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Normal 3 Stop",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002600"
  },
@@ -6538,8 +6538,8 @@
   "jp": "通常４止{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Normal 4 Stop",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002608"
  },
@@ -6551,8 +6551,8 @@
   "jp": "骨吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Bone Spit",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002610"
  },
@@ -6564,8 +6564,8 @@
   "jp": "真空波{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Vacuum Wave",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002618"
  },
@@ -6577,8 +6577,8 @@
   "jp": "竜巻{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Tornado",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002620"
  },
@@ -6590,8 +6590,8 @@
   "jp": "鋭い爪{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sharp Claws",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002628"
  },
@@ -6603,8 +6603,8 @@
   "jp": "落雷{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Lightning Bolt",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002630"
  },
@@ -6616,8 +6616,8 @@
   "jp": "矛一閃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Spear Flash",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002638"
  },
@@ -6629,8 +6629,8 @@
   "jp": "大地震{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Great Earthquake",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002640"
  },
@@ -6642,8 +6642,8 @@
   "jp": "指攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Finger Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002648"
  },
@@ -6655,8 +6655,8 @@
   "jp": "連続攻{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Repeated Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002650"
  },
@@ -6668,8 +6668,8 @@
   "jp": "冷凍{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Freeze",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002658"
  },
@@ -6681,8 +6681,8 @@
   "jp": "扇攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fan Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002660"
  },
@@ -6694,8 +6694,8 @@
   "jp": "お色気{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sex Appeal",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002668"
  },
@@ -6707,8 +6707,8 @@
   "jp": "黒猫攻{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Black Cat Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002670"
  },
@@ -6720,8 +6720,8 @@
   "jp": "手招き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Beckon",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002678"
  },
@@ -6733,8 +6733,8 @@
   "jp": "傷なめ{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Lick Wounds",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002680"
  },
@@ -6746,8 +6746,8 @@
   "jp": "剣攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sword Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002688"
  },
@@ -6759,8 +6759,8 @@
   "jp": "槍攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Spear Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002690"
  },
@@ -6772,8 +6772,8 @@
   "jp": "投げ輪{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ring Throw",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002698"
  },
@@ -6785,8 +6785,8 @@
   "jp": "殴る{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Punch",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026A0"
  },
@@ -6798,8 +6798,8 @@
   "jp": "{kata}ゲップ{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Burp",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026A4"
  },
@@ -6811,8 +6811,8 @@
   "jp": "重い尻{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Heavy Rump",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026AC"
  },
@@ -6824,8 +6824,8 @@
   "jp": "爪攻撃{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Claw Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026B4"
  },
@@ -6837,8 +6837,8 @@
   "jp": "狂気光{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mad Light",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026BC"
  },
@@ -6850,8 +6850,8 @@
   "jp": "{narrow}（無{wide}し{narrow}）{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "(None)",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026C4"
  },
@@ -6863,8 +6863,8 @@
   "jp": "接吻{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kiss",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026D0"
  },
@@ -6876,8 +6876,8 @@
   "jp": "大変身{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Great Transformation",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026D8"
  },
@@ -6889,8 +6889,8 @@
   "jp": "昇天蹴{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Heaven Kick",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026E0"
  },
@@ -6902,8 +6902,8 @@
   "jp": "霊剣薙ぎ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Spirit Sword Sweep",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026E8"
  },
@@ -6915,8 +6915,8 @@
   "jp": "術封の呪い{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Curse of Sealed Spells",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026F0"
  },
@@ -6928,8 +6928,8 @@
   "jp": "混乱の呪い{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Curse of Confusion",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0026FC"
  },
@@ -6941,8 +6941,8 @@
   "jp": "火吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Fire Breath",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002708"
  },
@@ -6954,8 +6954,8 @@
   "jp": "氷吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Ice Breath",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002710"
  },
@@ -6967,8 +6967,8 @@
   "jp": "煙吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Smoke Breath",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002718"
  },
@@ -6980,8 +6980,8 @@
   "jp": "岩吐き{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Rock Spit",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002720"
  },
@@ -7068,8 +7068,8 @@
   "jp": "{color:0F}{kata}ハズレ{br}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0F}No Prize",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002ED8"
  },
@@ -7131,8 +7131,8 @@
   "jp": "{clear}{wait}戦利品決定{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{page}Loot decided",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F10"
  },
@@ -7180,8 +7180,8 @@
   "jp": "{lf}スロット連続{lf}{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Slot Streak",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F34"
  },
@@ -7193,8 +7193,8 @@
   "jp": "{lf}スロット連続2{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Slot Streak 2",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F44"
  },
@@ -7206,8 +7206,8 @@
   "jp": "%s は、{end}",
   "max": 7,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "%s:",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F54"
  },
@@ -7219,8 +7219,8 @@
   "jp": "入手済み{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Already Owned",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F5C"
  },
@@ -7230,8 +7230,8 @@
   "jp": "種別不明{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Unknown Type",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F68"
  },
@@ -7243,8 +7243,8 @@
   "jp": "{sj}Ｏ{sj}Ｋ{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "OK",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F74"
  },
@@ -7256,8 +7256,8 @@
   "jp": "{color:01}★{color:0F}が３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Three {color:01}★{color:0F}! Glory x<n:0>!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F7C"
  },
@@ -7269,8 +7269,8 @@
   "jp": "３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Three alike! Glory x<n:0>!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002F9C"
  },
@@ -7295,8 +7295,8 @@
   "jp": "{clear}{c14}は{narrow}、死地{wide}を脱した！{br}現体力１{narrow}、現技力{wide}０{narrow}、健康度{wide}０{end}",
   "max": 44,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> escapes the jaws of death! HP now 1, MP now 0, Vigor 0",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_002FB8"
  },
@@ -7368,8 +7368,8 @@
   "jp": "{clear}成長終了{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Growth Complete\\n{x:0E}<n:5>\\nHP <n:3>/<n:3>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003034"
  },
@@ -7381,8 +7381,8 @@
   "jp": "{clear}次の成長まで{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Until Next Growth\\n{x:0E}<n:5>\\nHP <n:3>/<n:3>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003050"
  },
@@ -7433,8 +7433,8 @@
   "jp": "{clear}{color:0F}{c14}は{narrow}、奥義{wide}を{br}編み出した！{br}ひと呼んで{sj}…{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0F}<s> has devised a Secret Art! It shall be known as...",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00307C"
  },
@@ -7459,8 +7459,8 @@
   "jp": "{clear}{color:0F}{c14}は ついに{br}幻の奥義を{br}自力で 修得∥{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0F}At long last, <s> has mastered a legendary Secret Art unaided!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0030AC"
  },
@@ -7472,8 +7472,8 @@
   "jp": "{clear} {br}『{c14}』{br}　ここに復活∥{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " \\n'<s>'\\n lives again!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0030D0"
  },
@@ -7497,8 +7497,8 @@
   "jp": "{clear}戦勝点 奉納点獲得{br}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Glory and Devotion earned",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003100"
  },
@@ -7522,8 +7522,8 @@
   "jp": "{y:20}戦勝点    {narrow}{c13:07}{br}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{y:20}Glory        <n:7>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003124"
  },
@@ -7535,8 +7535,8 @@
   "jp": "{y:38}奉納点    {narrow}{c13:07}{br}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{y:38}Devotion    <n:7>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003138"
  },
@@ -7548,8 +7548,8 @@
   "jp": "{y:50}戦利品{br}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{y:50}Loot",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00314C"
  },
@@ -7573,8 +7573,8 @@
   "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{y:98}Free in travel bag   <n:2>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003160"
  },
@@ -7586,8 +7586,8 @@
   "jp": "{y:B0}所持金  {narrow}{c13:07}両{br}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{y:B0}Money  <n:7> ryo",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003178"
  },
@@ -7597,8 +7597,8 @@
   "jp": "ＥＬＥＭＥＮＴ　ＥＲＲＯＲ{clear}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "ELEMENT ERROR",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0031D8"
  },
@@ -7610,8 +7610,8 @@
   "jp": "{clear}{c14}は、未定義呪文処理をした{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> performs an undefined spell action",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0031E8"
  },
@@ -7623,8 +7623,8 @@
   "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The spells of <s> are sealed",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003200"
  },
@@ -7636,8 +7636,8 @@
   "jp": "{clear}{c14}は、{c14}を使った{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> uses <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003214"
  },
@@ -7649,8 +7649,8 @@
   "jp": "{clear}{c14}の術「{c14}」∥{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> casts \"<s>\"!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003220"
  },
@@ -7662,8 +7662,8 @@
   "jp": "の {c14}を減少∥{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'s <s> drops!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00322C"
  },
@@ -7675,8 +7675,8 @@
   "jp": "の {c14}を増加∥{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'s <s> rises!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003238"
  },
@@ -7688,8 +7688,8 @@
   "jp": "の ？？{wait}{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": ": ??",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003244"
  },
@@ -7701,8 +7701,8 @@
   "jp": "に {kata}ダメージ∥{wait}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": ": damage taken!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00324C"
  },
@@ -7714,8 +7714,8 @@
   "jp": "の 体力回復∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'s HP recovers!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003258"
  },
@@ -7725,8 +7725,8 @@
   "jp": "の 技力回復∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'s MP recovers!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003268"
  },
@@ -7738,8 +7738,8 @@
   "jp": "の 技力奪取∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'s MP is stolen!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003278"
  },
@@ -7751,8 +7751,8 @@
   "jp": "に 技力譲渡∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": ": MP received!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003288"
  },
@@ -7764,8 +7764,8 @@
   "jp": "攻撃力{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Attack",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003298"
  },
@@ -7775,8 +7775,8 @@
   "jp": "防御力{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Defense",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032A0"
  },
@@ -7786,8 +7786,8 @@
   "jp": "敏速性{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Speed",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032A8"
  },
@@ -7799,8 +7799,8 @@
   "jp": "命中率{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Accuracy",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032B0"
  },
@@ -7810,8 +7810,8 @@
   "jp": "回避率{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Evasion",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032B8"
  },
@@ -7821,8 +7821,8 @@
   "jp": "技の火{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mind Fire",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032C0"
  },
@@ -7834,8 +7834,8 @@
   "jp": "技の土{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mind Earth",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032C8"
  },
@@ -7845,8 +7845,8 @@
   "jp": "技の風{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mind Air",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032D0"
  },
@@ -7856,8 +7856,8 @@
   "jp": "技の水{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mind Water",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032D8"
  },
@@ -7869,8 +7869,8 @@
   "jp": "全部の技{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "All Mind",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032E0"
  },
@@ -7880,8 +7880,8 @@
   "jp": "何？{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "What?",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032E8"
  },
@@ -7893,8 +7893,8 @@
   "jp": "に 猛毒∥{wait}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": ": deadly poison!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032EC"
  },
@@ -7904,8 +7904,8 @@
   "jp": "に 強風∥{wait}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": ": strong wind!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0032F8"
  },
@@ -7915,8 +7915,8 @@
   "jp": "の 術を封印∥{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'s spells are sealed!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003304"
  },
@@ -7928,8 +7928,8 @@
   "jp": "を 行動不能に∥{wait}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": ": unable to act!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003314"
  },
@@ -7939,8 +7939,8 @@
   "jp": "を 混乱に∥{wait}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": ": thrown into confusion!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003324"
  },
@@ -7950,8 +7950,8 @@
   "jp": "を 釘付けに∥{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": ": pinned to the spot!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003330"
  },
@@ -7961,8 +7961,8 @@
   "jp": "の 状態は正常に∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'s condition returns to normal!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00333C"
  },
@@ -7974,8 +7974,8 @@
   "jp": "の 力を転写∥{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "'s power is copied!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00334C"
  },
@@ -7998,8 +7998,8 @@
   "jp": "{clear}{c14}は 当主{kata}ノ指輪{hira}を{br}天に掲げた{wait}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> raises the Clan Leader's Ring to the heavens",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003364"
  },
@@ -8035,8 +8035,8 @@
   "jp": "{c14}は『{c14}』を使った！{br}『{c14}』降臨∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> uses '<s>'! '<s>' descends!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0033B4"
  },
@@ -8048,8 +8048,8 @@
   "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
   "max": 34,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> gathers 'ki' and prepares the Secret Art '<s>'!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0033D0"
  },
@@ -8061,8 +8061,8 @@
   "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "\"<s>\" goes on! Enemies take fire damage!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003404"
  },
@@ -8074,8 +8074,8 @@
   "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
   "max": 34,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> gathers 'ki' and prepares the Secret Art '<s>'!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003478"
  },
@@ -8087,8 +8087,8 @@
   "jp": "無敵設定{clear}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Invincibility set",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00349C"
  },
@@ -8124,8 +8124,8 @@
   "jp": "{clear}{c14}の 竜巻攻撃∥{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> attacks with a tornado!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0034C8"
  },
@@ -8137,8 +8137,8 @@
   "jp": "{clear}{c14}の 落雷攻撃∥{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> attacks with lightning!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0034D8"
  },
@@ -8150,8 +8150,8 @@
   "jp": "{clear}{c14}の 大地震∥{br}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> causes a great earthquake!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0034FC"
  },
@@ -8163,8 +8163,8 @@
   "jp": "{clear}{c14}の 冷凍攻撃∥{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> attacks with freezing cold!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00350C"
  },
@@ -8176,8 +8176,8 @@
   "jp": "{clear}{c14}の 色仕掛け∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> turns on the charm!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00351C"
  },
@@ -8189,8 +8189,8 @@
   "jp": "{clear}{c14}の 手招き！{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> beckons!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00352C"
  },
@@ -8202,8 +8202,8 @@
   "jp": "{clear}{c14}は 傷をなめた{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> licks the wound",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003538"
  },
@@ -8215,8 +8215,8 @@
   "jp": "{clear}{c14}の くさい息！{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> lets out a stinking breath!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003544"
  },
@@ -8228,8 +8228,8 @@
   "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> lands a hip attack!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003550"
  },
@@ -8253,8 +8253,8 @@
   "jp": "{clear}{c14}の 呪い攻撃∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> attacks with a curse!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003574"
  },
@@ -8266,8 +8266,8 @@
   "jp": "岩{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "rocks",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003584"
  },
@@ -8279,8 +8279,8 @@
   "jp": "煙{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "smoke",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003588"
  },
@@ -8292,8 +8292,8 @@
   "jp": "氷{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "ice",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00358C"
  },
@@ -8305,8 +8305,8 @@
   "jp": "炎{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "flames",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003590"
  },
@@ -8318,8 +8318,8 @@
   "jp": "{clear}{c14}は {c14}を吐いた∥{br}{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> spews <s>!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003594"
  },
@@ -8331,8 +8331,8 @@
   "jp": "{clear}お輪は 自らの命を託した！{br}全員の体力技力を 全回復∥{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Orin entrusts you with her own life! Everyone's HP and MP are fully restored!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0035A4"
  },
@@ -8344,8 +8344,8 @@
   "jp": "{clear}{c14}{narrow}、死{wide}の接吻！{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> gives the kiss of death!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0035D0"
  },
@@ -8357,8 +8357,8 @@
   "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The true form of <s> is revealed!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0035E0"
  },
@@ -8430,8 +8430,8 @@
   "jp": "取り敢えず敵リーダー決定{lf}{end}",
   "max": 25,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Enemy leader set for now",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003650"
  },
@@ -8504,8 +8504,8 @@
   "jp": "{name:80}一族よ 棄権するのか？{br}{color:0D}{x:04}{c06}は　い{x:18}{c06}いいえ{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<clan> clan, do you withdraw?\\n{color:0D}{x:04}{c06}Yes{x:18}{c06}No",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0036D4"
  },
@@ -8517,8 +8517,8 @@
   "jp": "おりん{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Orin",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0036F8"
  },
@@ -8543,8 +8543,8 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Genzo",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003704"
  },
@@ -8569,8 +8569,8 @@
   "jp": "{clear}%s　復活{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "%s revived",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003714"
  },
@@ -8580,8 +8580,8 @@
   "jp": "{lf}神様復活はdmapで{end}",
   "max": 17,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Revive gods in dmap",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003720"
  },
@@ -8591,8 +8591,8 @@
   "jp": "復帰済み{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Already restored",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003734"
  },
@@ -8629,8 +8629,8 @@
   "jp": "%sは欠損神では無い{end}",
   "max": 18,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "%s is not a missing god",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003754"
  },
@@ -8692,8 +8692,8 @@
   "jp": "呪{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Cursed",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003794"
  },
@@ -8705,8 +8705,8 @@
   "jp": "%sは装備混乱{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "%s: equipment confusion",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003798"
  },
@@ -8718,8 +8718,8 @@
   "jp": "%d両入手{clear}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Got %d ryo",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003864"
  },
@@ -8731,8 +8731,8 @@
   "jp": "ガマに効果的{lf}{end}",
   "max": 13,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Strong against toads",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003870"
  },
@@ -8744,8 +8744,8 @@
   "jp": "女性に効果的{lf}{end}",
   "max": 13,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Strong against women",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003880"
  },
@@ -8757,8 +8757,8 @@
   "jp": "ヲロチに効果的{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Strong against Orochi",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003890"
  },
@@ -8770,8 +8770,8 @@
   "jp": "ヌエに効果的{lf}{end}",
   "max": 13,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Strong against Nue",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0038A0"
  },
@@ -8783,8 +8783,8 @@
   "jp": "毒の追加効果{lf}{end}",
   "max": 13,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Added poison effect",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0038B0"
  },
@@ -8796,8 +8796,8 @@
   "jp": "混乱の追加効果{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Added confusion effect",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0038C0"
  },
@@ -8809,8 +8809,8 @@
   "jp": "眠りの追加効果{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Added sleep effect",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0038D0"
  },
@@ -8822,8 +8822,8 @@
   "jp": "封印の追加効果{lf}{end}",
   "max": 15,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Added sealing effect",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0038E0"
  },
@@ -8835,8 +8835,8 @@
   "jp": "きゅうとく{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Kyutoku",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00396C"
  },
@@ -8848,8 +8848,8 @@
   "jp": "九徳{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Nine Virtues",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003974"
  },
@@ -8861,8 +8861,8 @@
   "jp": "いまわ{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Imawa",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_00397C"
  },
@@ -8874,8 +8874,8 @@
   "jp": "イマワ{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Last Moments",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003980"
  },
@@ -8887,8 +8887,8 @@
   "jp": "わるいゆめ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Warui Yume",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003988"
  },
@@ -8900,8 +8900,8 @@
   "jp": "悪い夢{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Bad Dream",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003990"
  },
@@ -8913,8 +8913,8 @@
   "jp": "たまてのおに{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Tamate no Oni",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_003998"
  },
@@ -8926,8 +8926,8 @@
   "jp": "玉手の鬼{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Tamate Oni",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039A0"
  },
@@ -8939,8 +8939,8 @@
   "jp": "しにけ゛しょう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Shinigesho",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039AC"
  },
@@ -8952,8 +8952,8 @@
   "jp": "死に化粧{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Death Makeup",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039B4"
  },
@@ -8965,8 +8965,8 @@
   "jp": "し゛ょうと゛のひ゛わ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Jodo no Biwa",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039C0"
  },
@@ -8978,8 +8978,8 @@
   "jp": "浄土の琵琶{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Pure Land Biwa",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039CC"
  },
@@ -8991,8 +8991,8 @@
   "jp": "いぬし゛もの{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Inujimono",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039D8"
  },
@@ -9004,8 +9004,8 @@
   "jp": "犬じもの{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Doglike Thing",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039E0"
  },
@@ -9017,8 +9017,8 @@
   "jp": "めいと゛みやけ゛{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Meido Miyage",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039EC"
  },
@@ -9030,8 +9030,8 @@
   "jp": "冥土みやげ{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "Grave Souvenir",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0039F8"
  },
@@ -9045,8 +9045,8 @@
   "jp": "{clear}{color:0D}{c06}{narrow}ＰＲＯＪＥＣＴＩＯＮ{br}{c06}ＡＮＧＬＥ{br}{c06}てくすちゃ　　{c14}{br}{c06}ＰＡＴＨ　　　{c14}{br}{c06}ＩＮＦＯ　　　{c14}{br}{c06}ＢＡＴＴＬＥ　{c14}{br}{c06}ＡＴＴＲ　　　{c14}{br}{c06}ＳＭＡＰ　　　{c14}{br}{c06}＜ＭＥＮＵ２＞{end}",
   "max": 91,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c06}PROJECTION\\n{c06}ANGLE\\n{c06}Texture <s>\\n{c06}PATH <s>\\n{c06}INFO <s>\\n{c06}BATTLE <s>\\n{c06}ATTR <s>\\n{c06}SMAP <s>\\n{c06}<MENU2>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_066A90"
  },
@@ -9058,8 +9058,8 @@
   "jp": "{color:0D}{c06}{narrow}ＡＭＢＩＥＮＴ{br}{c06}ＬＩＧＨＴ１{br}{c06}ＬＩＧＨＴ２{br}{c06}ＬＩＧＨＴ３{br}{c06}ＦＲＡＭＥ　{c13:00}{br}{c06}ＲＥＳＥＴ{br}{c06}ＨＰ満たん{br}{c06}ＴＭＤＯＵＴ{end}",
   "max": 68,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{color:0D}{c06}AMBIENT\\n{c06}LIGHT1\\n{c06}LIGHT2\\n{c06}LIGHT3\\n{c06}FRAME <n:0>\\n{c06}RESET\\n{c06}Full HP\\n{c06}TMDOUT",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_066AEC"
  },
@@ -9167,8 +9167,8 @@
   "jp": "{c10:00}{name:00}　{hira}Ｖ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<name:00> V",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_066C54"
  },
@@ -9265,8 +9265,8 @@
   "jp": "{name:82}は {c13:00}両を入手∥{wait}{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<name:82> gets <n:0> ryo!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_066CC4"
  },
@@ -9278,8 +9278,8 @@
   "jp": "{clear}{name:82}は『{c14}』を入手∥{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<name:82> gets '<s>'!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_066CD8"
  },
@@ -9291,8 +9291,8 @@
   "jp": "{clear}『{c14}』を 奪取！{br}だが携帯袋は満杯{narrow}、何{wide}か捨てますか？{br}{c14}{end}",
   "max": 42,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Seized '<s>'! But the travel bag is full. Throw something away? <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_066CEC"
  },
@@ -9302,8 +9302,8 @@
   "jp": "{clear}『{c14}』を あきらめますか？{br}{c14}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Give up '<s>'? <s>",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_066D18"
  },
@@ -9315,8 +9315,8 @@
   "jp": "{clear}『{c14}』を 投げ捨てた！{wait}{end}",
   "max": 17,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Threw away '<s>'!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_066D2C"
  },
@@ -9707,8 +9707,8 @@
   "jp": "爆発の罠∥{br}{name:82}に {narrow}{c13:00}{kata}{wide}ダメージ∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Explosion trap!! <name:82> takes <n:0> damage!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067050"
  },
@@ -9720,8 +9720,8 @@
   "jp": "毒霧の罠∥{br}{name:82}の体力は 徐々に減少{sj}…{wait}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Poison mist trap!! <name:82> slowly loses HP...",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_06706C"
  },
@@ -9733,8 +9733,8 @@
   "jp": "遅鈍の罠∥{br}{name:82}の移動速度が しばらく半減{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Slowness trap!! <name:82> moves at half speed for a while",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_06708C"
  },
@@ -9746,8 +9746,8 @@
   "jp": "眠りの罠∥{br}{name:82}は しばらく動けない{wait}{end}",
   "max": 23,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Sleep trap!! <name:82> can't move for a while",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0670B0"
  },
@@ -9759,8 +9759,8 @@
   "jp": "混乱の罠∥{br}{name:82}は しばらく千鳥足{sj}…{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Confusion trap!! <name:82> staggers about for a while...",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0670C8"
  },
@@ -9772,8 +9772,8 @@
   "jp": "暗闇の罠∥{br}敵の姿が しばらく見えにくい{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Darkness trap!! Enemies are hard to see for a while",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0670E4"
  },
@@ -9785,8 +9785,8 @@
   "jp": "後退の罠∥{br}進入口へ 逆戻り{sj}…{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Retreat trap!! Back to the entrance...",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067104"
  },
@@ -9798,8 +9798,8 @@
   "jp": "転送の罠∥{br}見知らぬ場所へ 移動{sj}…{wait}{end}",
   "max": 29,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Teleport trap!! Off to an unknown place...",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067120"
  },
@@ -9811,8 +9811,8 @@
   "jp": "召喚の罠∥{br}目前に 敵が出現∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Summoning trap!! Enemies appear right before you!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067140"
  },
@@ -9824,8 +9824,8 @@
   "jp": "奇襲攻撃∥{br}宝箱に敵が 潜んでいた∥{wait}{end}",
   "max": 29,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Surprise attack!! Enemies were hiding in the chest!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_06715C"
  },
@@ -10008,8 +10008,8 @@
   "jp": "{y:08}{c14}{color:03}「{c13:00}月終了{narrow}、{wide}ご指示を！」{pop}{br}{color:0D}{y:20}{x:05}{c06}討伐続行時の体調変化{br}{x:05}{c06}　　　京へ帰還{br}{x:05}{c06}　　 討伐を続行{end}",
   "max": 83,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "{y:08}<s>{color:03} \"Month <n:0> is over. Orders?\"{pop}\\n{color:0D}{y:20}{x:05}{c06}Health If Raid Continues\\n{x:05}{c06} Return to the Capital\\n{x:05}{c06} Continue the Raid",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0672BC"
  },
@@ -10031,8 +10031,8 @@
   "jp": "{c14}の 健康度０{br}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s>: Vigor 0",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067314"
  },
@@ -10044,8 +10044,8 @@
   "jp": "討伐続行は 不可能{narrow}、{br}今{wide}すぐ帰還命令を！{wait}{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "The raid can't go on. Order a return at once!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067320"
  },
@@ -10057,8 +10057,8 @@
   "jp": "白骨城は 今月で消滅します{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Hakkotsu's final month",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067344"
  },
@@ -10070,8 +10070,8 @@
   "jp": "大江山は 今月で閉門します{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "Mt. Oe closes this month",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_06735C"
  },
@@ -10083,8 +10083,8 @@
   "jp": "{c14}{br}討伐の続行は できません{br}「帰還」してください{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": "<s> The raid cannot continue. Please choose \"Return\"",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067374"
  },
@@ -10144,8 +10144,8 @@
   "jp": "対象のSHADOWが見つかりません。{lf}{end}",
   "max": 31,
   "kind": "sjis",
-  "en": "",
-  "status": "copy",
+  "en": "No SHADOW for target.",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067590"
  },
@@ -10207,8 +10207,8 @@
   "jp": "  {color:01}{c14}{color:0F}を 討ち取った！ {br} 　　髪は 残り{c13:00}本！ {end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " {color:01}<s>{color:0F} is slain! \\n Hairs left: <n:0>! ",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_0675E8"
  },
@@ -10220,8 +10220,8 @@
   "jp": "  {color:01}{c14}{color:0F}を 討ち取った！ {br}   残る髪は あと{c13:00}本！  {end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " {color:01}<s>{color:0F} is slain! \\n Only <n:0> hairs to go! ",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_06760C"
  },
@@ -10233,8 +10233,8 @@
   "jp": "  {color:01}{c14}{color:0F}を 討ち取った！ {br}    残るは １本のみ∥   {end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " {color:01}<s>{color:0F} is slain! \\n Just one hair left!! ",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_067634"
  },
@@ -10246,8 +10246,8 @@
   "jp": "     {color:01}{c14}{color:0F}を 討ち取った！{br}  ついに ７本の髪が揃った∥{end}",
   "max": 40,
   "kind": "text",
-  "en": "",
-  "status": "copy",
+  "en": " {color:01}<s>{color:0F} is slain!\\n All 7 hairs are gathered at last!!",
+  "status": "done",
   "notes": "",
   "same": "DMAP1_06765C"
  },
@@ -10489,8 +10489,8 @@
   "jp": "{c06}入口{br}{c06}賽の河原 {c06}川{br}{c06}氷雪針地獄 {c06}{narrow}ぼす１{br}{c06}血{wide}の池地獄 {c06}{narrow}ぼす２{br}{c06}胎内洞入口{br}{c06}胎内洞　　　　　{c06}らすと{end}",
   "max": 83,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{c06}Entrance\\n{c06}Sai Riverbank {c06}River\\n{c06}Hell of Needles {c06}Boss 1\\n{c06}Hell of Blood {c06}Boss 2\\n{c06}Womb Cave Entrance\\n{c06}Womb Cave {c06}Last",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10501,8 +10501,8 @@
   "jp": "宝箱がたりないっす{end}",
   "max": 18,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "We're short on chests",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10513,8 +10513,8 @@
   "jp": "宝箱でど＝%d{clear}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Chest dead = %d",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10525,8 +10525,8 @@
   "jp": "地獄巡り入口{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Hell Tour Entrance",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10537,8 +10537,8 @@
   "jp": "黄泉坂{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yomi Slope",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10549,8 +10549,8 @@
   "jp": "黄泉坂{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yomi Slope",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10573,8 +10573,8 @@
   "jp": "どの地獄に 落ちたいんじゃ？{br}{x:10}{c06} 亡者砂漠{br}{x:10}{c06}氷雪針地獄{br}{x:10}{c06}血の池地獄{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Which hell d'you want to fall into?\\n{x:10}{c06} Desert of the Dead\\n{x:10}{c06}Hell of Needles\\n{x:10}{c06}Hell of Blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10585,8 +10585,8 @@
   "jp": "どの地獄に 落ちたいんじゃ？{br}{x:10}{c06}氷雪針地獄{br}{x:10}{c06}血の池地獄{end}",
   "max": 44,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Which hell d'you want to fall into?\\n{x:10}{c06}Hell of Needles\\n{x:10}{c06}Hell of Blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10597,8 +10597,8 @@
   "jp": "氷雪針地獄 １界{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Needles, Realm 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10609,8 +10609,8 @@
   "jp": "氷雪針地獄 ２界{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Needles, Realm 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10621,8 +10621,8 @@
   "jp": "氷雪針地獄 ３界{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Needles, Realm 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10633,8 +10633,8 @@
   "jp": "氷雪針地獄 ４界{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Needles, Realm 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10645,8 +10645,8 @@
   "jp": "氷雪針地獄 終界{end}",
   "max": 15,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Needles, End",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10657,8 +10657,8 @@
   "jp": "銀の穴{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Silver Pit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10669,8 +10669,8 @@
   "jp": " 銀の穴{br}{color:01} 大百足{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Silver Pit {color:01} Giant Centipede",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10681,8 +10681,8 @@
   "jp": "{kata}ヘン{hira}な看板が あります{br}読みますか？{br} {color:0D}{c06}は　い　{c06}いいえ{color:0F}{end}",
   "max": 38,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "There's a weird sign here\\nRead it?\\n {color:0D}{c06}Yes {c06}No{color:0F}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10693,8 +10693,8 @@
   "jp": "係の者が ご案内申し上げるまで{br}　　 少々お待ちください{br}　　　　　　　　　　朱点童子{wait}{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Please wait a moment until a member of staff comes to show you in. --Shuten Doji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10705,8 +10705,8 @@
   "jp": "　　ようこそ 地獄旅館へ{br}『 歓迎 {name:80}家御一同様 』{wait}{end}",
   "max": 41,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Welcome to the Hell Inn! 'Welcome to the <clan> family, one and all'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10717,8 +10717,8 @@
   "jp": "係の者が ご案内申し上げるまで{br}　しばらくお待ちください{br}　　　　　　　　　　餓鬼食堂{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Please wait a while until a member of staff comes to show you in. --Hungry Ghost Diner",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10729,8 +10729,8 @@
   "jp": "　　　お客様へのご注意{br}　　踊り子さんには お手を{br}触れないよう お願い致します{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " A notice to our guests: Kindly refrain from touching the dancers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10741,8 +10741,8 @@
   "jp": "　　　たいへん危険ですので{narrow}、{br}{wide}　　　身を乗り出して 穴を{br}覗き込まないよう お願い致します{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " This is extremely dangerous, so kindly refrain from leaning out and peering into the pit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10753,8 +10753,8 @@
   "jp": "血の池地獄 １界{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Blood, Realm 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10765,8 +10765,8 @@
   "jp": "血の池地獄 ２界{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Blood, Realm 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10777,8 +10777,8 @@
   "jp": "血の池地獄 終界{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Blood, End",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10789,8 +10789,8 @@
   "jp": "墨の壷{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Ink Pot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10801,8 +10801,8 @@
   "jp": " 墨の壷{br}{color:01} 大八手{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Ink Pot {color:01} Giant Octopus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10813,8 +10813,8 @@
   "jp": "亡者砂漠{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Desert of the Dead",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10825,8 +10825,8 @@
   "jp": "亡者砂漠{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Desert of the Dead",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10837,8 +10837,8 @@
   "jp": "修羅の塔 １界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10849,8 +10849,8 @@
   "jp": "修羅の塔 １界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10861,8 +10861,8 @@
   "jp": "修羅の塔 １界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10873,8 +10873,8 @@
   "jp": "修羅の塔 １界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10885,8 +10885,8 @@
   "jp": "修羅の塔 ２界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10897,8 +10897,8 @@
   "jp": "修羅の塔 ３界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10909,8 +10909,8 @@
   "jp": "修羅の塔 ４界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10921,8 +10921,8 @@
   "jp": "修羅の塔 ５界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10933,8 +10933,8 @@
   "jp": "修羅の塔 ６界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 6",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10945,8 +10945,8 @@
   "jp": "修羅の塔 ７界{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tower of Shura, Realm 7",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10957,8 +10957,8 @@
   "jp": "胎の間{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Womb Chamber",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10969,8 +10969,8 @@
   "jp": " 　胎の間{br}{color:01}　阿 朱 羅{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Womb Chamber {color:01} Ashura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10981,8 +10981,8 @@
   "jp": " 　胎の間{br}{color:01}　八 {kata}ツ 髪{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Womb Chamber {color:01} Yatsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10993,8 +10993,8 @@
   "jp": "てんまたいしょう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11005,8 +11005,8 @@
   "jp": "天魔大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11017,8 +11017,8 @@
   "jp": "おと゛ろたいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Odoro Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11029,8 +11029,8 @@
   "jp": "おどろ大将{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Odoro Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11041,8 +11041,8 @@
   "jp": "いは゛らき゛たいしょう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ibaragi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11053,8 +11053,8 @@
   "jp": "茨城大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ibaragi Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11065,8 +11065,8 @@
   "jp": "ひくうたいしょう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hiku Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11085,8 +11085,8 @@
   "jp": "飛空大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Flying Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11097,8 +11097,8 @@
   "jp": "かるあしたいしょう{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Karuashi Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11109,8 +11109,8 @@
   "jp": "軽足大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fleetfoot Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11121,8 +11121,8 @@
   "jp": "しゃくはちし゛ょうす゛{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shakuhachi Jozu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11133,8 +11133,8 @@
   "jp": "尺八上手{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shakuhachi Master",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11145,8 +11145,8 @@
   "jp": "みそき゛{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Misogi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11157,8 +11157,8 @@
   "jp": "ミソギ{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Misogi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11169,8 +11169,8 @@
   "jp": "はちおとめ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hachi Otome",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11181,8 +11181,8 @@
   "jp": "八乙女{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Eight Maidens",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11193,8 +11193,8 @@
   "jp": "しにけ゛しょう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shinigesho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11205,8 +11205,8 @@
   "jp": "死に化粧{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Death Makeup",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11217,8 +11217,8 @@
   "jp": "えんし゛ゅう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Enju",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11229,8 +11229,8 @@
   "jp": "炎獣{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Flame Beast",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11241,8 +11241,8 @@
   "jp": "おおとひ゛た゛し{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Otobidashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11253,8 +11253,8 @@
   "jp": "大飛出し{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Great Goggle-Eyes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11265,8 +11265,8 @@
   "jp": "ひよひよ{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hiyohiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11277,8 +11277,8 @@
   "jp": "ひよひよ{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Hiyohiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11289,8 +11289,8 @@
   "jp": "さた゛はち{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sadahachi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11301,8 +11301,8 @@
   "jp": "貞八{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sadahachi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11313,8 +11313,8 @@
   "jp": "さた゛ひよ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sadahiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11325,8 +11325,8 @@
   "jp": "貞ひよ{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Sadahiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11337,8 +11337,8 @@
   "jp": "し゛ょうと゛のひ゛わ{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Jodo no Biwa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11349,8 +11349,8 @@
   "jp": "浄土の琵琶{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Pure Land Biwa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11361,8 +11361,8 @@
   "jp": "さんす゛のわたし{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sanzu no Watashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11373,8 +11373,8 @@
   "jp": "三途の渡し{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Sanzu Ferryman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11385,8 +11385,8 @@
   "jp": "すいこたいしょう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suiko Taisho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11397,8 +11397,8 @@
   "jp": "水虎大将{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suiko Captain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11409,8 +11409,8 @@
   "jp": "かむさるふえ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kamusaru Fue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11421,8 +11421,8 @@
   "jp": "神さる笛{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Flute of Passing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11433,8 +11433,8 @@
   "jp": "へひ゛くらい{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hebikurai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11445,8 +11445,8 @@
   "jp": "蛇喰らい{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Snake Eater",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11457,8 +11457,8 @@
   "jp": "あた゛しの{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Adashino",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11469,8 +11469,8 @@
   "jp": "あだし野{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Adashino",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11481,8 +11481,8 @@
   "jp": "は゛さら{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Basara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11493,8 +11493,8 @@
   "jp": "バサラ{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Basara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11505,8 +11505,8 @@
   "jp": "いぬし゛もの{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Inujimono",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11517,8 +11517,8 @@
   "jp": "犬じもの{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Doglike Thing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11529,8 +11529,8 @@
   "jp": "からほ{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Karaho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11541,8 +11541,8 @@
   "jp": "空穂{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Empty Husk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11554,8 +11554,8 @@
   "jp": "ぬるり{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nururi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11566,8 +11566,8 @@
   "jp": "ぬるり{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Nururi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11578,8 +11578,8 @@
   "jp": "えんきり{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Enkiri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11590,8 +11590,8 @@
   "jp": "縁切り{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Bond Breaker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11602,8 +11602,8 @@
   "jp": "めいふのは゛んにん{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Meifu no Bannin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11614,8 +11614,8 @@
   "jp": "冥府の番人{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Underworld Guard",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11626,8 +11626,8 @@
   "jp": "か゛き{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11638,8 +11638,8 @@
   "jp": "餓鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hungry Ghost",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11652,8 +11652,8 @@
   "jp": "くひ゛なしおに{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kubinashi Oni",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11664,8 +11664,8 @@
   "jp": "首無し鬼{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Headless Oni",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11676,8 +11676,8 @@
   "jp": "た゛つえは゛あ{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Datsueba",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11688,8 +11688,8 @@
   "jp": "脱衣婆{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Datsueba",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11700,8 +11700,8 @@
   "jp": "き゛ゅうき{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gyuki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11712,8 +11712,8 @@
   "jp": "牛鬼{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gyuki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11724,8 +11724,8 @@
   "jp": "ひあふ゛り{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hiaburi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11736,8 +11736,8 @@
   "jp": "火あぶり{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Burnt at the Stake",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11748,8 +11748,8 @@
   "jp": "めいと゛みやけ゛{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Meido Miyage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11760,8 +11760,8 @@
   "jp": "冥土みやげ{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Grave Souvenir",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11772,8 +11772,8 @@
   "jp": "あらたま{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Aratama",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11784,8 +11784,8 @@
   "jp": "アラタマ{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Aratama",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11796,8 +11796,8 @@
   "jp": "ろくと゛うのつし゛{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rokudo no Tsuji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11808,8 +11808,8 @@
   "jp": "六道の辻{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Six Paths Crossing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11820,8 +11820,8 @@
   "jp": "らしょうもん{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rashomon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11832,8 +11832,8 @@
   "jp": "羅生門{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rashomon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11844,8 +11844,8 @@
   "jp": "きちく{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kichiku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11856,8 +11856,8 @@
   "jp": "鬼畜{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fiend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11868,8 +11868,8 @@
   "jp": "しにか゛み{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shinigami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11880,8 +11880,8 @@
   "jp": "死に神{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Shinigami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11892,8 +11892,8 @@
   "jp": "かえんし゛し{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kaen Jishi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11904,8 +11904,8 @@
   "jp": "火炎獅子{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Flame Lion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11916,8 +11916,8 @@
   "jp": "りゅうく゛うけ゛と゛う{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ryugu Gedo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11928,8 +11928,8 @@
   "jp": "竜宮外道{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Dragon Palace Fiend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11940,8 +11940,8 @@
   "jp": "おおなます゛{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Onamazu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11952,8 +11952,8 @@
   "jp": "大なまず{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Giant Catfish",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11964,8 +11964,8 @@
   "jp": "いんく゛わ{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Inguwa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11976,8 +11976,8 @@
   "jp": "いんぐわ{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Karma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11988,8 +11988,8 @@
   "jp": "つちく゛も{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuchigumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12000,8 +12000,8 @@
   "jp": "土グモ{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuchigumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12012,8 +12012,8 @@
   "jp": "おた゛ふ゛つ{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Odabutsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12024,8 +12024,8 @@
   "jp": "お蛇仏{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Serpent Buddha",
+  "status": "done",
   "notes": ""
  }
 ]

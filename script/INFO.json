@@ -7,8 +7,8 @@
   "jp": "　戦勝点自慢{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Most Glory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "jp": "　子沢山自慢{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Most Kids",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "jp": "　ご長寿自慢{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Longest Life",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "jp": " 　技力自慢{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Highest MP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "jp": " 　素質自慢{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Top Aptitude",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "jp": "体自慢・土部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Body: Earth",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "jp": "体自慢・風部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Body: Air",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "jp": "体自慢・水部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Body: Water",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "jp": "体自慢・火部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Body: Fire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "jp": "技自慢・土部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Mind: Earth",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "jp": "技自慢・風部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Mind: Air",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "jp": "技自慢・水部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Mind: Water",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "技自慢・火部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Mind: Fire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "jp": "心自慢・土部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Heart: Earth",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "jp": "心自慢・風部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Heart: Air",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "jp": "心自慢・水部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Heart: Water",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "jp": "心自慢・火部門{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Top Heart: Fire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "jp": "{name:80}一族の記録{br} ～歴戦の足跡～{end}",
   "max": 24,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<clan> Clan Records\\n - A Trail of Battles -",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "jp": "　{c06}心自慢{br}　{c06}技自慢{br}　{c06}体自慢{br}　{c06}他自慢{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {c06}Top Heart\\n {c06}Top Mind\\n {c06}Top Body\\n {c06}Other Tops",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "jp": "　{c06}火部門{br}　{c06}水部門{br}　{c06}風部門{br}　{c06}土部門{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {c06}Fire\\n {c06}Water\\n {c06}Air\\n {c06}Earth",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "jp": "　{c06}　素質自慢{br}　{c06}　技力自慢{br}　{c06} ご長寿自慢{br}　{c06} 子沢山自慢{br}　{c06} 戦勝点自慢{end}",
   "max": 64,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {c06}Top Aptitude\\n {c06}Highest MP\\n {c06}Longest Life\\n {c06}Most Kids\\n {c06}Most Glory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "jp": "「歴代勇姿録」を{br}　終了します{kata}ネ{br}{c14}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Close 'Heroes\\n of the Ages'?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "jp": "三位{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "3rd Place",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "jp": "二位{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "2nd Place",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "jp": "一位{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "1st Place",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "jp": "%6d点{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "%6d pts",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "jp": "%6d回{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "%6d times",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "jp": "%d才%2dヶ月{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "%d yr %2d mo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "jp": "%3d人{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "%3d children",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "jp": "３０の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 30",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "jp": "２９の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 29",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "２８の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 28",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,8 +449,8 @@
   "jp": "２７の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 27",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,8 +461,8 @@
   "jp": "２６の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 26",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,8 +473,8 @@
   "jp": "２５の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 25",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,8 +485,8 @@
   "jp": "２４の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 24",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,8 +497,8 @@
   "jp": "２３の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 23",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,8 +509,8 @@
   "jp": "２２の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 22",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,8 +521,8 @@
   "jp": "２１の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 21",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,8 +533,8 @@
   "jp": "２０の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 20",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
   "jp": "１９の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 19",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,8 +557,8 @@
   "jp": "１８の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 18",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,8 +569,8 @@
   "jp": "１７の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 17",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,8 +581,8 @@
   "jp": "１６の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 16",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "１５の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 15",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,8 +605,8 @@
   "jp": "１４の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 14",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,8 +617,8 @@
   "jp": "１３の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 13",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,8 +629,8 @@
   "jp": "１２の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 12",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,8 +641,8 @@
   "jp": "１１の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 11",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,8 +653,8 @@
   "jp": "１０の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Box 10",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,8 +665,8 @@
   "jp": "　９の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 9",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,8 +677,8 @@
   "jp": "　８の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 8",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,8 +689,8 @@
   "jp": "　７の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 7",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,8 +701,8 @@
   "jp": "　６の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 6",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,8 +713,8 @@
   "jp": "　５の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,8 +725,8 @@
   "jp": "　４の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,8 +737,8 @@
   "jp": "　３の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "　２の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,8 +761,8 @@
   "jp": "　１の箱{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Box 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,8 +773,8 @@
   "jp": "究極の成り金{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Ultimate Upstart",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,8 +785,8 @@
   "jp": "ニッポン チャチャチャ{end}",
   "max": 21,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nippon Chachacha",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,8 +797,8 @@
   "jp": "野生の王国{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Wild Kingdom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,8 +809,8 @@
   "jp": "{sj}ま{sj}い {sj}す{sj}い{sj}ー{sj}と {sj}は{sj}に{sj}ー{end}",
   "max": 20,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "My Sweet Honey",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,8 +821,8 @@
   "jp": "紅白聖夜祭り{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Red & White Yule",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,8 +833,8 @@
   "jp": "納涼キモ試し{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Test of Courage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,8 +845,8 @@
   "jp": "花見でワッショイ{end}",
   "max": 16,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Blossom Hurrah",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,8 +857,8 @@
   "jp": "カワイイ{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "So Cute",
+  "status": "done",
   "notes": ""
  },
  {
@@ -869,8 +869,8 @@
   "jp": "必要十分質素木製{end}",
   "max": 16,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Plain Wood's Fine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,8 +881,8 @@
   "jp": "{name:80}一族の写真{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<clan> Clan Photos",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{narrow}{c13:02}代目　{name:80}　{name:81}{br}{x:06}{narrow}{c13:04}年{narrow}{c13:02}月撮影{end}",
   "max": 30,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<n:2>: <name:81> <clan>\\n{x:06}Taken Year <n:4>, Month <n:2>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,8 +917,8 @@
   "jp": "「家族の写真」を{br}　終了します{kata}ネ{br}{c14}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Close 'Family\\n Photos'?\\n<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,8 +929,8 @@
   "jp": "　名前{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Name",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,8 +941,8 @@
   "jp": "{color:0A}{narrow}{c13:02}代目当主{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0A}Leader No. <n:2>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,8 +965,8 @@
   "jp": "{color:0A}{x:2C}{y:D8}{narrow}{c13:00}年{c13:00}月撮影{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0A}{x:2C}{y:D8}Taken Year <n:0>, Month <n:0>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,8 +977,8 @@
   "jp": "ＰＰＰ{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "PPP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -989,8 +989,8 @@
   "jp": "{clear}{pause:E0}今現在{narrow}、{name:80}家{wide}には{br}家族の写真が １点もありません{wait}{end}",
   "max": 40,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "At the moment, the <clan> house doesn't have a single family photo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,8 +1001,8 @@
   "jp": "雨の日が{kata}スキ{narrow}。{br}{hira}{wide}お客さんも{br}少ないし{sj}…{narrow}。{br}{wide}１日中{narrow}、雨粒{wide}を{br}数えていれば{br}それで俺は幸せ{narrow}。{end}",
   "max": 65,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Love a rainy day. Fewer customers... Counting drops all day makes me happy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1013,8 +1013,8 @@
   "jp": "{narrow}はしべんけいだゆう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hashibenkei Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1025,8 +1025,8 @@
   "jp": "橋弁慶太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hashibenkei Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1037,8 +1037,8 @@
   "jp": "んああ{kata}ッ{sj}…美人{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nnaah... Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1049,8 +1049,8 @@
   "jp": "絵師をたらし{br}込んで{narrow}、自分{wide}の{br}姿絵だけ派手な{br}黄と桃の着物に{br}描かせた女狐が{br}いるらしいわよ{narrow}。{end}",
   "max": 66,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "A vixen wooed the artist: only her portrait has a loud yellow-pink robe, I hear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{narrow}きたかんのんだゆう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kita Kannon Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,8 +1073,8 @@
   "jp": "北観音太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kita Kannon Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1085,8 +1085,8 @@
   "jp": "元祖！ 京美人{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "#1 Kyoto Beauty!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1097,8 +1097,8 @@
   "jp": "商売柄{narrow}、半日{wide}は{br}鏡に向かう{narrow}。{br}近{wide}ごろ自分の{br}素顔が思い出せ{br}なくなった{sj}…{br}不便はない{kata}ヨ{narrow}。{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I'm at the mirror half the day for work. I forget my bare face now... No bother.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1109,8 +1109,8 @@
   "jp": "{narrow}うらでだゆう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Urade Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1121,8 +1121,8 @@
   "jp": "占出太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Urade Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1133,8 +1133,8 @@
   "jp": "お化粧美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Made-Up Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1145,8 +1145,8 @@
   "jp": "二日酔いで{br}吐きそうでも{br}無理やり飲む！{br}そっから先が{br}酒は面白いの{narrow}。{br}人生{wide}と同じよ{narrow}。{end}",
   "max": 60,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hung over, about to puke? Drink anyway! That's where sake gets fun. Same as life.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1157,8 +1157,8 @@
   "jp": "{narrow}かんこくだゆう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kankoku Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1169,8 +1169,8 @@
   "jp": "幽谷太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kankoku Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1181,8 +1181,8 @@
   "jp": "ほろ酔い美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tipsy Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1193,8 +1193,8 @@
   "jp": "振り向いた{br}この角度なら{br}女っぽく肩幅が{br}狭く見えるの{narrow}、{br}{wide}それに{kata}ノド仏{hira}も{br}目立たないし{narrow}。{end}",
   "max": 61,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "At this angle my shoulders look slim, like a lady's. My Adam's apple hides, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,8 +1205,8 @@
   "jp": "{narrow}ふなだゆう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Funa Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,8 +1217,8 @@
   "jp": "船太夫{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Funa Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1229,8 +1229,8 @@
   "jp": "振り向き美人{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Turning Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1241,8 +1241,8 @@
   "jp": "{kata}ネギ{hira}を刻む音で{br}目を覚ます{narrow}。{br}台所{wide}に{narrow}１２歳{wide}の{br}美少年の背中{sj}…{br}それが私の夢{narrow}。{br}（１３歳{wide}でも可！{narrow}）{end}",
   "max": 74,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "The sound of leeks being chopped wakes me. My son, 12, is making breakfast... That is my dream. (13 will do, too!)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,8 +1253,8 @@
   "jp": "{narrow}あしかりだゆう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ashikari Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1265,8 +1265,8 @@
   "jp": "芦刈太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ashikari Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1277,8 +1277,8 @@
   "jp": "物憂げ美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Languid Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1289,8 +1289,8 @@
   "jp": "きのうお尻を{br}犬にかまれた{narrow}。{br}犬{wide}にお尻を{br}かまれたのは{br}初めてだった{narrow}、{br}{wide}それも{kata}タダ{hira}で{narrow}。{end}",
   "max": 55,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Yesterday a dog bit my bottom. First time a dog ever did... and for free, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1301,8 +1301,8 @@
   "jp": "{narrow}ほうげだゆう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hoge Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1313,8 +1313,8 @@
   "jp": "放下太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hoge Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1325,8 +1325,8 @@
   "jp": "誘惑美人{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tempting Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1337,8 +1337,8 @@
   "jp": "胸で箸を飛ばす{br}遊びをお座敷で{br}やってたら{kata}サ{narrow}、{br}客{hira}{wide}の額に{kata}ブスリ{narrow}。{br}{hira}{wide}あ{kata}ン{hira}ときは{br}{kata}チョイ焦{hira}ったね{narrow}。{end}",
   "max": 69,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I was flicking chopsticks off my chest at a party. Stabbed a client's brow. Bit of a panic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1349,8 +1349,8 @@
   "jp": "{narrow}はちまんだゆう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hachiman Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1361,8 +1361,8 @@
   "jp": "八幡太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hachiman Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1373,8 +1373,8 @@
   "jp": "大爆発∥ 美人{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kaboom!! Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1385,8 +1385,8 @@
   "jp": "ごめん{kata}ネ！{br}今虫歯{hira}が痛くて{br}おまけに２週間{br}お通じなくて{kata}ェ{narrow}。{br}{hira}{wide}なわけなんで{narrow}、{br}笑顔{wide}は今度{kata}ネ！{end}",
   "max": 66,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry! I've a toothache and haven't 'gone' in 2 weeks. I'll smile next time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1397,8 +1397,8 @@
   "jp": "{narrow}あぶらてんじんだゆう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Aburatenjin Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1409,8 +1409,8 @@
   "jp": "油天神太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Aburatenjin Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1421,8 +1421,8 @@
   "jp": "氷の美人{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Icy Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1433,8 +1433,8 @@
   "jp": "京へ来るとき{br}道ですれ違った{br}だけのお侍様{narrow}。{br}{wide}それが初恋{sj}…{br}ああ{narrow}、私{wide}の{br}{name:80}{name:81}様。{end}",
   "max": 57,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "A samurai I only passed on the road to the capital. That was my first love... Ah, my <name:81> <clan>-sama.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1445,8 +1445,8 @@
   "jp": "{narrow}いわとだゆう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Iwato Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1457,8 +1457,8 @@
   "jp": "岩戸太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Iwato Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1469,8 +1469,8 @@
   "jp": "福{kata}マン美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Lucky Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1481,8 +1481,8 @@
   "jp": "五条橋の下で{br}猫を拾いました{narrow}。{br}{wide}「{kata}ワン！」{hira}って{br}鳴くから名前は{br}「{kata}チュー太」{hira}と{br}つけました{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I found a cat under Gojo Bridge. It goes \"Woof!\" so I named it \"Squeaky\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1493,8 +1493,8 @@
   "jp": "{narrow}こいだゆう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Koi Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1505,8 +1505,8 @@
   "jp": "鯉太夫{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Koi Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1517,8 +1517,8 @@
   "jp": "恥ずかし美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bashful Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1529,8 +1529,8 @@
   "jp": "亭主と{kata}ガキ８人{br}{hira}あたしの稼ぎで{br}食わしてんだ{narrow}。{br}大変{wide}だけど愛が{br}あれば{narrow}、何{wide}とか{br}なる{kata}モン{hira}さね{kata}ェ{narrow}。{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "A husband and 8 brats, all fed on my pay. It's hard, but with love you get by, eh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1541,8 +1541,8 @@
   "jp": "{narrow}とくさだゆう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tokusa Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1553,8 +1553,8 @@
   "jp": "木賊太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tokusa Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1565,8 +1565,8 @@
   "jp": "肝っ玉美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gutsy Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1577,8 +1577,8 @@
   "jp": "私の趣味は{br}お人形作り{narrow}。{br}{kata}{wide}ワラ{hira}を束ねて{br}人型にして{kata}ェ{narrow}、{br}{wide}５寸釘{hira}を打てば{br}できあがり{kata}ィ！{end}",
   "max": 64,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "My hobby is making dolls. Tie straw into a body, hammer in a 5-inch nail, all done!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1589,8 +1589,8 @@
   "jp": "{narrow}しじょうかさだゆう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shijokasa Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1601,8 +1601,8 @@
   "jp": "四条傘太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shijokasa Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1613,8 +1613,8 @@
   "jp": "{kata}ウッフン美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oo-La-La Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1625,8 +1625,8 @@
   "jp": "満月の夜は{br}おなかが減る{narrow}。{br}手当{wide}たり次第に{br}食べて満月より{br}丸い顔になる{narrow}。{br}{wide}こんな私{kata}スキ？{end}",
   "max": 64,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Full moons make me hungry. I eat and eat till my face beats the moon. Like me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1637,8 +1637,8 @@
   "jp": "{narrow}つきだゆう{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuki Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1649,8 +1649,8 @@
   "jp": "月太夫{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuki Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1661,8 +1661,8 @@
   "jp": "さわやか美人{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Breezy Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1673,8 +1673,8 @@
   "jp": "北観音太夫って{br}私の{kata}ニセモノ{narrow}。{br}{hira}{wide}いつもあぐらを{br}かいて{narrow}、鼻{wide}を{br}ほじって食べ{sj}…{br}噂ですけどね{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kita Kannon Dayu is a fake me. Sits like a man, picks her nose, eats it... I hear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1685,8 +1685,8 @@
   "jp": "{narrow}みなみかんのんだゆう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Minami Kannon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1697,8 +1697,8 @@
   "jp": "南観音太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Minami Kannon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1709,8 +1709,8 @@
   "jp": "本家！ 京美人{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "True Kyoto Belle!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1721,8 +1721,8 @@
   "jp": "泣くたび増える{br}右の頬の泣き{br}{kata}ボクロ{hira}が嫌い{narrow}。{br}{wide}いつの間にか{br}右を向く癖が{br}ついちゃった{narrow}。{end}",
   "max": 59,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I hate my right cheek's tear moles. Each cry adds one. Now I always turn right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1733,8 +1733,8 @@
   "jp": "{narrow}はくがだゆう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hakuga Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1745,8 +1745,8 @@
   "jp": "伯牙太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hakuga Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1757,8 +1757,8 @@
   "jp": "横顔美人{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Profile Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1769,8 +1769,8 @@
   "jp": "私の十八番は{br}かなり捨て身！{br}{kata}ゲップ{hira}で歌を{br}うたっちゃう{narrow}。{br}通人{wide}と耳の遠い{br}方には大{kata}ウケ！{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "My best act is daring! I burp whole songs. Snobs and the half-deaf love it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1781,8 +1781,8 @@
   "jp": "{narrow}きくすいだゆう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kikusui Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1793,8 +1793,8 @@
   "jp": "菊水太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kikusui Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1805,8 +1805,8 @@
   "jp": "{kata}モジモジ美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fidgety Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1817,8 +1817,8 @@
   "jp": "先斗町の角に{br}ある松の木に{br}昇るのが好き{narrow}。{br}北山{wide}の向こうに{br}故郷の村が{sj}…{sj}…{br}見えないんだ{kata}ナ{narrow}。{end}",
   "max": 67,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I like to climb a pine in Pontocho. Past Kitayama, my home village... can't be seen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1829,8 +1829,8 @@
   "jp": "{narrow}あやがさだゆう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ayagasa Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1841,8 +1841,8 @@
   "jp": "綾傘太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ayagasa Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1853,8 +1853,8 @@
   "jp": "いたいけ美人{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Delicate Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1865,8 +1865,8 @@
   "jp": "今でもときどき{br}{kata}オネショ{hira}する{narrow}。{br}{wide}でも「こんなに{br}濡れちゃった」{br}で{narrow}、客{wide}は喜ぶ{narrow}。{br}男{wide}って{kata}バカ{hira}だ{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Even at my age I wet the bed. I say \"I'm all wet\" and clients love it. Men are fools.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1877,8 +1877,8 @@
   "jp": "{narrow}にしきてんじんだゆう{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nishiki Tenjin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1889,8 +1889,8 @@
   "jp": "錦天神太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Nishiki Tenjin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1901,8 +1901,8 @@
   "jp": "お子ちゃま美人{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Big Baby Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1913,8 +1913,8 @@
   "jp": "すごく悪いこと{br}一杯してきた{sj}…{br}頭を丸めろって{br}言われたけど{narrow}、{br}{kata}{wide}ツル頭{hira}で～す！{br}で{narrow}、{wide}ごまかせた{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "I did lots of awful things... Told to shave my head, I said \"I'm bald!\" Got away with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1925,8 +1925,8 @@
   "jp": "{narrow}じょうみょうだゆう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Jomyo Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1937,8 +1937,8 @@
   "jp": "浄妙太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Jomyo Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1949,8 +1949,8 @@
   "jp": "{kata}ツル頭美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Bald Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1961,8 +1961,8 @@
   "jp": "蟻{kata}ンコ{hira}の巣を{br}見つけたら水を{br}入れてあげる{narrow}。{br}慌{wide}てた蟻たちを{br}ぷち{kata}ッ{narrow}、{hira}{wide}ぷち{kata}ッ{narrow}。{br}堪{hira}{wide}んない{sj}…{end}",
   "max": 66,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "When I find an ant nest I pour in water. The ants panic. Squish, squish. So good...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1973,8 +1973,8 @@
   "jp": "{narrow}すずかだゆう{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzuka Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1985,8 +1985,8 @@
   "jp": "鈴鹿太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Suzuka Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1997,8 +1997,8 @@
   "jp": "うふふ{sj}…美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ufufu... Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2009,8 +2009,8 @@
   "jp": "わたし子供の頃{br}婆ちゃんが鶏を{br}絞めてるとこ{br}見て以来{narrow}、声{wide}が{br}出ないんだ{sj}…{br}なんてね{narrow}、{kata}{wide}ウソ{narrow}。{end}",
   "max": 64,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "As a kid I saw Granny wring a hen's neck. Haven't had a voice since... Kidding. I lied.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2021,8 +2021,8 @@
   "jp": "{narrow}にわとりだゆう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Niwatori Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2033,8 +2033,8 @@
   "jp": "鶏太夫{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Niwatori Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2045,8 +2045,8 @@
   "jp": "{kata}ビックリ美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Startled Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2057,8 +2057,8 @@
   "jp": "黒潮{kata}ニ乗ッテ{br}{narrow}２３日、命懸{wide}ケデ{br}日本キマシタ{narrow}。{br}夢{wide}ニマデ見タ{br}ウタマロ{hira}さん{narrow}、{br}早{kata}{wide}ク会イタイネ{narrow}。{end}",
   "max": 69,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Black Current 23 days, risk life, I come Japan. Dream man Utamaro, meet soon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2069,8 +2069,8 @@
   "jp": "{narrow}くろぬしだゆう{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kuronushi Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2081,8 +2081,8 @@
   "jp": "黒主太夫{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kuronushi Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2093,8 +2093,8 @@
   "jp": "常夏の楽園美人{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Paradise Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2105,8 +2105,8 @@
   "jp": "{kata}ワタシ日本ニ{br}{hira}きた{kata}リユウ{hira}は{br}おんりー１{kata}デス{narrow}。{br}{hira}{wide}ぐれーと浮世絵{br}Ｍｒ{narrow}．{kata}{wide}ウタマロ{br}{hira}ぷり～ず∥∥{end}",
   "max": 65,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Only 1 reason I come to Japan. Great ukiyo-e, Mr. Utamaro, pleeease!!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2117,8 +2117,8 @@
   "jp": "{narrow}はくらくてんだゆう{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hakurakuten Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2129,8 +2129,8 @@
   "jp": "白楽天太夫{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hakurakuten Dayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2141,8 +2141,8 @@
   "jp": "お米美人{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "U.S. Rice Beauty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2153,8 +2153,8 @@
   "jp": "ご堪能いただけましたか？{br}　　{c14}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Did you enjoy it?\\n  <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2189,8 +2189,8 @@
   "jp": "{clear}{pause:E0}今現在{narrow}、{name:80}家{wide}は美人画を{br}１点も 所蔵しておりません{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "At the moment, the <clan> house doesn't own a single picture of a beauty",
+  "status": "done",
   "notes": ""
  }
 ]
