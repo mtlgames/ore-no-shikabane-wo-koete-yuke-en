@@ -1,5 +1,6 @@
 """bank.asm's run-time word wrap (space_wrap), run on a fake window: at a space the word after it, with what the game
 fills in, must fit the line, else a new line starts in place of the space."""
+import faulthandler
 import struct
 import sys
 from pathlib import Path
@@ -14,6 +15,7 @@ import vwf  # noqa: E402
 unicorn = pytest.importorskip("unicorn")
 from unicorn import mips_const as mips  # noqa: E402
 
+faulthandler.disable()  # unicorn handles its own Windows exceptions; pytest would print a traceback for each
 EXE = ROOT / "work/disc/SCPS_100.74"
 WINDOW, TEXT, ARGS, ITEM, STOP = 0x80100000, 0x80101000, 0x80102000, 0x80103000, 0x80104000
 NEWLINE, SCROLL, PUT, CURSOR = 0x8001AE40, 0x8001AEB4, 0x8001B2F4, 0x8008F6B8
