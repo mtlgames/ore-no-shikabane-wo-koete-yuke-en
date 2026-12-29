@@ -1,0 +1,20 @@
+# From a cold boot, load the memory card's save from the title menu (needs --sav) and wait for the home menu.
+4500 -
+6 start
+90 -
+6 circle
+90 -
+6 right
+90 -
+6 circle
+90 -
+6 circle
+90 -
+6 circle
+600 -
+6 circle
+300 -
+6 circle
+300 -
+6 circle
+2400 -

@@ -17,6 +17,14 @@ WINDOWS = [
     ("MAIN", 0x2C83C, 0x24060120, 0x24060138),  # medicine list, two columns: 288 -> 312 px
     ("MAIN", 0x24E10, 0x240600A0, 0x24060108),  # shop's buy list: 160 -> 264 px (the price column moved)
     ("MAIN", 0x382C4, 0x24070040, 0x24070060),  # equip report, one item a line: 4 -> 6 rows
+    ("MAIN", 0x43558, 0x240600D8, 0x240600E8),  # sortie party to confirm, four 56 px columns: "Vigor 100" wrapped
+    ("MAIN", 0x255E4, 0x24060040, 0x24060060),  # sell categories: 64 -> 96 px ("Accessories" wrapped)
+    # sell list: 160 px centred -> 208 px at x 8, so names fit and the count beside it ("In storehouse: 13", its box
+    # 64 -> 96 px) stays on the screen; the price column moved (PATCHES). a1 was copied from a0: it keeps "centred".
+    ("MAIN", 0x256E0, 0x24041000, 0x24040008),
+    ("MAIN", 0x256E4, 0x00802821, 0x24051000),
+    ("MAIN", 0x256E8, 0x240600A0, 0x240600D0),
+    ("MAIN", 0x25708, 0x24060040, 0x24060060),
     # the status screen's header (name, gender, age): 80 -> 96 px, up to the portrait
     *((name, at, 0x24060050, 0x24060060) for name, at in
       (("MAIN", 0x3A16C), ("CMDMOD", 0x6224), ("CMDMOD2", 0x6268), ("KOSIN", 0xDD70), ("YOSHI", 0x62F4))),
@@ -60,6 +68,8 @@ PATCHES = [
     ("MAIN", 0xC274, b"\x0d\x07\x26\0", b"\x0d\x07\x27\0"),  # second column: x 152 -> 156
     ("MAIN", 0xC278, b"\x07\x16\0", b"\x07\x20\0"),  # first column's price: x 88 -> 128
     ("MAIN", 0xC27C, b"\x07\x3c\0", b"\x07\x46\0"),  # second column's price: x 240 -> 280
+    # sell list row: the name in the narrow font (code 04 moved before it), the price x 112 -> 168
+    ("MAIN", 0xCD04, b"\x0e\x0d\x20\x06\x14\x07\x1c\x04\x13\x06", b"\x0e\x0d\x20\x06\x04\x14\x07\x2a\x13\x06"),
     # equip report: the second item of a pair starts a line ({br}) instead of at x 104, which English names pass
     ("MAIN", 0x17200, b"\x07\x1a\x14\0", b"\x0d\x14\0\0"),
     # family tree portrait labels, {name} and {colour}{name}: the narrow font (code 04), as the label is 48 px of the

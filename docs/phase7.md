@@ -12,6 +12,12 @@
   candidates in one column (`insert.gear_screen`; DUEL's and CMDMOD's copies unseen). No warp reaches it, so look at
   other screens behind the warps the same way: Spells, sortie preparation (Profile/Prepare/Pick Items/Equip Best),
   the sell list, training goals (`CMDMOD_00010C`), Union, the clinic.
+  Done on 2026-12-30 (real save, `explore.py` scene `save`): **cursor menus** (only the first line's leading blank
+  was padded, so entries below it couldn't be selected: errand Sell, the Clan menu's Prepare..Rearrange; `engtext`
+  pads every line and pins columns with `{x:NN}`, `tests/test_cursor.py`); sortie party pop-up (window 232 px,
+  narrow row); Profile/Prepare/Pick Items/Equip Best; errand sell categories, list and bag/storehouse count;
+  Spells with its training-goal panel; the clinic. Left: Rearrange, the Union rite's own lists, the spell grid's
+  name colours (dark on dark in the shot: compare with the Japanese), the buy list again since the cursor fix.
 - [x] Typing speed: `{pause:NN}` is a rate, and it was scaled the wrong way (`engtext.faster`).
 - [x] Save and load: the card header's title stays Japanese (`textbank.CARD`); a Japanese disc's save loads.
 - [x] Card header: the campaign title is the family name in full-width letters (`bank.asm`'s `card_name`); the game

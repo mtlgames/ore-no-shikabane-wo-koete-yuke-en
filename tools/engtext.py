@@ -32,6 +32,8 @@ SYMBOL = re.compile("[→←↑↓★☆○●◎△▲▽▼□■◇◆∞♪]
 KANJI = dict(zip("①②③④⑤⑥⑦─│┌┐┘└├┬┤┴┼━┃┏┓┛┗┣┳┫┻┠┯┨┷┿┝┰", "心技体火水風土力攻撃防御敏速健康忠戦勝現在修得前後全単発散弾会回復呪福", strict=True))
 NUMBER = {"0": 3}  # {c13:00} prints as many digits as it needs
 DEVELOPER = {"CMDMOD_000BC4", "CMDMOD_000CD8", "DMAP1_066A90", "SCPS_100_0BE5CC", "SCPS_100_0BE7E4"}
+# Fixed layouts whose columns are too close for the regular font, which no width check sees (seen on screen):
+NARROW = {"MAIN_0198EC"}  # sortie party: class and Vigor under four portraits, "Halberdier" ran into "Dancer"
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
 DIALOGUE = (272, 3, False)
@@ -244,12 +246,59 @@ def aptitudes():
 PLACED = {"{clear}　　　　① 　　② 　　③{br}": aptitudes}
 
 
+CODE = re.compile(r"\{[^}]*\}|<[^>]*>|\[[0-9A-F]{2}\]")
+LINE = re.compile(r"\{(?:br|lf)\}|\0")
+
+
+def cursor_marks(source, narrow=None):
+    """[[x of each {c06} mark] per line] of a composed or (narrow None) Japanese string."""
+    def width(text):
+        return sum(8 if c.isascii() else 16 for c in text) if narrow is None else pixels(text, narrow)
+
+    lines = []
+    for line in LINE.split(source):
+        x, at, found = 0, 0, []
+        for m in CODE.finditer(line):
+            x += width(line[at:m.start()])
+            at = m.end()
+            if m[0] == "{c06}":
+                found.append(x)
+                x += 16
+            elif m[0].startswith("{x:"):
+                x = 4 * int(m[0][3:-1], 16)
+            elif m[0].startswith(("<", "{c13", "{c14", "{name")):
+                x += allowance(m[0]) or 72
+        lines.append(found)
+    return lines
+
+
+def columns(text, jp, narrow):
+    """Cursor marks that are a column in the Japanese are made one again with {x:NN}: up and down move between marks
+    at the same x, which proportional words before a mark don't give."""
+    source, lines = cursor_marks(jp), LINE.split(text)
+    if len(source) != len(lines):
+        return text
+    for n in range(1, max(map(len, source))):
+        rows = [i for i, found in enumerate(source) if len(found) > n]
+        now = cursor_marks(text, narrow)
+        if (len({source[i][n] for i in rows}) != 1 or any(len(now[i]) <= n for i in rows)
+                or len({now[i][n] for i in rows}) == 1):
+            continue
+        place = "{x:%02X}{c06}" % -(-max(now[i][n] for i in rows) // 4)
+        for i in rows:
+            at = [m.start() for m in re.finditer(r"\{c06\}", lines[i])][n]
+            lines[i] = lines[i][:at].rstrip(" ") + place + lines[i][at + len("{c06}"):]
+        text = "\0".join(lines)
+    return text
+
+
 def compose(row, boxes, en):
     """English in translator form -> jpcodec source notation, ready to encode."""
     jp = row["jp"]
     en = next((make() for start, make in PLACED.items() if jp.startswith(start)), en)
     prefix, body, suffix = split(jp)
     narrow, pages, _ = layout(row, boxes, en)
+    narrow = narrow or row["id"] in NARROW
     br = "{lf}" if row["kind"] == "sjis" else "{br}"
     turns = re.findall(r"\{wait\}(?:\{clear\})?", FONT_CODES.sub("", body))
     text = "\0".join(pages[0])
@@ -261,10 +310,18 @@ def compose(row, boxes, en):
     clean = FONT_CODES.sub("", body)
     # Full-width blanks at the start of a label are room for a button icon or the cursor. The proportional font draws a
     # blank only a few pixels wide, so the English gets as many as fill the same 16 px each.
-    room = re.match(r"(?:\{[^}]*\})*(　+)", clean)
-    if room and "{wait}" not in jp:
-        blanks = " " * -(-16 * len(room[1]) // vwf.width(" ", narrow))
-        text = re.sub(r"^((?:\{[^}]*\})*)[ 　]+", lambda m: m[1] + blanks, text)
+    # Every line of a menu gets the same: up and down move between cursor marks that are at the same x, so a first line
+    # padded alone leaves the rest out of reach.
+    jp_lines, lines = re.split(r"\{(?:br|lf)\}", clean), text.split("\0")
+    if "{wait}" not in jp and len(jp_lines) == len(lines):
+        for i, (source, line) in enumerate(zip(jp_lines, lines)):
+            room = re.match(r"(?:\{[^}]*\})*(　+)", source)
+            if room:
+                blanks = " " * -(-16 * len(room[1]) // vwf.width(" ", narrow))
+                lines[i] = re.sub(r"^((?:\{[^}]*\})*)[ 　]*", lambda m: m[1] + blanks, line)
+        text = "\0".join(lines)
+    if "{c06}" in text and "{wait}" not in jp:
+        text = columns(text, clean, narrow)
     marks = list(syncs(body))
     pieces_jp = re.split("|".join(map(re.escape, sorted(set(marks), key=len, reverse=True))), clean) if marks else [clean]
     pieces_en = text.split("|")

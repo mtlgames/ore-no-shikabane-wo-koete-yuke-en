@@ -62,6 +62,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`insert.gear_screen`, seen with the real save); `explore.py`'s keys now start at the proof frame (`PRESS_AT`): its
   earlier sheets had pressed before the screen was up, so don't trust what they seemed to show. Battle: the command
   box covering the panel's HP labels is the original's layout. All warps, tests and `writes.py` pass.
+- **Latest (2026-12-30, unattended 5):** cursor menus fixed (entries under the first line were unreachable), sortie
+  pop-up and sell screens fitted; details in `docs/phase7.md`'s first box. All 56 warps, the save load, tests and
+  `writes.py` pass.
+- **Driving the real save in one run (use this):** `tools/debug/explore.py JOBS.tsv OUT` with scene `save` loads
+  `work/saves/en_newgame.mcd` and starts at the home menu; the d-pad works there (it drops presses in `play.py`'s
+  resumed sessions). A new menu entry must be tried with `down`, not only seen. `tools/debug/whomakes.lua` logs who
+  makes each window and prints each string.
 - **Real-save screens:** `play.py DIR --rom build/oreshika_en.cue --sav work/saves/en_newgame.mcd --wait 4500`, then
   `start circle right circle*6` (gap 90, wait 900), `circle*4` (wait 1200), `circle*6` (gap 150, wait 900) ends on the
   member portraits: `circle` opens Status/Gear/Spells, `right circle` is Gear; `cross` twice goes home. In resumed

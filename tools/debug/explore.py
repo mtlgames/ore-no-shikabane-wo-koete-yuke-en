@@ -4,6 +4,8 @@
 
 A job line: name<TAB>scene<TAB>keys. Keys are space-separated button names, one press each (cross circle triangle
 square up down left right l1 r1 start select), "-" just waits. Every press is followed by a wait and a shot.
+Scene "save" loads a memory card (env SAV, default work/saves/en_newgame.mcd) from the title and starts at the home
+menu (tools/routes/save_home.txt): real stock and a real family, which the warps' first month lacks.
 Writes OUTDIR/<name>/ and OUTDIR/<name>.png (a sheet of the shots, the scene's own last screen first).
 """
 import os
@@ -23,9 +25,16 @@ def scene_frames():
     return {f[0]: int(f[2]) for f in (line.split("\t") for line in lines) if len(f) > 2 and not f[0].startswith("#")}
 
 
+def save_route():
+    lines = (ROOT / "tools/routes/save_home.txt").read_text(encoding="utf8").splitlines()
+    return [line for line in lines if line and not line.startswith("#")]
+
+
 def run(job, out, frames):
     name, scene, keys = job
-    at, shots, press = frames[scene], [frames[scene]], []
+    lead = save_route() if scene == "save" else []
+    start = sum(int(step.split()[0]) for step in lead) if lead else frames[scene]
+    at, shots, press = start, [start - 1], []
     for key in keys.split():
         if key != "-":
             press.append(f"6 {key}")
@@ -37,12 +46,14 @@ def run(job, out, frames):
     folder.mkdir(parents=True, exist_ok=True)
     for old in folder.glob("f*.png"):
         old.unlink()
+    how = ["--sav", os.environ.get("SAV", "work/saves/en_newgame.mcd"), "--route-str", ";".join(lead + press)] if lead \
+        else ["--script", "tools/debug/warp.lua", "--var", f"SCENE='{scene}'", "--var", f"PRESS_AT={start}", "--var",
+              f"PRESS='{';'.join(press)}'"]
     with (folder / "run.txt").open("w", encoding="utf8") as log:
-        code = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "emu.py", os.environ.get("DISC", "build/oreshika_en.cue"), "--out",
-                               str(folder), "--script", "tools/debug/warp.lua", "--var", f"SCENE='{scene}'", "--var",
-                               f"PRESS_AT={frames[scene]}", "--var",
-                               f"PRESS='{';'.join(press)}'", "--frames", str(at + 10), "--shots",
-                               ",".join(map(str, shots))], cwd=ROOT, stdout=log, stderr=subprocess.STDOUT).returncode
+        code = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "emu.py",
+                               os.environ.get("DISC", "build/oreshika_en.cue"), "--out", str(folder), *how, "--frames",
+                               str(at + 10), "--shots", ",".join(map(str, shots))],
+                              cwd=ROOT, stdout=log, stderr=subprocess.STDOUT).returncode
     images = [folder / f"f{n:06d}.png" for n in shots]
     images = [p for p in images if p.exists()]
     sheet = Image.new("RGB", (3 * 320, (len(images) + 2) // 3 * 254 or 254), "#400040")
