@@ -1,0 +1,50 @@
+name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
+status	80,0,24,24	#000000	Seal			#ffffff	#555555		0.75	
+status	104,0,24,24	#000000	Sleep			#ffffff	#555555		0.75	
+status	128,0,24,24	#000000	Poison			#ffffff	#555555		0.75	
+status	152,0,24,24	#000000	Daze			#ffffff	#555555		0.75	
+status	176,0,40,24	#000000	Dodge			#ffffff	#555555			
+status	153,196,24,18	#000000	Aim			#ffffff	#555555			
+status	154,218,40,22	#000000	No Flee			#ffffff	#555555			
+warnings	48,24,48,24	#000000	Caution			#ffffff	#555555			
+warnings	48,48,48,24	#000000	Warning			#ffffff	#555555			
+warnings	48,72,48,24	#000000	Danger			#ffffff	#555555			
+frames	112,0,40,32	#000000	Seal			#ffffff	#888888			
+frames	112,32,40,32	#000000	Seal			#ffffff	#888888			
+frames	112,64,40,32	#000000	Seal			#ffffff	#888888			
+frames	112,96,40,32	#000000	Seal			#ffffff	#888888			
+frames	112,128,40,32	#000000	Seal			#ffffff	#888888			
+frames	112,160,40,32	#000000	Seal			#ffffff	#888888			
+frames	112,192,40,32	#000000	Seal			#ffffff	#888888			
+frames	112,224,40,32	#000000	Seal			#ffffff	#888888			
+frames	152,0,40,32	#000000	Daze			#ffffff	#888888			
+frames	152,32,40,32	#000000	Daze			#ffffff	#888888			
+frames	152,64,40,32	#000000	Daze			#ffffff	#888888			
+frames	152,96,40,32	#000000	Daze			#ffffff	#888888			
+frames	152,128,40,32	#000000	Daze			#ffffff	#888888			
+frames	152,160,40,32	#000000	Daze			#ffffff	#888888			
+frames	152,192,40,32	#000000	Daze			#ffffff	#888888			
+frames	152,224,40,32	#000000	Daze			#ffffff	#888888			
+frames	192,0,40,32	#000000	Sleep			#ffffff	#888888			
+frames	192,32,40,32	#000000	Sleep			#ffffff	#888888			
+frames	192,64,40,32	#000000	Sleep			#ffffff	#888888			
+frames	192,96,40,32	#000000	Sleep			#ffffff	#888888			
+frames	192,128,40,32	#000000	Sleep			#ffffff	#888888			
+frames	192,160,40,32	#000000	Sleep			#ffffff	#888888			
+frames	192,192,40,32	#000000	Sleep			#ffffff	#888888			
+frames	192,224,40,32	#000000	Sleep			#ffffff	#888888			
+stones	146,8,28,16	none	RIN			#ffffff	#000000		0.8	
+stones	146,40,28,16	none	PYO			#ffffff	#000000		0.8	
+stones	146,72,28,16	none	TO			#ffffff	#000000		0.8	
+stones	146,104,28,16	none	SHA			#ffffff	#000000		0.8	
+stones	146,136,28,16	none	KAI			#ffffff	#000000		0.8	
+stones	146,168,28,16	none	JIN			#ffffff	#000000		0.8	
+stones	146,200,28,16	none	RETSU			#ffffff	#000000		0.8	
+stones	2,232,28,16	none	ZAI			#ffffff	#000000		0.8	
+stones	34,232,28,16	none	ZEN			#ffffff	#000000		0.8	
+rock	192,8,16,160	none	Until the day of vengeance,			#eeeeee	#333333		0.9	90
+rock	176,8,16,160	none	you shall not rest in peace.			#eeeeee	#333333		0.9	90
+sign	194,148,27,18	#cccccc								
+sign	193,147,29,10	none	<Blood	ark10		#111111				
+sign	193,157,29,10	none	Spike>	ark10		#111111				
+words	0,0,1,1	none								

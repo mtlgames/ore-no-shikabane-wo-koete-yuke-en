@@ -91,5 +91,6 @@
   title (`card_name`).
 - [ ] See the other new `labels` pictures on screen (sale banner seen; dungeon doors, records headings, winner stamps,
   tournament title, art and teacher labels, spell lettering); no warp showed them yet.
-- [ ] Graphics with no palette of their own: about 1,000 images not looked through for 4bpp lettering
-  (`sweep4.py` skips them); find any left by dumping VRAM on screens that still read as Japanese.
+- [x] Graphics with no palette of their own: all 1,018 looked through (`sweep4.py --grey`); battle status words,
+  warnings, spell-effect frames and kanji, the charm stones, a rock carving and a signpost were still Japanese and are
+  redrawn (`gfx/effects.tsv`, `docs/re/graphics.md`).

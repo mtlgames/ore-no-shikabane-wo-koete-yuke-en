@@ -1,7 +1,8 @@
 """Graphics survey, second pass: every image with a 16-colour palette rendered as 4bpp (imgscan.py renders 8bpp,
 where 4bpp lettering looks like noise).
 
-    python -X utf8 tools/sweep4.py OUTDIR
+    python -X utf8 tools/sweep4.py OUTDIR           images with a 16-colour palette, in their colours
+    python -X utf8 tools/sweep4.py OUTDIR --grey    images with no palette of their own, as 4bpp greys
 
 Images already in gfx/manifest.tsv (and their copies) are left out. Writes OUTDIR/sheetNN.png and OUTDIR/index.tsv.
 """
@@ -15,6 +16,7 @@ import gfx
 
 ROOT = Path(__file__).resolve().parents[1]
 SHEET_W, SHEET_H = 1280, 1280
+GREY = "--grey" in sys.argv
 
 
 def palette(data, at):
@@ -48,7 +50,13 @@ def main(outdir):
                 _, _, raw, end = gfx.decode(data, off)
             except (ValueError, IndexError, struct.error):
                 continue
-            colours = palette(data, end + (-end % 4))
+            after = end + (-end % 4)
+            colours = palette(data, after)
+            if GREY:
+                # only images with no palette of their own, 16 greys (index 0 black)
+                if colours or data[after:after + 4] == struct.pack("<HH", 256, 0) or len(set(raw)) < 3:
+                    continue
+                colours = [v for i in range(16) for v in (min(255, i * 37),) * 3]
             if not colours or raw in seen:
                 continue
             seen.add(raw)
