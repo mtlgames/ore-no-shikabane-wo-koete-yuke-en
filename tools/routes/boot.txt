@@ -1,0 +1,5 @@
+# Cold boot: SCE, Contrail, MARS and Alfa System logos, fiction notice, title (up from about frame 3900), then Start
+# opens the title menu (five hanging scrolls).
+4500 -
+6 start
+300 -
