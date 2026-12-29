@@ -9,7 +9,19 @@ tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe -x work/disc -s work/disc.xml "
 python -X utf8 tools/oredat.py unpack work/dat
 ```
 
-One MODE2/2352 data track. The identity rebuild is phase 3 (untested).
+## Identity build (verified)
+
+`python -X utf8 tools/build.py --identity` checks the source dump, unpacks a fresh tree under `work/`, rebuilds
+ORE1/2/3 from their members and original tables, and uses mkpsxiso 2.30 with the extracted XML. The temporary
+tree is independent of `work/disc` and `work/dat`. The check compares the three archives and every byte of the
+single MODE2/2352 track, including ORE0 and all streams. The result in `build/identity/` is 271,980 sectors
+(639,696,960 bytes), SHA-1 `03a0990ca91d0734c9ed2511590d4a9f612ef9d8`. The default build uses `build/`.
+
+ORE1 has 220 entries with 201 distinct names. `BTLMOD.BIN` and `BGM26.DAT` occur nine times each and
+`CMDMOD.BIN` four times. All copies of each are identical. Unpacking checks this before sharing a file,
+and repacking writes that file at every recorded offset. ORE2 has 45 entries and ORE3 has 19.
+Keep all 16 bytes of each filename field, including nonzero data after the first NUL. Gaps and trailing
+sector padding are zero. `oredat.repack` requires each member to retain its original size.
 
 ## Files
 

@@ -9,3 +9,4 @@ One line each: the reference file it belongs in, then the fact.
 - `references/emulator-qa.md`: `emu.py` rejects `--var KEYS=...` (a driver global); give a warp script's extra-input variable another name.
 - `references/emulator-qa.md`: PCSX-Redux warps can patch code and immediates in RAM from `L.on_frame` once an overlay loads (no `--debugger`), but a pointer read as the module starts is already consumed: redirect a later record.
 - `references/platform-ps1.md`: look for developer entries in the title-menu jump table and for a module dispatcher's mode word before building warps from RAM writes.
+- `references/pipeline.md` (Identity build): check for duplicate filenames at distinct offsets and preserve bytes after the name terminator. ORE1 repeats two modules and ORE2 has nonzero name padding.
