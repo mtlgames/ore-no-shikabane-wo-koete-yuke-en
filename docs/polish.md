@@ -298,3 +298,7 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] MAIN2_00BC3C - entered and placed second - unnecessary comma in the assembled chronicle sentence - suggested EN: ` and placed second`
 - [x] MAIN2_00BC34 - entered and placed third - unnecessary comma in the assembled chronicle sentence - suggested EN: ` and placed third`
 - [x] MAIN_0132C4 - Give the children suitable names and choose their classes with their futures in mind - After the twin announcements, "give them a good name" sounds as though both children get the same name. - suggested EN: Please give each child a good name |and choose a class |with their future in mind.
+- [x] TITLE_0006A8 - Birth date in era-year, month, day order - Removing all three date labels makes the numeric order ambiguous for American players - suggested EN: %s{c06} Year %2d{c06} Month %2d{c06} Day %2d
+- [x] TITLE_0006C0 - Birth date in era-year, month, day order - The alternate display has the same ambiguity - suggested EN: %s Year %2d Month %2d Day %2d
+- [x] TITLE_0006A8 - Birth date in era-year, month, day order - Dropping the date labels makes the three numbers ambiguous for American players. - suggested EN: %s Year {c06}%2d, Month {c06}%2d, Day {c06}%2d
+- [x] TITLE_0006C0 - Birth date in era-year, month, day order - The confirmation display has the same ambiguity. - suggested EN: %s Year %2d, Month %2d, Day %2d

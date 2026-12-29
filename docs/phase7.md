@@ -48,7 +48,7 @@
     missed (`docs/re/graphics.md`, `tools/sweep4.py`);
   - item shop and medicine list: a long name runs into the price column (`Thousand-Gold C 98`);
   - battle setup (developer screen): `Halberdier` touches `Dancer`.
-- [ ] New-game summary: "Born Showa50/ 1/ 1" needs a space after the era.
+- [x] New-game birth date: a space after the era.
 - [ ] See the other new `labels` pictures on screen (sale banner, dungeon doors, records headings, winner stamps,
   tournament title, art and teacher labels, spell lettering); no warp showed them yet.
 - [ ] Graphics with no palette of their own: about 1,000 images not looked through for 4bpp lettering

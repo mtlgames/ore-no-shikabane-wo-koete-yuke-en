@@ -1642,7 +1642,7 @@
   "jp": "%s{c06}%2d年{c06}%2d月{c06}%2d日{end}",
   "max": 20,
   "kind": "text",
-  "en": "%s{c06}%2d/{c06}%2d/{c06}%2d",
+  "en": "%s {c06}%2d/{c06}%2d/{c06}%2d",
   "status": "done",
   "notes": ""
  },

@@ -13,10 +13,10 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Name entry | Not started |
+| Dialogue / story | Translated; fitting and testing in progress |
+| Menus, items, skills, system messages | Translated; fitting and testing in progress |
+| Title screen, logos, graphics with text | Mostly redrawn; testing in progress |
+| Name entry | Latin letters, done |
 | Songs, voiced lines, credits roll | Not started |
 
 There is no patch to download yet; `docs/status.md` has the current progress.
