@@ -62,7 +62,7 @@ def run(exe, text, x, right=272, args=(), left=0):
     mu.reg_write(mips.UC_MIPS_REG_SP, 0x801F0000)
     mu.reg_write(mips.UC_MIPS_REG_A0, 0x20)
     mu.reg_write(mips.UC_MIPS_REG_RA, STOP)
-    mu.emu_start(textbank.SYMBOLS["space_wrap"], STOP, count=20000)
+    mu.emu_start(textbank.SYMBOLS["panel_wrap"], STOP, count=20000)  # it hands other windows to space_wrap
     assert len(called) == 1
     assert mu.reg_read(mips.UC_MIPS_REG_PC) == STOP and mu.reg_read(mips.UC_MIPS_REG_SP) == 0x801F0000
     return "wrap" if called[0] == NEWLINE else "space"
@@ -92,11 +92,16 @@ def test_the_card_header_takes_the_family_name(exe):
 
 
 def test_the_interpreter_calls_it(exe):
-    """English letters and the space reach space_wrap (vwf.asm's dispatch), or none of this runs in the game."""
+    """English letters and the space reach the wrap (vwf.asm's dispatch), or none of this runs in the game."""
     word = lambda address: struct.unpack_from("<I", exe, address - 0x8000F800)[0]
     handlers = {word(0x80011994 + 4 * code) for code in range(0x20, 0x7F)}
     assert handlers == {0x8001EB94}
-    assert word(0x8001EB94) == 0x0C000000 | (textbank.SYMBOLS["space_wrap"] & 0x0FFFFFFF) >> 2
+    assert word(0x8001EB94) == 0x0C000000 | (textbank.SYMBOLS["panel_wrap"] & 0x0FFFFFFF) >> 2
+
+
+def test_the_status_panel_never_wraps(exe):
+    """Its two columns are placed by jumps: a space there stays a space, however long the word after it."""
+    assert run(exe, b"Counter", 200, right=210) == "space"
 
 
 def test_plain_words(exe):

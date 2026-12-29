@@ -28,7 +28,9 @@ DISC, DAT = ROOT / "work/disc", ROOT / "work/dat"
 # code and tables the hooks replace, as addresses: tools/asm/vwf.asm and tools/asm/bank.asm
 EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB94, 8), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x80017B30, 4),
             (0x8001DD34, 4), (0x8002ACF0, 8), (0x80049E6C, 35 * 32), (0x80011994 + 4 * 0x1D, 4),
-            (textbank.CARD_NAME, textbank.VARIANTS * 32), (textbank.GLYPHS + vwf.BASE, textbank.VARIANTS * 2)]
+            (textbank.CARD_NAME, textbank.VARIANTS * 32), (textbank.GLYPHS + vwf.BASE, textbank.VARIANTS * 2),
+            (0x80049E6C - textbank.STORY * 32, textbank.STORY * 32),  # panel_wrap and its glyphs' list entries
+            (textbank.GLYPHS + vwf.BASE - 2 * textbank.STORY_FIRST, 2 * textbank.STORY)]
 
 
 def allowed_exe(data):
@@ -92,6 +94,7 @@ def main():
             if key:  # the battle panel: its name row and its window's width
                 out += [(m.start(), 8) for m in re.finditer(re.escape(insert.NAME_ROW[0]), data)]
                 out += [(at, 4) for at in insert.panel_places(data)]
+                out += [(m.start(), 5) for m in re.finditer(re.escape(insert.GEAR_ROW[0]), data)]
             if key:
                 out += [(at, 4) for places in insert.item_list_places(data) for at in places]
             if key == "TITLE":  # the fire screen's title: its window and the glyph loop's start

@@ -12,14 +12,16 @@ import vwf
 
 # Immediates of window sizes the game's code holds: (module, file offset, the original instruction, the new one)
 WINDOWS = [
-    ("MAIN", 0x215D4, 0x24060070, 0x240600B0),  # home command menu: 112 -> 176 px wide
-    ("MAIN", 0x2C864, 0x24060090, 0x240600B0),  # medicine list, one column: 144 -> 176 px
+    ("MAIN", 0x215D4, 0x24060070, 0x240600B0),  # home command menu: 112 -> 176 px wide    ("MAIN", 0x2C864, 0x24060090, 0x240600B0),  # medicine list, one column: 144 -> 176 px
     ("MAIN", 0x2C83C, 0x24060120, 0x24060138),  # medicine list, two columns: 288 -> 312 px
     ("MAIN", 0x24E10, 0x240600A0, 0x24060108),  # shop's buy list: 160 -> 264 px (the price column moved)
     ("MAIN", 0x382C4, 0x24070040, 0x24070060),  # equip report, one item a line: 4 -> 6 rows
     # the status screen's header (name, gender, age): 80 -> 96 px, up to the portrait
     *((name, at, 0x24060050, 0x24060060) for name, at in
       (("MAIN", 0x3A16C), ("CMDMOD", 0x6224), ("CMDMOD2", 0x6268), ("KOSIN", 0xDD70), ("YOSHI", 0x62F4))),
+    # the status screen's lower panel, 200 -> 210 px (bank.asm's panel_wrap knows it by this width)
+    *((name, at, 0x240600C8, 0x240600D2) for name, at in
+      (("MAIN", 0x3A19C), ("CMDMOD", 0x6254), ("CMDMOD2", 0x6298), ("KOSIN", 0xDDA0), ("YOSHI", 0x6324))),
     # headers with the family name, up to "Shichihonmatsu" (82 px):
     ("KOSIN", 0x335C, 0x24060050, 0x24060080),  # family list "<clan> Clan": 80 -> 128 px
     ("YOSHI", 0x20B0, 0x24060050, 0x24060080),  # its copy at the adoption
@@ -46,6 +48,9 @@ WINDOWS = [
 # The battle panel prints a column a member (56 px apart): its name row, {y:20}<s><s>{c06}<s>, takes the narrow font
 # (code 04, in the string's padding) before the name, so that given names fit.
 NAME_ROW = (b"\x08\x20\x14\x14\x06\x14\0\0", b"\x08\x20\x14\x14\x06\x04\x14\0")
+# The status screen's gear rows, equipment and technique: the second column x 100 -> 96 ({x:NN} in 4 px units,
+# bank.asm's COLUMN), so that the longest art name fits behind the three circles of one not yet named.
+GEAR_ROW = (b"\x06\x14\x07\x19\x14", b"\x06\x14\x07\x18\x14")
 # Format strings and column jumps the code holds as data (rows with no text): (module, file offset, old, new).
 # {x:NN} is code 07, in 4 px units.
 PATCHES = [
@@ -208,15 +213,15 @@ def status_header(modules):
 
 
 def name_rows(modules):
-    old, new = NAME_ROW
-    count = 0
-    for path, data in modules.items():
-        if path.suffix == ".BIN":
-            count += data.count(old)
-            data[:] = data.replace(old, new)
-    if not count:
-        raise ValueError("no battle name row found")
-    print(f"battle name rows set narrow: {count}")
+    for (old, new), what in ((NAME_ROW, "battle name rows set narrow"), (GEAR_ROW, "gear rows' second column moved")):
+        count = 0
+        for path, data in modules.items():
+            if path.suffix == ".BIN":
+                count += data.count(old)
+                data[:] = data.replace(old, new)
+        if not count:
+            raise ValueError(f"{what}: none found")
+        print(f"{what}: {count}")
 
 
 # Its window, x centred, y 176, 216 x 48 px: 232 wide, so the fourth column holds its name too. Every copy of the

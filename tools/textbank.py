@@ -52,6 +52,8 @@ WIDE = {**{c: c + 0xFEE0 for c in range(0x21, 0x7F)}, 0x20: 0x3000}
 POOLS = ("MAIN", "TITLE")  # the modules with the random name pools
 GLYPHS = 0x80048804 - 0x8000F800 + 2 * 61  # the 16x16 font's character list, from its first kanji variant
 VARIANTS = 88
+# entries 11-24 of that list (the variants are 61-148): story kanji under bank.asm's panel_wrap
+STORY_FIRST, STORY = 50, 14
 
 
 CARD_NAME = 0x8004A2EC  # bank.asm's card_name, and the start of the converter it replaces:
@@ -186,7 +188,8 @@ def hooks(exe):
             address, _, label = line.partition(" ")
             if label.strip():  # the file ends with a lone ^Z
                 SYMBOLS[label.strip().lower()] = int(address, 16)
-    for i in range(VARIANTS):  # the kanji variants' glyphs are code now: no character may select them
+    # the kanji variants' and 14 story kanji's glyphs are code now: no character may select them
+    for i in [*range(-STORY_FIRST, -STORY_FIRST + STORY), *range(VARIANTS)]:
         at = GLYPHS + 2 * i
         if exe[at:at + 2] == b"\0\0":
             raise ValueError("glyph list shorter than expected")

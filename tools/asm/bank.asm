@@ -23,7 +23,63 @@ MODULE  equ 0x80061C90          ; module index << 4 | entry
     .word name_code
 
 .org 0x8001EB94                 ; the interpreter's English glyph (vwf.asm sends 20-7E here): wrap at spaces
-    jal space_wrap
+    jal panel_wrap
+
+; The status screen's lower panel (insert.WINDOWS: 210 px) prints two columns a row, equipment from the cursor's space
+; and techniques at x 96. It never wraps, takes the narrow font, and a name too long for its column is drawn with
+; every letter a pixel closer. This lies over story kanji of the 16x16 font (橙 .. 罠), which the English never prints.
+PANEL   equ 210
+COLUMN  equ 96
+
+.org 0x80049CAC
+.area 14 * 32, 0
+panel_wrap:
+    lw t2, 0x11B0(gp)           ; the window
+    li t0, PANEL
+    lh t5, 0x18(t2)             ; left edge
+    lh t6, 0x1C(t2)             ; right edge
+    lh t4, 0x24(t2)             ; cursor x
+    nop
+    subu t6, t6, t5
+    bne t6, t0, @@other
+    subu t1, t4, t5             ; x from the left
+    andi t3, a0, 0xFF
+    beqz t1, @@clear            ; a line's start: no segment yet
+    li t0, 0x20
+    beq t3, t0, @@inside        ; a space never wraps here; squeezed like its segment
+    li t7, COLUMN - 6
+    li t0, 3                    ; the equipment column starts after a space: 3 px narrow, 4 normal
+    beq t1, t0, @@start
+    li t0, 4
+    beq t1, t0, @@start
+    slti t0, t1, COLUMN
+    bnez t0, @@inside
+    li t0, PANEL
+    subu t7, t0, t1             ; the technique column: squeeze whenever what is left would not fit
+    blez t7, @@inside
+    nop
+    j @sw_enter
+    nop
+@@start:
+    lui t0, hi(CURSOR)
+    li t1, 1
+    j @sw_enter                 ; measure the segment as the printer measures a one-line label
+    sb t1, lo(CURSOR) + 0x51(t0)
+@@inside:
+    lui t0, hi(label_tight)
+    lw a1, lo(label_tight)(t0)
+    j 0x8001B2F4
+    nop
+@@clear:
+    lui t0, hi(label_tight)
+    sw zero, lo(label_tight)(t0)
+@@plain:
+    j 0x8001B2F4
+    move a1, zero
+@@other:
+    j space_wrap
+    nop
+.endarea
 
 .org 0x80017B30                 ; the dispatcher's module load
     jal load_hook
@@ -516,7 +572,7 @@ space_wrap:
     subu t6, t6, t5             ; the window's width
     beq t4, t5, @@plain         ; the line's start: nowhere better to go
     nop
-    j @@enter
+    j @sw_enter
     li t7, 0
 @@label:                        ; a one-line label: KOSIN's 48 px, or the tournament bracket's (GOZEN) 104 and 112
     lui t0, hi(MODULE)
@@ -538,7 +594,7 @@ space_wrap:
     lui t0, hi(CURSOR)
     li t1, 1
     sb t1, lo(CURSOR) + 0x51(t0) ; labels in the narrow font
-    j @@enter
+    j @sw_enter
     move t7, t6
 @@tightness:
     lui t0, hi(label_tight)
@@ -547,7 +603,7 @@ space_wrap:
     j 0x8001B2F4
     nop
 
-@@enter:                        ; t7 = 0: a space, else: a label's first letter, t7 its width
+@sw_enter:                      ; t7 = 0: a space, else: a label's first letter, t7 its width
     addiu sp, sp, -0x40
     sw ra, 0x3C(sp)
     sw a0, 0x38(sp)
