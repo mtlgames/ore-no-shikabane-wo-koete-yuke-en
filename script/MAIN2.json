@@ -1531,7 +1531,7 @@
   "jp": "{clear}{pause:0E}いざ{narrow}、{c1C:06}{pause:05}出{c1C:0A}{pause:30}陣∥{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "And now, |we |sortie!!",
+  "en": "Ready, |set, |sortie!!",
   "status": "done",
   "notes": ""
  },
@@ -2575,7 +2575,7 @@
   "jp": "{clear}{pause:0F}とにかくよく笑う {c1C:0B}{pause:0E}女のお子様です{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "She just never stops laughing! |It's a girl!",
+  "en": "This one just never stops laughing! |It's a girl!",
   "status": "done",
   "notes": ""
  },
@@ -2803,7 +2803,7 @@
   "jp": "{clear}{pause:0C}芯の強そうな {c1C:0C}{pause:0D}男のお子様です{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "He looks like he has real inner strength. |It's a boy!",
+  "en": "Such strength of character already! |It's a boy!",
   "status": "done",
   "notes": ""
  },
@@ -2815,7 +2815,7 @@
   "jp": "{clear}{pause:0C}男のお子様です{narrow}、{c1C:14}{pause:0C}{wide}お尻の形が{br}すっごく {c1C:25}{pause:15}かっこいいんです{br}{c1C:34}{pause:0B}やっぱ殿方は {c1C:45}{pause:0D}お尻ですよ{pause:7A}∥{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "It's a boy! |And his behind has such a |fine shape to it! |When it comes to men, |it's all about the behind, you know!!",
+  "en": "It's a boy! |And such a healthy, |sturdy one, too! |He'll grow up |to be a fine man, you know!!",
   "status": "done",
   "notes": ""
  },
@@ -2827,7 +2827,7 @@
   "jp": "{clear}{pause:0E}穏やかそうな {c1C:0A}{pause:0D}男のお子様です{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "He looks so calm and gentle. |It's a boy!",
+  "en": "So calm and gentle... |It's a boy!",
   "status": "done",
   "notes": ""
  },
@@ -2887,7 +2887,7 @@
   "jp": "{clear}{pause:0D}利発そうな {c1C:0B}{pause:0D}男のお子様ですよ{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "He looks as bright as a button. |It's a boy!",
+  "en": "Bright as a button, this one! |It's a boy!",
   "status": "done",
   "notes": ""
  },
@@ -2899,7 +2899,7 @@
   "jp": "{clear}{pause:0B}勇敢そうな {c1C:0C}{pause:0C}男のお子様です{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "He looks like a brave one. |It's a boy!",
+  "en": "A brave little one, by the looks of it! |It's a boy!",
   "status": "done",
   "notes": ""
  },
@@ -10063,7 +10063,7 @@
   "jp": "五条橋の下で{br}猫を拾いました{narrow}。{br}{wide}「{kata}ワン！」{hira}って{br}鳴くから名前は{br}「{kata}チュー太」{hira}と{br}つけました{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "I found a cat under Gojo Bridge. It goes \"Woof!\" so I named it \"Squeaky\".",
+  "en": "I found a cat under Gojo Bridge. It goes \"Woof!\" so I named it \"Squeaky.\"",
   "status": "done",
   "notes": ""
  },
@@ -10255,7 +10255,7 @@
   "jp": "北観音太夫って{br}私の{kata}ニセモノ{narrow}。{br}{hira}{wide}いつもあぐらを{br}かいて{narrow}、鼻{wide}を{br}ほじって食べ{sj}…{br}噂ですけどね{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "Kita Kannon Dayu's a cheap copy of me. Sits cross-legged, picks her nose and eats it... So I hear.",
+  "en": "Kita Kannon Dayu's a cheap copy of me. Sits cross-legged, picks her nose and eats what she finds... So I hear.",
   "status": "done",
   "notes": ""
  },
@@ -11633,7 +11633,7 @@
   "jp": "、第{sj}３位{end}",
   "max": 7,
   "kind": "text",
-  "en": ", 3rd place",
+  "en": ", and placed third",
   "status": "done",
   "notes": ""
  },
@@ -11645,7 +11645,7 @@
   "jp": "、準優勝{end}",
   "max": 7,
   "kind": "text",
-  "en": ", runner-up",
+  "en": ", and placed second",
   "status": "done",
   "notes": ""
  },
@@ -11657,7 +11657,7 @@
   "jp": "、優勝{end}",
   "max": 5,
   "kind": "text",
-  "en": ", champion",
+  "en": ", and won",
   "status": "done",
   "notes": ""
  },

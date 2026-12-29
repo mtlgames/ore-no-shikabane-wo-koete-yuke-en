@@ -2751,7 +2751,7 @@
   "jp": "実録%s戦史{end}",
   "max": 10,
   "kind": "text",
-  "en": "True %s War History",
+  "en": "A True Account of the %s Wars",
   "status": "done",
   "notes": ""
  },

@@ -37,7 +37,10 @@ SCPS_100_004BB8	97	item name cell: widen the column where there is room, else sc
 SCPS_100_0514CC	89	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 GOZEN_0651EC	118	tournament team name: widen the cell or let the name run past its Japanese width
 GOZEN_0650E0	126	tournament team name: widen the cell or let the name run past its Japanese width
-SCPS_100_0033E4	95	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
+SCPS_100_0033E4	122	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
+SCPS_100_003978	104	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
+SCPS_100_003648	110	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
+SCPS_100_003F04	105	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 SCPS_100_005EF4	96	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 SCPS_100_00550C	112	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 INFO_00020C	67	record value on the clan records page: start it 3 px further left

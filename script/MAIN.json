@@ -5312,7 +5312,7 @@
   "jp": "{clear}{pause:E0}{color:07}⑤{pop}と{color:05}⑥{pop}の属性が高い 鬼や妖怪が{br}やや多いようです{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "There seem to be slightly more oni and monsters with high {color:07}Water{pop} and {color:05}Air{pop} elements here.",
+  "en": "Quite a few of the oni and monsters here seem to be strong in {color:07}Water{pop} and {color:05}Air{pop}.",
   "status": "done",
   "notes": ""
  },
@@ -5408,7 +5408,7 @@
   "jp": "{clear}{pause:E0}{color:03}⑦{pop}と{color:01}④{pop}の属性が高い 鬼や妖怪が{br}やや多いようです{wait}{end}",
   "max": 43,
   "kind": "text",
-  "en": "There seem to be slightly more oni and monsters with high {color:03}Earth{pop} and {color:01}Fire{pop} elements here.",
+  "en": "Quite a few of the oni and monsters here seem to be strong in {color:03}Earth{pop} and {color:01}Fire{pop}.",
   "status": "done",
   "notes": ""
  },
@@ -32483,7 +32483,7 @@
   "jp": "{clear}{pause:0E}いざ{narrow}、{c1C:06}{pause:05}出{c1C:0A}{pause:30}陣∥{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "And now, |we |sortie!!",
+  "en": "Ready, |set, |sortie!!",
   "status": "done",
   "notes": ""
  },
@@ -33527,7 +33527,7 @@
   "jp": "{clear}{pause:0F}とにかくよく笑う {c1C:0B}{pause:0E}女のお子様です{wait}{end}",
   "max": 28,
   "kind": "text",
-  "en": "She just never stops laughing! |It's a girl!",
+  "en": "This one just never stops laughing! |It's a girl!",
   "status": "done",
   "notes": ""
  },
@@ -33755,7 +33755,7 @@
   "jp": "{clear}{pause:0C}芯の強そうな {c1C:0C}{pause:0D}男のお子様です{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "He looks like he has real inner strength. |It's a boy!",
+  "en": "Such strength of character already! |It's a boy!",
   "status": "done",
   "notes": ""
  },
@@ -33767,7 +33767,7 @@
   "jp": "{clear}{pause:0C}男のお子様です{narrow}、{c1C:14}{pause:0C}{wide}お尻の形が{br}すっごく {c1C:25}{pause:15}かっこいいんです{br}{c1C:34}{pause:0B}やっぱ殿方は {c1C:45}{pause:0D}お尻ですよ{pause:7A}∥{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "It's a boy! |And his behind has such a |fine shape to it! |When it comes to men, |it's all about the behind, you know!!",
+  "en": "It's a boy! |And such a healthy, |sturdy one, too! |He'll grow up |to be a fine man, you know!!",
   "status": "done",
   "notes": ""
  },
@@ -33779,7 +33779,7 @@
   "jp": "{clear}{pause:0E}穏やかそうな {c1C:0A}{pause:0D}男のお子様です{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "He looks so calm and gentle. |It's a boy!",
+  "en": "So calm and gentle... |It's a boy!",
   "status": "done",
   "notes": ""
  },
@@ -33839,7 +33839,7 @@
   "jp": "{clear}{pause:0D}利発そうな {c1C:0B}{pause:0D}男のお子様ですよ{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "He looks as bright as a button. |It's a boy!",
+  "en": "Bright as a button, this one! |It's a boy!",
   "status": "done",
   "notes": ""
  },
@@ -33851,7 +33851,7 @@
   "jp": "{clear}{pause:0B}勇敢そうな {c1C:0C}{pause:0C}男のお子様です{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "He looks like a brave one. |It's a boy!",
+  "en": "A brave little one, by the looks of it! |It's a boy!",
   "status": "done",
   "notes": ""
  },
@@ -36467,7 +36467,7 @@
   "jp": "{clear}{pause:E0}では {c14}様には{br}自習して いだだきます{kata}ネ！{wait}{end}",
   "max": 29,
   "kind": "text",
-  "en": "Then we'll have <s>-sama study alone, okay?",
+  "en": "Then we'll put <s>-sama on Self-Study, okay?",
   "status": "done",
   "notes": ""
  },
@@ -36479,7 +36479,7 @@
   "jp": "{clear}{pause:E0}{c14}様は自習に変更！ {c14}様は{br}{c14}様の ご指導をなさるのです{kata}ネ？{br}{c14}{end}",
   "max": 45,
   "kind": "text",
-  "en": "<s>-sama switches to studying alone! And <s>-sama will be giving <s>-sama lessons, right? <s>",
+  "en": "It's Self-Study for <s>-sama! And <s>-sama will be giving <s>-sama lessons, right? <s>",
   "status": "done",
   "notes": ""
  },

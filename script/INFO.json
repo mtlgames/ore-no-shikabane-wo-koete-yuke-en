@@ -1481,7 +1481,7 @@
   "jp": "五条橋の下で{br}猫を拾いました{narrow}。{br}{wide}「{kata}ワン！」{hira}って{br}鳴くから名前は{br}「{kata}チュー太」{hira}と{br}つけました{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "I found a cat under Gojo Bridge. It goes \"Woof!\" so I named it \"Squeaky\".",
+  "en": "I found a cat under Gojo Bridge. It goes \"Woof!\" so I named it \"Squeaky.\"",
   "status": "done",
   "notes": ""
  },
@@ -1673,7 +1673,7 @@
   "jp": "北観音太夫って{br}私の{kata}ニセモノ{narrow}。{br}{hira}{wide}いつもあぐらを{br}かいて{narrow}、鼻{wide}を{br}ほじって食べ{sj}…{br}噂ですけどね{narrow}。{end}",
   "max": 63,
   "kind": "text",
-  "en": "Kita Kannon Dayu's a cheap copy of me. Sits cross-legged, picks her nose and eats it... So I hear.",
+  "en": "Kita Kannon Dayu's a cheap copy of me. Sits cross-legged, picks her nose and eats what she finds... So I hear.",
   "status": "done",
   "notes": ""
  },

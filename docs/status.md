@@ -24,9 +24,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   then the other layouts. God list heading and the sound setting are fixed.
   All 56 warps and a save then load pass on the English disc; `tools/writes.py` is clean. A passing warp only says
   the scene was reached: look at the proof shots.
-- **Polish:** the last review rounds left 72 unticked Minor lines in `docs/polish.md`. Settle them once, near the end of
-  phase 7: turn down matters of taste, because each changed line costs another review round, which adds new ones.
-  Ticking without a text change ends the loop. After changing a movie caption run `tools/captions.py pace`.
+- **Polish:** closed on 2026-12-29: real faults fixed, the rest ticked unchanged, all 31 chapters pass on the present
+  text, phase 6's check and `tools/writes.py` pass. If a later text change makes `review.py verdicts` add lines, tick
+  them without changing the text (no suffix on the line, or the next run adds it again) unless one is a real fault.
+  After changing a movie caption run `tools/captions.py pace`.
+- **Warps:** all 56 and a save then load passed on 2026-12-29, before the polish edits (text only). The proof shots in
+  `work/states/` have not been looked through again since.
 - **Traps:** a boot crash at `pc 80000098` came from writing English over an EXE word that is a variable
   (`textbank.NOT_TEXT`). `tools/debug/heap.lua` measures the room a bank has. Emulator runs can starve (exit 124)
   when other agents load the machine: rerun with `--timeout 1500`.

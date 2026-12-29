@@ -1095,7 +1095,7 @@
   "jp": "{clear}{narrow}すろっと１{wide}に 氏神様をお送りできる{br}{narrow}げーむでーた{wide}がある {narrow}めもりーかーど{wide}を{br}差してくださいませ{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "In Slot 1, please insert a Memory Card with game data that has a clan god to send",
+  "en": "In Slot 1, please insert a Memory Card with the game data of a clan that can send a clan god",
   "status": "done",
   "notes": ""
  },
@@ -1107,7 +1107,7 @@
   "jp": "{clear}{narrow}すろっと２{wide}に 氏神様をお迎えできる{br}{narrow}げーむでーた{wide}がある {narrow}めもりーかーど{wide}を{br}差してくださいませ{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "In Slot 2, please insert a Memory Card with game data that can welcome a clan god",
+  "en": "In Slot 2, please insert a Memory Card with the game data of a clan that can welcome a clan god",
   "status": "done",
   "notes": ""
  },

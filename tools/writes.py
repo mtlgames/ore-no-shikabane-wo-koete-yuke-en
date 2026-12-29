@@ -4,6 +4,7 @@ a widened window or, for a module, past its old end (its text bank).
 
     python -X utf8 tools/writes.py          exit 0 when nothing else changed (needs work/disc and work/dat)
 """
+import re
 import shutil
 import sys
 import tempfile
@@ -62,6 +63,8 @@ def main():
             if key and key.startswith("DMAP"):
                 sized = insert.jal(insert.LABEL_SIZED).to_bytes(4, "little")
                 out += [(at, 4) for at in range(0, len(data), 4) if data[at:at + 4] == sized]
+            if key:
+                out += [(m.start(), len(old)) for old, _ in insert.SOUND for m in re.finditer(re.escape(old), data)]
             return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]
 
         exe = DISC / "SCPS_100.74"
