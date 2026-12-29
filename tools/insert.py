@@ -1,6 +1,7 @@
 """The English build's edits to a fresh disc tree: proportional font, script, redrawn pictures, window sizes."""
 from struct import pack_into, unpack_from
 
+import creditroll
 import gfx_faces
 import nameentry
 import pilot
@@ -232,6 +233,7 @@ def stage(exe, dat):
     item_lists(modules, textbank.SYMBOLS)
     status_header(modules)
     captions(modules, textbank.SYMBOLS)
+    creditroll.place(modules)
     nameentry.patch(modules, textbank.SYMBOLS)
     faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives
     faces.write_bytes(gfx_faces.patched(faces.read_bytes()))

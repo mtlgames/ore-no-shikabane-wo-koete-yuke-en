@@ -27,7 +27,8 @@
   (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
   longer wraps them or fails on their width, so each needs looking at on screen.
 - [ ] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets.
-- [ ] Credits roll: draw sizes and positions in `END.BIN`, then the `credits` pictures into the build.
+- [x] Credits roll: the `credits` strips are in the build (`tools/creditroll.py`; drawn at half width, which the game
+  doubles) and the whole roll was watched on the `credits` warp.
 - [x] Print plates (`gfx_faces.patched`) into the build.
 - [ ] Redraw borders: `rectcover.py --new` over the redraws, exceptions written down.
 - [ ] Look on screen: button glyph space on Status and Switch, tournament title, title-menu labels.

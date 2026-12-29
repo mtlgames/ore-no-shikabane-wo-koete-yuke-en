@@ -1,15 +1,17 @@
 """Credit roll strips: white condensed text on index 0, one shared baseline (gfx.py calls draw()).
 
-The originals are index = brightness masks which the game tints. A strip keeps its width when the text can be squeezed
-into it down to MIN_SQUEEZE, else it grows to the next multiple of 8: phase 7 has to size and place those from the image.
-Roles are left aligned (`l` in the table), names centred.
+The originals are index = brightness masks which the game tints and draws at twice their width, so the text is drawn
+at half its width. A strip keeps its width when the text fits it (MIN_SQUEEZE: all names at one width), else it grows to
+the next multiple of 8 (the roll places it from the image; tools/creditroll.py). Roles are left aligned (`l` in the
+table), names centred.
 """
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 import gfx
 
-SIZE, BASELINE, MIN_SQUEEZE, LEVELS = 15, 14, 0.8, 5
+SIZE, BASELINE, MIN_SQUEEZE, LEVELS, STRETCH = 17, 14, 1, 5, 2
+GAMMA = 0.6  # brightens the thin strokes that halving the width leaves grey
 
 
 def line(text, size):
@@ -17,7 +19,8 @@ def line(text, size):
     mask = Image.new("L", (int(face.getlength(text)) + 4, size * 2))
     ImageDraw.Draw(mask).text((2, size), text, font=face, fill=255, anchor="ls")
     box = mask.getbbox()
-    return mask.crop((box[0], 0, box[2], mask.height))  # baseline stays at y = size
+    mask = mask.crop((box[0], 0, box[2], mask.height))  # baseline stays at y = size
+    return mask.resize(((mask.width + 1) // STRETCH, mask.height), Image.BOX)
 
 
 def draw(name, image, rows):
@@ -39,7 +42,7 @@ def draw(name, image, rows):
         x = 1 if row["align"] == "l" else (width - m.width) // 2
         y = i * pitch + base - size
         out.paste(m, (x, y), m)
-    steps = np.round(np.asarray(out, float) / 255 * LEVELS) / LEVELS  # few grey levels: half the compressed size
+    steps = np.round((np.asarray(out, float) / 255) ** GAMMA * LEVELS) / LEVELS  # few grey levels: half the compressed size
     pixels = steps * (top if top < 32 else 255)
     result = Image.fromarray(np.round(pixels).astype(np.uint8), "P")
     result.putpalette(image.getpalette())
