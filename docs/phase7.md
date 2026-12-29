@@ -36,7 +36,11 @@
 - [ ] Stat panels: columns and header grids moved for word labels. The status screen is done; the other `panel` rows
   (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
   longer wraps them or fails on their width, so each needs looking at on screen.
-- [ ] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets.
+- [ ] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets. Done: the god
+  list (`KOSIN`, seen; `YOSHI`'s copy, unseen): names in the narrow font, cost column at `x:20`, windows 184 px.
+  `MAIN_00DD44` needs nothing more (the battle panel's narrow names fit 56 px).
+  Open: the status screen's techniques (104 px; a long filled name is about 130 narrow), the family photo title, the
+  location box's right edge for the longest name (216 px).
 - [x] Credits roll: the `credits` strips are in the build (`tools/creditroll.py`; drawn at half width, which the game
   doubles) and the whole roll was watched on the `credits` warp.
 - [x] Print plates (`gfx_faces.patched`) into the build.
@@ -46,7 +50,9 @@
 - [ ] Look on screen: tournament title, title-menu labels (button glyph space on Status and Switch: seen, fine).
 - [x] Writes outside the allowed ranges: `tools/writes.py` (in the phase check). It found text written into
   `DUEL.DAT`, `GOZEN.DAT` and `OPEN.DAT`, which had also pointed those modules' banks at the wrong place.
-- [ ] Remaining kana in the compact alphabet on screen (rows with no `en`): they now draw as small letters.
+- [x] Remaining kana in the compact alphabet on screen (rows with no `en`): none reachable. The shown rows without
+  `en` are 271 of `TITLE`'s kanji search (the Latin keyboard's code lies over it, as for `MAIN`'s rows in
+  `keep_jp.txt`) and one stale EXE copy (`SCPS_100_0BDC30`).
 - [ ] Look through every warp of the English build (`work/states/` proof shots) for garbled or cut text. All 56
   were looked through again on 2026-12-29 after the polish edits; the open faults below are all they showed, besides
   the Japanese credits roll (its own box). Seen, each to fix:

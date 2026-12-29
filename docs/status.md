@@ -45,6 +45,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   widths mostly done (`docs/phase7.md` has what is left); long names are tested with `tools/debug/longnames.py`, which
   plants them in RAM through `warp.lua`'s `POKE`. All 56 warps, `writes.py`, tests and phase 6's check pass; the warp
   shots were looked through (nothing new). `MAIN_017D94` is a developer info screen.
+- **Latest (2026-12-30, unattended):** god list widened (narrow names, cost column moved, 184 px; `YOSHI`'s copy
+  unseen); the no-English-rows box closed; all 56 warps passed on the build before the god list change. A story-chapter
+  review was rerun after its two header rows and one wording changed. Findings on the values box: item names run to
+  153 px against the 72 reserved for `<s>`, and about 2,700 rows take a run-time string, so it needs a run-time wrap or
+  a per-row check of what each `<s>` can be.
 - **Next:** the open boxes of `docs/phase7.md`: the rest of name widths, stat panels, wider cells, then the rest.
   `OPEN`'s movie after name entry has not been seen.
   A passing warp only says the scene was reached: look at the proof shots. `work/qa/p7/jp/` holds the Japanese

@@ -33,6 +33,9 @@ WINDOWS = [
     # lost its last letter and coded names their end. The copy's buffer holds 10 bytes.
     ("KOSIN", 0x1EEC, 0x28420005, 0x28420007),
     ("KOSIN", 0x2B74, 0x24060050, 0x24060070),  # family tree "To <name>" box: 80 -> 112 px
+    # god list (header and list), 176 -> 184 px: the cost and element columns moved right (PATCHES)
+    *(("KOSIN", at, 0x240600B0, 0x240600B8) for at in (0x3AA0, 0x3ADC)),
+    *(("YOSHI", at, 0x240600B0, 0x240600B8) for at in (0x3700, 0x3734)),
 ]
 # The battle panel prints a column a member (56 px apart): its name row, {y:20}<s><s>{c06}<s>, takes the narrow font
 # (code 04, in the string's padding) before the name, so that given names fit.
@@ -53,6 +56,10 @@ PATCHES = [
     ("KOSIN", 0x3A8, b"\x14\0\0\0", b"\x04\x14\0\0"),
     # the "！" appended to each name there: a full-width glyph starts on a 4 px word and cuts the letter before it
     ("MAIN", 0x17294, b"\x81\x49\0", b"!\0\0"),
+    # god list rows: the narrow font (code 04) from the name on, and the cost column x 112 -> 128, past the longest
+    # names filled into "Tajikaranushi %s" (124 px)
+    ("KOSIN", 0x78C, b"\x20\x14\x06\x14\x07\x1c\x04\x13\x05", b"\x20\x14\x06\x04\x14\x07\x20\x13\x05"),
+    ("YOSHI", 0x13F0, b"\x0e\x0d\x06\x14\x07\x1c\x04\x13\x05", b"\x0e\x0d\x06\x04\x14\x07\x20\x13\x05"),
 ]
 # The same header's format, a data row: name, column 16, gender. "Male" does not fit after column 16: the row takes the
 # narrow font (code 04, one byte of the padding after it) and column 15, past the longest names.
