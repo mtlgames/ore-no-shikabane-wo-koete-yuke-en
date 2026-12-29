@@ -1,0 +1,38 @@
+# Debug tool: module dispatcher, warps, developer screens
+
+## Module dispatcher (verified: 56 scenes warp from a cold boot)
+
+- The word at `0x80061C90` (`gp+0x1258`) is `module index << 4 | entry`. The loop at EXE `0x80017B04` loads the
+  module named in the table at `0x80047F3C`, then calls its first word. A module picks the next one by writing this
+  word and returning.
+- Indexes: 0 TITLE, 1 FIELD, 2 GOZEN, 3 MAIN, 4 BTL, 5 TOWN, 6 INFO, 7 OPEN, 8 KOSIN, 9-17 DMAP1-9, 18 DMAP0,
+  19 YOSHI, 20 DINTER, 21 MAIN2, 22 END, 23 DUEL.
+- The scene names and their values are the `SCENES` table in `tools/debug/warp.lua`.
+- Black on a fresh game, so not listed: `0x120`/`0x121` (DMAP0), `0x150`, `0x154`, `0x170`/`0x171` (DUEL; `0x170`
+  made the emulator exit 2 once).
+
+## How a warp starts (verified)
+
+`TITLE.BIN` entry 0 of the title-menu jump table (`0x800B7CBC`) is the new game: it initialises the family, then
+`addiu v1, zero, 0x30` / `sw v1, 0x1c90` at `0x800BD980`. `warp.lua` patches in RAM, after `TITLE.BIN` loads:
+
+- `0x800BD854` (the title-menu call) becomes `j 0x800BD8F0`, so Start goes straight to the new game;
+- the `0x30` immediate becomes the wanted value;
+- `0x800BD914` (name and gender questions; default names are used) and `0x800BD944` (the opening dream) become `nop`.
+
+No debugger is needed. A warp is ready about 5,235 frames after boot (~20 s of wall time).
+
+## String viewer (verified: scene `viewer`)
+
+`--var "SCENE='viewer'" --var "VIEW='FILE:OFFSET,...'"` redirects the home intro's message pointers (12-byte records
+from `0x8016A3A8` in `MAIN.BIN`, over 80 of them) to copies of the strings at `0x801D4000`, one page per record.
+A `{wait}` (`09`) ends a message, so strings are split there. One circle press shows the next page; add presses with
+`--var "PRESS='6 circle;250 -;...'"`. `0x801E0000` and up is the game's heap.
+
+## Developer screens left in the game
+
+| What | Where | State |
+|---|---|---|
+| Battle setup | dispatcher `0x40` (`BTL.BIN` entry 0): edit the party, level it, then cross opens the encounter list: enemy groups per dungeon, named bosses, tournament, demo battle | verified: scenes `battle_*` |
+| New game with no menu | title jump-table entry 0 | verified (the warp uses it) |
+| `DEBUG MENU` (print, VRAM view, battle debug, sound check, flag check) | function `0x800E7A58` in `MAIN.BIN`, reached through `0x800E8C90` when bit 0 of `0x80061C94` is set and a pad button is held on the screen at `0x800E7514` | read from the disassembly only |

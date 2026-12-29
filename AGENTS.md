@@ -8,7 +8,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py` -> `build/oreshika_en.bin` + `.cue` (written in phase 3; it must call `tools/check_rom.py` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/oreshika_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu; original disc: `"rom/Ore no Shikabane wo Koete Yuke (Japan).cue"`)
-- Warp:     `python -X utf8 tools/skill.py emu.py build/oreshika_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 900 --sheet` (written in phase 2; scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/skill.py emu.py build/oreshika_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 6600 --sheet` (scenes and frames: `tools/debug/scenes.tsv`; never ask the user to play to a scene; `docs/re/debug.md`)
+- Scenes:   `python -X utf8 tools/debug/check_debug.py [build/oreshika_en.cue]` (every scene from a cold boot plus a save load; ~5 min)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
