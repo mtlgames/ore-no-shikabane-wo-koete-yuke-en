@@ -3,6 +3,8 @@
 One line each: the reference file it belongs in, then the fact.
 
 - `references/platform-ps1.md`: a name field too short for romaji can hold one byte per syllable behind a marker code; give the syllable bytes their own range (80-FF), because games append text straight to a name and the decoder must stop there.
+- `references/platform-ps1.md`: before writing a second font over a game font's unused-looking slots, search for a "draw glyph NN" code. Here three slots were small kanji for ages (years, months) and three were arrows.
+- `references/translation.md` (Translator form): a marker shown only in the source view (our " / " line break) gets copied into the English of layout rows; make the composer treat it as the break, or lint it.
 - `references/emulator-qa.md`: warps that skip name entry show the developers' hard-coded default names, so test names with a real new game.
 
 - `references/platform-ps1.md`: when most strings outgrow their slots, leave a call code in each slot (the interpreter already nests strings for name inserts) and put the text in a per-overlay bank taken off the top of the data heap; no pointer has to be found.

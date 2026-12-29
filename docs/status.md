@@ -30,11 +30,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   "Done" on the entry screen).
 - **Latin name entry (done):** 123 / ABC / abc pages in `TITLE` and `MAIN` (`docs/re/english.md` §Name entry). To test
   `MAIN`'s copy: make a `home` warp state, then `emu.py --debugger --state-in` with `tools/debug/entry.lua`.
-- **Next:** name widths (surname window, family tree, member lists with `Shichihonmatsu`), then the faults seen on
-  screen (last box in `docs/phase7.md`: storehouse columns, status screen, where a new game's status page shows a
-  clipped `le` and no name, clan god names) and the other layouts.
-  All 56 warps and a save then load pass on the English disc; `tools/writes.py` is clean. A passing warp only says
-  the scene was reached: look at the proof shots.
+- **Done in the latest session:** the status screen is right (header, ages, aptitude list; details in the last box
+  of `docs/phase7.md`). All 56 warps and a save then load passed before that fix, and every proof shot was looked
+  through; `tools/check.py`, `tools/writes.py` and the build pass after it.
+- **Next:** storehouse and travel bag columns (names up to 147 px in cells of about 80: two columns or scrolling),
+  the medicine and item shop price column, the credits roll, name widths, then the other layouts and panels.
+  A passing warp only says the scene was reached: look at the proof shots. `work/qa/p7/jp/` holds the Japanese
+  disc's shots of the family, items, shop and restore menus to compare.
+- **Guess, unconfirmed:** `氏神７` in the god list is the developers' default data that only warps load (the strings
+  sit with their names, `SCPS_100_0A9450..0A94CC`, and no code outside the stale copies was found referring to them).
+  Check a real new game's god list before acting on it.
 - **Polish:** closed on 2026-12-29: real faults fixed, the rest ticked unchanged, all 31 chapters pass on the present
   text, phase 6's check and `tools/writes.py` pass. If a later text change makes `review.py verdicts` add lines, tick
   them without changing the text (no suffix on the line, or the next run adds it again) unless one is a real fault.

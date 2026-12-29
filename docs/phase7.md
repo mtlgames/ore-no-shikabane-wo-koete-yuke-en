@@ -20,7 +20,9 @@
   (long surname, Delete, Auto, intro) and in `MAIN`'s copy.
 - [ ] Check the warps' default family (桝田, 省治, ...): the developer's names, hard-coded, not from the pools.
 - [ ] Values filled in at run time that push a line past its window.
-- [ ] Stat panels: columns and header grids moved for word labels.
+- [ ] Stat panels: columns and header grids moved for word labels. The status screen is done; the other `panel` rows
+  (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
+  longer wraps them or fails on their width, so each needs looking at on screen.
 - [ ] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets.
 - [ ] Credits roll: draw sizes and positions in `END.BIN`, then the `credits` pictures into the build.
 - [x] Print plates (`gfx_faces.patched`) into the build.
@@ -29,8 +31,9 @@
 - [x] Writes outside the allowed ranges: `tools/writes.py` (in the phase check). It found text written into
   `DUEL.DAT`, `GOZEN.DAT` and `OPEN.DAT`, which had also pointed those modules' banks at the wrong place.
 - [ ] Remaining kana in the compact alphabet on screen (rows with no `en`): they now draw as small letters.
-- [ ] Look through every warp of the English build (`work/states/` proof shots) for garbled or cut text. Seen on
-  2026-12-29, each to fix:
+- [ ] Look through every warp of the English build (`work/states/` proof shots) for garbled or cut text. All 56
+  were looked through again on 2026-12-29 after the polish edits; the open faults below are all they showed, besides
+  the Japanese credits roll (its own box). Seen, each to fix:
   - (fixed, all ten dungeon warps seen) dungeon location box: it was sized by `strlen` of the stub, or by the
     Japanese byte count in the code (`insert.MEASURED`, `insert.relabel`, `bank.asm`'s `measure`). The same measure
     now sizes the pop-ups at MAIN `800E98F8`, TITLE `800C35E0`, MAIN2 `800C75A4`: no warp shows those yet;
@@ -42,7 +45,9 @@
     copy and the field size). `Clan God 7` is 10 bytes, the Japanese 6;
   - storehouse and travel bag: item names overlap in the three columns;
   - (fixed, seen) settings: the sound value `モノラル` (`insert.SOUND`, a table the extractor misses);
-  - status: `素質`, `状態` headings and a clipped line (`le`) above the class;
+  - (fixed, seen) status screen: the header's name and gender (window 96 px, narrow row: `insert.HEADER`), the age's
+    units (code `16 80-82`, `vwf.signs`), and the aptitude list (panel rows were re-wrapped and printed the view's
+    `/`: `engtext.layout`). The dungeon, `KOSIN` and `YOSHI` copies of this screen have the same patch, unseen;
   - (fixed, seen) dungeon month dial: Roman numerals (`gfx/labels.tsv`);
   - (fixed, seen) title menu scrolls, family tree banner, status screen headings: 4bpp pictures the phase-6 survey
     missed (`docs/re/graphics.md`, `tools/sweep4.py`);
