@@ -31,7 +31,7 @@
   "jp": "{clear}{pause:E0}まずは{narrow}すろっと１{wide}の {narrow}ろーど{wide}からです{narrow}、{br}めもりーかーど{wide}に さわらないように{br}しばし ご歓談くださいませ{wait}{end}",
   "max": 62,
   "kind": "text",
-  "en": "First, I shall load the data from Slot 1. Please refrain from touching the Memory Card and mingle among yourselves.",
+  "en": "First, I shall load the data from Slot 1. Please leave the Memory Card untouched and enjoy a little conversation among yourselves.",
   "status": "done",
   "notes": ""
  },
@@ -377,7 +377,7 @@
   "jp": "{clear}{narrow}すろっと１{wide}に 養子を出す{br}ご家族の {narrow}げーむでーた{wide}がある{br}{narrow}めもりーかーど{wide}を 差してください{wait}{end}",
   "max": 58,
   "kind": "text",
-  "en": "In Slot 1, please insert the Memory Card with the game data of the family giving up a child for adoption",
+  "en": "In Slot 1, please insert the Memory Card with the game data of the family sending someone off for adoption",
   "status": "done",
   "notes": ""
  },
@@ -557,7 +557,7 @@
   "jp": "{clear}{pause:E0}だって{kata}ズル{hira}する人{narrow}、多{wide}い{kata}ン{hira}だもん{sj}…{br}てことで{kata}ェ{narrow}、趣旨{hira}{wide}をご理解のうえ{br}ご了承くださいませ{wait}{end}",
   "max": 65,
   "kind": "text",
-  "en": "Because sooo many people cheat, you know... Sooo, we kindly ask for your understanding and cooperation.",
+  "en": "But so many people cheat, you know... Sooo, we humbly ask for your understanding and cooperation.",
   "status": "done",
   "notes": ""
  },
@@ -905,7 +905,7 @@
   "jp": "{clear}{pause:E0}たとえば日本中にある 八幡様！{br}大分の辛嶋さん{kata}チ{hira}の 総本宮を除く{br}１０万社は {kata}ナント{hira}すべて分社！{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "Take the Hachiman-sama shrines all over Japan! Apart from the head shrine at the Karashima place in Oita, all 100,000 are branch shrines!",
+  "en": "Take the Hachiman-sama shrines all over Japan! Apart from the head shrine at Karashima-san's place in Oita, all 100,000 are branch shrines!",
   "status": "done",
   "notes": ""
  },
@@ -1395,8 +1395,8 @@
   "jp": "{c14}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{end}",
   "max": 73,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop} / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop} / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1479,8 +1479,8 @@
   "jp": "{clear}　{br}③─{narrow}{c13:04}／{c13:03}　②─{narrow}{c13:04}／{c13:03}{br}│┌{narrow}{c13:08}　┬┤{narrow}{c14}{c13:08}{pop}{br}┐┘{narrow}{c13:08}　┴①{narrow}{c13:08}{br}└├{narrow}{c13:08}　┼━{narrow}{c13:08}{end}",
   "max": 74,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " \\nHP <n:4>/<n:3> MP <n:4>/<n:3>\\nAttack <n:8> Vigor <s><n:8>{pop}\\nDefense <n:8> Loyalty <n:8>\\nSpeed <n:8> Glory <n:8>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1503,8 +1503,8 @@
   "jp": "{clear}　　　　① 　　② 　　③{br}　　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}{br}{wide}　　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}{br}{wide}　　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}{br}{wide}　　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}{end}",
   "max": 136,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "    Heart   Mind   Body\\n  {color:01}Fire{pop}<n:4> {color:01}Fire{pop}<n:4> {color:01}Fire{pop}<n:4>\\n  {color:07}Water{pop}<n:4> {color:07}Water{pop}<n:4> {color:07}Water{pop}<n:4>\\n  {color:05}Air{pop}<n:4> {color:05}Air{pop}<n:4> {color:05}Air{pop}<n:4>\\n  {color:03}Earth{pop}<n:4> {color:03}Earth{pop}<n:4> {color:03}Earth{pop}<n:4>",
+  "status": "done",
   "notes": ""
  },
  {

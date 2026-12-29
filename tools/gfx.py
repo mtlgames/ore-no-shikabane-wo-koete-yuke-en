@@ -172,7 +172,7 @@ def text_mask(text, font, size, xscale, stroke, gap=0):
             continue
         face = ImageFont.truetype(str(ROOT / "fonts" / FONTS[font]), size)
         ascent, descent = face.getmetrics()
-        m = Image.new("L", (int(face.getlength(line)) + 4, ascent + descent), 0)
+        m = Image.new("L", (int(face.getlength(line)) + 4 + size, ascent + descent), 0)  # the last glyph may overhang
         ImageDraw.Draw(m).text((2, 0), line, font=face, fill=255)
         box = m.getbbox() or (0, 0, 1, 1)
         m = m.crop((box[0], 0, box[2], m.height))
@@ -330,7 +330,7 @@ def compare(group, out, names=()):
 
 
 def check(groups=()):
-    bad, sizes, waived = [], [0, 0], keep()
+    bad, sizes, pool, waived = [], [0, 0], [0, 0], keep()
     for row in manifest(groups):
         label = f"{row['group']}/{row['name']}"
         if row["name"] in waived:
@@ -355,8 +355,13 @@ def check(groups=()):
         room = decode(data, row["offset"])[3] - row["offset"]
         sizes[0] += len(packed)
         sizes[1] += room
-        if len(packed) > room:
+        if row["group"] == "credits":  # one run of images behind an offset table: only the total has to fit
+            pool[0] += len(packed)
+            pool[1] += room
+        elif len(packed) > room:
             bad.append(f"{label}: {len(packed)} bytes compressed, the original has {room}")
+    if pool[0] > pool[1]:
+        bad.append(f"credits: {pool[0]} bytes compressed, the originals have {pool[1]}")
     print(f"{len(manifest(groups))} images, {len(bad)} problems, {sizes[0]} of {sizes[1]} bytes")
     print("\n".join(bad[:120]))
     return 1 if bad else 0

@@ -1,6 +1,6 @@
 name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
 oe	3,4,38,144	none	Mt. Oe	brush		#ffffff		cm		90
-oe	0,0,0,0	none	Shuten Palace	bold	16	#ffffff			0.9	
+oe	0,0,0,0	none	Oeyama	bold	16	#ffffff			0.9	
 soyokuin	9,4,40,136	none	Soyokuin	brush		#ffffff		cm		90
 soyokuin	0,0,0,0	none	Temple	bold	16	#ffffff				
 kujuro	7,4,40,136	none	Kujuro	brush		#ffffff		cm		90
@@ -8,12 +8,12 @@ kujuro	0,0,0,0	none	Tower	bold	16	#ffffff
 torii	4,4,40,214	none	Torii Senmangu	brush		#ffffff		cm		90
 torii	0,0,0,0	none	Shrine	bold	16	#ffffff				
 oblivion	3,4,40,214	none	Oblivion Waterway	brush		#ffffff		cm		90
-oblivion	0,0,0,0	none	Eternal Ice Cavern	bold	16	#ffffff				
+oblivion	0,0,0,0	none	Bogaryusuido	bold	16	#ffffff				
 hakkotsu	10,6,40,140	none	Hakkotsu	brush		#ffffff		cm		90
 hakkotsu	0,0,0,0	none	Castle	bold	16	#ffffff				
 crimson	10,4,42,182	none	Crimson Lotus	brush		#ffffff		cm		90
 crimson	0,0,0,0	none	Shrine	bold	16	#ffffff				
 prince	12,4,42,216	none	Tomb of the Prince	brush		#ffffff		cm		90
-prince	0,0,0,0	none	Golden Hall	bold	16	#ffffff				
-hell	3,4,40,184	none	Kitsuto's Garden	brush		#ffffff		cm		90
-hell	0,0,0,0	none	Path of Ashura	bold	16	#ffffff				
+prince	0,0,0,0	none	Shinno Chinkonbo	bold	16	#ffffff				
+hell	3,4,40,184	none	Hell Tour	brush		#ffffff		cm		90
+hell	0,0,0,0	none	Jigokumeguri	bold	16	#ffffff				

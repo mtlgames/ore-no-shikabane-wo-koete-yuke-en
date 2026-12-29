@@ -16,3 +16,10 @@ D1-D3 and D5-D8 come from the owner's standing answers for harness runs, given b
 | D6 | 2026-12-29 | Specs and plans | need approval, pre-approved | Pre-approved: carry on through every checkpoint. Never create a GitHub release or change the repo's visibility; the run ends at a built and verified release zip. |
 | D7 | 2026-12-29 | Existing saves or savestates | - | None provided: build the debug tool. |
 | D8 | 2026-12-29 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` / `vqa.py`. |
+| D9 | 2026-12-29 | Font | full-width ASCII, 8×16 half-width, proportional | Agent's default under D4: proportional Ark Pixel 12 px, with the 10 px cut for table cells, so full names and terms fit. |
+| D10 | 2026-12-29 | Spell names | romaji, meaning, mixed | Agent's default: a spell named after a god keeps the god's name, the others are translated by meaning (glossary). |
+| D11 | 2026-12-29 | Surnames to choose from | shorten to the old cell, full reading | Agent's default under D4: the full reading of each Kyoto place name (up to `Shichihonmatsu`); phase 7 widens the cells. |
+| D12 | 2026-12-29 | Lettering in pictures | brush kanji beside English, English only | English only (D5), in Kaushan Script for brushwork and Archivo Narrow for print. Tiny signs with no room for a word (town shops, equipment slots) are pictograms. |
+| D13 | 2026-12-29 | Pictures that stay as they are | - | Not Japanese words: Sanskrit seed letters (battle banners, game over, seals) and the Alfa System watermark. Unreadable even in the original: pretend handwriting on four shop name plates and the weapon shop's print. The title logo stays (D5). |
+| D14 | 2026-12-29 | Name plates on the 24 courtesan prints | keep the cursive kana, redraw | Redrawn with the name; "Dayu" has no room on the plate and stands in the text beside the print. |
+| D15 | 2026-12-29 | Small kanji in the stat panels (心技体, 火水風土, 攻防敏 ...) | keep as icons, letters, words | Agent's default under D4: whole words (Heart, Mind, Body, Fire, Water, Air, Earth, Attack ...); phase 7 lays the panels out again. |

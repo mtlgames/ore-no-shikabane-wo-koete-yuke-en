@@ -55,8 +55,8 @@
   "jp": "{clear}③─{narrow}{c13:03}／{c13:03}　┬┤{c14}{narrow}{c13:03}{pop}　│{narrow}{c13:03}{end}",
   "max": 27,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "HP <n:3>/<n:3> Vigor <s><n:3>{pop} Attack <n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "jp": "{br}②─{narrow}{c13:03}／{c13:03}　┴①{narrow}{c13:03}　┐{narrow}{c13:03}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "MP <n:3>/<n:3> Loyalty <n:3> Defense <n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "jp": "{x:28}└{narrow}{c13:03}{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{x:28}Speed <n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,7 +127,7 @@
   "jp": "{clear}　　現在→続行{x:1E}│{narrow}{c13:03}→{c14}{c13:03}{pop}{end}",
   "max": 26,
   "kind": "text",
-  "en": "  Now→Continue{x:1E}│<n:3>→<s><n:3>{pop}",
+  "en": "  Now→Continue{x:1E}Attack <n:3>→<s><n:3>{pop}",
   "status": "done",
   "notes": ""
  },
@@ -139,8 +139,8 @@
   "jp": "{br}┬┤ {narrow}{c13:03}→{c14}{c13:03}{pop}{x:1E}┐{narrow}{c13:03}→{c14}{c13:03}{pop}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Vigor <n:3>→<s><n:3>{pop}{x:1E}Defense <n:3>→<s><n:3>{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{br}③─ {narrow}{c13:03}→{c14}{c13:03}{pop}{x:1E}└{narrow}{c13:03}→{c14}{c13:03}{pop}{end}",
   "max": 28,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "HP <n:3>→<s><n:3>{pop}{x:1E}Speed <n:3>→<s><n:3>{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "jp": "{clear}① {color:01}④{pop}{narrow}{c13:03}　{color:07}⑤{pop}{narrow}{c13:03}　{color:05}⑥{pop}{narrow}{c13:03}　{color:03}⑦{pop}{narrow}{c13:03}{color:0F}{end}",
   "max": 41,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Heart {color:01}Fire{pop}<n:3> {color:07}Water{pop}<n:3> {color:05}Air{pop}<n:3> {color:03}Earth{pop}<n:3>{color:0F}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "jp": "{br}② {color:01}④{pop}{narrow}{c13:03}　{color:07}⑤{pop}{narrow}{c13:03}　{color:05}⑥{pop}{narrow}{c13:03}　{color:03}⑦{pop}{narrow}{c13:03}{color:0F}{end}",
   "max": 41,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mind {color:01}Fire{pop}<n:3> {color:07}Water{pop}<n:3> {color:05}Air{pop}<n:3> {color:03}Earth{pop}<n:3>{color:0F}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "jp": "{br}③ {color:01}④{pop}{narrow}{c13:03}　{color:07}⑤{pop}{narrow}{c13:03}　{color:05}⑥{pop}{narrow}{c13:03}　{color:03}⑦{pop}{narrow}{c13:03}{color:0F}{end}",
   "max": 41,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Body {color:01}Fire{pop}<n:3> {color:07}Water{pop}<n:3> {color:05}Air{pop}<n:3> {color:03}Earth{pop}<n:3>{color:0F}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   "jp": "{clear}{c14}{x:0E}┬{c14}{narrow}{c13:03}{pop}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>{x:0E}Vigor <s><n:3>{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,8 +617,8 @@
   "jp": "{clear}{c14}{x:0E}┴{narrow}{c13:03}{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>{x:0E}Loyalty <n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,8 +689,8 @@
   "jp": "{clear}　{br}③─{narrow}{c13:04}／{c13:03}　②─{narrow}{c13:04}／{c13:03}{br}│┌{narrow}{c13:08}　┬┤{narrow}{c14}{c13:08}{pop}{br}┐┘{narrow}{c13:08}　┴①{narrow}{c13:08}{br}└├{narrow}{c13:08}　┼━{narrow}{c13:08}{end}",
   "max": 74,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " \\nHP <n:4>/<n:3> MP <n:4>/<n:3>\\nAttack <n:8> Vigor <s><n:8>{pop}\\nDefense <n:8> Loyalty <n:8>\\nSpeed <n:8> Glory <n:8>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,8 +713,8 @@
   "jp": "{clear}　　　　① 　　② 　　③{br}　　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}{br}{wide}　　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}{br}{wide}　　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}{br}{wide}　　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}{end}",
   "max": 136,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "    Heart   Mind   Body\\n  {color:01}Fire{pop}<n:4> {color:01}Fire{pop}<n:4> {color:01}Fire{pop}<n:4>\\n  {color:07}Water{pop}<n:4> {color:07}Water{pop}<n:4> {color:07}Water{pop}<n:4>\\n  {color:05}Air{pop}<n:4> {color:05}Air{pop}<n:4> {color:05}Air{pop}<n:4>\\n  {color:03}Earth{pop}<n:4> {color:03}Earth{pop}<n:4> {color:03}Earth{pop}<n:4>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,8 +737,8 @@
   "jp": "{clear}{color:0F}│┌{narrow}{c13:04}{br}┐┘{narrow}{c13:04}{br}└├{narrow}{c13:04}{end}",
   "max": 26,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}Attack <n:4> / Defense <n:4> / Speed <n:4>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,8 +821,8 @@
   "jp": " ┨①{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Critical",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,8 +833,8 @@
   "jp": " ┷┿{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Healing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,8 +845,8 @@
   "jp": " {color:01}④{pop}{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {color:01}Fire{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,8 +857,8 @@
   "jp": " {color:07}⑤{pop}{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {color:07}Water{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -869,8 +869,8 @@
   "jp": " {color:05}⑥{pop}{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {color:05}Air{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,8 +881,8 @@
   "jp": " {color:03}⑦{pop}{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {color:03}Earth{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -893,8 +893,8 @@
   "jp": " ┠┯{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Scatter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": " ┫┻{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Single Shot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,8 +917,8 @@
   "jp": " {color:0B}┝{pop}{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {color:0B}Curse{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,8 +929,8 @@
   "jp": " {color:03}┰{pop}{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " {color:03}Luck{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -953,8 +953,8 @@
   "jp": "①{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Heart",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,8 +965,8 @@
   "jp": "②{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,7 +977,7 @@
   "jp": "{br}②┳    {color:03}{narrow}＋１５０{pop}{end}",
   "max": 17,
   "kind": "text",
-  "en": "②┳    {color:03}+150{pop}",
+  "en": "All Mind    {color:03}+150{pop}",
   "status": "done",
   "notes": ""
  },
@@ -989,7 +989,7 @@
   "jp": "{br}②┳    {color:09}{narrow}－１５０{x:00}{end}",
   "max": 18,
   "kind": "text",
-  "en": "②┳    {color:09}-150{x:00}",
+  "en": "All Mind    {color:09}-150{x:00}",
   "status": "done",
   "notes": ""
  },
@@ -1001,8 +1001,8 @@
   "jp": "{br}②{c14}    {c14}{narrow}{c13:03}{color:0F}{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mind<s>    <s><n:3>{color:0F}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1251,7 +1251,7 @@
   "jp": "{c14}は ②─が足りなくて{br}{c14}の術を 使えない{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "<s> doesn't have enough ②─ to use the spell <s>",
+  "en": "<s> doesn't have enough MP to use the spell <s>",
   "status": "done",
   "notes": ""
  },
@@ -1275,8 +1275,8 @@
   "jp": "{c14}{narrow}（{c14}）{narrow}{x:2D}{c14}②{c13:03}／{c13:03}{br}{color:0F}{hira}{wide}{c14}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>(<s>){x:2D}<s>MP<n:3>/<n:3>\\n{color:0F}<s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1287,8 +1287,8 @@
   "jp": "{clear}{x:10}{color:01}④{pop}　{color:07}⑤{pop}　{color:05}⑥{pop}　{color:03}⑦{pop}{br}{color:0F}①┓┛{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{x:10}{color:01}Fire{pop} {color:07}Water{pop} {color:05}Air{pop} {color:03}Earth{pop}\\n{color:0F}Heart Goal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,8 +1322,8 @@
   "jp": "{br}{color:0F}①┃┏{narrow}{c14}{c13:04}{c14}{c13:04}{c14}{c13:04}{c14}{c13:04}{br}{color:0F}②┓┛{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}Heart Now <s><n:4><s><n:4><s><n:4><s><n:4> / {color:0F}Mind Goal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1334,8 +1334,8 @@
   "jp": "{br}{color:0F}②┃┏{narrow}{c14}{c13:04}{c14}{c13:04}{c14}{c13:04}{c14}{c13:04}{end}",
   "max": 22,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}Mind Now <s><n:4><s><n:4><s><n:4><s><n:4>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1874,8 +1874,8 @@
   "jp": "{clear}③─ {narrow}{c13:03}　│┌　{narrow}{c13:03}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "HP <n:3> Attack <n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1886,8 +1886,8 @@
   "jp": "{br}②─ {narrow}{c13:03}　┐┘　{narrow}{c13:03}{end}",
   "max": 18,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "MP <n:3> Defense <n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,8 +1898,8 @@
   "jp": "{br}{c14}{x:12}└├ {narrow}{c13:03}{wide}　┗　┣{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s>{x:12}Speed <n:3> Front Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1910,7 +1910,7 @@
   "jp": "　どなたを 隊長に{br}任命なさいますか？{wait}{end}",
   "max": 24,
   "kind": "text",
-  "en": " Whom will you appoint as captain?",
+  "en": " Who would you like to appoint as captain?",
   "status": "done",
   "notes": ""
  },
@@ -1946,8 +1946,8 @@
   "jp": "{c14}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{end}",
   "max": 73,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop} / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop} / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1958,7 +1958,7 @@
   "jp": "③の{color:03}⑦{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "③ {color:03}⑦{pop}",
+  "en": "Body {color:03}Earth{pop}",
   "status": "done",
   "notes": ""
  },
@@ -1970,7 +1970,7 @@
   "jp": "③の{color:05}⑥{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "③ {color:05}⑥{pop}",
+  "en": "Body {color:05}Air{pop}",
   "status": "done",
   "notes": ""
  },
@@ -1982,7 +1982,7 @@
   "jp": "③の{color:07}⑤{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "③ {color:07}⑤{pop}",
+  "en": "Body {color:07}Water{pop}",
   "status": "done",
   "notes": ""
  },
@@ -1994,7 +1994,7 @@
   "jp": "③の{color:01}④{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "③ {color:01}④{pop}",
+  "en": "Body {color:01}Fire{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2006,7 +2006,7 @@
   "jp": "②の{color:03}⑦{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "② {color:03}⑦{pop}",
+  "en": "Mind {color:03}Earth{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2018,7 +2018,7 @@
   "jp": "②の{color:05}⑥{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "② {color:05}⑥{pop}",
+  "en": "Mind {color:05}Air{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2030,7 +2030,7 @@
   "jp": "②の{color:07}⑤{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "② {color:07}⑤{pop}",
+  "en": "Mind {color:07}Water{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2042,7 +2042,7 @@
   "jp": "②の{color:01}④{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "② {color:01}④{pop}",
+  "en": "Mind {color:01}Fire{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2054,7 +2054,7 @@
   "jp": "①の{color:03}⑦{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "① {color:03}⑦{pop}",
+  "en": "Heart {color:03}Earth{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2066,7 +2066,7 @@
   "jp": "①の{color:05}⑥{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "① {color:05}⑥{pop}",
+  "en": "Heart {color:05}Air{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2078,7 +2078,7 @@
   "jp": "①の{color:07}⑤{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "① {color:07}⑤{pop}",
+  "en": "Heart {color:07}Water{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2090,7 +2090,7 @@
   "jp": "①の{color:01}④{pop}{end}",
   "max": 8,
   "kind": "text",
-  "en": "① {color:01}④{pop}",
+  "en": "Heart {color:01}Fire{pop}",
   "status": "done",
   "notes": ""
  },
@@ -2438,8 +2438,8 @@
   "jp": "{clear}{color:0F}　{br}③{br}②{br}┬{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}  / HP / MP / Vigor",
+  "status": "done",
   "notes": ""
  },
  {

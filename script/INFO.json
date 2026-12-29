@@ -1097,7 +1097,7 @@
   "jp": "商売柄{narrow}、半日{wide}は{br}鏡に向かう{narrow}。{br}近{wide}ごろ自分の{br}素顔が思い出せ{br}なくなった{sj}…{br}不便はない{kata}ヨ{narrow}。{end}",
   "max": 67,
   "kind": "text",
-  "en": "Half my day's at the mirror. It's the job. I can't recall my bare face lately... No great loss.",
+  "en": "Half my day's at the mirror. It's the job. Lately I can't recall my bare face... No trouble so far.",
   "status": "done",
   "notes": ""
  },
@@ -1469,7 +1469,7 @@
   "jp": "福{kata}マン美人{end}",
   "max": 9,
   "kind": "text",
-  "en": "Lucky Beauty",
+  "en": "Get Lucky Beauty",
   "status": "done",
   "notes": ""
  },

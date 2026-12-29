@@ -136,11 +136,11 @@ Unison (command) | 進言 proposal, advice | 蔵 storehouse | 術者 caster | �
 | 天女の小宮 | Maiden's Shrine | | | |
 | 鳥居千万宮 | Torii Senmangu Shrine / Torii Senmangu | | | |
 | お稲荷御殿 | Inari Palace | | | |
-| 紅蓮の祠 | Crimson Lotus Shrine | | | |
+| 紅蓮の祠 | Crimson Lotus Shrine / Crimson Lotus Feast | | the second form only on its numbered floors, Crimson Lotus Feast 1-14 | |
 | 赤年の間 | Hall of Red Years | | | |
 | 忘我流水道 | Oblivion Waterway | | | |
 | 永久氷室 | Eternal Ice Cavern | | | |
-| 親王鎮魂墓 | Tomb of the Prince | | | |
+| 親王鎮魂墓 | Tomb of the Prince / Prince's Tomb | | | |
 | 金色館 | Golden Hall | | | |
 | 地獄巡り | Hell Tour / tour of hell | | | |
 | 賽の河原 | Sai Riverbank | | | |
@@ -318,7 +318,7 @@ Named after a god: the god's name. Others: the meaning. Everyday words are liste
 | 幻八 | Genpachi | | | |
 | 仙酔酒 | Sage's Sake | | | |
 | 速瀬 | Hayase | | | |
-| 速鳥 | Swift Bird | | | |
+| 速鳥 | Swift Bird / Hayatori | | the spell is Swift Bird, the given name Hayatori | |
 | 光無し | Lightless | | | |
 | 寝太郎 | Netaro | | | |
 | 常夜見 | Tokoyomi | | | |
@@ -328,5 +328,17 @@ Named after a god: the god's name. Others: the meaning. Everyday words are liste
 | 汎用技 | Generic Art | | | |
 
 Spell names not enforced: 赤玉 Red Orb | 火車 Fire Wheel | 風車 Pinwheel | 雷電 Raiden | ツブテ Pebbles | 白浪 Shiranami | 真名姫 Manahime | 地鳴り Rumble | 春菜 Haruna | 武人 Warrior | 防人 Guardian | 石猿 Ishizaru | 太照天 Taishoten | 火葬 Cremation | 水葬 Water Burial | 風葬 Sky Burial | 土葬 Earth Burial | 夢子 Yumeko | 陽炎 Heat Haze | みどろ Midoro | 野分 Nowaki | くらら Kurara | 清水 Clear Water | 復活 Revive
+
+## Words drawn in the pictures
+
+Use these when text names a menu or a sign; the lettering itself is in `gfx/*.tsv`.
+
+Command menu: 当主 Leader | 実戦 Combat | 師事 Lessons | 自習 Self-Study | 訓練 Training | 指導 Teaching | 予定 Schedule | 奥義 Arts | 武具 Gear |
+道具 Items | 状態 Status | 切り替え Switch | 隊長 Captain | 討伐 Raid | 出撃 Sortie | 一族系図 Family Tree | 装備奥義 Gear & Arts
+Records: 鬼録 Oni Records | 撃破鬼録 Oni Defeated | 宝物目録 Treasures | 成長 Growth | 行方不明 Missing
+Shops: 甲冑 Mail | 兜 Helms | 帷子 Armor | 篭手 Gauntlets | 相場 Market | 復興基金 Restoration Fund
+Title menu: 開始 Start | 序章 Prologue | 歴史 History | 養子 Adoption | 分社 Shrine (Branch Shrine in text)
+Stat panels: 心 Heart | 技 Mind | 体 Body | 火 Fire | 水 Water | 風 Air | 土 Earth | 体力 HP | 技力 MP | 攻撃 Attack | 防御 Defense | 敏速 Speed |
+健康 Vigor | 忠心 Loyalty | 戦勝 Glory | 修得 Goal | 現在 Now | 会心 Critical | 回復 Healing | 散弾 Scatter | 単発 Single Shot | 呪 Curse | 福 Luck
 
 ## Decisions from earlier batches

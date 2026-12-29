@@ -5802,7 +5802,7 @@
   "jp": "速鳥{end}",
   "max": 4,
   "kind": "text",
-  "en": "Swift Bird",
+  "en": "Hayatori",
   "status": "done",
   "notes": ""
  },
@@ -16061,7 +16061,7 @@
   "jp": "{name:80}家には 同じ名の方が{br}　既に いらっしゃいます{br}別の名前を 考えてください{wait}{end}",
   "max": 49,
   "kind": "text",
-  "en": "Someone in the <clan> house already has that name. Please think of a different one.",
+  "en": "Someone in the <clan> house already has that name. Could you pick another one?",
   "status": "done",
   "notes": ""
  },
@@ -19567,7 +19567,7 @@
   "jp": "{clear}{pause:0A}じゃ{narrow}、{c1C:07}{pause:0C}{kata}{wide}バーン{c1C:0E}{pause:0A}{hira}と{kata}ォ！{br}{c1C:15}{pause:13}頑張{hira}ってください{kata}ネ{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "Okay, |with a BANG! |Now, |give it your best, okay?",
+  "en": "All right, |with a |BANG! |Give it your best, okay?",
   "status": "done",
   "notes": ""
  },
@@ -19699,7 +19699,7 @@
   "jp": "{clear}{pause:0A}今度{c1C:07}{pause:15}{name:81}様が{pause:7A} {c1C:0E}{pause:12}こちらへ{br}お戻りになるまで{pause:5A} {c1C:1F}{pause:0B}毎日お掃除して{br}{c1C:30}{pause:08}柱も床も{c1C:3B}{pause:11}{kata}ピカピカ{hira}に{pause:7A} {c1C:42}{pause:15}しておきます{pause:5A}！{wait}{end}",
   "max": 94,
   "kind": "text",
-  "en": "Until |<name:81>-sama |comes home again, |I'll clean every day |and keep the pillars and floors |sparkling |clean!",
+  "en": "Until |you come home again, |<name:81>-sama, |I'll clean every day |and keep the pillars and floors |sparkling |clean!",
   "status": "done",
   "notes": ""
  },
@@ -19819,7 +19819,7 @@
   "jp": "{clear}{pause:0C}次は 装備や巻物です{br}{c1C:21}{pause:0E}これらの品々は {c1C:31}{pause:0D}あなたの両親の{br}{c1C:3D}{pause:09}形見の品{pause:7A}{narrow}、{c1C:4E}{pause:0D}大切{wide}にお使いなさい{wait}{end}",
   "max": 80,
   "kind": "text",
-  "en": "Next, equipment and scrolls. |These are |your parents' |parting gifts to you. |Use them with care.",
+  "en": "Next, equipment and scrolls. |These are |keepsakes |from your parents. |Use them with care.",
   "status": "done",
   "notes": ""
  },
@@ -20585,7 +20585,7 @@
   "jp": "{clear}{pause:0A}じゃ{narrow}、{c1C:07}{pause:0C}{kata}{wide}バーン{c1C:0E}{pause:0A}{hira}と{kata}ォ！{br}{c1C:15}{pause:13}頑張{hira}ってください{kata}ネ{wait}{end}",
   "max": 44,
   "kind": "text",
-  "en": "Okay, |with a BANG! |Now, |give it your best, okay?",
+  "en": "All right, |with a |BANG! |Give it your best, okay?",
   "status": "done",
   "notes": ""
  },

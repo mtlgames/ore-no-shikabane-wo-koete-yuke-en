@@ -3,7 +3,6 @@ INFO_0003CC	<clan> and <name:81> are looked up by code, not by position, so West
 INFO_000804	<clan> and <name:81> are looked up by code, not by position, so Western order (D1) is safe
 KOSIN_0005EC	<clan> is looked up by code; the two <s> keep their order
 MAIN_00885C	<clan> is looked up by code; there is one <s>
-DMAP1_088048	the fuller name does not fit the 112 px place label
 INFO_000418	the fuller wording does not fit the 80 px album line; "Leader No." says the same
 MAIN_0091A0	September is one pixel too wide for the month cell; Sept. is the standard short form
 MAIN2_00A58C	the skill name with "no" does not fit the 128 px list line
@@ -16,3 +15,14 @@ MAIN_00999C	the quoted form does not fit; "Bag" and "Storage" are the same two c
 MAIN_011594	the fuller question does not fit the 184 px prompt
 SCPS_100_0059B8	the longer names do not fit the 84 px item cell; a naginata is a pole weapon
 MAIN_00DD44	the longer spelling does not fit the 54 px name cell; Matsuhiko is a common reading of the same kind
+KOSIN_0004FC	the trainee can be a child, so the innuendo stays out
+INFO_000A28	phase 7: 'Dayu' does not fit the 80 px list cell in the written form, and both forms must match; the print plates leave it out too
+INFO_000A34	same as INFO_000A28
+INFO_000BB8	same as INFO_000A28
+INFO_000BC4	same as INFO_000A28
+DMAP6_0887C8	'Castle' does not fit the 112 px place name
+DMAP9_088130	'Final Realm' does not fit the 120 px place name
+DMAP9_08830C	kept in step with DMAP9_088130
+SCPS_100_0052D8	the four First Battle names keep one short pattern; the longer words do not fit the 84 px item cell
+SCPS_100_0056C0	same as SCPS_100_0052D8
+SCPS_100_005F3C	same as SCPS_100_0052D8

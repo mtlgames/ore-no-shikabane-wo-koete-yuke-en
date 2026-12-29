@@ -1,3 +1,4 @@
 name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
 christmas	52,4,236,42	none	Merry Christmas	brush	0	#942929	3:#fff7f7	cm	1	0
 japan	7,12,31,88	none	Japan 	brush		#181010		cm	1	90
+grave	36,156,13,54	inpaint	Kindaichi	ark10	10	#1c1414		cm	1	90

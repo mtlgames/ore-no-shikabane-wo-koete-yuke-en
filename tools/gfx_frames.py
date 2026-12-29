@@ -97,6 +97,16 @@ def japan(canvas, rows):
         gfx.step(canvas, row)
 
 
+def grave(canvas, rows):
+    """The family name cut in the stone: the stone's shade hardly changes from column to column."""
+    x, y, w, h = map(int, rows[0]["box"].split(","))
+    part = canvas[y:y + h, x:x + w]
+    stone = np.percentile(part, 80, axis=0)
+    dark = part.sum(2) < stone.sum(1) - 24
+    part[dark] = np.broadcast_to(stone, part.shape)[dark]
+    gfx.step(canvas, dict(rows[0], clear="none"))
+
+
 def draw(name, image, rows):
     canvas = np.asarray(image.convert("RGB"), float).copy()
     globals()[name](canvas, rows)

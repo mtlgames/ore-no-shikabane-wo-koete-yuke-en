@@ -2,28 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws, not started. Phases 0 through 5 passed on 2026-12-29.
-- **Build:** `build/marker/oreshika_en.cue` is the instrumented disc. Its BIN built at 13:49:52 local time on
-  2026-12-29, SHA-1 `8312810ab493599a5499e9453872422ca4ea34be`. The default build is still Japanese.
-  All 16 tests passed, including both slow disc tests. The identity build matches the original.
-- **Done:** Recon in `docs/re/` (index: `README.md`). Text is a single-byte kana set plus SJIS kanji, uncompressed, in
-  the EXE and the `.BIN` modules (load base `0x800B79F0`); decoder `tools/gametext.py`. Images are an LZ format
-  (`tools/lzx.py`, `tools/imgscan.py`); the Japanese-art list is in `docs/re/graphics.md`.
-- **Debug tool:** `tools/debug/warp.lua` warps to 56 scenes from a cold boot and has the string viewer
-  (`docs/re/debug.md`); `python -X utf8 tools/debug/check_debug.py` regenerates every state and loads a game-written
-  save. Look at the proof shots in `work/states/*.png` after a change: the flag only proves the module.
-- **Script:** `python -X utf8 tools/extract.py check` passed on the original. 29 banks, 27,188 rows, 33,464
-  physical strings including repeated members. See `docs/re/extraction.md` for fixed fields, copies, printf,
-  captions, data rows and reference caveats. `18 80` is the family-name insertion.
-- **Marker:** `python -X utf8 tools/marker.py check` exited 0. Disc readback, boot smoke, 16 probes,
-  56/56 scene flags and `boxes.py` passed. 22,936 IDs and 56 measured groups. See `docs/re/marker.md`,
-  `docs/boxes.tsv` and `work/qa/marker/`. The 8×16 hook reuses the resident renderer. No relocation yet.
-  Traces matched 175 distinct bracketed IDs. Other assignments are inferred. Markers deliberately stress
-  menus, including the narrow name commands, and the graphics are still Japanese.
-- **Next:** Phase 6. Read the skill's translation and graphics references. Set one phase check covering
-  batch lint, glossary, independent review, story verdicts and all graphics groups. Use Codex for reviews.
-  Carry the smallest applicable cell limit, row count, byte limit and substitutions into the batch tools.
-  Flag fields needing expansion and resolve any uncertain layout assignments against the emulator.
+- **Phase:** 7. Insert, fit and check, not started. Phases 0 through 6 passed on 2026-12-29.
+- **Build:** none in English yet. `tools/build.py` still makes the Japanese disc; the translation is only in `script/` and
+  `gfx/out/`, and nothing of it has been seen in the emulator. `build/marker/oreshika_en.cue` is the marker disc
+  (BIN SHA-1 `8312810ab493599a5499e9453872422ca4ea34be`).
+- **Done in phase 6:** 9,487 distinct entries translated (`tools/batches.py lint`: 0 problems). Codex reviewed all 27
+  batches and all 31 story chapters; findings were applied or ruled in `docs/review-rulings.tsv`. 404 pictures and
+  24 print plates redrawn, except the kept ones (`gfx/keep.tsv`); `docs/re/graphics.md` lists the pictures for each survey row.
+  `tools/phase6_check.py` proves all of it.
+- **Recon and tools:** index `docs/re/README.md`. Warps and string viewer: `docs/re/debug.md` (56 scenes). Extraction:
+  29 banks, 27,188 rows (`docs/re/extraction.md`). Marker disc: 56 measured windows (`docs/boxes.tsv`, `docs/re/marker.md`).
+- **Next:** phase 7. Work through "To do in phase 7" in `docs/re/english.md`: install the proportional font, make room
+  for the longer text, family and member name buffers, a Latin name entry, stat panels, credits, pictures. Then set the
+  phase's check in `docs/status.json`.
+- **Don't run `clean.py` yet:** the review reports, verdicts and chapter files that phase 6's check and the release gate
+  read are in `work/review/` and `work/qa/story/`, which git ignores. After any text change run `tools/batches.py chapters`,
+  `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, and give each changed chapter a new
+  verdict in `work/qa/story/verdicts/`.
 - **Open for later phases:** the title logo's source is not located. Most module bases are inferred
   (DUEL uses 0x800B5908 in the extractor, MAIN's base is confirmed by the string
   viewer's pointers); sprite palettes in the sweep are often wrong. The warp patches use fixed addresses

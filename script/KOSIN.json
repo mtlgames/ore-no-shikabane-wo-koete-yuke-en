@@ -797,7 +797,7 @@
   "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:13}風邪を引かないだけが{br}{c1C:18}{pause:11}取り柄らしいですよ{pause:7A}{narrow}、{c1C:2B}{pause:10}{wide}いい{kata}ン{hira}ですか{pause:7A}？{end}",
   "max": 64,
   "kind": "text",
-  "en": "Hiruko-sama |never catches a cold. |That's her only good point, they say. |You're okay with that?",
+  "en": "Hiruko-sama |never catches a cold. They say fools never do... |That's her one good point, I hear. |Still sure?",
   "status": "done",
   "notes": ""
  },
@@ -821,7 +821,7 @@
   "jp": "{clear}{pause:0B}太照天昼子様を{c1C:0E}{pause:0A}選ぶと {c1C:18}{pause:10}{kata}イツ花{hira}の踊りは{br}{c1C:22}{pause:11}ご覧になれませんけど{pause:7A}{narrow}、{c1C:34}{pause:11}{wide}いいですか{pause:7A}？{end}",
   "max": 73,
   "kind": "text",
-  "en": "If it's Taishoten Hiruko-sama |you choose, |you won't get to see |Itsuka's dance, though. |Is that okay?",
+  "en": "If you pick Taishoten Hiruko-sama, |though, |you won't get to see |Itsuka dance. |Is that okay?",
   "status": "done",
   "notes": ""
  },
@@ -965,8 +965,8 @@
   "jp": "{c14}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{end}",
   "max": 73,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "<s> / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop} / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop} / {color:01}Fire{pop} / {color:07}Water{pop} / {color:05}Air{pop} / {color:03}Earth{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1049,8 +1049,8 @@
   "jp": "{clear}　{br}③─{narrow}{c13:04}／{c13:03}　②─{narrow}{c13:04}／{c13:03}{br}│┌{narrow}{c13:08}　┬┤{narrow}{c14}{c13:08}{pop}{br}┐┘{narrow}{c13:08}　┴①{narrow}{c13:08}{br}└├{narrow}{c13:08}　┼━{narrow}{c13:08}{end}",
   "max": 74,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " \\nHP <n:4>/<n:3> MP <n:4>/<n:3>\\nAttack <n:8> Vigor <s><n:8>{pop}\\nDefense <n:8> Loyalty <n:8>\\nSpeed <n:8> Glory <n:8>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,8 +1073,8 @@
   "jp": "{clear}　　　　① 　　② 　　③{br}　　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}{br}{wide}　　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}{br}{wide}　　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}{br}{wide}　　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}{end}",
   "max": 136,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "    Heart   Mind   Body\\n  {color:01}Fire{pop}<n:4> {color:01}Fire{pop}<n:4> {color:01}Fire{pop}<n:4>\\n  {color:07}Water{pop}<n:4> {color:07}Water{pop}<n:4> {color:07}Water{pop}<n:4>\\n  {color:05}Air{pop}<n:4> {color:05}Air{pop}<n:4> {color:05}Air{pop}<n:4>\\n  {color:03}Earth{pop}<n:4> {color:03}Earth{pop}<n:4> {color:03}Earth{pop}<n:4>",
+  "status": "done",
   "notes": ""
  },
  {

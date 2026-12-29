@@ -3,10 +3,10 @@ calls	3,4,44,172	none	Final	brush	38	#212121	#212121	cm	1	90
 calls	1,2,44,172	none	Final	brush	38	#f7f7f7		cm	1	90
 calls	51,4,44,172	none	Third Place	brush	38	#212121	#212121	cm	1	90
 calls	49,2,44,172	none	Third Place	brush	38	#f7f7f7		cm	1	90
-calls	99,4,44,172	none	Begin!	brush	38	#212121	#212121	cm	1	90
-calls	97,2,44,172	none	Begin!	brush	38	#f7f7f7		cm	1	90
-calls	147,4,44,172	none	Stop!	brush	38	#212121	#212121	cm	1	90
-calls	145,2,44,172	none	Stop!	brush	38	#f7f7f7		cm	1	90
+calls	99,4,44,172	none	Begin!	brush	36	#212121	#212121	cm	1	90
+calls	97,2,44,172	none	Begin!	brush	36	#f7f7f7		cm	1	90
+calls	147,4,44,172	none	Stop!	brush	36	#212121	#212121	cm	1	90
+calls	145,2,44,172	none	Stop!	brush	36	#f7f7f7		cm	1	90
 calls	195,4,44,172	none	Wait!	brush	38	#212121	#212121	cm	1	90
 calls	193,2,44,172	none	Wait!	brush	38	#f7f7f7		cm	1	90
 spring	0,0,112,112	#000000	Spring	brush	40	#ffffff		cm	0.95	0

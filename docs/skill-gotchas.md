@@ -15,3 +15,8 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-ps1.md` — dumpsxiso 2.30 writes an XML beside the process even for readback. Pass `-s layout.xml` and run from the temporary extraction directory.
 - `references/emulator-qa.md` — schedule a dormant overlay task through the same scheduler as its retail counterpart. Calling the text roll directly made the interpreter log draws while the screen stayed black.
 - `references/pipeline.md` (Marker) — icon-only layouts can carry colour controls and variables. Check their geometry before replacing the apparent characters or a stat chart turns into a column of ID fragments.
+- `references/translation.md` (Review): tell reviewers which variables are positional and which are looked up by an argument. "Never swap placeholders" made codex put four names back into Japanese order.
+- `references/translation.md` (Batch design): compose every translated line back to game codes in a test before the reviews. It found an extra window clear, a lost sync point and a printed "30% g" that printf would have eaten.
+- `references/graphics.md`: portraits can hide text too. The disc's face file keeps one TIM per record with a 32-byte header in every 2048-byte sector, which a plain TIM scan renders as noise bands.
+- `references/pipeline.md` (Recon): render every custom glyph a text code can select before calling it an icon. Here ①–⑦ and the box-drawing codes were small kanji (Heart, Fire, Attack), so 82 stat labels were left out of the translation until the last survey row.
+- `references/graphics.md` (Edit): Pillow's `getlength` is the advance, not the ink. A script font's last letter overhangs it, so a canvas of that width cuts the letter's tail; add the font size.

@@ -161,8 +161,8 @@
   "jp": "{y:00}{c14}{c14}③ {narrow}{c13:03}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:00}<s><s>HP<n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "jp": "{y:10}{c14}{c14}② {narrow}{c13:03}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{y:10}<s><s>MP<n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,7 +340,7 @@
   "jp": "八{kata}ツ髪・朱点童子{end}",
   "max": 15,
   "kind": "text",
-  "en": "Yatsugami, Shuten Doji",
+  "en": "Yatsugami and Shuten Doji",
   "status": "done",
   "notes": ""
  },
@@ -2905,8 +2905,8 @@
   "jp": "②{narrow}　{c13:03}／{c13:03}{color:0F}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "MP <n:3>/<n:3>{color:0F}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2917,8 +2917,8 @@
   "jp": "③{narrow}　{c14}{c13:03}／{c13:03}{color:0F}{end}",
   "max": 12,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "HP <s><n:3>/<n:3>{color:0F}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3001,8 +3001,8 @@
   "jp": "{br}②{narrow}　{c13:05}／{c13:05}{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "MP <n:5>/<n:5>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3013,8 +3013,8 @@
   "jp": "{br}③{narrow}　{c14}{c13:05}／{c13:05}{end}",
   "max": 11,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "HP <s><n:5>/<n:5>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3205,8 +3205,8 @@
   "jp": " {c14}{narrow}（{c14}）{x:30}②{narrow}{c13:03}／{end}",
   "max": 14,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " <s>(<s>){x:30}MP<n:3>/",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3217,8 +3217,8 @@
   "jp": "{x:30}②{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{x:30}MP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3793,7 +3793,7 @@
   "jp": "敵前列を 素早く２度なぎ払う{end}",
   "max": 21,
   "kind": "text",
-  "en": "Sweep enemy front twice",
+  "en": "Sweeps the enemy front row twice in a flash",
   "status": "done",
   "notes": ""
  },
@@ -3841,7 +3841,7 @@
   "jp": "敵陣に降り注ぐ 無数の矢{end}",
   "max": 19,
   "kind": "text",
-  "en": "Countless arrows on foes",
+  "en": "Countless arrows rain down on foes",
   "status": "done",
   "notes": ""
  },
@@ -4081,7 +4081,7 @@
   "jp": "、地獄の投げ輪{end}",
   "max": 11,
   "kind": "text",
-  "en": "throws a ring from hell",
+  "en": "plays ring toss from hell",
   "status": "done",
   "notes": ""
  },
@@ -4105,7 +4105,7 @@
   "jp": "の 昇天蹴り{end}",
   "max": 9,
   "kind": "text",
-  "en": "delivers a sky-high kick",
+  "en": "delivers a Heaven Kick",
   "status": "done",
   "notes": ""
  },
@@ -4153,7 +4153,7 @@
   "jp": "{clear}{c14}{c14}∥{br}{c14}{hira}に {kata}ダメージ∥{wait}{end}",
   "max": 18,
   "kind": "text",
-  "en": "<s> <s>!! <s> takes damage!!",
+  "en": "<s> <s>!! Damage to <s>!!",
   "status": "done",
   "notes": ""
  },
@@ -4538,7 +4538,7 @@
   "jp": "{c14}は 自爆∥{br}{c14}に {kata}ダメージ∥{wait}{end}",
   "max": 21,
   "kind": "text",
-  "en": "<s> self-destructs!! <s> takes damage!!",
+  "en": "<s> self-destructs!! Damage to <s>!!",
   "status": "done",
   "notes": ""
  },
@@ -5151,8 +5151,8 @@
   "jp": " ③─ {narrow}{c13:03}／{c13:03}　②─　{narrow}{c13:03}／{c13:03}{br}{end}",
   "max": 25,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " HP <n:3>/<n:3> MP <n:3>/<n:3>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5163,8 +5163,8 @@
   "jp": " │┌ {narrow}{c13:07}　┬┤　{narrow}{c13:07}{br}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Attack <n:7> Vigor <n:7>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5175,8 +5175,8 @@
   "jp": " ┐┘ {narrow}{c13:07}　┴①　{narrow}{c13:07}{br}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Defense <n:7> Loyalty <n:7>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5187,8 +5187,8 @@
   "jp": " └├ {narrow}{c13:07}　┼━　{narrow}{c13:07}{br}{end}",
   "max": 19,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": " Speed <n:7> Glory <n:7>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5211,8 +5211,8 @@
   "jp": "{x:0A}   {color:01}④{pop}   {color:07}⑤{pop}   {color:05}⑥{pop}   {color:03}⑦{pop}{br}{end}",
   "max": 35,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{x:0A}   {color:01}Fire{pop}   {color:07}Water{pop}   {color:05}Air{pop}   {color:03}Earth{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5223,8 +5223,8 @@
   "jp": "{color:0F}{x:06}① {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}{x:06}Heart {color:01}<n:4> {color:07}<n:4> {color:05}<n:4> {color:03}<n:4>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5235,8 +5235,8 @@
   "jp": "{color:0F}{x:06}② {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}{x:06}Mind {color:01}<n:4> {color:07}<n:4> {color:05}<n:4> {color:03}<n:4>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5247,8 +5247,8 @@
   "jp": "{color:0F}{x:06}③ {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
   "max": 31,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}{x:06}Body {color:01}<n:4> {color:07}<n:4> {color:05}<n:4> {color:03}<n:4>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5520,8 +5520,8 @@
   "jp": "{color:01}④{pop}{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:01}Fire{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5532,8 +5532,8 @@
   "jp": "{color:07}⑤{pop}{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:07}Water{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5544,8 +5544,8 @@
   "jp": "{color:05}⑥{pop}{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:05}Air{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5556,8 +5556,8 @@
   "jp": "{color:03}⑦{pop}{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:03}Earth{pop}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5725,7 +5725,7 @@
   "jp": "{color:01}{c14}の併せ {c13:00}人目{br}{end}",
   "max": 15,
   "kind": "text",
-  "en": "{color:01}Join <s> in unison, caster No. <n:0>",
+  "en": "{color:01}Join unison casting of <s>, caster No. <n:0>",
   "status": "done",
   "notes": ""
  },
@@ -6937,8 +6937,8 @@
   "jp": "①{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Heart",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6949,8 +6949,8 @@
   "jp": "②{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6961,8 +6961,8 @@
   "jp": "③{end}",
   "max": 2,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Body",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7377,7 +7377,7 @@
   "jp": "全部の技{end}",
   "max": 7,
   "kind": "text",
-  "en": "Every Mind stat",
+  "en": "Mind in every element",
   "status": "done",
   "notes": ""
  },
@@ -7711,7 +7711,7 @@
   "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
   "max": 14,
   "kind": "text",
-  "en": "<s> uses a hip attack!!",
+  "en": "<s> delivers a butt slam!!",
   "status": "done",
   "notes": ""
  },
@@ -8011,7 +8011,7 @@
   "jp": "け゛んそ゛う{end}",
   "max": 6,
   "kind": "text",
-  "en": "Genzo",
+  "en": "Genta",
   "status": "done",
   "notes": ""
  },
@@ -9323,8 +9323,8 @@
   "jp": "{clear}{color:0F}　{br}③{br}②{br}┬{end}",
   "max": 13,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{color:0F}  / HP / MP / Vigor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9489,7 +9489,7 @@
   "jp": "{c14}{br}討伐の続行は できません{br}「帰還」してください{wait}{end}",
   "max": 32,
   "kind": "text",
-  "en": "<s>. The raid cannot continue. Please choose \"Return\"",
+  "en": "<s>. The raid cannot continue. Please choose \"Return to the Capital\"",
   "status": "done",
   "notes": ""
  },
@@ -10020,7 +10020,7 @@
   "jp": "{pause:E0}{color:01}{pause:0C}{c10:1E}{br}{x:09}{y:10}復讐を遂げる日まで{c10:1E}{br}{x:03}{y:10}安らかに眠るなかれ{end}",
   "max": 44,
   "kind": "text",
-  "en": "{color:01}|\\n{x:09}{y:10}Until the day of vengeance,|\\n{x:03}{y:10}do not sleep in peace",
+  "en": "{color:01}|\\n{x:09}{y:10}Until the day of vengeance,|\\n{x:03}{y:10}do not rest in peace",
   "status": "done",
   "notes": ""
  },
@@ -10032,7 +10032,7 @@
   "jp": "朱点閣去る橋{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "Shuten Palace Bridge",
+  "en": "Shuten Monkey Bridge",
   "status": "done",
   "notes": ""
  },

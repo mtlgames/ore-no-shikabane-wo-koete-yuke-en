@@ -499,8 +499,8 @@
   "jp": "{br}？？？～？？？{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "??? ~ ???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "jp": "{narrow}［{c14}］　{c14}　{c14}{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "[<s>] <s> <s>",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,8 +560,8 @@
   "jp": "？？？{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -914,7 +914,7 @@
   "jp": "{pause:E0}{c1C:05}{pause:1D}がんばって{kata}ネ、{c1C:0F}{name:80}{name:81}様ッ！{c1C:1D}{br} {br}{x:06}{c1C:24}{pause:15}{hira}あなたの歴史は{c1C:2D} いつだって{c1C:3D}{br}{x:04}{pause:30}あなたから {c1C:43}始まるんだから！{c1C:4E}{br} {br}{x:0C}{c1C:53}{pause:0C}明日を{c1C:5A}{pause:15}{kata}バーン{pause:15}{hira}と{kata}ォ！{c1C:69}{br}{x:14}{pause:30}信{hira}じましょ！{end}",
   "max": 123,
   "kind": "text",
-  "en": "You can do it, |<clan> <name:81>-sama!|\\n \\n{x:06}|Your history| will always|\\n{x:04}begin |with you!|\\n \\n{x:0C}|Tomorrow! |BANG!|\\n{x:14}Let's believe in it!",
+  "en": "You can do it, |<clan> <name:81>-sama!|\\n \\n{x:06}|Your history| will always|\\n{x:04}begin |with you!|\\n \\n{x:0C}|Let's believe in tomorrow |with a BANG!|\\n{x:14}You and me!",
   "status": "done",
   "notes": ""
  },
@@ -1183,8 +1183,8 @@
   "jp": "{x:17}○○{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "{x:17}So-and-So",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2733,7 +2733,7 @@
   "jp": "{narrow}{x:02}作画監督{end}",
   "max": 11,
   "kind": "text",
-  "en": "{x:02}Animation Director",
+  "en": "{x:02}Animation Supervisor",
   "status": "done",
   "notes": ""
  },

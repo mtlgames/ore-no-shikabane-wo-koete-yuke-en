@@ -79,7 +79,7 @@ also expected. Find every reference with `disasm.py xref` before moving a string
 | Font | Where | State |
 |---|---|---|
 | 8x16, 1bpp, codes `0x20-0xDF` (`moji816_put`) | EXE `0x80048F48`, 16 bytes a glyph | verified (rendered) |
-| 16x16 | BIOS kanji ROM (`Krom2RawAdd` `0x80041ACC`), with about 150 custom glyphs listed at `0x80048804`, bitmaps at `0x80049B4C` | verified in code, not rendered |
+| 16x16 | BIOS kanji ROM (`Krom2RawAdd` `0x80041ACC`), with about 150 custom glyphs listed at `0x80048804`, bitmaps at `0x80049B4C` (32 bytes each, 16 rows, little-endian) | verified (rendered). ①–⑦ and the box-drawing symbols are small kanji for the stat panels (`engtext.KANJI`) |
 | 8x8 (`moji88_put`) | not located | - |
 
 The 16x16 routine (`0x8001B5B4`) and the glyph lookup (`0x8001B960`) both have hook pointers (`gp+0x128C`, `gp+0x1288`).

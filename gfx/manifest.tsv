@@ -51,6 +51,7 @@ dungeons	crimson	ORE2/FIELD.BIN	0xadda4	80	248	8	next	-
 dungeons	prince	ORE2/FIELD.BIN	0xaf90c	88	256	8	next	-
 dungeons	hell	ORE2/FIELD.BIN	0xb1448	64	248	8	next	-
 frames	christmas	ORE2/FRAME.DAT	0x6528	320	240	8	next	ORE2/MAIN2.BIN:0xa0f10
+frames	grave	ORE2/FRAME.DAT	0x23d64	320	240	8	next	ORE2/MAIN2.BIN:0xbe74c
 frames	japan	ORE2/FRAME.DAT	0x366e0	320	240	8	next	ORE2/MAIN2.BIN:0xd10c8
 screens	saving	ORE2/MAIN.BIN	0x938ec	32	168	8	next	-
 screens	loading	ORE3/TITLE.BIN	0x5fae0	32	168	8	next	-

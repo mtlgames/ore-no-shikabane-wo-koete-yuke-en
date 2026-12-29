@@ -1,0 +1,67 @@
+# The English side: font, translator form, limits
+
+State: the font patch and the text tools exist and are tested offline (`tests/test_english.py`). Nothing here is in the
+build yet: that is phase 7.
+
+## Proportional font
+
+`tools/vwf.py install(exe)` writes `tools/asm/vwf.asm` and the glyphs over the game's 8×16 ASCII font at `0x80048F48`
+and its dispatch table at `0x80011994`. Two fonts, both Ark Pixel: 12 px (normal) and 10 px, which code `04`
+(`{narrow}`) selects. One byte per letter, `0x20-0x7E`, in place of the full-width ASCII; the Japanese alphabets of
+those bytes are gone, so text left in Japanese (`script/keep_jp.txt`) has to be off the screen or in Shift-JIS.
+
+## Translator form (`en` in `script/*.json`)
+
+`engtext.view(row)` shows the Japanese in it, `engtext.compose(row, boxes, en)` turns the English back into jpcodec
+source for `Codec.encode`.
+
+| Form | Game code |
+|---|---|
+| `\|` | the voice sync group at that point (`1C xx`, `10 xx`, with the text speed after it) |
+| running text | wrapped by the tools with `0D` for the tightest window the string appears in |
+| `\n` | `0D` in a fixed layout, or `0A` in plain Shift-JIS strings |
+| `{page}` | `09 0A`, or `09` alone where the Japanese has only that |
+| `<s>` `<n:3>` | `14`, `13 xx` (the flag bits of `xx` come from the Japanese): filled in order, never swap |
+| `<clan>` `<name:81>` | `18 80`, `18 81`: looked up by the argument, so they may move |
+| `%` in a string without printf codes | byte 25 on its own |
+
+Text speed (`0C xx`) is frames per character: scaled by Japanese characters over English characters between two sync
+points. Speed changes inside such a stretch are dropped, because the next sync point brings the text back in time.
+
+## Limits (`engtext.BOXES`, from `docs/boxes.tsv`)
+
+Pixels per line, lines, and whether the narrow font may be used. A line is allowed at least the width of its own
+Japanese (16 px a character). Reserved for what the game fills in: `<s>` and `%s` 72, `<clan>` 70, `<name:XX>` 54,
+6 a digit, `{c06}` 16 (the cursor). Developer screens (`engtext.developer`) have no width limit.
+
+## To do in phase 7
+
+1. **Room.** English is one byte a letter and longer than the kana. Strings that no longer fit their place must move,
+   with their references (`extraction.md`). If a module runs out of space, bytes `0x80-0xFF` are free for a dictionary
+   (the Shift-JIS pairs are only needed by strings that stay Japanese).
+2. **Family names** are now up to 14 letters (`Shichihonmatsu`, 70 px); the Japanese is at most 3 characters, 6 bytes.
+   Find the size of the name buffer at the start of the save structure (selector 80) and of the member name (selector
+   81/82, up to 54 px) before choosing how to store them: a preset index with a lookup is the way out if they are short.
+   The surname window and the family tree were measured at 48 and 40 px: widen them.
+3. **Name entry:** replace the kana pages and the kanji search with one Latin keyboard, upper and lower case. The 273
+   kanji-search rows in `script/keep_jp.txt` disappear with it.
+4. **Values longer than their reserve** (a long item name in a sentence) can push a line past the window: wrap at run
+   time, or check every filled combination.
+5. **Credits:** some strips of the roll are wider than the Japanese; their draw size and x position come from code in
+   `END.BIN`. Only the total has to fit, not each strip (`gfx.py check` compares the group).
+6. **Pictures** go back with `gfx.pack` at every offset in `gfx/manifest.tsv` (`copies` too), the prints with
+   `gfx_faces.patched`.
+7. **Stat panels** (window `panel`, 130 or so rows): each label was one or two 16 px kanji and is now a word (Heart,
+   Mind, Body, Fire, Attack, Vigor ...), so the values after it must move: change the `{x:NN}` columns and blanks, and
+   the grids where a header row stands over number columns. The width check lets rows with `{x:}`/`{y:}` pass.
+8. **Album list:** `Minami Kannon` and `Nishiki Tenjin` lack the "Dayu" the other prints have, because the list cell is
+   80 px. If the list can be 92 px wide, add it (INFO_000A28, A34, BB8, BC4).
+9. Look at these on screen: the button glyph space on the Status and Switch buttons, the tournament title (its five
+   lines may be separate sprites), the title-menu labels (columns 16 px wide, darker in the game than in the PNG).
+
+## Movies
+
+`OPEN.BIN` plays `ORE1.STR` and `ORE2.STR`, `DINTER.BIN` plays `ORE3-5.STR`, and both draw their own captions over
+them (110 entries, window `caption`), so the translated script is the subtitle track. The element clips (`HI`, `KAZE`,
+`MIZU`, `TUCHI`, `HONOO`) and the logo clips have no speech. Verified by the file names inside the modules and the
+caption strings; not yet compared with the sound.

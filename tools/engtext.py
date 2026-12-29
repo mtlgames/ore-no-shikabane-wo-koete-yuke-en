@@ -21,13 +21,17 @@ SYNC = re.compile(r"(?:\{(?:c1C|c10|pause):[0-9A-F]{2}\})+")
 STRUCT_CODES = re.compile(r"\{(?:x|y|c06|c15|tab)[:}]")
 STRUCT = re.compile(STRUCT_CODES.pattern + r"|^　|\{br\}[　 ]")
 TOKEN = re.compile(r"<(?:s|clan|n:\d+|name:[0-9A-F]{2})>|\{[^}\n]*\}|\||%[-+ #0]*\d*l?[dDiuxXscp]|\[[0-9A-F]{2}\]")
-SYMBOL = re.compile("[①-⑳─-╿→←↑↓★☆○●◎△▲▽▼□■◇◆∞♪]")
+SYMBOL = re.compile("[→←↑↓★☆○●◎△▲▽▼□■◇◆∞♪]")
+# The game draws these Shift-JIS symbols with its own glyphs (list 0x80048804, bitmaps 0x80049B4C, 32 bytes each, rows
+# little-endian): small kanji for the stat panels. They are words to translate, not icons.
+KANJI = dict(zip("①②③④⑤⑥⑦─│┌┐┘└├┬┤┴┼━┃┏┓┛┗┣┳┫┻┠┯┨┷┿┝┰", "心技体火水風土力攻撃防御敏速健康忠戦勝現在修得前後全単発散弾会回復呪福", strict=True))
 NUMBER = {"0": 3}  # {c13:00} prints as many digits as it needs
 DEVELOPER = {"CMDMOD_000BC4", "CMDMOD_000CD8", "DMAP1_066A90", "SCPS_100_0BE5CC", "SCPS_100_0BE7E4"}
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
 DIALOGUE = (272, 3, False)
 BOXES = {
+    "panel": (36, 9, True),  # stat labels: a lone kanji's 16 px become a word, so phase 7 moves the value after it
     "portrait": DIALOGUE, "message": DIALOGUE, "question": DIALOGUE, "help-body": DIALOGUE,
     "help-index": (128, 1, True), "caption": (300, 2, False), "credit-role": (84, 1, True),
     "credit-name": (216, 1, True), "credit-studio": (240, 1, True), "memorial": (176, 1, True),
@@ -49,8 +53,9 @@ BOXES = {
 
 
 def shown(row):
-    """The row reaches the player: not file keys, control-only strings, icon diagrams or developer console output."""
-    return row["status"] != "data" and not exclusion(row)
+    """The row reaches the player: not file keys, control-only strings or developer console output."""
+    why = exclusion(row)  # its "diagram" class was made before the kanji behind the symbols were known
+    return row["status"] != "data" and (not why or why == "diagram" and any(c in KANJI for c in row["jp"]))
 
 
 def structured(jp):
@@ -84,7 +89,7 @@ def view_text(jp):
     body = re.sub(r"\{name:([0-9A-F]{2})\}", r"<name:\1>", body)
     body = body.replace("{wait}{clear}", "{page}").replace("{wait}", "{page}")
     body = re.sub(r"\{(?:br|lf)\}" if fixed else r"\{(?:br|lf)\}[　 ]*", r"\\n" if fixed else " / ", body)
-    return body.replace("∥", "！！").replace("〆", "！？")
+    return body.replace("∥", "！！").replace("〆", "！？").translate(str.maketrans(KANJI))
 
 
 def view(row):
@@ -175,7 +180,7 @@ def layout(row, boxes, en):
                 bad.append(f"{len(lines)} lines, box has {most}")
             for line in lines:
                 w = pixels(line.replace("{tab}", ""), narrow)
-                columns = re.split(r"\{x:\w\w\}", line) if fixed else [line]
+                columns = re.split(r"\{[xy]:\w\w\}", line) if fixed else [line]
                 if fixed and len(columns) > 1:
                     continue  # absolute columns: checked on screen
                 if w > max(limit, 0):
@@ -236,4 +241,4 @@ def compose(row, boxes, en):
 
 
 def row_boxes(row):
-    return groups(row)
+    return groups(row) or ("panel",)

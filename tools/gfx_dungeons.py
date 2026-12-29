@@ -26,7 +26,7 @@ CARDS = {
 OUTLINES = {
     "torii": [(22, 2), (28, 2), (32, 14), (35, 50), (37, 100), (36, 150), (33, 185), (28, 210), (25, 221), (22, 221),
               (17, 195), (13, 150), (13, 90), (15, 45), (19, 15)],
-    "crimson": [(27, 6), (31, 7), (38, 18), (44, 34), (46, 52), (43, 75), (37, 100), (30, 120), (24, 140), (22, 160),
+    "crimson": [(27, 6), (31, 7), (40, 18), (47, 34), (48, 52), (43, 75), (37, 100), (30, 120), (24, 140), (22, 160),
                 (23, 180), (20, 192), (14, 192), (8, 176), (3, 160), (2, 140), (6, 124), (12, 103), (19, 84),
                 (27, 58), (29, 34)],
 }
@@ -178,6 +178,9 @@ def clear_strip(canvas, name):
         # the lettering's shadow falls down and to the right: those band pixels are too dark to copy
         cast = np.roll(np.roll(grow(low > 150, 1), 2, 0), 2, 1)
         known &= shape & ~(cast & (high < 0.8 * np.percentile(high[known], 60)))
+        if name == "torii":
+            # a solid bar: copy only what is well away from the old letters and their shadow
+            known &= ~grow(low > 150, 2) & (high > 0.75 * np.percentile(high[known], 60))
         area[~shape] = 0
         rebuild(area, known, shape, y0)
         if name == "prince":
