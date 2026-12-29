@@ -109,6 +109,12 @@ def test_plain_words(exe):
     assert run(exe, b"\x0dKyoto", 270) == "space"
 
 
+def test_a_colour_pop_takes_no_argument(exe):
+    """The god list's element ends {pop}{br}: the word stops at that line end, not in the next row."""
+    at = 184 - width(" Fire")
+    assert run(exe, b"\x0e\x01Fire\x0f\x0dTatarajinnai", at, right=184) == "space"
+
+
 def test_values_the_game_fills_in(exe):
     item = b"Heavenly"
     at = 272 - width(" " + item.decode() + "!")

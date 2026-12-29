@@ -84,7 +84,7 @@ measure:                        ; a1 pointer, a2 pixels, a3 narrow offset, v1 wh
     li t2, 0x04
     beq t0, t2, @@next
     li a3, 0x60                 ; {narrow}; no window measured here switches back
-    li t2, 0x1137D580           ; codes with one argument: 07 08 0C 0E 10 11 13 15 17 18 1C
+    li t2, 0x11EB5180           ; codes with one argument: 07 08 0C 0E 10 11 13 15 16 17 18 1C
     srlv t2, t2, t0
     andi t2, t2, 1
     j @@next
@@ -630,7 +630,7 @@ space_wrap:
     beq t0, t2, @@far
     li t2, 0x1D
     beq t0, t2, @@name
-    li t2, 0x1137D580           ; codes with one argument
+    li t2, 0x11EB5180           ; codes with one argument (not 0F, pop: skipping a byte there ran into the next row)
     srlv t2, t2, t0
     andi t2, t2, 1
     j @@next

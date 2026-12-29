@@ -50,7 +50,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   review was rerun after its two header rows and one wording changed. Findings on the values box: item names run to
   153 px against the 72 reserved for `<s>`, and about 2,700 rows take a run-time string, so it needs a run-time wrap or
   a per-row check of what each `<s>` can be.
-- **Next:** the open boxes of `docs/phase7.md`: the rest of name widths, stat panels, wider cells, then the rest.
+- **Latest (2026-12-30, unattended 2):** the printer wraps at spaces at run time (`bank.asm`'s `space_wrap`,
+  `tests/test_wrap.py`); one-line sprite labels that are too wide draw their letters closer (family tree portraits,
+  tournament bracket); the new game's fire screen shows the campaign title on one centred line (`insert.fire_title`);
+  the memory card header takes the family name; the tournament title card reads right. `vwf.asm` sends every English
+  glyph to the interpreter's `0x8001EB94`, not `0x8001ECA8`: hook there.
+- **Room in the EXE is nearly gone:** `bank.asm`'s two areas have 12 bytes each; new code needs trimming or another
+  free range.
+- **Next:** the open boxes of `docs/phase7.md`: stat panels (battle, training goals, equipment change), wider cells
+  (status techniques first), then the rest. To see deeper screens, add `--var "PRESS='6 circle;150 -;...'"` to a warp
+  and look at `--shot-every` frames: that is how the bracket and title faults showed, which no warp's last shot had.
   `OPEN`'s movie after name entry has not been seen.
   A passing warp only says the scene was reached: look at the proof shots. `work/qa/p7/jp/` holds the Japanese
   disc's shots of the family, items, shop and restore menus to compare.
