@@ -30,10 +30,9 @@
 - [x] Credits roll: the `credits` strips are in the build (`tools/creditroll.py`; drawn at half width, which the game
   doubles) and the whole roll was watched on the `credits` warp.
 - [x] Print plates (`gfx_faces.patched`) into the build.
-- [ ] `MARS.STR`, the boot logo sting, has `ゲームデザイン・シナリオ 桝田省治` in its video (cold boot, about frame 2100); the
-  still card after it (`title/mars`) is already English. Re-encode the movie's text frames, or find a way to show the
-  still in its place (D5: translate all of it). Look at `ALOGO.STR` and the boot's other stings the same way.
-- [ ] Redraw borders: `rectcover.py --new` over the redraws, exceptions written down.
+- [x] `MARS.STR`, the boot logo sting: its Japanese design credit is re-encoded in English (`tools/marsmovie.py`,
+  frames 14-49). `ALOGO.STR` holds only the kept Alfa System watermark (D13).
+- [x] Redraw borders: `tools/borders.py`, exceptions in `docs/re/graphics.md` §Redraw borders.
 - [ ] Look on screen: button glyph space on Status and Switch, tournament title, title-menu labels.
 - [x] Writes outside the allowed ranges: `tools/writes.py` (in the phase check). It found text written into
   `DUEL.DAT`, `GOZEN.DAT` and `OPEN.DAT`, which had also pointed those modules' banks at the wrong place.

@@ -9,6 +9,7 @@ import shutil
 import sys
 import tempfile
 from pathlib import Path
+from struct import unpack_from
 
 import numpy as np
 
@@ -16,6 +17,7 @@ import creditroll
 import gfx
 import gfx_faces
 import insert
+import marsmovie
 import nameentry
 import pilot
 import textbank
@@ -52,6 +54,7 @@ def main():
         (disc / "ORECD").mkdir(parents=True)
         shutil.copy(DISC / "SCPS_100.74", disc)
         shutil.copy(DISC / "ORECD/FACE.STD", disc / "ORECD")
+        shutil.copy(DISC / "ORECD/MARS.STR", disc / "ORECD")
         shutil.copytree(DAT, dat)
         insert.stage(disc / "SCPS_100.74", dat)
 
@@ -101,6 +104,13 @@ def main():
         faces = (DISC / "ORECD/FACE.STD").read_bytes()
         records = [((gfx_faces.FIRST + int(n[1:])) * gfx_faces.RECORD, gfx_faces.RECORD) for n, *_ in gfx_faces.table()]
         results["FACE.STD"] = stray(faces, (disc / "ORECD/FACE.STD").read_bytes(), records)
+        movie = (DISC / "ORECD/MARS.STR").read_bytes()
+        frames = []  # the user data of the redrawn frames' video sectors
+        for at in range(0, len(movie), marsmovie.SECTOR):
+            magic, kind, _, _, number = unpack_from("<4HI", movie, at + 8)
+            if (magic, kind) == (0x160, 0x8001) and marsmovie.FIRST <= number <= marsmovie.LAST:
+                frames.append((at + 8, 2048))
+        results["MARS.STR"] = stray(movie, (disc / "ORECD/MARS.STR").read_bytes(), frames)
 
     bad = {name: hits for name, hits in results.items() if hits}
     for name, hits in bad.items():

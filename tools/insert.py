@@ -3,6 +3,7 @@ from struct import pack_into, unpack_from
 
 import creditroll
 import gfx_faces
+import marsmovie
 import nameentry
 import pilot
 import textbank
@@ -237,6 +238,7 @@ def stage(exe, dat):
     nameentry.patch(modules, textbank.SYMBOLS)
     faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives
     faces.write_bytes(gfx_faces.patched(faces.read_bytes()))
+    marsmovie.place(faces.parent / "MARS.STR")  # the boot sting's credit
     exe.write_bytes(image)
     for path, data in modules.items():
         if data != sources[path]:

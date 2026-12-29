@@ -74,11 +74,22 @@ Already English: `PUSH START BUTTON`, `GAME OVER`, the SCE and Contrail cards.
 
 The title logo has no official English version for this game, so under D5 it stays Japanese.
 
+## Redraw borders
+
+`tools/borders.py` runs `rectcover.py` over every redraw with a text rect (2026-12-30: 108 images, 41 with findings, the
+groups looked through by eye in `gfx.py compare`). The findings are exceptions, not faults:
+
+- `town/*`, `maps/*`, `dungeons/*`, `command/growth`, `frames/*`, `labels/sale`, `screens/*`, `shops/*`: the Japanese
+  strokes run into the artwork around them (rects stop at the plate), or a group's own `draw` rebuilds art behind the
+  letters, so a few pixels outside the rects change.
+- `frames/japan`: two half-hidden kana of the patterned paper at the lower left stay; they are background art.
+
 ## Movies and voice
 
 - `ORECD/ORE1.STR`..`ORE5.STR`: voiced anime (1.7-3.4 min each), no burned-in text in one frame per 3 s (ORE1, ORE3,
   ORE5 checked). The game draws its own captions over them, translated with the script (`english.md`, Movies).
 - `ORE.XA`, `HANA.XA`: voice and music streams (guess: the lines timed by the `0C`/`1C` control codes).
-- `HI/KAZE/MIZU/TUCHI/HONOO.STR`: silent effect clips. `ALOGO.STR`, `MARS.STR`: logo stings. `MARS.STR` draws the Japanese design credit of the `title/mars` card in its
+- `HI/KAZE/MIZU/TUCHI/HONOO.STR`: silent effect clips. `ALOGO.STR`, `MARS.STR`: logo stings (`ALOGO` holds only the kept Alfa System watermark; the build redraws `MARS`'s
+  credit, `tools/marsmovie.py`). The original `MARS.STR` draws the Japanese design credit of the `title/mars` card in its
   video (seen on a cold boot of the English build): open in `phase7.md`.
 - `tools/rawcut.py OUTDIR NAME.STR` copies raw sectors so `ffmpeg` can read them (the dumped files have no headers).
