@@ -41,8 +41,9 @@
   (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
   longer wraps them or fails on their width, so each needs looking at on screen. Done since: the status screen's
   Heart/Mind/Body by element table (`engtext.aptitudes`, seen).
-- [ ] Dungeon loot reel (dungeon1 warp, keys `triangle circle circle`): "Camphor Domaru" loses its last letter in
-  the reel's box; it needs the narrow font or closer letters there.
+- [x] Dungeon loot reel (dungeon1 warp, keys `up up`): names take the narrow font (`insert.reel_names`), "Camphor
+  Domaru" seen whole. The slot shows about 84 px and cannot widen (three span the screen): 22 of 626 item names are
+  longer still ("Octagonal Side-Sickle Spear", 131 px) and are clipped there; see status "Waiting on the user".
 - [ ] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets. Done: the god
   list (`KOSIN`, seen; `YOSHI`'s copy, unseen): names in the narrow font, cost column at `x:20`, windows 184 px.
   `MAIN_00DD44` needs nothing more (the battle panel's narrow names fit 56 px).

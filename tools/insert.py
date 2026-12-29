@@ -306,6 +306,41 @@ def captions(modules, symbols):
         raise ValueError(f"caption printers patched: {done}")
 
 
+# The dungeon reward reel draws each item name into a 96 px slot through two formats after this one: {colour}{name}{br}
+# (rare items) and {name}{br}. Both take the narrow font (code 04). The plain one's 3 bytes have a pad byte after them.
+REEL = b"\x07\x08\x0e\x01\x81\x9a\x0d\0"
+
+
+def reel_places(data):
+    """[(offset, new bytes)] of the two name formats in a module that has the reel."""
+    out, at = [], data.find(REEL)
+    while at >= 0:
+        rare = data[at + 8:at + 16]
+        if data[at + 16:at + 19] != b"\x14\x0d\0":
+            raise ValueError(f"reel formats at {at:#x}: not as expected")
+        if rare == b"\x0e\x05\x14\x0d\0\0\0\0":
+            out.append((at + 8, b"\x0e\x05\x04\x14\x0d"))
+        elif rare == b"\x07\x08\x0e\x05\x14\x0d\0\0":  # DUEL's
+            out.append((at + 8, b"\x07\x08\x0e\x05\x04\x14\x0d"))
+        else:
+            raise ValueError(f"reel formats at {at:#x}: unknown rare-item format")
+        out.append((at + 16, b"\x04\x14\x0d\0"))
+        at = data.find(REEL, at + 1)
+    return out
+
+
+def reel_names(modules):
+    count = 0
+    for path, data in modules.items():
+        if path.suffix == ".BIN":
+            for at, new in reel_places(data):
+                data[at:at + len(new)] = new
+                count += 1
+    if not count:
+        raise ValueError("no reward reel found")
+    print(f"reward reel formats set narrow: {count}")
+
+
 def stage(exe, dat):
     spots = pilot.pictures()
     count = sum(map(len, spots.values()))
@@ -327,6 +362,7 @@ def stage(exe, dat):
     relabel(modules)
     sound_values(modules)
     patches(modules)
+    reel_names(modules)
     item_lists(modules, textbank.SYMBOLS)
     status_header(modules)
     name_rows(modules)

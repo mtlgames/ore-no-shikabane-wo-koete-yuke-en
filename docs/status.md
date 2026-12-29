@@ -98,4 +98,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none.
 - **Not checked:** Keyboard input in the PCSX-Redux window (`tools/pcsx/pcsx-redux.exe`). Its window ignores posted keys
   while unfocused, and an unattended run must not take the desktop's focus. Headless input works.
-- **Waiting on the user:** nothing blocking.
+- **Waiting on the user:** nothing blocking. Question: the dungeon reward reel shows about 84 px of a name and 22
+  item names are longer in the smallest font (e.g. "Octagonal Side-Sickle Spear"), so their tails are clipped there
+  (whole everywhere else they were seen). Default kept: full names, clipped in the reel only.

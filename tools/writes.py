@@ -97,6 +97,7 @@ def main():
                 out += [(m.start(), 5) for m in re.finditer(re.escape(insert.GEAR_ROW[0]), data)]
             if key:
                 out += [(at, 4) for places in insert.item_list_places(data) for at in places]
+                out += [(at, len(new)) for at, new in insert.reel_places(data)]
             if key == "TITLE":  # the fire screen's title: its window and the glyph loop's start
                 out += [(at, 4) for at, *_ in insert.FIRE_WINDOW] + [(insert.FIRE_LOOP[0], 16)]
             return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]
