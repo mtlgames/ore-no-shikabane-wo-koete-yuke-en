@@ -48,6 +48,11 @@ moji816_put:
     addu  s0, s0, v0            ; s0 = glyph
 @@glyph:
     lbu   s1, 15(s0)            ; s1 = advance
+    li    t0, 0x54490001        ; bank.asm's TIGHT: a long name in a portrait label
+    bne   a1, t0, @@spaced
+    nop
+    addiu s1, s1, -1
+@@spaced:
     addiu a1, zero, 0x10
     jal   0x8001AF24            ; new line when it does not fit
     move  a0, s1

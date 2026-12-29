@@ -1,0 +1,116 @@
+"""bank.asm's run-time word wrap (space_wrap), run on a fake window: at a space the word after it, with what the game
+fills in, must fit the line, else a new line starts in place of the space."""
+import struct
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import textbank  # noqa: E402
+import vwf  # noqa: E402
+
+unicorn = pytest.importorskip("unicorn")
+from unicorn import mips_const as mips  # noqa: E402
+
+EXE = ROOT / "work/disc/SCPS_100.74"
+WINDOW, TEXT, ARGS, ITEM, STOP = 0x80100000, 0x80101000, 0x80102000, 0x80103000, 0x80104000
+NEWLINE, SCROLL, PUT, CURSOR = 0x8001AE40, 0x8001AEB4, 0x8001B2F4, 0x8008F6B8
+
+
+@pytest.fixture(scope="module")
+def exe():
+    if not EXE.exists() or not (ROOT / "tools/armips").exists():
+        pytest.skip("needs the extracted disc (work/disc) and armips")
+    image = bytearray(EXE.read_bytes())
+    vwf.install(image)
+    textbank.hooks(image)
+    return bytes(image)
+
+
+def run(exe, text, x, right=272, args=(), left=0):
+    """The space before `text` printed at x: ("wrap" | "space")."""
+    mu = unicorn.Uc(unicorn.UC_ARCH_MIPS, unicorn.UC_MODE_MIPS32 | unicorn.UC_MODE_LITTLE_ENDIAN)
+    mu.mem_map(0, 0x200000)  # kseg0 addresses reach the same memory
+
+    def put(address, data):
+        mu.mem_write(address & 0x1FFFFFFF, data)
+
+    put(0x8000F800, exe)  # armips' view: the file's first byte at 8000F800
+    for stub in (NEWLINE, SCROLL, PUT):
+        put(stub, struct.pack("<II", 0x03E00008, 0))  # jr ra; nop
+    window = bytearray(0x40)
+    struct.pack_into("<H", window, 0x18, left)
+    struct.pack_into("<H", window, 0x1C, right)
+    struct.pack_into("<H", window, 0x24, x)
+    put(WINDOW, bytes(window))
+    put(TEXT, text + b"\0")
+    for i, value in enumerate(args):
+        put(ITEM + 64 * i, value + b"\0")
+        put(ARGS + 4 + 4 * i, struct.pack("<I", ITEM + 64 * i))
+    put(CURSOR, struct.pack("<I", TEXT))
+    put(CURSOR + 0x48, struct.pack("<I", ARGS))
+    gp = 0x80061000
+    put(gp + 0x11B0, struct.pack("<I", WINDOW))
+    called = []
+    for stub in (NEWLINE, PUT):
+        mu.hook_add(unicorn.UC_HOOK_CODE, lambda *a, s=stub: called.append(s), begin=stub, end=stub)
+    mu.reg_write(mips.UC_MIPS_REG_GP, gp)
+    mu.reg_write(mips.UC_MIPS_REG_SP, 0x801F0000)
+    mu.reg_write(mips.UC_MIPS_REG_A0, 0x20)
+    mu.reg_write(mips.UC_MIPS_REG_RA, STOP)
+    mu.emu_start(textbank.SYMBOLS["space_wrap"], STOP, count=20000)
+    assert len(called) == 1
+    assert mu.reg_read(mips.UC_MIPS_REG_PC) == STOP and mu.reg_read(mips.UC_MIPS_REG_SP) == 0x801F0000
+    return "wrap" if called[0] == NEWLINE else "space"
+
+
+def width(text, narrow=False):
+    return vwf.width(text, narrow)
+
+
+def test_the_interpreter_calls_it(exe):
+    """English letters and the space reach space_wrap (vwf.asm's dispatch), or none of this runs in the game."""
+    word = lambda address: struct.unpack_from("<I", exe, address - 0x8000F800)[0]
+    handlers = {word(0x80011994 + 4 * code) for code in range(0x20, 0x7F)}
+    assert handlers == {0x8001EB94}
+    assert word(0x8001EB94) == 0x0C000000 | (textbank.SYMBOLS["space_wrap"] & 0x0FFFFFFF) >> 2
+
+
+def test_plain_words(exe):
+    at = 272 - width(" Kyoto")
+    assert run(exe, b"Kyoto now", at) == "space"
+    assert run(exe, b"Kyoto now", at + 1) == "wrap"
+    assert run(exe, b"Kyoto\x0dnow", at + 1) == "wrap"
+    assert run(exe, b"Kyoto", 0) == "space"  # the line's start: nowhere better to go
+    assert run(exe, b" Kyoto", 270) == "space"  # no word follows
+    assert run(exe, b"\x0dKyoto", 270) == "space"
+
+
+def test_values_the_game_fills_in(exe):
+    item = b"Heavenly"
+    at = 272 - width(" " + item.decode() + "!")
+    assert run(exe, b"\x14! Good", at, args=(item + b" Sword",)) == "space"
+    assert run(exe, b"\x14! Good", at + 1, args=(item + b" Sword",)) == "space"  # the "!" follows the whole value
+    assert run(exe, b"\x14! Good", at + 1, args=(item,)) == "wrap"
+    assert run(exe, b"\x13\x04 ryo", 272 - width(" ") - 24, args=(b"",)) == "space"
+    assert run(exe, b"\x13\x04 ryo", 272 - width(" ") - 23, args=(b"",)) == "wrap"
+    assert run(exe, b"\x18\x80 Clan", 272 - width(" ") - 54) == "space"
+    assert run(exe, b"\x18\x80 Clan", 272 - width(" ") - 53) == "wrap"
+
+
+def test_narrow_and_stubbed_values(exe):
+    word = "Kyoto"
+    assert run(exe, b"\x04" + word.encode(), 272 - width(" ") - width(word, True)) == "space"
+    # a stub 1B a b c 00 (a resident string, here the second argument's) is followed to its word
+    stub = b"\x1b" + textbank.digits(ITEM + 64 - 0x80000000, 3)
+    at = 272 - width(" " + word)
+    assert run(exe, b"\x14", at, args=(stub, word.encode())) == "space"
+    assert run(exe, b"\x14", at + 1, args=(stub, word.encode())) == "wrap"
+
+
+def test_nested_value(exe):
+    at = 272 - width(" ab")
+    assert run(exe, b"\x14 x", at, args=(b"\x14", b"ab")) == "space"
+    assert run(exe, b"\x14 x", at + 1, args=(b"\x14", b"ab")) == "wrap"

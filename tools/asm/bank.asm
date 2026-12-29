@@ -6,7 +6,8 @@
 .psx
 .open EXEFILE, 0x8000F800
 
-CURSOR  equ 0x8008F6B8          ; the interpreter's read pointer
+CURSOR  equ 0x8008F6B8          ; the interpreter's read pointer; +48 the argument list's cursor
+                                ; +51 the font mode, 1 narrow (vwf.asm's MODE)
 PUSH    equ 0x8001EDD4          ; call a sub-string
 DONE    equ 0x8001EBEC          ; print_line_one's epilogue
 PROG_READ equ 0x80019E18
@@ -20,6 +21,9 @@ MODULE  equ 0x80061C90          ; module index << 4 | entry
 
 .org 0x80011994 + 0x1D * 4      ; code 1D was unused: a name (tools/namecode.py)
     .word name_code
+
+.org 0x8001EB94                 ; the interpreter's English glyph (vwf.asm sends 20-7E here): wrap at spaces
+    jal space_wrap
 
 .org 0x80017B30                 ; the dispatcher's module load
     jal load_hook
@@ -458,6 +462,246 @@ list_print2:
 wide_row:                       ; the game's two-column row with the second cell at x 152
     .byte 0x0E, 0x0D, 0x20, 0x06, 0x14, 0x07, 0x26, 0x20, 0x06, 0x14, 0
 .align 4
+
+; Word wrap at run time: the printer breaks a line between glyphs, and a value the game fills in can be longer than the
+; room the composer kept. At each space, measure the word after it (into what 14, 13, 18 and the stubs insert) and
+; break there when it does not fit. Stands in for the interpreter's call of moji816_put; a0 = the character.
+; s0 = read pointer, s1 = pixels, s2 = narrow offset, s3 = the next {c14} argument's slot, s4 = return stack depth.
+; The family tree's portrait labels are 48 px (KOSIN, module 8): a name too long for one in the narrow font is drawn
+; with every letter a pixel closer (a1 = TIGHT tells moji816_put), decided at its first letter.
+TIGHT equ 0x54490001
+space_wrap:
+    lw t2, 0x11B0(gp)           ; the window
+    li t0, 0x20
+    andi t1, a0, 0xFF
+    lhu t3, 0x2C(t2)            ; flags: 10 = vertical text
+    lh t4, 0x24(t2)             ; cursor x
+    lh t5, 0x18(t2)             ; left edge
+    lh t6, 0x1C(t2)             ; right edge
+    andi t3, t3, 0x10
+    bnez t3, @@plain
+    move a1, zero
+    bne t1, t0, @@label
+    subu t6, t6, t5             ; the window's width
+    beq t4, t5, @@plain         ; the line's start: nowhere better to go
+    nop
+    j @@enter
+    li t7, 0
+@@label:
+    li t0, 48
+    bne t6, t0, @@plain
+    nop
+    lui t0, hi(MODULE)
+    lw t0, lo(MODULE)(t0)
+    li t1, 8
+    srl t0, t0, 4
+    bne t0, t1, @@plain
+    nop
+    bne t4, t5, @@tightness
+    nop
+    j @@enter
+    li t7, 1
+@@tightness:
+    lui t0, hi(label_tight)
+    lw a1, lo(label_tight)(t0)
+@@plain:
+    j 0x8001B2F4
+    nop
+
+@@enter:                        ; t7 = 0: a space, 1: a label's first letter
+    addiu sp, sp, -0x40
+    sw ra, 0x3C(sp)
+    sw a0, 0x38(sp)
+    sw s0, 0x34(sp)
+    sw s1, 0x30(sp)
+    sw s2, 0x2C(sp)
+    sw s3, 0x28(sp)
+    sw s4, 0x24(sp)
+    sw s5, 0x20(sp)
+    lui t0, hi(CURSOR)
+    lw s0, lo(CURSOR)(t0)
+    lw s3, lo(CURSOR + 0x48)(t0)
+    lbu t1, lo(CURSOR) + 0x51(t0)
+    move s1, zero
+    move s4, zero
+    li s2, 0
+    li t2, 1
+    bne t1, t2, @@mode_set
+    move s5, t7
+    li s2, 0x60
+@@mode_set:
+    beqz s5, @@next
+    nop
+    addiu s0, s0, -1            ; the label's first letter is read again
+@@next:
+    lbu t0, 0(s0)
+    addiu s0, s0, 1
+    beqz t0, @@pop
+    sltiu t2, t0, 0x21
+    bnez t2, @@control
+    sltiu t2, t0, 0x7F
+    beqz t2, @@wide
+    addiu t0, t0, -0x20
+    addu t0, t0, s2
+    sll t0, t0, 4
+    li t2, 0x80048F48 + 15      ; the glyph's advance
+    addu t2, t2, t0
+    lbu t2, 0(t2)
+    nop
+    j @@next
+    addu s1, s1, t2
+@@wide:
+    addiu t2, t0, -0x80
+    sltiu t2, t2, 0x40
+    bnez t2, @@next
+    addiu s1, s1, 16
+    j @@next
+    addiu s0, s0, 1
+@@control:
+    li t2, 0x20                 ; the next space ends the word
+    beq t0, t2, @@measured
+    sltiu t2, t0, 0x0E
+    li t3, 0x27A0               ; 05 07 08 09 0A 0D: another font, a column or a line end it too
+    srlv t3, t3, t0
+    and t3, t3, t2
+    andi t3, t3, 1
+    bnez t3, @@measured
+    li t2, 0x04
+    bne t0, t2, @@other
+    nop
+    j @@next
+    li s2, 0x60
+@@other:
+    li t2, 0x14
+    beq t0, t2, @@value
+    li t2, 0x13
+    beq t0, t2, @@number
+    li t2, 0x18
+    beq t0, t2, @@member
+    li t2, 0x1A
+    beq t0, t2, @@bank
+    li t2, 0x1B
+    beq t0, t2, @@far
+    li t2, 0x1D
+    beq t0, t2, @@name
+    li t2, 0x1137D580           ; codes with one argument
+    srlv t2, t2, t0
+    andi t2, t2, 1
+    j @@next
+    addu s0, s0, t2
+@@value:                        ; 14: the next of the call's strings
+    lw t0, 4(s3)
+    addiu s3, s3, 4
+    beqz t0, @@next
+    nop
+    j @@push
+    move t1, t0
+@@number:                       ; 13 xx: xx & 15 digits of 6 px, 3 when it says none
+    lbu t0, 0(s0)
+    addiu s0, s0, 1
+    andi t0, t0, 0x0F
+    bnez t0, @@digits
+    addiu s3, s3, 4             ; its value is one of the call's arguments
+    li t0, 3
+@@digits:
+    sll t2, t0, 2
+    sll t0, t0, 1
+    addu t0, t0, t2
+    j @@next
+    addu s1, s1, t0
+@@member:                       ; 18 xx: a name from the save
+    addiu s0, s0, 1
+    j @@next
+    addiu s1, s1, 54
+@@bank:
+    lbu t0, 0(s0)
+    lbu t1, 1(s0)
+    jal resolve
+    addiu s0, s0, 2
+    j @@push
+    move t1, v0
+@@far:
+    move a1, s0
+    jal far_address
+    addiu s0, s0, 3
+    j @@push
+    move t1, v0
+@@name:
+    move a1, s0
+    jal name_decode
+    nop
+    move s0, a1
+    move t1, v0
+@@push:                         ; go on in t1, then come back to s0
+    sltiu t2, s4, 4
+    beqz t2, @@next
+    sll t2, s4, 2
+    addu t2, t2, sp
+    sw s0, 0x10(t2)
+    addiu s4, s4, 1
+    j @@next
+    move s0, t1
+@@pop:
+    beqz s4, @@measured
+    addiu s4, s4, -1
+    sll t2, s4, 2
+    addu t2, t2, sp
+    lw s0, 0x10(t2)
+    j @@next
+    nop
+@@measured:                     ; s1 = the word's pixels
+    beqz s5, @@space
+    nop
+    slti t0, s1, 49
+    lui t1, hi(label_tight)
+    move t2, zero
+    bnez t0, @@keep
+    nop
+    li t2, TIGHT
+@@keep:
+    sw t2, lo(label_tight)(t1)
+    j @@done
+    move t7, t2
+@@space:
+    lw t2, 0x11B0(gp)
+    move t7, zero
+    lh t4, 0x24(t2)             ; cursor x
+    lh t5, 0x1C(t2)             ; right edge
+    beqz s1, @@done             ; no word follows
+    addu t4, t4, s1
+    li t0, 0x80048F48 + 15      ; plus the space itself
+    lbu t0, 0(t0)
+    nop
+    addu t4, t4, t0
+    slt t0, t5, t4
+    beqz t0, @@done
+    nop
+    jal 0x8001AE40              ; new line, in place of the space
+    nop
+    jal 0x8001AEB4              ; scroll
+    addiu a0, zero, 0x10
+    move t7, zero
+    sw zero, 0x38(sp)
+@@done:
+    lw ra, 0x3C(sp)
+    lw a0, 0x38(sp)
+    lw s0, 0x34(sp)
+    lw s1, 0x30(sp)
+    lw s2, 0x2C(sp)
+    lw s3, 0x28(sp)
+    lw s4, 0x24(sp)
+    lw s5, 0x20(sp)
+    move a1, t7
+    addiu sp, sp, 0x40
+    beqz a0, @@skip
+    nop
+    j 0x8001B2F4
+    nop
+@@skip:
+    jr ra
+    nop
+label_tight:                    ; the label being drawn: 0 or TIGHT
+    .word 0
 
 ; a1 = the units after 1D -> v0 = the name (one of four buffers in turn), a1 = the byte after the units
 name_decode:

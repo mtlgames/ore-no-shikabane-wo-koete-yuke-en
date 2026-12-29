@@ -23,16 +23,18 @@
   `work/qa/names/`). Done and seen: clan headers (family list, tree, album records; photos unseen), family list rows
   (and `YOSHI`'s copy, unseen), battle panel (narrow names, window 232 px), tree "To <name>" box, the tree's name copy
   that stopped after 5 bytes. Still open:
-  - tree portrait labels are 48 px of the portrait's texture, now narrow: the 26 of 955 given names wider than that
-    wrap, and only the second line shows. A 32 px tall window would show both (`800231D8`'s `a3`, EXE, shared with
-    `CMDMOD` and `MAIN` sprite labels);
+  - (fixed, seen) tree portrait labels, 48 px: a name too long for one is drawn with its letters a pixel closer
+    (`bank.asm`'s `space_wrap`);
   - a space after "Your surname:" / "Your given name:" if the box allows;
   - `MAIN`'s own member lists, tournament team names.
 - [x] Latin name entry in place of the kana pages and kanji search (`re/english.md` §Name entry): seen in a new game
   (long surname, Delete, Auto, intro) and in `MAIN`'s copy.
 - [x] Check the warps' default family (桝田, 省治, ...): the developer's names, hard-coded in the warps only; a real
   new game takes them from the English pools (seen with `work/saves/en_newgame.mcd`).
-- [ ] Values filled in at run time that push a line past its window.
+- [x] Values filled in at run time that push a line past its window: the printer wraps at spaces at run time
+  (`bank.asm`'s `space_wrap`, `tests/test_wrap.py`): at each space it measures the next word, the `14`, `13`, `18`
+  inserts and stubs included, and starts a line there if it won't fit. A line too many scrolls the window, as the
+  game's own per-glyph wrap already did.
 - [ ] Stat panels: columns and header grids moved for word labels. The status screen is done; the other `panel` rows
   (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
   longer wraps them or fails on their width, so each needs looking at on screen.
