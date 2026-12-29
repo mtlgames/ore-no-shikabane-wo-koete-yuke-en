@@ -13,6 +13,7 @@ Japanese is left in a program file (docs/jp-left.tsv) and every text group has a
 """
 import argparse
 import csv
+import json
 import re
 import shutil
 import subprocess
@@ -277,31 +278,113 @@ def check_strings(leaf, exe, log):
     return bad
 
 
-def check_japanese(paths, originals):
-    """Japanese left unchanged in a program file, against the reviewed list."""
+def jp_left(path, original, *extra):
+    """[(offset, what, text)] of the skill's jp_left.py: `what` is the run's size ("12B") or "spaced"."""
+    run = subprocess.run([sys.executable, "-X", "utf8", SCRIPTS / "jp_left.py", path, "--orig", original, "--sjis",
+                          "--limit", "0", *extra], capture_output=True, text=True, encoding="utf8",
+                         stdin=subprocess.DEVNULL)
+    lines = run.stdout.strip().splitlines()
+    if not lines or "Japanese runs" not in lines[-1]:
+        raise ValueError(f"jp_left.py {path}: {run.stdout}{run.stderr}")
+    out = []
+    for line in lines[:-1]:
+        found = re.match(r"\s*0x(\w+)\s+(?:(\d+B)|(spaced), every \d+B)\s+(.*?)(\s+<- 0x.*)?$", line)
+        if not found:
+            raise ValueError(f"jp_left.py {path}: unread line {line!r}")
+        out.append((int(found[1], 16), found[2] or found[3], found[4].strip()))
+    return out
+
+
+def common_japanese(raw):
+    """Only kana and the first level of the kanji: what game text is written in. Data that happens to decode mostly
+    lands on rare kanji."""
+    codes = [raw[i] << 8 | raw[i + 1] for i in range(0, len(raw), 2)]
+    return all(0x829F <= c <= 0x8396 or 0x889F <= c <= 0x9872 for c in codes)
+
+
+def short_runs(name, path, original, slots):
+    """The second pass: kana-free and short runs (names, labels), where the game can show them: the run starts where a
+    pointer word of the file or a script row does, ends at a control byte and is written in common characters. The
+    EXE from textbank.HI on lies under the modules and is never shown."""
+    data = original.read_bytes()
+    exe = name == "SCPS_100.74"
+    base = vwf.BASE if exe else BASE
+    starts = {unpack_from("<I", data, at)[0] - base for at in range(0, len(data) - 3, 4)}
+    script = ROOT / f"script/{textbank.EXE if exe else Path(name).stem}.json"
+    if script.exists():
+        starts |= {int(r["id"].rsplit("_", 1)[1], 16) for r in json.loads(script.read_text(encoding="utf8"))}
+    slots.write_text("".join(f"0 {at:X}\n" for at in starts if 0 <= at < len(data)))
+    out = []
+    for at, what, text in jp_left(path, original, "--kanji-runs", "--min", "2", "--slots", slots):
+        if what == "spaced" or at not in starts or exe and at >= textbank.HI:
+            continue
+        size = int(what[:-1])
+        if data[at + size] < 0x20 and common_japanese(data[at:at + size]):
+            out.append((at, what, text))
+    return out
+
+
+def reviewed_runs():
+    """docs/jp-left.tsv: {(file, offset, size, first SHOWN characters): why}."""
     with (ROOT / "docs/jp-left.tsv").open(encoding="utf8", newline="") as table:
-        reviewed = {(r["file"], r["text"]) for r in csv.DictReader(table, delimiter="\t") if r["why it stays"]}
-    bad, seen, used = [], 0, set()
+        return {(r["file"], int(r["offset"], 16), r["size"], r["text"]): r["why it stays"]
+                for r in csv.DictReader(table, delimiter="\t", quoting=csv.QUOTE_NONE)}
+
+
+SHOWN = 40  # characters of a run the list quotes (the kanji board's tables are thousands long)
+
+
+def unreviewed(found, reviewed):
+    """Every run {(file, offset, size, text)} found must have its own reviewed line, and every line its run."""
+    keys = {(name, at, what, text[:SHOWN]) for name, at, what, text in found}
+    ok = {key for key, why in reviewed.items() if why}
+    return ([f"{name}: unreviewed Japanese at {at:#x} ({what}) {text!r}" for name, at, what, text in sorted(keys - ok)]
+            + [f"docs/jp-left.tsv: nothing matches {name} {at:#x} {text!r}"
+               for name, at, what, text in sorted(set(reviewed) - keys)])
+
+
+def japanese_runs(paths, originals, tmp):
+    found = []
     for name, path in paths.items():
-        run = subprocess.run([sys.executable, "-X", "utf8", SCRIPTS / "jp_left.py", path, "--orig", originals[name],
-                              "--sjis", "--limit", "100000"], capture_output=True, text=True, encoding="utf8",
-                             stdin=subprocess.DEVNULL)
-        lines = run.stdout.strip().splitlines()
-        if not lines or "Japanese runs" not in lines[-1]:
-            raise ValueError(f"jp_left.py {name}: {run.stdout}{run.stderr}")
-        for line in lines[:-1]:
-            found = re.match(r"\s*0x\w+\s+(?:\d+B|spaced, every \d+B)\s+(.*)", line)
-            if not found:
-                raise ValueError(f"jp_left.py {name}: unread line {line!r}")
-            seen += 1
-            file, text = name.rsplit("/", 1)[-1], found[1].strip()
-            hit = next((k for k in ((file, text), ("*", text)) if k in reviewed), None)
-            used.add(hit)
-            if not hit:
-                bad.append(f"{name}: unreviewed Japanese {text!r}")
-    bad += [f"docs/jp-left.tsv: nothing matches {k}" for k in sorted(reviewed - used)]
-    print(f"{len(paths)} program files scanned, {seen} reviewed Japanese runs")
+        runs = jp_left(path, originals[name]) + short_runs(name, path, originals[name], tmp / "slots.txt")
+        found += [(name, *run) for run in runs]
+    return sorted(set(found))
+
+
+def check_japanese(paths, originals, tmp):
+    """Japanese left unchanged in a program file, against the reviewed list."""
+    found = japanese_runs(paths, originals, tmp)
+    print(f"{len(paths)} program files scanned, {len(found)} Japanese runs")
+    return unreviewed(found, reviewed_runs())
+
+
+def files_under(folder, pattern="**/*"):
+    return {p.relative_to(folder).as_posix(): p for p in Path(folder).glob(pattern) if p.is_file()}
+
+
+def compare(built, expected, what):
+    """built: {name: path}, expected: {name: bytes}. A file missing, added or different is a problem."""
+    bad = [f"{what} {name}: not on the built disc" for name in sorted(set(expected) - set(built))]
+    bad += [f"{what} {name}: the original disc has no such file" for name in sorted(set(built) - set(expected))]
+    for name in sorted(set(built) & set(expected)):
+        got, want = built[name].read_bytes(), expected[name]
+        if name == "ORECD/MARS.STR" and len(got) == len(want):  # mkpsxiso rewrites each sector's EDC/ECC
+            got, want = (b"".join(raw[at:at + 8 + 2048] for at in range(0, len(raw), marsmovie.SECTOR))
+                         for raw in (got, want))
+        if got != want:
+            bad.append(f"{what} {name}: the built disc does not hold what it should (rebuild?)")
     return bad
+
+
+def expected_disc(disc, dat):
+    """What the built disc's files and archive leaves must be: the original's, with what the stage wrote."""
+    files = {}
+    for name, path in files_under(DISC).items():
+        staged = disc / name
+        files[name] = (staged if staged.exists() else path).read_bytes()
+    for arc in oredat.ARCHIVES:
+        files[f"ORECD/{arc}.DAT"] = oredat.repack(files[f"ORECD/{arc}.DAT"], dat / arc)
+    return files, {name: path.read_bytes() for name, path in files_under(dat, "*/*").items()}
 
 
 def check_boxes(tmp):
@@ -332,17 +415,12 @@ def check_disc(cue, tmp, log, disc, dat):
     out.mkdir()
     subprocess.run([DUMP, "-x", "disc", "-s", "disc.xml", cue], cwd=out, check=True, stdout=subprocess.DEVNULL)
     oredat.unpack(out / "dat", out / "disc/ORECD")
-    bad = []
-    loose = {name: (out / "disc" / name, disc / name) for name in ("SCPS_100.74", "ORECD/FACE.STD", "ORECD/MARS.STR")}
-    leaves = {f"{p.parent.name}/{p.name}": (out / "dat" / p.parent.name / p.name, p) for p in dat.glob("*/*")}
-    for name, (built, meant) in {**loose, **leaves}.items():
-        got, want = built.read_bytes(), meant.read_bytes()
-        if name == "ORECD/MARS.STR" and len(got) == len(want):  # mkpsxiso rewrites each sector's EDC/ECC
-            got, want = (b"".join(raw[at:at + 8 + 2048] for at in range(0, len(raw), marsmovie.SECTOR))
-                         for raw in (got, want))
-        if got != want:
-            bad.append(f"{name}: the built disc does not hold what the stage wrote (rebuild?)")
-    print(f"{len(loose) + len(leaves)} files of the built disc compared")
+    files, leaves = expected_disc(disc, dat)
+    bad = compare(files_under(out / "disc"), files, "file")
+    bad += compare(files_under(out / "dat", "*/*"), leaves, "archive entry")
+    if set(leaves) != set(files_under(DAT, "*/*")):
+        bad.append("the stage added or removed an archive entry")
+    print(f"{len(files)} files and {len(leaves)} archive entries of the built disc compared")
 
     def leaf(name):
         return (out / "disc" / name if name == "SCPS_100.74" else out / "dat" / name).read_bytes()
@@ -353,7 +431,7 @@ def check_disc(cue, tmp, log, disc, dat):
     programs = {name: out / "dat" / name for name in leaves if name.endswith(".BIN")}
     programs["SCPS_100.74"] = out / "disc/SCPS_100.74"
     originals = {name: DISC / name if name == "SCPS_100.74" else DAT / name for name in programs}
-    bad += check_japanese(programs, originals)
+    bad += check_japanese(programs, originals, tmp)
     return bad
 
 

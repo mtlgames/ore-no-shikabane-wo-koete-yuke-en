@@ -1,47 +1,103 @@
-file	text	why it stays
-SCPS_100.74	プリミティブ	developer diagnostic: the primitive heap overflow message
-SCPS_100.74	しました	developer diagnostic: the primitive heap overflow message
-SCPS_100.74	ぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ	the kana voicing table of the original kana board, data
-SCPS_100.74	がぐごじぜだづどびべぱぷぽ	the kana voicing table of the original kana board, data
-SCPS_100.74	。、ぁぇゅーうかけしそつなねひほむやられん	the kana voicing table of the original kana board, data
-SCPS_100.74	「、をぃぇゃょーいえかくこしせたつとにねはふほみめやよりれわ	the kana voicing table of the original kana board, data
-SCPS_100.74	」をぅゃっいおくさせちとぬはへみもよるわ	the kana voicing table of the original kana board, data
-SCPS_100.74	ぁぅぉゅっあうおきけさすそちてなぬのひへまむもゆらるろん	the kana voicing table of the original kana board, data
-SCPS_100.74	クが足りません	developer diagnostic: VRAM allocation failed
-SCPS_100.74	女弓使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
-SCPS_100.74	男弓使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
-SCPS_100.74	女壊し屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
-SCPS_100.74	男壊し屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
-SCPS_100.74	女槍使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
-SCPS_100.74	男槍使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
-SCPS_100.74	女踊り屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
-SCPS_100.74	男踊り屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
-SCPS_100.74	デバッグデ	stale debug menu string under the modules' load address, never shown
-*	が行動した	developer diagnostic in the battle overlay, printed to the console only
-*	に差し替え	developer diagnostic in the battle overlay, printed to the console only
-*	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
-DMAP2.BIN	ひき死んでる	developer diagnostic (kappa bookkeeping), printed to the console only
-DMAP2.BIN	でない河童番号	developer diagnostic (kappa bookkeeping), printed to the console only
-*	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
-MAIN.BIN	漢字かなカナ外戻る進む全消終了委任決定削除	the kana board's command string; the Latin entry's rail reads 123/ABC/abc/Auto/Delete/Clear/Done (seen)
-TITLE.BIN	漢字かなカナ外戻る進む全消終了委任決定削除	the kana board's command string; the Latin entry's rail reads 123/ABC/abc/Auto/Delete/Clear/Done (seen)
-DEVMOD.BIN	瑳晢動ベ	binary data read as Shift-JIS; DEVMOD is the developer module
-FIELD.BIN	瑳晢動ベ	binary data read as Shift-JIS, not text
-DEVMOD.BIN	袋邁逑お	binary data read as Shift-JIS; DEVMOD is the developer module
-GOZEN.BIN	ら檎褐陌	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	仭頑撃ら	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	娚リ嫡じ	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	る月驍企	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	珍走柱レ	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	涛夜し昧	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	膜リ油酎	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	ぱ鄙謖橿	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	ヲ韓窒中	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	じ繁履寨	binary data (picture bytes) read as Shift-JIS
-GOZEN.BIN	窒跳ぱ韜	binary data (picture bytes) read as Shift-JIS
-MAIN.BIN	行霞狎も	binary data read as Shift-JIS, not text
-MAIN2.BIN	ョ訣獄陶	binary data read as Shift-JIS, not text
-MAIN2.BIN	ペ申懽汾	binary data read as Shift-JIS, not text
-INFO.BIN	ペ民碍趨	binary data read as Shift-JIS, not text
-TITLE.BIN	掫が匍梧	binary data read as Shift-JIS, not text
-TITLE.BIN	軽レ椙染	binary data read as Shift-JIS, not text
+file	offset	size	text	why it stays
+ORE1/BTLMOD.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/BTLMOD.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/BTLMOD.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DEVMOD.BIN	EE08	8B	瑳晢動ベ	binary data read as Shift-JIS; DEVMOD is the developer module
+ORE1/DEVMOD.BIN	15CB2	8B	袋邁逑お	binary data read as Shift-JIS; DEVMOD is the developer module
+ORE1/DMAP1.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP1.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP1.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP2.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP2.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP2.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP2.BIN	8888F	12B	ひき死んでる	developer diagnostic (kappa bookkeeping), printed to the console only
+ORE1/DMAP2.BIN	888B0	14B	でない河童番号	developer diagnostic (kappa bookkeeping), printed to the console only
+ORE1/DMAP3.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP3.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP3.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP4.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP4.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP4.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP5.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP5.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP5.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP6.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP6.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP6.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP7.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP7.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP7.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP8.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP8.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP8.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP9.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP9.BIN	2DE5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE1/DMAP9.BIN	2EF5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE2/BTLMOD2.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE2/BTLMOD2.BIN	2B69	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE2/BTLMOD2.BIN	2C79	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE2/FIELD.BIN	C0E58	8B	瑳晢動ベ	binary data read as Shift-JIS, not text
+ORE2/GOZEN.BIN	43	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE2/GOZEN.BIN	2B69	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE2/GOZEN.BIN	2C79	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE2/GOZEN.BIN	70F5F	8B	ら檎褐陌	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	71687	8B	仭頑撃ら	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	72B61	8B	娚リ嫡じ	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	72CB4	8B	る月驍企	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	73466	8B	珍走柱レ	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	73587	8B	涛夜し昧	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	74B90	8B	膜リ油酎	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	75CC2	8B	ぱ鄙謖橿	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	763FA	8B	ヲ韓窒中	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	77D2E	8B	じ繁履寨	binary data (picture bytes) read as Shift-JIS
+ORE2/GOZEN.BIN	7AB4A	8B	窒跳ぱ韜	binary data (picture bytes) read as Shift-JIS
+ORE2/MAIN.BIN	193DC	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE2/MAIN.BIN	893B9	8B	行霞狎も	binary data read as Shift-JIS, not text
+ORE2/MAIN.BIN	AD6E8	5930B	一乙七丁乃九了二人入八刀力十卜又下三丈万与上丸之久及也乞亡凡刃勺千叉口土士夕大女	the kanji search's character table; the Latin entry replaces that search, nothing reads it
+ORE2/MAIN.BIN	AEEE4	6756B	一七丁下三丈万与上不丑世丙丘且丞並旦平再而百吏両更画歪爾中串弗丸之丹主刃以永良乃	the kanji search's character table; the Latin entry replaces that search, nothing reads it
+ORE2/MAIN.BIN	B1A1C	42B	漢字かなカナ外戻る進む全消終了委任決定削除	the kana board's command string; the Latin entry's rail reads 123/ABC/abc/Auto/Delete/Clear/Done (seen)
+ORE2/MAIN.BIN	B33E0	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE2/MAIN2.BIN	CD74A	8B	ョ訣獄陶	binary data read as Shift-JIS, not text
+ORE2/MAIN2.BIN	CEE62	8B	ョ訣獄陶	binary data read as Shift-JIS, not text
+ORE2/MAIN2.BIN	E1B09	8B	ペ申懽汾	binary data read as Shift-JIS, not text
+ORE3/BTL.BIN	1C433	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE3/BTL.BIN	1F1D5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE3/BTL.BIN	1F2E5	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE3/DUEL.BIN	33	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE3/DUEL.BIN	2B2D	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE3/DUEL.BIN	2C31	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE3/DUEL.BIN	6246C	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/DUEL.BIN	6B4F0	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/END.BIN	69C	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/END.BIN	484F4	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/INFO.BIN	44EB	8B	ペ民碍趨	binary data read as Shift-JIS, not text
+ORE3/OPEN.BIN	21A53	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
+ORE3/OPEN.BIN	247F5	10B	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+ORE3/OPEN.BIN	24905	18B	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+ORE3/TITLE.BIN	4D60	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/TITLE.BIN	47212	8B	掫が匍梧	binary data read as Shift-JIS, not text
+ORE3/TITLE.BIN	82E0C	5930B	一乙七丁乃九了二人入八刀力十卜又下三丈万与上丸之久及也乞亡凡刃勺千叉口土士夕大女	the kanji search's character table; the Latin entry replaces that search, nothing reads it
+ORE3/TITLE.BIN	84608	6756B	一七丁下三丈万与上不丑世丙丘且丞並旦平再而百吏両更画歪爾中串弗丸之丹主刃以永良乃	the kanji search's character table; the Latin entry replaces that search, nothing reads it
+ORE3/TITLE.BIN	87140	42B	漢字かなカナ外戻る進む全消終了委任決定削除	the kana board's command string; the Latin entry's rail reads 123/ABC/abc/Auto/Delete/Clear/Done (seen)
+ORE3/TITLE.BIN	875A4	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/TITLE.BIN	A6F03	8B	軽レ椙染	binary data read as Shift-JIS, not text
+ORE3/YOSHI.BIN	15D4	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+ORE3/YOSHI.BIN	4DA8C	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+SCPS_100.74	203C	12B	プリミティブ	developer diagnostic: the primitive heap overflow message
+SCPS_100.74	205A	8B	しました	developer diagnostic: the primitive heap overflow message
+SCPS_100.74	249A	spaced	がぐごじぜだづどびべぱぷぽ	the kana voicing table of the original kana board, data
+SCPS_100.74	249B	48B	ぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ	the kana voicing table of the original kana board, data
+SCPS_100.74	24DA	spaced	。、ぁぇゅーうかけしそつなねひほむやられん	the kana voicing table of the original kana board, data
+SCPS_100.74	24DC	spaced	「、をぃぇゃょーいえかくこしせたつとにねはふほみめやよりれわ	the kana voicing table of the original kana board, data
+SCPS_100.74	24DE	spaced	」をぅゃっいおくさせちとぬはへみもよるわ	the kana voicing table of the original kana board, data
+SCPS_100.74	24E6	spaced	ぁぅぉゅっあうおきけさすそちてなぬのひへまむもゆらるろん	the kana voicing table of the original kana board, data
+SCPS_100.74	25BE	14B	クが足りません	developer diagnostic: VRAM allocation failed
+SCPS_100.74	A90F8	8B	女弓使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	A9104	8B	男弓使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	A9138	8B	女壊し屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	A9144	8B	男壊し屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	A9178	8B	女槍使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	A9184	8B	男槍使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	A91B8	8B	女踊り屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	A91C4	8B	男踊り屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	A9440	10B	デバッグデ	stale debug menu string under the modules' load address, never shown

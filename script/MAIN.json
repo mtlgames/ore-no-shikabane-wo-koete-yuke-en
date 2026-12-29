@@ -9726,7 +9726,7 @@
   "jp": "{clear}{pause:E0}今回の 交神の儀は{br}{kata}スッパリキッパリ{br}{hira}おあきらめ くださいませ{wait}{end}",
   "max": 42,
   "kind": "text",
-  "en": "Please give this Rite of Divine Union a miss. No ifs, ands or buts!",
+  "en": "Please skip the Rite of Divine Union this time. No ifs, ands or buts!",
   "status": "done",
   "notes": ""
  },

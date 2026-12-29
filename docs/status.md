@@ -3,7 +3,12 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator, not started. Phases 0-6 passed on 2026-12-29, phase 7 on 2026-12-30.
-- **Phase 7 review fixes (2026-12-30):** the codex review's five faults are fixed: the credit repack no longer zeroes
+- **Phase 7 second review (2026-12-30):** its four findings are fixed: names up to 25 letters are typed, stored and
+  shown whole (tiny two-row letters past a cell's width, D25; `docs/re/english.md` §Names), `tools/check.py` builds and
+  verifies a fresh disc (~5 min), Japanese exceptions are per run, one divergent line made American. For phase 8: member
+  cards with a 25-letter name are unseen (same rule as the status header); the memory card title still takes 11
+  letters of a surname (D20).
+- **Phase 7 review fixes (2026-12-30):** the first codex review's five faults are fixed: the credit repack no longer zeroes
   `END.BIN`'s bank, names are repointed only through recorded slots, the name entry edits plain letters and encodes on
   Done, names are whole on every screen (two gear pages, a window over the reward reel; D24), and `tools/writes.py
   --disc` verifies every step's bytes and the built disc (in `phase7_check.py`). The epilogue and the developers'

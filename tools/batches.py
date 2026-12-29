@@ -379,9 +379,16 @@ def merge(new, overwrite):
     print(f"merged: {len(entries)} entries, {changed} rows changed")
 
 
+def divergent(entries):
+    """One batch entry stands for every row with its Japanese: they must hold one English."""
+    return [f"{i}: its rows disagree: " + "; ".join(f"{r['id']} {r['en']!r}" for r in e["rows"] if r["en"])
+            for i, e in entries.items() if len({r["en"] for r in e.get("rows", ()) if r["en"]}) > 1]
+
+
 def check_all(entries, terms, strict):
     """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
+    bad += divergent(entries)
     if strict:
         path = SCRIPT / "keep_jp.txt"
         rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []

@@ -19,6 +19,7 @@ from struct import pack_into, unpack_from
 
 import engtext
 import namecode
+import tinyfont
 from jpcodec import Codec
 from marker_windows import groups
 from textrefs import BASE, EXE
@@ -63,6 +64,13 @@ OVERLAY = 180224# bytes of the swappable region at the start of a DMAP or GOZEN 
 
 
 SYMBOLS = {}  # bank.asm's labels, filled by hooks()
+
+# The head of every bank, read through bank_base: the slices bank.asm's tiny_fit draws a long name into (written at run
+# time), the tiny letters, then the name units (name_decode).
+TINY_SLICES = 7 * 16
+HEAD = bytes(TINY_SLICES) + tinyfont.table() + namecode.table()
+HEAD += bytes(-len(HEAD) % 4)
+UNITS_OFF = TINY_SLICES + len(tinyfont.table())
 
 
 def digits(n, count=2):
@@ -148,7 +156,7 @@ class Script:
 
 class Bank:
     def __init__(self, script):
-        self.script, self.data, self.seen = script, bytearray(), {}
+        self.script, self.data, self.seen = script, bytearray(HEAD), {}
 
     def add(self, key):
         """Lay out one file's long strings; returns (what to write at (offset, room), what to write in tails)."""
@@ -179,9 +187,9 @@ def hooks(exe):
     with tempfile.TemporaryDirectory(dir=ROOT / "work") as tmp:
         image = Path(tmp) / "exe.bin"
         image.write_bytes(exe)
-        (Path(tmp) / "units.bin").write_bytes(namecode.table())
         done = subprocess.run([armips, ROOT / "tools/asm/bank.asm", "-erroronwarning", "-strequ", "EXEFILE", "exe.bin",
-                               "-root", tmp, "-sym", "bank.sym"], capture_output=True, text=True)
+                               "-equ", "UNITS_OFF", str(UNITS_OFF), "-equ", "TINY_ROW", str(tinyfont.ROW),
+                               "-equ", "TINY_SLICES", str(TINY_SLICES), "-root", tmp, "-sym", "bank.sym"], capture_output=True, text=True)
         if done.returncode:
             raise ValueError(done.stdout + done.stderr)
         exe[:] = image.read_bytes()
@@ -294,6 +302,10 @@ def install(exe, modules):
         top = TOPS.get(key, HEAP_TOP)
         pack_into("<III", exe, TABLE + 12 * MODULES.index(key), BASE + start, len(blob), top - len(blob))
         sizes[key] = len(blob)
+    # names are spelled from the bank's head: a module without one cannot print them (DMAP0 has no file at all)
+    bare = {path.stem for path in modules if path.suffix == ".BIN"} & set(MODULES) - set(sizes)
+    if bare:
+        raise ValueError(f"no text bank for {sorted(bare)}")
     bank = Bank(script)
     write(exe, bank.add(EXE))
     card_titles([data for path, data in modules.items() if path.suffix == ".BIN"])

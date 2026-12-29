@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import namecode  # noqa: E402
 import nameentry  # noqa: E402
 import textbank  # noqa: E402
+import vwf  # noqa: E402
 from textrefs import BASE  # noqa: E402
 
 unicorn = pytest.importorskip("unicorn")
@@ -28,6 +29,7 @@ pytestmark = pytest.mark.skipif(not EXE.exists(), reason="needs the extracted di
 PRINT, SOUND = 0x8001E418, 0x800277D0
 STUBS = (PRINT, SOUND, 0x80026800, 0x800267D0)  # the print, the error sound, the window's select and restore
 FIELD, PROMPT, STACK, STOP = 0x801F0000, 0x801F0100, 0x801FF000, 0x801F0200
+HEAD = 0x801C0000  # where the test puts the bank's head, which holds the name units
 
 
 def physical(address):
@@ -37,6 +39,7 @@ def physical(address):
 @cache
 def built():
     exe = bytearray(EXE.read_bytes())
+    vwf.install(exe)  # the widths the screen measures
     textbank.hooks(exe)
     modules = {path: bytearray(path.read_bytes()) for path in MODULES.values()}
     nameentry.patch(modules, textbank.SYMBOLS)
@@ -52,6 +55,8 @@ class Screen:
         self.cpu.mem_map(0, 0x200000)
         self.cpu.mem_write(physical(0x80010000), exe[0x800:])
         self.cpu.mem_write(physical(BASE), self.code)
+        self.cpu.mem_write(physical(HEAD), textbank.HEAD)
+        self.cpu.mem_write(physical(textbank.SYMBOLS["bank_base"]), HEAD.to_bytes(4, "little"))
         self.cpu.mem_write(physical(self.at["DEST"]), FIELD.to_bytes(4, "little"))
         self.drawn, self.sounds = None, []
         for stub in STUBS:
@@ -59,7 +64,9 @@ class Screen:
 
     def stub(self, cpu, address, size, user):
         if address == PRINT:  # printf(format, prompt, name)
-            self.drawn = self.string(cpu.reg_read(mips.UC_MIPS_REG_6))
+            drawn = self.string(cpu.reg_read(mips.UC_MIPS_REG_6))
+            self.narrow, self.drawn = drawn.startswith("\x04"), drawn.lstrip("\x04")
+            assert self.narrow == (vwf.width(self.drawn) > 88), drawn  # entry.asm's WIDE
         if address == SOUND:
             self.sounds.append(cpu.reg_read(mips.UC_MIPS_REG_4))
         cpu.reg_write(mips.UC_MIPS_REG_PC, cpu.reg_read(mips.UC_MIPS_REG_31))
@@ -138,10 +145,30 @@ def test_a_stored_name_is_edited_letter_by_letter(key):
 
 
 @pytest.mark.parametrize("key", MODULES)
+@pytest.mark.parametrize("name", ("Nishimachishiro", "Shishishishishi", "Machimachimachimachimachi",
+                                  "Tachinishitachinishiyana"))
+def test_every_name_the_save_can_hold_is_typed_opened_and_edited(key, name):
+    """Five units spell up to 25 letters: typed, confirmed, reopened, deleted from and confirmed again."""
+    screen = Screen(key)
+    screen.game_writes(b"")
+    screen.type(name)
+    assert screen.drawn == name and screen.done()
+    stored = screen.field()
+    assert stored == namecode.encode(name)
+    screen.game_writes(stored, "OPENED")
+    assert screen.drawn == name
+    screen.delete()
+    screen.delete()
+    assert screen.drawn == name[:-2]
+    screen.type(name[-2:])
+    assert screen.done() and screen.field() == stored and not screen.sounds
+
+
+@pytest.mark.parametrize("key", MODULES)
 def test_letters_without_a_stored_form_are_refused_on_done(key):
     screen = Screen(key)
     screen.game_writes(b"Saki")
-    screen.type("qqqqqqqqqqqq")  # 16 letters wanted, 14 can be typed
-    assert screen.drawn == "Saki" + "q" * 10 and screen.sounds == [9, 9]
+    screen.type("q" * 23)  # 27 letters wanted, 25 can be typed
+    assert screen.drawn == "Saki" + "q" * 21 and screen.sounds == [9, 9]
     assert screen.done() == 0
     assert screen.field() == b"Saki"

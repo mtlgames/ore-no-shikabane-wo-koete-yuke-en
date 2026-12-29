@@ -11,14 +11,15 @@
 ; RANDOM CLEARED OPENED DONE  the calls after Auto, after Clear, after the screen opens (all of DRAW), and Done's check
 ; MENU_KANJI   the menu's jump into the kanji search; MENU_WINDOW its window width; FULL the "name is full" test
 ; DEST POS     variables: the buffer being edited, the cursor's place from the name's start
-; NAME_DECODE UNITS_AT UNIT_COUNT   from tools/asm/bank.asm
+; NAME_DECODE BANK_BASE UNITS_OFF UNIT_COUNT   from tools/asm/bank.asm and textbank.py
 .psx
 .open MODFILE, 0x800B79F0
 
 SPRINTF_PRINT equ 0x8001E418
 SOUND   equ 0x800277D0
 FONT    equ 0x80048F48
-LETTERS equ 14                  ; longest name that can be typed
+LETTERS equ 25                  ; longest name that can be typed: five units of five letters (namecode.py)
+WIDE    equ 88                  ; px a name takes in the normal font beside the prompt
 
 TAIL    equ DRAW + 0x3C         ; the draw's epilogue
 CURSOR1 equ DRAW + 0xCC         ; sll by 3 of the cursor's place: POS is in pixels now
@@ -38,6 +39,8 @@ FIRSTPAIR equ DRAW + 0x2C4      ; a0 = index into the field -> its two bytes (Do
     lui a2, hi(typed)
 .org DRAW + 0x28
     addiu a2, a2, lo(typed)
+.org DRAW + 0x2C                ; the print: a long name takes the narrow font (the delay slot keeps a0)
+    jal draw_print
 .org RANDOM
     jal reload
 .org CLEARED
@@ -60,7 +63,7 @@ FIRSTPAIR equ DRAW + 0x2C4      ; a0 = index into the field -> its two bytes (Do
     jr ra
     swr zero, 4(a0)
 .org WIDTH
-    addiu v0, v0, 6
+    addiu v0, v0, 8             ; 25 letters in the narrow font beside the prompt
 .org APPEND
     j type_letter
     nop
@@ -147,11 +150,11 @@ read:
 
 ; a0 = letters, a1 = how many -> writes DEST in the stored form; v0 = 0 when the name does not fit
 store:
-    addiu sp, sp, -0x68         ; 0x10 lower case, 0x20 best count, 0x30 unit taken, 0x40 where it began, 0x50 result
+    addiu sp, sp, -0x98         ; 0x10 lower case, 0x30 best count, 0x50 unit taken, 0x70 where it began, 0x90 result
     move t9, a0
     move t8, a1
-    sw zero, 0x50(sp)
-    sw zero, 0x54(sp)
+    sw zero, 0x90(sp)
+    sw zero, 0x94(sp)
     sltiu t0, t8, 7
     beqz t0, @@long
     move t0, zero
@@ -160,7 +163,7 @@ store:
     addu t1, t9, t0
     lbu t2, 0(t1)
     addu t1, sp, t0
-    sb t2, 0x50(t1)
+    sb t2, 0x90(t1)
     j @@raw
     addiu t0, t0, 1
 @@long:                         ; fewest units that spell each prefix (namecode.encode)
@@ -177,17 +180,20 @@ store:
     bne t0, t8, @@long
     nop
     li t7, 1                    ; end of the prefix
-    sb zero, 0x20(sp)
+    sb zero, 0x30(sp)
 @@prefix:
     addu t1, sp, t7
     li t2, 0xFF
-    sb t2, 0x20(t1)
+    sb t2, 0x30(t1)
     move t6, zero               ; unit
 @@unit:
     sll t0, t6, 2
     sll t1, t6, 1
     addu t0, t0, t1
-    li t5, UNITS_AT
+    lui t5, hi(BANK_BASE)
+    lw t5, lo(BANK_BASE)(t5)
+    nop
+    addiu t5, t5, UNITS_OFF
     addu t5, t5, t0             ; its letters
     move t4, zero               ; its length
 @@length:
@@ -200,7 +206,7 @@ store:
     subu t3, t7, t4             ; where it would begin
     bltz t3, @@skip
     addu t0, sp, t3
-    lbu t2, 0x20(t0)            ; units up to there
+    lbu t2, 0x30(t0)            ; units up to there
     nop
     sltiu t0, t2, 0xFF
     beqz t0, @@skip
@@ -220,14 +226,14 @@ store:
 @@match:
     addiu t2, t2, 1
     addu t1, sp, t7
-    lbu t0, 0x20(t1)
+    lbu t0, 0x30(t1)
     nop
     sltu t0, t2, t0
     beqz t0, @@skip
     nop
-    sb t2, 0x20(t1)
-    sb t6, 0x30(t1)
-    sb t3, 0x40(t1)
+    sb t2, 0x30(t1)
+    sb t6, 0x50(t1)
+    sb t3, 0x70(t1)
 @@skip:
     addiu t6, t6, 1
     slti t0, t6, UNIT_COUNT
@@ -237,19 +243,19 @@ store:
     slt t0, t8, t7
     beqz t0, @@prefix
     addu t1, sp, t8
-    lbu t2, 0x20(t1)            ; units of the whole name
+    lbu t2, 0x30(t1)            ; units of the whole name
     li t0, 0x1D
     sltiu t3, t2, 6
     beqz t3, @@fail
-    sb t0, 0x50(sp)
+    sb t0, 0x90(sp)
 @@back:
     beqz t8, @@write
     addu t1, sp, t8
-    lbu t0, 0x30(t1)
-    lbu t8, 0x40(t1)
+    lbu t0, 0x50(t1)
+    lbu t8, 0x70(t1)
     addu t3, sp, t2
     addiu t0, t0, 0x80
-    sb t0, 0x50(t3)
+    sb t0, 0x90(t3)
     j @@back
     addiu t2, t2, -1
 @@write:
@@ -258,18 +264,18 @@ store:
     li t1, 6                    ; bytes 0-6: a field of the family record
 @@out:
     addu t2, sp, t1
-    lbu t3, 0x50(t2)
+    lbu t3, 0x90(t2)
     addu t2, t0, t1
     sb t3, 0(t2)
     bgtz t1, @@out
     addiu t1, t1, -1
     li v0, 1
     jr ra
-    addiu sp, sp, 0x68
+    addiu sp, sp, 0x98
 @@fail:
     move v0, zero
     jr ra
-    addiu sp, sp, 0x68
+    addiu sp, sp, 0x98
 
 type_letter:                    ; a0 = the cell's character; v0 = 0: never "full"
     addiu sp, sp, -0x18
@@ -353,8 +359,25 @@ confirm:                        ; Done. v0 = the field's first two bytes, 0 (the
     jr ra
     addiu sp, sp, 0x18
 
-after_draw:                     ; POS = the name's width, then the draw's own return
-    move t1, zero
+after_draw:                     ; POS = the name's width in the font it was drawn in, then the draw's own return
+    addiu sp, sp, -0x18
+    sw ra, 0x10(sp)
+    lui t0, hi(narrowed)
+    lw a0, lo(narrowed)(t0)
+    jal pixels
+    nop
+    lui t0, hi(POS)
+    sw v0, lo(POS)(t0)
+    lw ra, 0x10(sp)
+    nop
+    addiu sp, sp, 0x18
+    lw ra, 0x10(sp)             ; the draw's frame
+    nop
+    jr ra
+    addiu sp, sp, 0x18
+
+pixels:                         ; a0 = 0 or 0x600 (the narrow font's glyphs) -> v0 = the typed name's width
+    move v0, zero
     li t0, typed
 @@next:
     lbu t2, 0(t0)
@@ -364,20 +387,43 @@ after_draw:                     ; POS = the name's width, then the draw's own re
     sll t2, t2, 4
     li t3, FONT
     addu t3, t3, t2
+    addu t3, t3, a0
     lbu t3, 15(t3)
     j @@next
-    addu t1, t1, t3
+    addu v0, v0, t3
 @@end:
-    lui t0, hi(POS)
-    sw t1, lo(POS)(t0)
-    lw ra, 0x10(sp)             ; the draw's frame
-    nop
     jr ra
-    addiu sp, sp, 0x18
+    nop
+
+draw_print:                     ; a0 = format, a1 = prompt, a2 = typed: past WIDE px the name opens with code 04
+    addiu sp, sp, -0x20
+    sw ra, 0x1C(sp)
+    sw a0, 0x10(sp)
+    sw a1, 0x14(sp)
+    sw a2, 0x18(sp)
+    jal pixels
+    move a0, zero
+    lw a0, 0x10(sp)
+    lw a1, 0x14(sp)
+    lw a2, 0x18(sp)
+    slti t0, v0, WIDE + 1
+    bnez t0, @@print
+    move t1, zero
+    addiu a2, a2, -1            ; {narrow}
+    li t1, 0x600
+@@print:
+    lui t0, hi(narrowed)
+    sw t1, lo(narrowed)(t0)
+    lw ra, 0x1C(sp)
+    j SPRINTF_PRINT
+    addiu sp, sp, 0x20
 
 .align 4
+narrowed:
+    .word 0
+    .byte 0, 0, 0, 4            ; the 4 is code 04, just before the letters
 typed:
-    .fill 16, 0
+    .fill 32, 0
 
 .include "pages.asm"            ; tables: and grids: (tools/nameentry.py)
 .endarea

@@ -8,6 +8,7 @@ from pathlib import Path
 from struct import pack_into, unpack_from
 
 import namecode
+import textbank
 from textrefs import BASE
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,7 +25,7 @@ PAGES = (("abcdefghijklm", "nopqrstuvwxyz"), ("ABCDEFGHIJKLM", "NOPQRSTUVWXYZ"),
 PADDED = b"%s\x81\x40\x81\x40\0"
 CELLS = 32 # per page in the table: page_table shifts by 6
 # What the patched places held: (offset from a module address, the word) - the same in both modules, or the build stops
-EXPECTED = {("DRAW", 0x3C): 0x8FBF0010, ("DRAW", 0x248): 0x27BDFFE8, ("DRAW", 0x41C): 0x27BDFFD0,
+EXPECTED = {("DRAW", 0x2C): 0x0C007906, ("DRAW", 0x3C): 0x8FBF0010, ("DRAW", 0x248): 0x27BDFFE8, ("DRAW", 0x41C): 0x27BDFFD0,
             ("DRAW", 0xBDC): 0x27BDFFD8, ("MENU_WINDOW", 0): 0x24060018, ("FULL", 0): 0x28420006}
 # The surname's menu (and in TITLE its check) is picked by comparing the prompt with "あなたの", which the English does
 # not start with: compare the prompt's address with the surname prompt's instead. Per module, at each test:
@@ -63,7 +64,7 @@ def places(key, data):
     spans = [(draw + 0x3C, 2), (draw + 0xCC, 1), (draw + 0xF4, 1), (draw + 0x58, 5), (draw + 0x198, 1),
              (draw + 0x248, 2), (draw + 0x300, 2), (draw + 0x320, 2), (draw + 0x398, 2), (at["FULL"], 1),
              (at["MENU_KANJI"], 2), (at["MENU_WINDOW"], 1), (draw + 0xBDC + 0x1C, 1), (draw + 0xBDC + 0x24, 2),
-             (draw + 0xBDC + 0x64, 2), (draw + 0x41C, (0xBDC - 0x41C) // 4), (draw + 0x20, 1), (draw + 0x28, 1)]
+             (draw + 0xBDC + 0x64, 2), (draw + 0x41C, (0xBDC - 0x41C) // 4), (draw + 0x20, 1), (draw + 0x28, 2)]
     spans += [(at[name], 1) for name in ("RANDOM", "CLEARED", "OPENED", "DONE")]
     spans += [(test, 4) for test in SURNAME_TESTS[key][0]]
     return [(a - BASE, 4 * n) for a, n in spans] + [(data.index(PADDED), len(PADDED))]
@@ -91,8 +92,8 @@ def patch(modules, symbols):
         # the draw loads the name pointer: lui v1 / lw a2 of DEST
         if word(data, at["DRAW"] + 0x28) != 0x8C660000 | at["DEST"] & 0xFFFF:
             raise ValueError(f"{key}: the draw does not load the name there")
-        defines = {**at, "NAME_DECODE": symbols["name_decode"], "UNITS_AT": symbols["name_units"],
-                   "UNIT_COUNT": len(namecode.UNITS)}
+        defines = {**at, "NAME_DECODE": symbols["name_decode"], "BANK_BASE": symbols["bank_base"],
+                   "UNITS_OFF": textbank.UNITS_OFF, "UNIT_COUNT": len(namecode.UNITS)}
         with tempfile.TemporaryDirectory(dir=ROOT / "work") as tmp:
             image = Path(tmp) / "module.bin"
             image.write_bytes(data)

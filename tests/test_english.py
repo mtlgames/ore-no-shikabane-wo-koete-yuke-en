@@ -82,3 +82,9 @@ def test_composed_english_encodes_and_keeps_one_terminator(codec):
         if raw.count(b"\0") < 1 or raw[-1:] != b"\0":
             wrong.append((row["id"], "terminator"))
     assert not wrong, f"{len(wrong)} of {len(ROWS)}: {wrong[:12]}"
+
+
+def test_rows_that_share_their_japanese_hold_one_english():
+    assert batches.divergent(batches.index()) == []
+    entry = {"rows": [{"id": "A_1", "en": "Skip it"}, {"id": "B_1", "en": "Give it a miss"}]}
+    assert len(batches.divergent({"A_1": entry})) == 1

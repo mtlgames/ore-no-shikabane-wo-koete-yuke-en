@@ -31,8 +31,13 @@ def widest(group, count):
     return sorted(names, key=lambda n: (-vwf.width(n), n))[:count]
 
 
-def poke():
+CUSTOM = "Machimachimachimachimachi"  # the widest name a player can type (five units, 127 px narrow)
+
+
+def poke(custom=False):
     family, members = widest("surname", 1)[0], widest("member", COUNT)
+    if custom:
+        family, members = CUSTOM, [CUSTOM] * COUNT
     places = [(SURNAME, family), (HEAD, members[0])]
     places += [(MEMBERS + i * STRIDE, name) for i, name in enumerate(members)]
     # the table the family tree builds its labels from
@@ -41,7 +46,10 @@ def poke():
 
 
 def main(scenes):
-    value = f"POKE='{poke()}'"
+    """--custom: the widest typed name in every place instead of the widest pool names."""
+    custom = "--custom" in scenes
+    scenes = [s for s in scenes if s != "--custom"]
+    value = f"POKE='{poke(custom)}'"
     if not scenes:
         print(value)
         return

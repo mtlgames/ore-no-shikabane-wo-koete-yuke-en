@@ -9,7 +9,9 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import namecode  # noqa: E402
 import textbank  # noqa: E402
+import tinyfont  # noqa: E402
 import vwf  # noqa: E402
 
 unicorn = pytest.importorskip("unicorn")
@@ -18,6 +20,7 @@ from unicorn import mips_const as mips  # noqa: E402
 faulthandler.disable()  # unicorn handles its own Windows exceptions; pytest would print a traceback for each
 EXE = ROOT / "work/disc/SCPS_100.74"
 WINDOW, TEXT, ARGS, ITEM, STOP = 0x80100000, 0x80101000, 0x80102000, 0x80103000, 0x80104000
+SAVE, HEAD = 0x80110000, 0x80120000
 NEWLINE, SCROLL, PUT, CURSOR = 0x8001AE40, 0x8001AEB4, 0x8001B2F4, 0x8008F6B8
 
 
@@ -31,7 +34,7 @@ def exe():
     return bytes(image)
 
 
-def run(exe, text, x, right=272, args=(), left=0):
+def run(exe, text, x, right=272, args=(), left=0, save=None):
     """The space before `text` printed at x: ("wrap" | "space")."""
     mu = unicorn.Uc(unicorn.UC_ARCH_MIPS, unicorn.UC_MODE_MIPS32 | unicorn.UC_MODE_LITTLE_ENDIAN)
     mu.mem_map(0, 0x200000)  # kseg0 addresses reach the same memory
@@ -40,6 +43,8 @@ def run(exe, text, x, right=272, args=(), left=0):
         mu.mem_write(address & 0x1FFFFFFF, data)
 
     put(0x8000F800, exe)  # armips' view: the file's first byte at 8000F800
+    put(HEAD, textbank.HEAD)  # a module's bank, which names are spelled from
+    put(textbank.SYMBOLS["bank_base"], struct.pack("<I", HEAD))
     for stub in (NEWLINE, SCROLL, PUT):
         put(stub, struct.pack("<II", 0x03E00008, 0))  # jr ra; nop
     window = bytearray(0x40)
@@ -55,6 +60,9 @@ def run(exe, text, x, right=272, args=(), left=0):
     put(CURSOR + 0x48, struct.pack("<I", ARGS))
     gp = 0x80061000
     put(gp + 0x11B0, struct.pack("<I", WINDOW))
+    put(gp + 0x11E0, struct.pack("<I", SAVE))
+    for at, field in (save or {}).items():
+        put(SAVE + at, field + b"\0")
     called = []
     for stub in (NEWLINE, PUT):
         mu.hook_add(unicorn.UC_HOOK_CODE, lambda *a, s=stub: called.append(s), begin=stub, end=stub)
@@ -128,8 +136,15 @@ def test_values_the_game_fills_in(exe):
     assert run(exe, b"\x14! Good", at + 1, args=(item,)) == "wrap"
     assert run(exe, b"\x13\x04 ryo", 272 - width(" ") - 24, args=(b"",)) == "space"
     assert run(exe, b"\x13\x04 ryo", 272 - width(" ") - 23, args=(b"",)) == "wrap"
-    assert run(exe, b"\x18\x80 Clan", 272 - width(" ") - 54) == "space"
-    assert run(exe, b"\x18\x80 Clan", 272 - width(" ") - 53) == "wrap"
+    # 18 xx: the name is measured where the save holds it (the clan 80, the leader 81, member slot 1)
+    for code, place in ((0x80, 4), (0x81, 0xC), (1, 0x4EC2 + 8)):
+        for field, drawn in ((b"Saki", width("Saki")), (namecode.encode("Shichihonmatsu"), width("Shichihonmatsu")),
+                             (namecode.encode("Machimachimachimachimachi"), tinyfont.layout("Machimachimachimachimachi")[1])):
+            text, save = bytes([0x18, code]) + b" Clan", {place: field}
+            assert run(exe, text, 272 - width(" ") - drawn, save=save) == "space", (code, field)
+            assert run(exe, text, 273 - width(" ") - drawn, save=save) == "wrap", (code, field)
+    assert run(exe, b"\x18\x82 Clan", 272 - width(" ") - 54) == "space"  # the game works 82 out: an estimate
+    assert run(exe, b"\x18\x82 Clan", 273 - width(" ") - 54) == "wrap"
 
 
 def test_narrow_and_stubbed_values(exe):

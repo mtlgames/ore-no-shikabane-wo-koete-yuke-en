@@ -70,8 +70,18 @@ The game picks from the pointer tables in `MAIN` and `TITLE`, copies with `sprin
 stored as letters; longer names as `1D` and up to 5 unit bytes `80-FF` (romaji syllables and a few chunks, frozen
 table), which the interpreter (code `1D`), `measure` and the card title routine spell out. A name ends at the first byte
 below `80`, so text appended to it survives ("<clan> Blood Forever!"). No resident table of names: a save is valid on
-any build with the same unit table. The decoder, table and `card_name` lie over 88 kanji variants of the 16x16 font
-that only the Japanese kanji search offered. `textbank.names` packs the pools' strings and repoints their tables.
+any build with the same unit table. The decoder and `card_name` lie over 88 kanji variants of the 16x16 font that only
+the Japanese kanji search offered; the unit table lies at the head of every module's bank (`textbank.HEAD`, read through
+`bank_base`), so a module without a bank cannot spell a name. `textbank.names` packs the pools' strings and repoints
+their tables.
+
+**Typed names wider than their cell** (D25): five units spell up to 25 letters (127 px in the narrow font), past every
+cell. `tiny_fit` compares the name's narrow width with the window it prints in (48 px labels: more than 48 after the
+1 px tightening; 96, 184, 232 px: 58; others: 72, so no pool name is ever affected) and `tiny_draw` prints it in two
+rows of 3x7 letters (`tools/tinyfont.py`), at most 45 px wide, as 8 px glyphs of the unused slot `7F`. `space_wrap`
+measures the same way, including code `18` names read from the save (`82`, worked out by the game, stays an estimate of
+54 px). `tests/test_tiny.py`; on screen: `tools/debug/longnames.py --custom SCENE..` (tree, sortie pop-up, family list,
+status header, battle panel and message, clan headers seen; member cards share the 96 px rule, unseen).
 
 The memory card title is built by a converter copied in `MAIN`, `TITLE`, `END`, `YOSHI`, which wants Shift-JIS; all
 jump to `card_name` now, which writes the title's first word (the family name) in full-width, 11 characters at most.
@@ -81,7 +91,8 @@ jump to `card_name` now, which writes the title's first word (the family name) i
 The screen is in `TITLE` (family names, entry `800C2F08(dest, random names, prompt)`) and in `MAIN` (births and renames,
 `800E9248`); the routines behind it are the same code `0x26318` apart. Its menu reads 123 / ABC / abc / Auto / Delete /
 Clear / Done: the first three open grids through the kana grid's routine (cells: 2 bytes each, grid string of
-`{c06}letter` and two spaces). Typing edits a buffer of plain letters (`typed`, up to 14), drawn as typed, so a
+`{c06}letter` and two spaces). Typing edits a buffer of plain letters (`typed`, up to 25, the longest five units
+spell), drawn as typed (in the narrow font past 88 px; the prompt window is 8 cells wider than its prompt), so a
 half-finished unit is never refused and Delete removes one letter; Done encodes it into `dest` in the stored form and
 refuses, with the error sound, a name 5 units cannot spell. The buffer is reloaded from `dest` on opening, Auto and
 Clear (`tests/test_entry.py` types every pool name in both modules). The code lies over the kanji search

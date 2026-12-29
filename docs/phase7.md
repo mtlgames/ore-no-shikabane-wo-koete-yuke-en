@@ -90,6 +90,10 @@
   checks the built disc: files, pictures against the redraws, every string through its stub and bank, name pointers,
   leftover Japanese (`jp-left.tsv`), measured boxes (the review's faults: the credit repack zeroed `END.BIN`'s bank,
   name repointing wrote into a picture).
+- [x] Second review (2026-12-30): typed names up to 25 letters are accepted and whole on every screen (two tiny
+  rows, D25); every module's bank carries the unit table; `check.py` builds a fresh disc and verifies it (file sets both
+  ways, every untouched byte, `jp-left.tsv` bound to single runs, a pointer-filtered kanji pass); rows sharing Japanese
+  must share English.
 - [x] Remaining kana in the compact alphabet on screen (rows with no `en`): none reachable. The shown rows without
   `en` are 271 of `TITLE`'s kanji search (the Latin keyboard's code lies over it, as for `MAIN`'s rows in
   `keep_jp.txt`) and one stale EXE copy (`SCPS_100_0BDC30`).

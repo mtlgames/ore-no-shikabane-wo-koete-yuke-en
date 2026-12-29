@@ -68,9 +68,10 @@ def build(output, edit=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--identity", action="store_true", help="test the unmodified build in build/identity/")
+    parser.add_argument("--out", type=Path, help="write the image here instead of build/ (tests/test_disc.py)")
     args = parser.parse_args()
     if args.identity:
-        build(ROOT / "build" / "identity")
+        build(args.out or ROOT / "build" / "identity")
     else:
         import insert  # imports this module
-        build(ROOT / "build", insert.stage)
+        build(args.out or ROOT / "build", insert.stage)

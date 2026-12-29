@@ -477,16 +477,14 @@ heap_hook:                      ; a0 = start, a1 = size
     j 0x8002ACF8
     sw s0, 0x10(sp)
 
-name_code:                      ; 1D u.. 00: spell the name out and print it as a sub-string
+name_code:                      ; 1D u.. 00: spell the name out and print it as a sub-string, or in two tiny rows
     lui v0, hi(CURSOR)
     jal name_decode
     lw a1, lo(CURSOR)(v0)
     lui t0, hi(CURSOR)
     sw a1, lo(CURSOR)(t0)       ; on what follows the name
-    jal PUSH
+    j name_print
     move a0, v0
-    j DONE
-    li v0, 5
 
 load_hook:                      ; a0, a1 = prog_read's arguments
     addiu sp, sp, -0x18
@@ -526,7 +524,7 @@ load_hook:                      ; a0, a1 = prog_read's arguments
 ; The name decoder lies over the kanji variants of the 16x16 font (entries 61-148 of its list), which only the
 ; kanji search of the Japanese name entry offers. textbank.py takes them out of the list.
 .org 0x8004A2EC
-.area 88 * 32 - 136, 0          ; the last 136 bytes are vwf.asm's: its carry and small signs
+.area 88 * 32 - 136, 0        ; the last 136 bytes are vwf.asm's: its carry and small signs
 ; Stands in for the modules' copy of the campaign title into the memory card header (keep it first, textbank.py
 ; jumps here). a0 = 24 bytes on the caller's stack, a1 = title -> v0 = a0, the family name in Shift-JIS. An English
 ; title ("Eerie <name> War Tales") is too long for the header: the family name (save + 4: letters or a name code) goes
@@ -902,8 +900,30 @@ space_wrap:
     addu t0, t0, t2
     j @@next
     addu s1, s1, t0
-@@member:                       ; 18 xx: a name from the save
+@@member:                       ; 18 xx: a name from the save, measured where the game reads it (8001F1E8)
+    lbu t0, 0(s0)
     addiu s0, s0, 1
+    lw t1, 0x11E0(gp)           ; the save
+    addiu t2, t0, -0x80
+    sltiu t3, t2, 3
+    beqz t3, @@other_member
+    sll t3, t0, 3
+    li t3, 2                    ; 82: the game works it out
+    beq t2, t3, @@estimate
+    sll t3, t2, 3               ; 80: the clan at 4, 81: the leader at C
+    b @@name_at
+    addiu t3, t3, 4
+@@other_member:
+    addiu t3, t3, 0x4EC2
+@@name_at:
+    addu t1, t1, t3
+    lbu t2, 0(t1)
+    nop
+    beqz t2, @@next
+    nop
+    j @@push
+    nop
+@@estimate:
     j @@next
     addiu s1, s1, 54
 @@bank:
@@ -924,7 +944,12 @@ space_wrap:
     jal name_decode
     nop
     move s0, a1
-    move t1, v0
+    jal tiny_fit
+    move a0, v0
+    beqz v0, @@push
+    move t1, a0
+    j @@next
+    addu s1, s1, v0
 @@push:                         ; go on in t1, then come back to s0
     sltiu t2, s4, 4
     beqz t2, @@next
@@ -1018,7 +1043,10 @@ name_decode:
     sll t1, t0, 2
     sll t0, t0, 1
     addu t0, t0, t1             ; 6 bytes a unit
-    li t1, name_units
+    lui t1, hi(bank_base)       ; the units lie at the head of every bank, after the tiny letters (textbank.py)
+    lw t1, lo(bank_base)(t1)
+    nop
+    addiu t1, t1, UNITS_OFF
     addu t1, t1, t0
 @@char:
     lbu t2, 0(t1)
@@ -1045,7 +1073,179 @@ name_next:
     .word 0
 name_buffers:
     .fill 4 * 32, 0
-name_units:
-    .incbin "units.bin"
+
+name_print:                     ; name_code's second half: a0 = the name
+    jal tiny_fit
+    nop
+    bnez v0, @@tiny
+    nop
+    jal PUSH
+    nop
+    j DONE
+    li v0, 5
+@@tiny:
+    jal tiny_draw
+    nop
+    j DONE
+    li v0, 4
+
+; A typed name can be 25 letters (five units), wider than any cell. Past the widest pool name a cell holds, it is drawn
+; in two rows of 3x7 letters (tools/tinyfont.py): 45 px at most, inside every cell. The picture is built in 8 px slices
+; and each goes through moji816_put as a glyph of slot 7F (DF in the narrow font), which no text uses.
+; a0 = the name -> v0 = 0: print it as it is (a0 kept), else the width drawn, the slices ready. Uses t0-t9, v1, a2, a3.
+tiny_fit:
+    lw t2, 0x11B0(gp)           ; the window
+    move t7, a0
+    lh t3, 0x1C(t2)
+    lh t4, 0x18(t2)
+    move t5, zero               ; the narrow font's width
+    move t6, zero               ; letters
+    subu t3, t3, t4             ; the window's width
+    li t1, 0x80048F48 + 0x400 + 15
+@@sum:
+    lbu t0, 0(t7)
+    addiu t7, t7, 1
+    beqz t0, @@summed
+    sll t0, t0, 4
+    addu t0, t0, t1
+    lbu t0, 0(t0)
+    addiu t6, t6, 1
+    j @@sum
+    addu t5, t5, t0
+@@summed:                       ; t8 = the widest the cell takes as it is
+    li t0, 48
+    bne t3, t0, @@wider
+    li t8, 48
+    j @@compare
+    subu t5, t5, t6             ; a label draws its letters a pixel closer (space_wrap)
+@@wider:                        ; 96, 184, 232 px: a column or the age follows the name
+    li t0, 96
+    beq t3, t0, @@compare
+    li t8, 58
+    li t0, 184
+    beq t3, t0, @@compare
+    li t0, 232
+    beq t3, t0, @@compare
+    nop
+    li t8, 72                   ; past Shichihonmatsu
+@@compare:
+    slt t0, t8, t5
+    beqz t0, @@done
+    move v0, zero
+    lui t9, hi(bank_base)
+    lw t9, lo(bank_base)(t9)    ; its head: the slices, then the letters (textbank.py)
+    nop
+    addiu t0, t9, TINY_SLICES
+    move t1, t9
+@@clear:
+    sw zero, 0(t1)
+    addiu t1, t1, 4
+    bne t1, t0, @@clear
+    nop
+    move t7, a0
+    move t5, zero               ; x
+    move t6, zero               ; y
+    move v1, zero               ; the widest row
+@@char:
+    lbu t0, 0(t7)
+    addiu t7, t7, 1
+    beqz t0, @@end
+    addiu t1, t0, -0x61
+    sltiu t2, t1, 26
+    bnez t2, @@letter
+    addiu t3, t0, -0x41
+    sltiu t2, t3, 26
+    beqz t2, @@char
+    nop
+    addiu t1, t3, 26
+@@letter:
+    sll t1, t1, 2
+    addu t1, t1, t9
+    lw t1, TINY_SLICES(t1)      ; advance << 28 | seven rows of 3 bits
+    bnez t6, @@place
+    srl t4, t1, 28              ; its advance
+    addu t0, t5, t4
+    slti t0, t0, TINY_ROW + 1
+    bnez t0, @@place
+    nop
+    move t5, zero
+    li t6, 8
+@@place:
+    srl t0, t5, 3
+    sll t0, t0, 4
+    addu t0, t0, t6
+    addu t0, t0, t9             ; the slice's row
+    andi t2, t5, 7
+    li t3, 13
+    subu t2, t3, t2             ; where the 3 bits land in two bytes
+    li t3, 18
+@@row:
+    srlv a2, t1, t3
+    andi a2, a2, 7
+    sllv a2, a2, t2
+    lbu t8, 16(t0)
+    lbu a3, 0(t0)
+    or t8, t8, a2
+    sb t8, 16(t0)
+    srl a2, a2, 8
+    or a3, a3, a2
+    sb a3, 0(t0)
+    addiu t0, t0, 1
+    bgtz t3, @@row
+    addiu t3, t3, -3
+    addu t5, t5, t4
+    slt t0, v1, t5
+    beqz t0, @@char
+    nop
+    j @@char
+    move v1, t5
+@@end:
+    addiu v0, v1, -1            ; the last letter's gap
+@@done:
+    jr ra
+    nop
+
+tiny_draw:                      ; v0 = the width tiny_fit returned: print its slices at the cursor
+    addiu sp, sp, -0x20
+    sw ra, 0x1C(sp)
+    sw s0, 0x18(sp)
+    sw s1, 0x14(sp)
+    move s0, v0
+    lui s1, hi(bank_base)
+    lw s1, lo(bank_base)(s1)
+@@slice:
+    lui t0, hi(CURSOR)
+    lbu t0, lo(CURSOR) + 0x51(t0)
+    li t1, 1
+    li t2, 0x80048F48 + 0x5F0   ; slot 7F
+    bne t0, t1, @@copy
+    move t3, zero
+    addiu t2, t2, 0x600         ; its narrow twin
+@@copy:
+    addu t0, s1, t3
+    lbu t0, 0(t0)
+    addu t1, t2, t3
+    addiu t3, t3, 1
+    sb t0, 0(t1)
+    slti t0, t3, 15
+    bnez t0, @@copy
+    nop
+    slti t0, s0, 9
+    bnez t0, @@last
+    move t1, s0
+    li t1, 8
+@@last:
+    sb t1, 15(t2)               ; the advance
+    li a0, 0x7F
+    jal 0x8001B2F4
+    move a1, zero
+    addiu s0, s0, -8
+    bgtz s0, @@slice
+    addiu s1, s1, 16
+    lw ra, 0x1C(sp)
+    lw s0, 0x18(sp)
+    lw s1, 0x14(sp)
+    jr ra
+    addiu sp, sp, 0x20
 .endarea
 .close

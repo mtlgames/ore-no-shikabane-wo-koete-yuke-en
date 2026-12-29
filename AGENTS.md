@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 `python -X utf8 tools/skill.py NAME.py ...` runs any skill script from any shell.
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check: doctor, guard, smoke of the original disc)
 - Build:    `python -X utf8 tools/build.py` -> `build/oreshika_en.bin` + `.cue` (calls `tools/check_rom.py` first). Add `--identity` for an unedited rebuild and byte comparison in `build/identity/`.
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint + a fresh temporary build verified on disc, ~5 min; the pre-commit hook runs this)
 - Script:   `python -X utf8 tools/extract.py check` (original disc, roundtrip + coverage, see `docs/re/extraction.md`)
 - Marker:   `python -X utf8 tools/marker.py check` (separate disc, tour, probes and width gate). See `docs/re/marker.md` and `docs/boxes.tsv`.
 - Text:     `python -X utf8 tools/batches.py fix FILE.tsv --since none` (id, English; checks, then writes `script/`), `tools/review.py` (Codex reviews), `tools/gfx.py draw|compare|check GROUP`. See `docs/re/english.md`.
