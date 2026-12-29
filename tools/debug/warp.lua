@@ -19,7 +19,7 @@ end
 -- the home command menu (four rows, three columns); the first pick of a command plays its explanation, so circle
 -- is pressed n times to get through it
 local function home(row, col, n)
-  return "800 -;6 cross;90 -;" .. rep("6 down;45 -", row) .. rep("6 right;45 -", col) .. rep("6 circle;200 -", n)
+  return "800 -;6 cross;90 -;" ..rep("6 down;45 -", row) .. rep("6 right;45 -", col) .. rep("6 circle;200 -", n)
 end
 
 -- name -> { dispatcher value (module index << 4 | entry; nil = stay in the title module), buttons }
@@ -165,7 +165,7 @@ local SKIP = { 0x800BD914, 0x800BD944 }
 -- the home intro's message records (MAIN.BIN, 12 bytes apart), from the second message: the first is read as the
 -- module starts, before a frame hook can change it. Then a RAM buffer above every module for the viewer's text
 local RECORD_PTR, RECORD = 0x8016A3A8, 0x800C9928
-local VIEW_BUF = 0x801D4000 -- unused on the home screen; the game's heap starts at 0x801E0000
+local VIEW_BUF = 0x801BA000 -- above the home heap's peak and below the English build's text bank (docs/re/english.md)
 
 if driving then press("4500 -;6 start") end
 

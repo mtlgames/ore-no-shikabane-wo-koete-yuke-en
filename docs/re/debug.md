@@ -25,7 +25,7 @@ No debugger is needed. A warp is ready about 5,235 frames after boot (~20 s of w
 ## String viewer (verified: scene `viewer`)
 
 `--var "SCENE='viewer'" --var "VIEW='FILE:OFFSET,...'"` redirects the home intro's message pointers (12-byte records
-from `0x8016A3A8` in `MAIN.BIN`, over 80 of them) to copies of the strings at `0x801D4000`, one page per record.
+from `0x8016A3A8` in `MAIN.BIN`, over 80 of them) to copies of the strings at `0x801BA000`, one page per record.
 A `{wait}` (`09`) ends a message, so strings are split there. One circle press shows the next page; add presses with
 `--var "PRESS='6 circle;250 -;...'"`. `0x801E0000` and up is the game's heap.
 

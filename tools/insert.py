@@ -1,7 +1,26 @@
-"""The English build's edits to a fresh disc tree: proportional font, script, redrawn pictures."""
+"""The English build's edits to a fresh disc tree: proportional font, script, redrawn pictures, window sizes."""
+from struct import pack_into, unpack_from
+
 import pilot
 import textbank
 import vwf
+
+
+# Immediates of window sizes the game's code holds: (module, file offset, the original instruction, the new one)
+WINDOWS = [
+    ("MAIN", 0x215D4, 0x24060070, 0x240600B0),  # home command menu: 112 -> 176 px wide
+]
+
+
+def widen(modules):
+    for name, at, old, new in WINDOWS:
+        paths = [p for p in modules if p.stem == name]
+        for path in paths:
+            if unpack_from("<I", modules[path], at)[0] != old:
+                raise ValueError(f"{name} {at:#x}: not the expected instruction")
+            pack_into("<I", modules[path], at, new)
+        if not paths:
+            raise ValueError(f"no module {name}")
 
 
 def stage(exe, dat):
@@ -21,6 +40,7 @@ def stage(exe, dat):
     if spots:
         raise ValueError(f"no such files: {sorted(spots)}")
     sizes = textbank.install(image, modules)
+    widen(modules)
     exe.write_bytes(image)
     for path, data in modules.items():
         if data != sources[path]:

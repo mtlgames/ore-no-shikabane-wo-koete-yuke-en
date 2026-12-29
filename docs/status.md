@@ -2,11 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit and check, not started. Phases 0 through 6 passed on 2026-12-29.
-- **Build:** none in English yet. `tools/build.py` still makes the Japanese disc; the translation is in `script/` and
-  `gfx/out/`. A sample of it runs on a pilot disc (`tools/pilot.py`, results in `docs/re/pilot.md`): a voiced talk, the home
-  dialogue, the narration, map and dungeon cards. `build/marker/oreshika_en.cue` is the marker disc
-  (BIN SHA-1 `8312810ab493599a5499e9453872422ca4ea34be`).
+- **Phase:** 7. Insert, fit and check, in progress. Phases 0 through 6 passed on 2026-12-29. Open items are the boxes
+  in `docs/phase7.md` and `docs/polish.md`; the check is `tools/phase7_check.py`.
+- **Build:** `tools/build.py` makes the English disc in `build/` (smoke passes; all 56 warps boot). The whole script
+  goes in through stubs and per-module text banks (`docs/re/english.md` §Room, `tools/textbank.py`,
+  `tools/asm/bank.asm`), with the font and the pictures except credits and prints (`tools/insert.py`). Names, the name
+  entry, most layouts and the credits are still unfitted, so it is not ready to play.
 - **Done in phase 6:** 9,487 distinct entries translated (`tools/batches.py lint`: 0 problems). Codex reviewed all 27
   batches, and all 31 story chapters again after the last text change: in story order with speakers, the order read from the
   game's own flags (`docs/re/scenes.md`, tested in `tests/test_story.py`), each report tied to the hash of its chapter. Findings were applied, or ruled in
@@ -15,10 +16,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   for each survey row. One reading per staff member: `gfx/staff.tsv`. `tools/phase6_check.py` proves all of it.
 - **Recon and tools:** index `docs/re/README.md`. Warps and string viewer: `docs/re/debug.md` (56 scenes). Extraction:
   29 banks, 27,188 rows (`docs/re/extraction.md`). Marker disc: 56 measured windows (`docs/boxes.tsv`, `docs/re/marker.md`).
-- **Next:** phase 7. Work through "To do in phase 7" in `docs/re/english.md`: install the proportional font, make room
-  for the longer text, family and member name buffers, a Latin name entry, stat panels, wider cells, credits, pictures, a
-  check of the redraws' borders; and the Minor findings in `docs/polish.md`. After changing a movie caption run
-  `tools/captions.py pace`. Then set the phase's check in `docs/status.json`.
+- **Next:** the home greeting timing item in `docs/phase7.md` (it blocks the menu warps and the save check on the
+  English disc), then names and the name entry, then layouts. Do the `polish.md` findings in one go. After changing a
+  movie caption run `tools/captions.py pace`.
+- **Traps:** a boot crash at `pc 80000098` came from writing English over an EXE word that is a variable
+  (`textbank.NOT_TEXT`). `tools/debug/heap.lua` measures the room a bank has. Emulator runs can starve (exit 124)
+  when other agents load the machine: rerun with `--timeout 1500`.
 - **Don't run `clean.py` yet:** the review reports, verdicts and chapter files that phase 6's check and the release gate
   read are in `work/review/` and `work/qa/story/`, which git ignores. After any text change run `tools/batches.py chapters`,
   `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `tools/review.py story` (sends
