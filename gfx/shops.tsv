@@ -1,0 +1,16 @@
+name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
+weapons	281,7,31,82	none	Nothing I \nCannot Cut 	brush		#181414		cm	1	90
+armor	6,30,34,60	none	Mail 	brush		#b5a592		cm	1	90
+armor	56,11,40,78	none	Helms 	brush	28	#b5a592		cm	1	90
+armor	225,11,40,78	none	Armor 	brush	28	#b5a592		cm	1	90
+armor	280,11,34,78	none	Gauntlets 	brush		#b5a592		cm	1	90
+accessory	183,51,128,30	none	Rings & Finery	bold		#672a1e	2:#c8b4b4	cm	1	0
+clinic	117,9,88,30	none	Medicine 	brush		#241e1e		cm	1	0
+clinic	117,39,88,20	none	is the art of 	brush	15	#241e1e		cm	1	0
+clinic	117,60,88,27	none	Compassion 	brush		#241e1e		cm	1	0
+clinic	88,10,14,76	none	Human Anatomy	ark10		#2a2424		cm	1	90
+clinic	287,9,23,46	none	Pressure\nPoints	ark10		#2a2424		cm	1	90
+market	135,4,50,88	none	Market 	brush		#241e1e		cm	1	90
+fund	24,16,272,48	none	Restoration Fund	bold		#212121	2:#fff7d6	cm	1	0
+new	134,21,172,28	none	New Goods! 	brush		#66281e		cm	1	0
+new	134,49,172,30	none	Come and see! 	brush		#66281e		cm	1	0

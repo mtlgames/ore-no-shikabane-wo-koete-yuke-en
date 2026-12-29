@@ -1,0 +1,7 @@
+name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
+oni	52,19,76,20	strokes:-180:2								0
+oni	50,17,80,24	none	Oni Records	brush		#6b1000		cm		0
+defeated	47,18,84,21	strokes:-180:2								0
+defeated	48,17,82,24	none	Oni Defeated	brush		#290000		cm		0
+treasures	94,23,130,34	strokes:-135:2								0
+treasures	96,24,126,32	none	Treasures	brush		#5a2921		cm		0

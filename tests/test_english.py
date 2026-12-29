@@ -1,0 +1,73 @@
+"""The English side: LZ compressor, translator form and the way back to game codes. No disc needed."""
+import random
+import re
+
+import pytest
+
+import batches
+import engtext
+import gametext
+import lzx
+import vwf
+from jpcodec import Codec
+
+ROWS = [(row, e["boxes"]) for _, _, es in batches.docs() for e in es for row in e["rows"] if row.get("en")]
+
+
+@pytest.fixture
+def codec(monkeypatch):
+    monkeypatch.setattr(gametext, "tables", lambda _: {32: "　", 0xA0: "　", 0xB1: "あ", 0x64: "げ"})
+    return Codec(b"")
+
+
+@pytest.mark.parametrize("raw", [b"", b"a", b"ab" * 3000, bytes(range(256)) * 3, b"\0" * 5000])
+def test_lzx_round_trip(raw):
+    assert lzx.decompress(lzx.compress(raw))[0] == raw
+
+
+def test_lzx_round_trip_on_noise_with_repeats():
+    rng = random.Random(5)
+    words = [rng.randbytes(rng.randint(1, 40)) for _ in range(30)]
+    raw = b"".join(rng.choice(words) for _ in range(900))
+    packed = lzx.compress(raw)
+    assert lzx.decompress(packed)[0] == raw
+    assert len(packed) < len(raw)
+
+
+def test_fonts_cover_ascii_within_the_glyph_slot():
+    for narrow in (False, True):
+        assert set(map(chr, range(33, 127))) <= set(vwf.font(narrow))
+    assert vwf.width("iii") < vwf.width("WWW")
+    assert vwf.width("Clan", True) < vwf.width("Clan")
+
+
+def controls(source):
+    """Codes that act on the game. Fonts and breaks belong to the layout; text speed changes between two voice sync
+    points are dropped on purpose, because the next sync point brings the text back in time."""
+    source = engtext.FONT_CODES.sub("", source)
+    return [c for c in re.findall(r"\{[^}]*\}|%[-+#0-9]*[a-zA-Z]", source)
+            if c not in ("{br}", "{lf}") and not c.startswith("{pause:")]
+
+
+def test_compose_keeps_every_control_code():
+    wrong = []
+    for row, boxes in ROWS:
+        got, want = controls(engtext.compose(row, boxes, row["en"])), controls(row["jp"])
+        if sorted(got) != sorted(want):
+            wrong.append(row["id"])
+    assert not wrong, f"{len(wrong)} of {len(ROWS)}: {wrong[:20]}"
+
+
+def test_composed_english_encodes_and_keeps_one_terminator(codec):
+    wrong = []
+    for row, boxes in ROWS:
+        source = engtext.compose(row, boxes, row["en"])
+        plain = engtext.SYMBOL.sub("", source)
+        try:
+            raw = codec.encode(plain, literal=row["kind"] == "sjis")
+        except (KeyError, ValueError) as error:
+            wrong.append((row["id"], str(error)[:60]))
+            continue
+        if raw.count(b"\0") < 1 or raw[-1:] != b"\0":
+            wrong.append((row["id"], "terminator"))
+    assert not wrong, f"{len(wrong)} of {len(ROWS)}: {wrong[:12]}"

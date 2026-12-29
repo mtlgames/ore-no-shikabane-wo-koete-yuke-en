@@ -65,8 +65,7 @@ def clinic(a):
     mask = grow((a.max(axis=2) < 135) & area(a.shape, 89, 9, 102, 51), 1) & area(a.shape, 89, 9, 102, 51)
     fill(a, mask)
     grain(a, mask, (13, 20, 27, 80), 0.7)
-    a[9:52, 288:310] = patch[9:52, :1].repeat(22, axis=1)  # the right caption and the ends of the squiggles beside it
-    grain(a, area(a.shape, 288, 9, 310, 52), (13, 20, 27, 80), 0.7)
+    a[9:52, 285:310] = wide[:43, 3:28]  # the right caption and the ends of the squiggles beside it
 
 
 def market(a):
@@ -125,9 +124,20 @@ def accessory(a):
     beads = grow(green | orange, 1)  # they hang behind the lettering
     ties = area(a.shape, 215, 34, 218, 96) | area(a.shape, 271, 34, 274, 96)
     near = area(a.shape, 160, 47, 314, 84)
-    fill(a, box | ((beads | ties | redink) & near))
+    pale = (before.min(axis=2) > 100) & tail  # the tail's own outline must not bleed into the cloth
+    gone = box | ((beads | ties | redink | pale) & near)
+    cloth = a.copy()
+    cloth[80:90, 163:311] = np.median(a[34:48, 225:262], axis=(0, 1))  # so that no bead bleeds up into the cloth
+    cloth[beads & ~gone] = np.median(a[34:48, 225:262], axis=(0, 1))
+    fill(cloth, gone)
+    a[gone] = cloth[gone]
     grain(a, box, (225, 34, 262, 48), 0.8)
     a[beads] = before[beads]
+    yy, xx = np.mgrid[-6:7, -6:7]
+    disc = xx ** 2 + yy ** 2 <= 31
+    bead = before[86 - 6:86 + 7, 192 - 6:192 + 7]  # a whole bead, to finish the ones the lettering cut in half
+    for x, y in ((225, 83), (235, 82), (245, 81), (256, 80), (265, 79), (286, 54)):
+        a[y - 6:y + 7, x - 6:x + 7][disc] = bead[disc]
     ring = grow(redink, 2) & ~redink & tail
     a[ring] = (196, 172, 172)
     cords(a, before)

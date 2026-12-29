@@ -65,7 +65,7 @@ def split(jp):
     m = re.match(r"((?:\{(?:clear|pause:\w\w|c1C:\w\w|c10:\w\w|kata|hira|narrow|wide|sj|font8|br|lf)\})*)(.*?)"
                  r"((?:\{(?:wait|end|br|lf|c1C:\w\w|c10:\w\w|pause:\w\w|kata|hira|narrow|wide|clear)\})*)$", jp, re.S)
     prefix = FONT_CODES.sub("", m[1])
-    suffix = re.sub(r"\{(?:kata|hira|narrow|wide|c1C:\w\w|pause:\w\w)\}", "", m[3])
+    suffix = re.sub(r"\{(?:kata|hira|narrow|wide|pause:\w\w)\}", "", m[3])
     return prefix, m[2], suffix
 
 
@@ -194,8 +194,12 @@ def compose(row, boxes, en):
     prefix, body, suffix = split(jp)
     narrow, pages, _ = layout(row, boxes, en)
     br = "{lf}" if row["kind"] == "sjis" else "{br}"
-    text = ("{wait}{clear}" if "{wait}{clear}" in body or "{clear}" in prefix else "{wait}").join(
-        "\0".join(lines) for lines in pages)
+    turns = re.findall(r"\{wait\}(?:\{clear\})?", FONT_CODES.sub("", body))
+    text = "\0".join(pages[0])
+    for i, lines in enumerate(pages[1:]):
+        text += (turns[i] if i < len(turns) else "{wait}{clear}") + "\0".join(lines)
+    if "%" not in jp:
+        text = text.replace("%", "[25]")  # a printed percent sign, not the start of a printf format
     # Speed codes are frames per character. English has more characters for the same speech, so shorten them.
     clean = FONT_CODES.sub("", body)
     marks = list(syncs(body))

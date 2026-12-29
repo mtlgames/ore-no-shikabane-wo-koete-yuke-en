@@ -108,3 +108,21 @@ scripts: GOZEN DUEL:61F00-64000
 scripts: CMDMOD CMDMOD2 FIELD:0-700 TOWN DMAP1:87D00-89000 DMAP2 DMAP3 DMAP4 DMAP5 DMAP6 DMAP7 DMAP8 DMAP9
 ## 25 The last battle and the ending
 scripts: DINTER END:0-7E4
+
+## 26. Battle messages, enemies and duels
+scripts: BTL DUEL:0-61F00 DMAP1:0-87D00 FIELD:700-10000
+
+## 27. Names to pick from and the name entry
+scripts: TITLE:350-51C MAIN:D404-10114 MAIN:B1000-B2000
+
+## 28. Items and gear
+scripts: SCPS_100:0-6000
+
+## 29. Gods, status words and place names
+scripts: SCPS_100:6000-45000
+
+## 30. Spells, gear effects and system words
+scripts: SCPS_100:45000-A9500 SCPS_100:BD400-100000
+
+## 31. Staff
+scripts: END:7E4-10000

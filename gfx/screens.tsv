@@ -1,0 +1,27 @@
+name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
+saving	0,0,32,168	glow		brush	22	#ffffff	#100010	cm	1	90
+saving	3,4,28,160	none	Now Saving	brush	22	#100010		cm	1	90
+saving	2,3,28,160	none	Now Saving	brush	22	#ffffff		cm	1	90
+loading	0,0,32,168	glow		brush	22	#ffffff	#100010	cm	1	90
+loading	3,4,28,160	none	Now Loading	brush	22	#100010		cm	1	90
+loading	2,3,28,160	none	Now Loading	brush	22	#ffffff		cm	1	90
+gameover	140,30,40,35	seal		bold	20	#ffffff		cm	1	0
+gameover	140,72,40,36	seal		bold	20	#ffffff		cm	1	0
+gameover	140,124,40,36	seal		bold	20	#ffffff		cm	1	0
+gameover	140,160,40,46	seal		bold	20	#ffffff		cm	1	0
+card	41,37,49,22	strokes:-90:1	Oreshika	brush	16	#101008		cm	0.82	0
+lesson	5,8,20,46	strokes:90:1		brush	15	#f0f0f0		cm	1	0
+lesson	6,8,18,16	none	A	brush	17	#f0f0f0		cm	1	0
+lesson	6,23,18,16	none	B	brush	17	#f0f0f0		cm	1	0
+lesson	6,38,18,16	none	C	brush	17	#f0f0f0		cm	1	0
+banner	60,16,22,34	flag		bold	13	#8c1808		cm	1	0
+banner	60,16,22,33	none	Itsu	bold	18	#8c1808		cm	0.9	t68
+banner	61,16,22,33	none	Itsu	bold	18	#8c1808		cm	0.9	t68
+stereo	79,9,12,44	wood:100		bold	13	#181810		cm	1	0
+stereo	78,9,14,43	none	Stereo	bold	13	#181810		cm	1	90
+stereo	53,9,10,22	wood:75		bold	13	#181810		cm	1	0
+stereo	51,9,14,26	none	Jit	bold	13	#181810		cm	1	90
+stereo	26,6,9,14	wood:75		bold	11	#181810		cm	1	0
+stereo	25,7,11,9	none	M	bold	11	#181810		cm	1	0
+stereo	7,38,13,18	wood:75		bold	12	#181810		cm	1	0
+stereo	4,35,16,20	none	Ah	bold	11	#181810		cm	1	t55
