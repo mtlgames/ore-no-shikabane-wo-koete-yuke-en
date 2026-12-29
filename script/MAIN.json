@@ -5996,8 +5996,8 @@
   "jp": "種絶の呪い{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Curse of Broken Lineage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6008,8 +6008,8 @@
   "jp": "短命の呪い{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Curse of Ephemerality",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6212,8 +6212,8 @@
   "jp": "朱{kata}ノ首輪{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Vermilion Collar",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6272,8 +6272,8 @@
   "jp": "戦勝点{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Glory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6440,8 +6440,8 @@
   "jp": "当主{kata}ノ指輪{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Clan Leader's Ring",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6538,8 +6538,8 @@
   "jp": "鳥居千万宮{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Torii Senmangu Shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6550,8 +6550,8 @@
   "jp": "九重楼{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kujuro Tower",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6562,8 +6562,8 @@
   "jp": "相翼院{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Soyokuin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6574,8 +6574,8 @@
   "jp": "大江山{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mt. Oe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6586,8 +6586,8 @@
   "jp": "地獄巡り{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell Tour",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6598,8 +6598,8 @@
   "jp": "親王鎮魂墓{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tomb of the Prince",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6610,8 +6610,8 @@
   "jp": "紅蓮の祠{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Crimson Lotus Shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6622,8 +6622,8 @@
   "jp": "白骨城{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hakkotsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6634,8 +6634,8 @@
   "jp": "忘我流水道{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oblivion Waterway",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6646,8 +6646,8 @@
   "jp": "太照天昼子{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Taishoten Hiruko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6682,8 +6682,8 @@
   "jp": "奉納点{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Devotion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6694,8 +6694,8 @@
   "jp": "交神の儀{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rite of Divine Union",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7582,8 +7582,8 @@
   "jp": "弓使い{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Archer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7594,8 +7594,8 @@
   "jp": "薙刀士{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Halberdier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7606,8 +7606,8 @@
   "jp": "剣士{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fencer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7618,8 +7618,8 @@
   "jp": "踊り屋{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Dancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7630,8 +7630,8 @@
   "jp": "大筒士{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gunner",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7642,8 +7642,8 @@
   "jp": "壊し屋{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Wrecker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7654,8 +7654,8 @@
   "jp": "拳法家{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Martial Artist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7666,8 +7666,8 @@
   "jp": "槍使い{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Lancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7894,8 +7894,8 @@
   "jp": "奥義{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Secret Art",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10760,8 +10760,8 @@
   "jp": "源太{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Genta",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12410,8 +12410,8 @@
   "jp": "阿朱羅{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ashura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12434,8 +12434,8 @@
   "jp": "七ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Nanatsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12446,8 +12446,8 @@
   "jp": "一ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Hitsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12458,8 +12458,8 @@
   "jp": "四ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Yotsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12470,8 +12470,8 @@
   "jp": "五ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Itsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12482,8 +12482,8 @@
   "jp": "三ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Mitsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12494,8 +12494,8 @@
   "jp": "六ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Mutsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12506,8 +12506,8 @@
   "jp": "二ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Futsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12542,8 +12542,8 @@
   "jp": "崇良親王{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Agara Shinno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12578,8 +12578,8 @@
   "jp": "赤猫お夏{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Akaneko Onatsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12602,8 +12602,8 @@
   "jp": "大江ノ捨丸{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Oe no Sutemaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12650,8 +12650,8 @@
   "jp": "氷ノ皇子{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Kori no Oji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12662,8 +12662,8 @@
   "jp": "敦賀ノ真名姫{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuruga no Manahime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12674,8 +12674,8 @@
   "jp": "九尾吊りお紺{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Kubitsuri Okon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12686,8 +12686,8 @@
   "jp": "稲荷ノ狐次郎{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Inari no Kojiro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12734,8 +12734,8 @@
   "jp": "片羽ノお業{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Kataha no Ogo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12758,8 +12758,8 @@
   "jp": "朱点童子{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shuten Doji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12818,8 +12818,8 @@
   "jp": "源太{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Genta",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12830,8 +12830,8 @@
   "jp": "お輪{end}",
   "max": 4,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Orin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17581,8 +17581,8 @@
   "jp": "速鳥{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Swift Bird",
+  "status": "done",
   "notes": ""
  },
  {

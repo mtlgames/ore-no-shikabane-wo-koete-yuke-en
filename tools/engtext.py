@@ -1,0 +1,211 @@
+"""The form translators read and write, its box limits, and the way back to the game's codes. See docs/re/english.md.
+
+script/*.json keeps the source codes in `jp`. `view(row)` turns that into the translator form, `en` is stored in the
+same form, and `compose(row, en)` gives jpcodec source notation for the build.
+
+  |          a voice or timing sync point: the game waits here for the speech to catch up
+  /          (JP view only) a line break inside running text; English is wrapped by the tools
+  \\n         a line break in a fixed layout (menus, tables): same number of lines in English
+  {page}     button press and new page
+  <s> <n:3>  text / a number of that many digits filled in by the game, in this fixed order
+  <clan>     the family name; <name:XX> a family member's name
+"""
+import re
+from functools import cache
+
+import vwf
+from marker_windows import exclusion, groups
+
+FONT_CODES = re.compile(r"\{(?:kata|hira|narrow|wide|sj|font8)\}")
+SYNC = re.compile(r"(?:\{(?:c1C|c10|pause):[0-9A-F]{2}\})+")
+STRUCT_CODES = re.compile(r"\{(?:x|y|c06|c15|tab)[:}]")
+STRUCT = re.compile(STRUCT_CODES.pattern + r"|^　|\{br\}[　 ]")
+TOKEN = re.compile(r"<(?:s|clan|n:\d+|name:[0-9A-F]{2})>|\{[^}\n]*\}|\||%[-+ #0]*\d*l?[dDiuxXscp]|\[[0-9A-F]{2}\]")
+SYMBOL = re.compile("[①-⑳─-╿→←↑↓★☆○●◎△▲▽▼□■◇◆∞♪]")
+NUMBER = {"0": 3}  # {c13:00} prints as many digits as it needs
+
+# box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
+DIALOGUE = (272, 3, False)
+BOXES = {
+    "portrait": DIALOGUE, "message": DIALOGUE, "question": DIALOGUE, "help-body": DIALOGUE,
+    "help-index": (128, 1, True), "caption": (300, 2, False), "credit-role": (84, 1, True),
+    "credit-name": (216, 1, True), "credit-studio": (240, 1, True), "memorial": (168, 1, True),
+    "chapter": (160, 1, True), "month": (48, 1, True), "home-grid": (160, 9, True), "choice": (240, 9, True),
+    "settings": (144, 9, True), "shop-choice": (208, 9, True), "shop-header": (288, 2, True),
+    "shop-type": (80, 9, True), "shop-tab": (96, 9, True), "fund": (80, 1, True), "money": (160, 9, True),
+    "key-command": (24, 9, True), "key-grid": (256, 9, True), "key-label": (24, 1, True),
+    "name-prompt": (112, 1, True), "surname": (52, 1, True), "member": (52, 1, True), "tree": (52, 1, True),
+    "roster": (72, 1, True), "roster-info": (96, 9, True), "god": (128, 1, True), "status": (68, 9, True),
+    "field-status": (240, 9, True), "inventory": (84, 1, True), "equipment": (84, 1, True), "skill": (96, 1, True),
+    "bag": (64, 9, True), "bag-tab": (208, 9, True), "sort": (48, 9, True), "transfer": (64, 9, True),
+    "detail-name": (84, 1, True), "reading": (192, 1, True), "effect": (288, 1, True), "album-title": (128, 2, True),
+    "album-list": (80, 1, True), "album-slot": (64, 1, True), "location": (112, 1, True), "list": (128, 1, True),
+    "encounter": (240, 9, True), "battle-name": (52, 1, True), "target": (120, 1, True), "loot": (84, 1, True),
+    "battle-text": (240, 2, True), "battle-command": (72, 9, True), "enemy": (114, 1, True), "spell": (66, 1, True),
+}
+
+
+def shown(row):
+    """The row reaches the player: not file keys, control-only strings, icon diagrams or developer console output."""
+    return row["status"] != "data" and not exclusion(row)
+
+
+def structured(jp):
+    """A fixed layout: its codes and line breaks are positions, so English keeps them."""
+    body = re.sub(r"^(?:\{(?:clear|pause:\w\w|c1C:\w\w|c10:\w\w|kata|hira|narrow|wide|sj|font8|br)\})+", "", jp)
+    codes = STRUCT_CODES if "{wait}" in jp else STRUCT  # in spoken text a blank after a break only indents a quote
+    return bool(codes.search(FONT_CODES.sub("", body)))
+
+
+def split(jp):
+    """(prefix codes, body, suffix codes): what the build puts back by itself."""
+    m = re.match(r"((?:\{(?:clear|pause:\w\w|c1C:\w\w|c10:\w\w|kata|hira|narrow|wide|sj|font8|br|lf)\})*)(.*?)"
+                 r"((?:\{(?:wait|end|br|lf|c1C:\w\w|c10:\w\w|pause:\w\w|kata|hira|narrow|wide|clear)\})*)$", jp, re.S)
+    prefix = FONT_CODES.sub("", m[1])
+    suffix = re.sub(r"\{(?:kata|hira|narrow|wide|c1C:\w\w|pause:\w\w)\}", "", m[3])
+    return prefix, m[2], suffix
+
+
+@cache
+def syncs(body):
+    return tuple(m[0] for m in SYNC.finditer(FONT_CODES.sub("", body)) if "{c1" in m[0])
+
+
+@cache
+def view_text(jp):
+    fixed = structured(jp)
+    body = FONT_CODES.sub("", split(jp)[1])
+    body = SYNC.sub(lambda m: "|" if "{c1" in m[0] else "", body)
+    body = re.sub(r"\{c13:([0-9A-F]{2})\}", lambda m: f"<n:{int(m[1], 16) & 15}>", body)
+    body = body.replace("{c14}", "<s>").replace("{name:80}", "<clan>")
+    body = re.sub(r"\{name:([0-9A-F]{2})\}", r"<name:\1>", body)
+    body = body.replace("{wait}{clear}", "{page}").replace("{wait}", "{page}")
+    body = re.sub(r"\{(?:br|lf)\}" if fixed else r"\{(?:br|lf)\}[　 ]*", r"\\n" if fixed else " / ", body)
+    return body.replace("∥", "！！").replace("〆", "！？")
+
+
+def view(row):
+    return view_text(row["jp"])
+
+
+def allowance(token):
+    """Pixels to reserve for something the game fills in."""
+    if token == "<s>" or token.startswith("%") and token.endswith("s"):
+        return 72
+    if token == "<clan>" or token.startswith("<name"):
+        return 52
+    if token.startswith("<n:"):
+        return 6 * int(NUMBER.get(token[3:-1], token[3:-1]))
+    if token.startswith("%") and token[-1] in "dDiuxX":
+        return 6 * int(re.sub(r"\D", "", token) or 3)
+    if token == "{c06}":
+        return 16  # the cursor's place
+    return 0
+
+
+def pixels(text, narrow=False):
+    total, at = 0, 0
+    for m in re.finditer(TOKEN.pattern + "|" + SYMBOL.pattern, text):
+        total += vwf.width(text[at:m.start()], narrow)
+        total += 16 if SYMBOL.fullmatch(m[0]) else allowance(m[0])
+        at = m.end()
+    return total + vwf.width(text[at:], narrow)
+
+
+def wrap(text, limit, narrow=False):
+    """Lines of running text; a break never falls inside a token."""
+    lines = []
+    for paragraph in text.split("\\n"):
+        line = ""
+        for word in paragraph.split(" "):
+            trial = f"{line} {word}" if line else word
+            if line and pixels(trial, narrow) > limit:
+                lines.append(line)
+                line = word
+            else:
+                line = trial
+        lines.append(line)
+    return lines
+
+
+def layout(row, boxes, en):
+    """(narrow, pages of lines, problems) for the English in its tightest box."""
+    limits = [BOXES[b] for b in boxes]
+    limit, rows = min(l[0] for l in limits), min(l[1] for l in limits)
+    may_narrow = all(l[2] for l in limits)
+    fixed = structured(row["jp"])
+    best = None
+    for narrow in (False, True) if may_narrow else (False,):
+        pages, bad = [], []
+        for page in en.split("{page}"):
+            if fixed:
+                lines = page.split("\\n")
+            elif rows == 1 and "{br}" not in row["jp"]:
+                lines = [page]
+            else:
+                lines = wrap(page.strip(" "), limit, narrow)
+            pages.append(lines)
+            jp_rows = max(len(re.split(r"\{(?:br|lf)\}", p)) for p in row["jp"].split("{wait}"))
+            most = max(rows, jp_rows)
+            if len(lines) > most:
+                bad.append(f"{len(lines)} lines, box has {most}")
+            for line in lines:
+                w = pixels(line.replace("{tab}", ""), narrow)
+                columns = re.split(r"\{x:\w\w\}", line) if fixed else [line]
+                if fixed and len(columns) > 1:
+                    continue  # absolute columns: checked on screen
+                if w > max(limit, 0):
+                    bad.append(f"{w} px, line has {limit}: {line!r}")
+        if not bad:
+            return narrow, pages, []
+        best = narrow, pages, bad
+    return best
+
+
+def jp_cells(text):
+    return max(1, len(re.sub(r"\{[^}]*\}|[ 　]", "", text)))
+
+
+def compose(row, boxes, en):
+    """English in translator form -> jpcodec source notation, ready to encode."""
+    jp = row["jp"]
+    prefix, body, suffix = split(jp)
+    narrow, pages, _ = layout(row, boxes, en)
+    br = "{lf}" if row["kind"] == "sjis" else "{br}"
+    text = ("{wait}{clear}" if "{wait}{clear}" in body or "{clear}" in prefix else "{wait}").join(
+        "\0".join(lines) for lines in pages)
+    # Speed codes are frames per character. English has more characters for the same speech, so shorten them.
+    clean = FONT_CODES.sub("", body)
+    marks = list(syncs(body))
+    pieces_jp = re.split("|".join(map(re.escape, sorted(set(marks), key=len, reverse=True))), clean) if marks else [clean]
+    pieces_en = text.split("|")
+
+    def speed(codes, i):
+        if i >= len(pieces_jp) or i >= len(pieces_en):
+            return codes
+        ratio = jp_cells(pieces_jp[i]) / jp_cells(pieces_en[i])
+
+        def scaled(m):
+            value = int(m[1], 16)
+            if value >= 0xE0:
+                return m[0]
+            return "{pause:%02X}" % min(0x1F, max(1, round((value & 0x1F) * ratio)))
+        return re.sub(r"\{pause:(\w\w)\}", scaled, codes)
+
+    out = speed(prefix, 0)
+    for i, piece in enumerate(pieces_en):
+        if i:
+            out += speed(marks[i - 1], i) if i <= len(marks) else ""
+        out += piece
+    out = out.replace("\0", br)
+    out = re.sub(r"<n:(\d+)>", lambda m: "{c13:%02X}" % int(m[1]), out)
+    out = out.replace("<s>", "{c14}").replace("<clan>", "{name:80}")
+    out = re.sub(r"<name:(\w\w)>", r"{name:\1}", out)
+    # {c13} arguments keep the source's flag nibble (sign, zero fill), which the view leaves out
+    flags = iter(re.findall(r"\{c13:(\w\w)\}", jp))
+    out = re.sub(r"\{c13:\w\w\}", lambda m: "{c13:%s}" % next(flags, m[0][5:7]), out)
+    return ("{narrow}" if narrow and row["kind"] not in ("sjis", "keyboard") else "") + out + suffix
+
+
+def row_boxes(row):
+    return groups(row)

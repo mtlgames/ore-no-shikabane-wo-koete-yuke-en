@@ -8371,8 +8371,8 @@
   "jp": "当主ノ指輪{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Clan Leader's Ring",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8395,8 +8395,8 @@
   "jp": "朱ノ首輪{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Vermilion Collar",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21598,8 +21598,8 @@
   "jp": "赤玉{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Red Orb",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21608,8 +21608,8 @@
   "jp": "花連火{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Bloom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21618,8 +21618,8 @@
   "jp": "花乱火{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Frenzy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21628,8 +21628,8 @@
   "jp": "七天爆{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Skyburst",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21638,8 +21638,8 @@
   "jp": "火車{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Wheel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21648,8 +21648,8 @@
   "jp": "業ノ火{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Karma Fire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21658,8 +21658,8 @@
   "jp": "火竜{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Drake",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21668,8 +21668,8 @@
   "jp": "鳳招来{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Call Phoenix",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21678,8 +21678,8 @@
   "jp": "二{sj}つ扇{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Twin Fans",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21688,8 +21688,8 @@
   "jp": "輪ノ火{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Ring",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21698,8 +21698,8 @@
   "jp": "双火竜{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Twin Drakes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21708,8 +21708,8 @@
   "jp": "凰招来{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Call Firebird",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21718,8 +21718,8 @@
   "jp": "紅涙弾{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Red Tears",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21728,8 +21728,8 @@
   "jp": "血火弾{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Bloodfire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21738,8 +21738,8 @@
   "jp": "赤地獄{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Red Hell",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21748,8 +21748,8 @@
   "jp": "{sj}お焔{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Oen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21758,8 +21758,8 @@
   "jp": "夏狂乱{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Mad Summer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21768,8 +21768,8 @@
   "jp": "不動明{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Fudomyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21778,8 +21778,8 @@
   "jp": "風車{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Pinwheel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21788,8 +21788,8 @@
   "jp": "太刀風{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Swordwind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21798,8 +21798,8 @@
   "jp": "芭蕉嵐{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Palm Storm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21808,8 +21808,8 @@
   "jp": "怒槌丸{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Ikazuchimaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21818,8 +21818,8 @@
   "jp": "雷電{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Raiden",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21828,8 +21828,8 @@
   "jp": "印虎姫{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Indorahime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21838,8 +21838,8 @@
   "jp": "雷獅子{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Thunder Lion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21848,8 +21848,8 @@
   "jp": "ツブテ{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Pebbles",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21858,8 +21858,8 @@
   "jp": "暴{sj}れ石{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Wild Stones",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21868,8 +21868,8 @@
   "jp": "牛頭丸{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Gozumaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21878,8 +21878,8 @@
   "jp": "蛇麻呂{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Hebimaro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21888,8 +21888,8 @@
   "jp": "美津乳{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Midzuchi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21898,8 +21898,8 @@
   "jp": "白浪{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Shiranami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21908,8 +21908,8 @@
   "jp": "華厳{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Kegon Falls",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21918,8 +21918,8 @@
   "jp": "真名姫{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Manahime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21928,8 +21928,8 @@
   "jp": "地鳴{sj}り{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Rumble",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21938,8 +21938,8 @@
   "jp": "土々呂{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Dodoro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21948,8 +21948,8 @@
   "jp": "魔王陣{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Demon Ring",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21958,8 +21958,8 @@
   "jp": "泉源氏{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Sengenji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21968,8 +21968,8 @@
   "jp": "{sj}お雫{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Oshizu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21978,8 +21978,8 @@
   "jp": "円子{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Maruko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21988,8 +21988,8 @@
   "jp": "壱与姫{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Iyohime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21998,8 +21998,8 @@
   "jp": "{sj}お地母{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Ochibo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22008,8 +22008,8 @@
   "jp": "春菜{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Haruna",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22018,8 +22018,8 @@
   "jp": "卑弥子{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Himiko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22028,8 +22028,8 @@
   "jp": "魂託{sj}し{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Soul Pledge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22038,8 +22038,8 @@
   "jp": "魂寄{sj}せ{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Soul Call",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22048,8 +22048,8 @@
   "jp": "魂捧{sj}げ{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Soul Gift",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22058,8 +22058,8 @@
   "jp": "武人{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Warrior",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22068,8 +22068,8 @@
   "jp": "萌子{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Moeko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22078,8 +22078,8 @@
   "jp": "梵ピン{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Bonpin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22088,8 +22088,8 @@
   "jp": "矛錆{sj}び{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Rust Spear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22098,8 +22098,8 @@
   "jp": "矛折{sj}り{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Snap Spear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22108,8 +22108,8 @@
   "jp": "矛盗{sj}み{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Steal Spear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22118,8 +22118,8 @@
   "jp": "防人{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Guardian",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22128,8 +22128,8 @@
   "jp": "{sj}お甲{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Oko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22138,8 +22138,8 @@
   "jp": "石猿{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Ishizaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22148,8 +22148,8 @@
   "jp": "盾削{sj}り{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Shave Shield",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22158,8 +22158,8 @@
   "jp": "盾穿{sj}ち{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Pierce Shield",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22168,8 +22168,8 @@
   "jp": "盾割{sj}り{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Split Shield",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22178,8 +22178,8 @@
   "jp": "火祭{sj}り{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Rite",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22188,8 +22188,8 @@
   "jp": "水祭{sj}り{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Water Rite",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22198,8 +22198,8 @@
   "jp": "風祭{sj}り{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Air Rite",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22208,8 +22208,8 @@
   "jp": "土祭{sj}り{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Earth Rite",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22218,8 +22218,8 @@
   "jp": "太照天{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Taishoten",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22228,8 +22228,8 @@
   "jp": "火葬{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Cremation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22238,8 +22238,8 @@
   "jp": "水葬{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Water Burial",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22248,8 +22248,8 @@
   "jp": "風葬{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Sky Burial",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22258,8 +22258,8 @@
   "jp": "土葬{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Earth Burial",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22268,8 +22268,8 @@
   "jp": "白鏡{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "White Mirror",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22278,8 +22278,8 @@
   "jp": "黒鏡{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Dark Mirror",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22288,8 +22288,8 @@
   "jp": "幻八{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Genpachi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22298,8 +22298,8 @@
   "jp": "夢子{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Yumeko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22308,8 +22308,8 @@
   "jp": "陽炎{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Heat Haze",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22318,8 +22318,8 @@
   "jp": "仙酔酒{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Sage's Sake",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22328,8 +22328,8 @@
   "jp": "速瀬{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Hayase",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22338,8 +22338,8 @@
   "jp": "速鳥{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Swift Bird",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22348,8 +22348,8 @@
   "jp": "{sj}み{sj}ど{sj}ろ{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Midoro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22358,8 +22358,8 @@
   "jp": "野分{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Nowaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22368,8 +22368,8 @@
   "jp": "光無{sj}し{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Lightless",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22378,8 +22378,8 @@
   "jp": "{sj}く{sj}ら{sj}ら{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Kurara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22388,8 +22388,8 @@
   "jp": "寝太郎{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Netaro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22398,8 +22398,8 @@
   "jp": "常夜見{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Tokoyomi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22408,8 +22408,8 @@
   "jp": "清水{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Clear Water",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22418,8 +22418,8 @@
   "jp": "汎用ダ{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Generic Hit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22428,8 +22428,8 @@
   "jp": "汎用回{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Generic Heal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22438,8 +22438,8 @@
   "jp": "影縫{sj}い{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Shadow Stitch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22448,8 +22448,8 @@
   "jp": "汎用技{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Generic Art",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22458,8 +22458,8 @@
   "jp": "復活{end}",
   "max": 6,
   "kind": "spell",
-  "en": "",
-  "status": "todo",
+  "en": "Revive",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22487,8 +22487,8 @@
   "jp": "黒鉄 右京{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kurogane Ukyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22497,8 +22497,8 @@
   "jp": "黄黒天 吠丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kokokuten Hoemaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22507,8 +22507,8 @@
   "jp": "月喰{sj}い夜刀介{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukikui Yatosuke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22517,8 +22517,8 @@
   "jp": "餅乃花 大吉{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Mochinohana Daikichi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22527,8 +22527,8 @@
   "jp": "阿狛{sj}・吽狛{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Akoma & Unkoma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22537,8 +22537,8 @@
   "jp": "木霊ノ寝太郎{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kodama no Netaro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22547,8 +22547,8 @@
   "jp": "赤羽根天神{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Akabane Tenjin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22557,8 +22557,8 @@
   "jp": "万屋 玄亀{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Yorozuya Genki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22567,8 +22567,8 @@
   "jp": "不動 泰山{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Fudo Taizan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22577,8 +22577,8 @@
   "jp": "石猿 田衛門{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Ishizaru Denemon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22589,8 +22589,8 @@
   "jp": "焼津ノ若銛{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Yaidzu Wakamori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22599,8 +22599,8 @@
   "jp": "稲荷ノ狐次郎{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Inari no Kojiro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22609,8 +22609,8 @@
   "jp": "淀ノ蛇麻呂{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Yodo no Hebimaro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22619,8 +22619,8 @@
   "jp": "白浪 河太郎{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Shiranami Gataro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22629,8 +22629,8 @@
   "jp": "怒槌丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Ikazuchimaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22639,8 +22639,8 @@
   "jp": "十六夜 伏丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Izayoi Fusemaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22649,8 +22649,8 @@
   "jp": "{sj}や{sj}たノ黒蝿{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Yata no Kurohae",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22659,8 +22659,8 @@
   "jp": "金翔天 竜馬{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kinshoten Tatsuma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22669,8 +22669,8 @@
   "jp": "風馬 慎兵{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Fuma Shinpei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22679,8 +22679,8 @@
   "jp": "鳳 {sj}あ{sj}す{sj}か{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Otori Asuka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22689,8 +22689,8 @@
   "jp": "鎮守ノ福郎太{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Chinju no Fukurota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22699,8 +22699,8 @@
   "jp": "虚空坊 岩鼻{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kokubo Iwahana",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22709,8 +22709,8 @@
   "jp": "月光天 ヨミ{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Gekkoten Yomi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22721,8 +22721,8 @@
   "jp": "鹿島 中竜{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kashima Chutatsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22731,8 +22731,8 @@
   "jp": "天目 炎耳{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Amanome Enji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22741,8 +22741,8 @@
   "jp": "仙酔エビス{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Sensui Ebisu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22753,8 +22753,8 @@
   "jp": "宇佐ノ茶々丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Usa no Chachamaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22763,8 +22763,8 @@
   "jp": "陰陽児 中{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Onmyoji Ataru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22773,8 +22773,8 @@
   "jp": "火車丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kashamaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22783,8 +22783,8 @@
   "jp": "{sj}お{sj}ぼ{sj}ろ 幻八{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Oboro Genpachi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22793,8 +22793,8 @@
   "jp": "三ツ星 凶太{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Mitsuboshi Kyota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22803,8 +22803,8 @@
   "jp": "土々呂 震玄{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Dodoro Shingen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22813,8 +22813,8 @@
   "jp": "日光天 トキ{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Nikkoten Toki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22823,8 +22823,8 @@
   "jp": "熊祖権現{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kumasogongen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22833,8 +22833,8 @@
   "jp": "鳴神 小太郎{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Narugami Kotaro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22843,8 +22843,8 @@
   "jp": "七天斎 八起{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Shichitensai Hakki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22853,8 +22853,8 @@
   "jp": "氷ノ皇子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kori no Oji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22863,8 +22863,8 @@
   "jp": "雷王 獅子丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Raio Shishimaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22873,8 +22873,8 @@
   "jp": "太刀風 五郎{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Tachikaze Goro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22883,8 +22883,8 @@
   "jp": "雷電 五郎{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Raiden Goro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22893,8 +22893,8 @@
   "jp": "孔雀院 明美{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kujakuin Akemi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22903,8 +22903,8 @@
   "jp": "嘗祭{sj}り 露彦{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Namematsuri Tsuyuhiko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22913,8 +22913,8 @@
   "jp": "崇良親王{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Agara Shinno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22923,8 +22923,8 @@
   "jp": "大隅 爆円{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Osumi Bakuen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22933,8 +22933,8 @@
   "jp": "タタラ 陣内{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Tatara Jinnai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22943,8 +22943,8 @@
   "jp": "根来ノ双角{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Negoro no Sokaku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22953,8 +22953,8 @@
   "jp": "光無ノ刑人{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Hinashi no Keito",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22963,8 +22963,8 @@
   "jp": "火降{sj}り童子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Hofuri Doji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22973,8 +22973,8 @@
   "jp": "梵ピン将軍{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Bonpin Shogun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22983,8 +22983,8 @@
   "jp": "大江ノ捨丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Oe no Sutemaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22993,8 +22993,8 @@
   "jp": "七枝 タケル{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Nanaeda Takeru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23003,8 +23003,8 @@
   "jp": "愛染院 明丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Aizenin Akiramaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23013,8 +23013,8 @@
   "jp": "八坂 牛頭丸{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Yasaka Gozumaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23025,8 +23025,8 @@
   "jp": "黒曜斎 影彦{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kokuyosai Kagehiko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23035,8 +23035,8 @@
   "jp": "敦賀ノ真名姫{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuruga no Manahime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23045,8 +23045,8 @@
   "jp": "美津乳姫{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Midzuchihime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23055,8 +23055,8 @@
   "jp": "羽黒ノ{sj}お小夜{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Haguro no Osayo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23065,8 +23065,8 @@
   "jp": "鳴{sj}か{sj}ず弁天{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Nakazu Benten",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23075,8 +23075,8 @@
   "jp": "{sj}み{sj}ど{sj}ろ御前{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Midoro Gozen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23087,8 +23087,8 @@
   "jp": "飛天ノ舞子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Hiten no Maiko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23099,8 +23099,8 @@
   "jp": "{sj}お地母ノ木実{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Ochibo no Kimi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23109,8 +23109,8 @@
   "jp": "万珠院 紅子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Manjuin Beniko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23119,8 +23119,8 @@
   "jp": "卜玉ノ壱与{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Uratama no Iyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23131,8 +23131,8 @@
   "jp": "{sj}さ{sj}さ{sj}らノ{sj}お焔{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Sasara no Oen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23141,8 +23141,8 @@
   "jp": "春野 鈴女{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Haruno Suzume",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23151,8 +23151,8 @@
   "jp": "木曽ノ春菜{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kiso no Haruna",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23161,8 +23161,8 @@
   "jp": "福招{sj}き 美也{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Fukumaneki Miya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23171,8 +23171,8 @@
   "jp": "二{sj}つ扇ノ前{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Futatsuogi no Mae",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23181,8 +23181,8 @@
   "jp": "速瀬ノ流々{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Hayase no Ruru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23191,8 +23191,8 @@
   "jp": "六ツ花御前{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Mutsuhana Gozen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23201,8 +23201,8 @@
   "jp": "稲葉ノ美々卯{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Inaba no Mimyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23213,8 +23213,8 @@
   "jp": "魂寄{sj}せ {sj}お蛍{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Tamayose Okei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23223,8 +23223,8 @@
   "jp": "東風吹姫{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kochifukuhime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23233,8 +23233,8 @@
   "jp": "若草山 萌子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Wakakusayama Moeko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23243,8 +23243,8 @@
   "jp": "陽炎ノ由良{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kagero no Yura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23253,8 +23253,8 @@
   "jp": "五月川 山女{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Satsukigawa Yamame",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23263,8 +23263,8 @@
   "jp": "鳴門屋 渦女{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Narutoya Uzume",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23273,8 +23273,8 @@
   "jp": "鏡国天 有寿{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kyokokuten Arisu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23283,8 +23283,8 @@
   "jp": "風車ノ{sj}お七{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kazaguruma no Oshichi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23293,8 +23293,8 @@
   "jp": "白虫 {sj}お真由{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Shiramushi Omayu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23303,8 +23303,8 @@
   "jp": "月寒 {sj}お涼{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukisamu Oryo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23313,8 +23313,8 @@
   "jp": "那由多ノ{sj}お雫{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Nayuta no Oshizu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23323,8 +23323,8 @@
   "jp": "太照天 夕子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Taishoten Yuko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23333,8 +23333,8 @@
   "jp": "伊吹{sj}の宮 静{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Ibuki no Miya Shizuka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23343,8 +23343,8 @@
   "jp": "土公ノ八雲{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Doku no Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23353,8 +23353,8 @@
   "jp": "九尾吊{sj}り{sj}お紺{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kubitsuri Okon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23363,8 +23363,8 @@
   "jp": "泉源氏 {sj}お紋{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Sengenji Omon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23373,8 +23373,8 @@
   "jp": "茅宮 卑弥子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kayamiya Himiko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23383,8 +23383,8 @@
   "jp": "上諏訪 竜穂{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kamisuwa Tatsuho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23393,8 +23393,8 @@
   "jp": "下諏訪 竜実{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Shimosuwa Tatsumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23403,8 +23403,8 @@
   "jp": "野分{sj}の前{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Nowaki no Mae",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23413,8 +23413,8 @@
   "jp": "百合唐 蝶子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Yurikara Choko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23423,8 +23423,8 @@
   "jp": "百足 {sj}お銀{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Hyakuashi Ogin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23433,8 +23433,8 @@
   "jp": "{sj}お{sj}ぼ{sj}ろ 夢子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Oboro Yumeko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23443,8 +23443,8 @@
   "jp": "芭蕉天 嵐子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Bashoten Ranko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23453,8 +23453,8 @@
   "jp": "地蔵堂 円子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Jizodo Maruko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23463,8 +23463,8 @@
   "jp": "吉焼天 摩利{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kisshoten Mari",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23473,8 +23473,8 @@
   "jp": "水母ノ{sj}く{sj}ら{sj}ら{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Minamo no Kurara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23483,8 +23483,8 @@
   "jp": "八手ノ{sj}お墨{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Yatsude no Osumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23493,8 +23493,8 @@
   "jp": "印虎 {sj}ひ{sj}か{sj}る{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Indora no Hikaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23503,8 +23503,8 @@
   "jp": "八葉院 蓮美{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Hachiyoin Hasumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23513,8 +23513,8 @@
   "jp": "松葉ノ{sj}お甲{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Matsuba no Oko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23523,8 +23523,8 @@
   "jp": "片羽ノ{sj}お業{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Kataha no Ogo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23533,8 +23533,8 @@
   "jp": "赤猫{sj}お夏{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Akaneko Onatsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23543,8 +23543,8 @@
   "jp": "常夜見 {sj}お風{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Tokoyomi Ofu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23553,8 +23553,8 @@
   "jp": "苗場ノ白雪姫{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Naeba no Shirayukihime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23563,8 +23563,8 @@
   "jp": "葦切 四夜子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Ashikiri Shiyako",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23573,8 +23573,8 @@
   "jp": "太照天 昼子{end}",
   "max": 12,
   "kind": "deity",
-  "en": "",
-  "status": "todo",
+  "en": "Taishoten Hiruko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23691,8 +23691,8 @@
   "jp": "鳥居千万宮{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Torii Senmangu Shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23703,8 +23703,8 @@
   "jp": "忘我流水道{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oblivion Waterway",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23715,8 +23715,8 @@
   "jp": "紅蓮の祠{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Crimson Lotus Shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23727,8 +23727,8 @@
   "jp": "親王鎮魂墓{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tomb of the Prince",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23739,8 +23739,8 @@
   "jp": "地獄巡り{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Hell Tour",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28593,8 +28593,8 @@
   "jp": "くらら{end}",
   "max": 3,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kurara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29830,8 +29830,8 @@
   "jp": "踊り屋{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Dancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29842,8 +29842,8 @@
   "jp": "拳法家{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Martial Artist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29854,8 +29854,8 @@
   "jp": "槍使い{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Lancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29866,8 +29866,8 @@
   "jp": "大筒士{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gunner",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29878,8 +29878,8 @@
   "jp": "壊し屋{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Wrecker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29890,8 +29890,8 @@
   "jp": "薙刀士{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Halberdier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29902,8 +29902,8 @@
   "jp": "弓使い{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Archer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29914,8 +29914,8 @@
   "jp": "剣士{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fencer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30863,8 +30863,8 @@
   "jp": "剣士{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fencer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30875,8 +30875,8 @@
   "jp": "弓使い{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Archer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30887,8 +30887,8 @@
   "jp": "薙刀士{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Halberdier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30899,8 +30899,8 @@
   "jp": "壊し屋{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Wrecker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30911,8 +30911,8 @@
   "jp": "大筒士{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gunner",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30923,8 +30923,8 @@
   "jp": "槍使い{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Lancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30935,8 +30935,8 @@
   "jp": "拳法家{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Martial Artist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30947,8 +30947,8 @@
   "jp": "踊り屋{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Dancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30959,8 +30959,8 @@
   "jp": "大江山{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mt. Oe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30971,8 +30971,8 @@
   "jp": "相翼院{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Soyokuin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30983,8 +30983,8 @@
   "jp": "九重楼{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kujuro Tower",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30995,8 +30995,8 @@
   "jp": "白骨城{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hakkotsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31913,8 +31913,8 @@
   "jp": "血の池地獄{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31997,8 +31997,8 @@
   "jp": "氷雪針地獄{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Needles",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32033,8 +32033,8 @@
   "jp": "紅蓮の祠{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Crimson Lotus Shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32045,8 +32045,8 @@
   "jp": "白骨城{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hakkotsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32081,8 +32081,8 @@
   "jp": "九重楼{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kujuro Tower",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32093,8 +32093,8 @@
   "jp": "天女の小宮{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Maiden's Shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32129,8 +32129,8 @@
   "jp": "大江山{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Mt. Oe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32652,8 +32652,8 @@
   "jp": "剣士{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Fencer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32686,8 +32686,8 @@
   "jp": "弓使い{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Archer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32716,8 +32716,8 @@
   "jp": "薙刀士{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Halberdier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32750,8 +32750,8 @@
   "jp": "壊し屋{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Wrecker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32782,8 +32782,8 @@
   "jp": "大筒士{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Gunner",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32816,8 +32816,8 @@
   "jp": "槍使い{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Lancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32848,8 +32848,8 @@
   "jp": "拳法家{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Martial Artist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32882,8 +32882,8 @@
   "jp": "踊り屋{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Dancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33391,8 +33391,8 @@
   "jp": "源太{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Genta",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49266,8 +49266,8 @@
   "jp": "地鳴り{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Rumble",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51012,8 +51012,8 @@
   "jp": "影縫い{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shadow Stitch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51024,8 +51024,8 @@
   "jp": "復活{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Revive",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53593,8 +53593,8 @@
   "jp": "当主{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Clan Leader",
+  "status": "done",
   "notes": ""
  },
  {

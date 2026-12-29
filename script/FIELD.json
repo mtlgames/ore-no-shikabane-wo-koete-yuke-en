@@ -157,8 +157,8 @@
   "jp": "二ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Futsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "jp": "三ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Mitsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "jp": "五ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Itsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "jp": "六ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Mutsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "jp": "一ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Hitsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "jp": "七ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Nanatsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "jp": "四ツ髪{end}",
   "max": 6,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Yotsugami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "jp": "阿朱羅{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Ashura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,8 +395,8 @@
   "jp": "朱点童子{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shuten Doji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,8 +551,8 @@
   "jp": "赤猫お夏{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Akaneko Onatsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,8 +577,8 @@
   "jp": "崇良親王{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Agara Shinno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,8 +603,8 @@
   "jp": "氷ノ皇子{end}",
   "max": 8,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Kori no Oji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -633,8 +633,8 @@
   "jp": "片羽ノお業{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Kataha no Ogo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -659,8 +659,8 @@
   "jp": "九尾吊りお紺{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Kubitsuri Okon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -979,8 +979,8 @@
   "jp": "敦賀ノ真名姫{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuruga no Manahime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1005,8 +1005,8 @@
   "jp": "稲荷ノ狐次郎{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "",
-  "status": "todo",
+  "en": "Inari no Kojiro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1764,8 +1764,8 @@
   "jp": "影縫い{end}",
   "max": 5,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Shadow Stitch",
+  "status": "done",
   "notes": ""
  },
  {

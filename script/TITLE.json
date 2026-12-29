@@ -344,8 +344,8 @@
   "jp": "御前試合{end}",
   "max": 8,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Imperial Tournament",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "jp": "血の池地獄{end}",
   "max": 9,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "jp": "氷雪針地獄{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of Needles",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,8 +428,8 @@
   "jp": "親王鎮魂墓{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Tomb of the Prince",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "jp": "紅蓮の祠{end}",
   "max": 7,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Crimson Lotus Shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "jp": "白骨城{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Hakkotsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,8 +464,8 @@
   "jp": "鳥居千万宮{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Torii Senmangu Shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "忘我流水道{end}",
   "max": 10,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Oblivion Waterway",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "jp": "九重楼{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Kujuro Tower",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "jp": "相翼院{end}",
   "max": 6,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Soyokuin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1800,8 +1800,8 @@
   "jp": "源太{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Genta",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5802,8 +5802,8 @@
   "jp": "速鳥{end}",
   "max": 4,
   "kind": "text",
-  "en": "",
-  "status": "todo",
+  "en": "Swift Bird",
+  "status": "done",
   "notes": ""
  },
  {
