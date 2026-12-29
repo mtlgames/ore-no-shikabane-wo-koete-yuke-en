@@ -1,4 +1,4 @@
-"""Rebuild from a fresh disc extraction. Phase 3 has no English edits yet."""
+"""Rebuild from a fresh disc extraction, optionally applying staged edits."""
 import argparse
 import hashlib
 import subprocess
@@ -30,7 +30,7 @@ def verify(original, rebuilt):
     print(f"Byte-identical: {pos} bytes, SHA-1 {digest.hexdigest()}")
 
 
-def build(output):
+def build(output, edit=None):
     check_rom.check()
     work = ROOT / "work"
     work.mkdir(exist_ok=True)
@@ -42,20 +42,25 @@ def build(output):
         archives = stage / "disc" / "ORECD"
         dat = stage / "dat"
         oredat.unpack(dat, archives)
+        if edit:
+            edit(stage / "disc" / "SCPS_100.74", dat)
         for arc in oredat.ARCHIVES:
             path = archives / f"{arc}.DAT"
             original = path.read_bytes()
             packed = oredat.repack(original, dat / arc)
-            if packed != original:
+            if len(packed) != len(original) or (not edit and packed != original):
                 raise ValueError(f"{path.name} did not roundtrip")
             path.write_bytes(packed)
-            print(f"{path.name}: {len(oredat.entries(original))} entries identical")
+            print(f"{path.name}: {len(oredat.entries(original))} entries")
 
         image = stage / "oreshika_en.bin"
         cue = image.with_suffix(".cue")
         subprocess.run([TOOLS / "mkpsxiso.exe", "-y", "-o", image.name, "-c", cue.name, "disc.xml"],
                        cwd=stage, check=True, stdout=subprocess.DEVNULL)
-        verify(SOURCE, image)
+        if not edit:
+            verify(SOURCE, image)
+        elif image.stat().st_size != SOURCE.stat().st_size:
+            raise ValueError("edited disc changed size")
         output.mkdir(parents=True, exist_ok=True)
         image.replace(output / image.name)
         cue.replace(output / cue.name)

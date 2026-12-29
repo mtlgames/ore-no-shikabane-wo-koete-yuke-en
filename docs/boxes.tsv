@@ -1,0 +1,57 @@
+#group	wrap	line_max	shot	note
+portrait	self	34	work/qa/marker/pages/f006600.png	3 row(s), x16..304, stop at x288 beside the wait cursor on row three
+message	self	34	work/qa/marker/tour/tournament.png	3 row(s), x16..304, reserve 16px for the advance arrow
+question	self	34	work/qa/marker/tour/new_game.png	3 row(s), top question, x16..304 less wait icon
+help-body	self	34	work/qa/marker/help/f009200.png	3 row(s), bottom help page, x16..288 before cursor
+help-index	self	16	work/qa/marker/tour/menu_help.png	1 row(s), x12..140, seven visible rows
+caption	stored	39	work/qa/marker/captest/final.png	2 row(s), centered movie lines x4..316, explicit LF
+credit-role	self	10	work/qa/marker/roll/f006100.png	1 row(s), x12..96 before right column, recenter longer roles on own row
+credit-name	self	27	work/qa/marker/roll/f006100.png	1 row(s), x96..312 at X=17
+credit-studio	self	30	work/qa/marker/roll/final.png	1 row(s), x68..312 at X=10
+memorial	self	21	work/qa/marker/tour/memorial.png	1 row(s), x116..284 to right of portrait
+chapter	self	20	work/qa/marker/tour/memorial.png	1 row(s), x116..276, formatted title including names
+month	self	6	work/qa/marker/tour/home.png	1 row(s), x12..60
+home-grid	self	4	work/qa/marker/tour/menu_sortie.png	1 row(s), x12..44 then 8px gap, three columns by four rows
+choice	self	8	work/qa/marker/tour/menu_chronicle.png	1 row(s), x128..192, two rows
+settings	self	18	work/qa/marker/tour/menu_config.png	1 row(s), x88..232, label and value together
+shop-choice	self	26	work/qa/marker/tour/menu_shop.png	1 row(s), x56..264, three selectable rows
+shop-header	self	36	work/qa/marker/tour/menu_shop.png	1 row(s), x16..304
+shop-type	self	10	work/qa/marker/shop/f010150.png	1 row(s), x12..92, three rows
+shop-tab	self	5	work/qa/marker/shop/f010150.png	1 row(s), two choices inside x112..208, leave selector gap
+fund	self	10	work/qa/marker/restore/f010100.png	1 row(s), department x16..96 before banner
+money	self	20	work/qa/marker/restore/final.png	1 row(s), x80..240 including eight digits
+key-command	self	3	work/qa/marker/input/f006800.png	1 row(s), x12..36, seven rows
+key-grid	self	32	work/qa/marker/keys/final.png	6 row(s), x48..304, preserve selection stops
+key-label	self	3	work/qa/marker/keys/final.png	1 row(s), command rail x12..36, preserve packed two-byte units
+name-prompt	self	14	work/qa/marker/input/f006800.png	1 row(s), x80..192 before entry field
+surname	self	6	work/qa/marker/input/f007200.png	1 row(s), x192..240 in the header
+member	self	6	work/qa/marker/input/f008300.png	1 row(s), x192..240 in the header
+tree	self	5	work/qa/marker/tour/family_tree.png	1 row(s), x76..116 under portrait
+roster	self	9	work/qa/marker/tour/family_list.png	1 row(s), x20..92 before age
+roster-info	self	12	work/qa/marker/tour/family_list.png	1 row(s), x96..192 age and class
+god	self	16	work/qa/marker/tour/god_list.png	1 row(s), x28..156 before cost
+status	self	8	work/qa/marker/tour/menu_family.png	1 row(s), x8..72, left status field before values
+field-status	self	8	work/qa/marker/command/f006950.png	1 row(s), x52..116, four members on 64px pitch
+inventory	self	10	work/qa/marker/tour/menu_items.png	1 row(s), x24..104 between icons, three columns
+equipment	self	10	work/qa/marker/params/f009800.png	1 row(s), x20..100 before techniques
+skill	self	12	work/qa/marker/params/f009800.png	1 row(s), x108..204 inclusive of name substitution
+bag	self	8	work/qa/marker/tour/menu_items.png	1 row(s), x244..308
+bag-tab	self	6	work/qa/marker/tour/menu_items.png	1 row(s), four actions inside x12..220, allow gaps
+sort	self	6	work/qa/marker/equip/f009180.png	1 row(s), x76..124, four rows
+transfer	self	8	work/qa/marker/detail/f009250.png	1 row(s), x20..84, three rows
+detail-name	self	10	work/qa/marker/manual/f009500.png	1 row(s), x16..96 before reading
+reading	self	24	work/qa/marker/manual/f009500.png	1 row(s), x96..288 on first detail line
+effect	self	36	work/qa/marker/manual/f009500.png	1 row(s), x16..304 on second detail line
+album-title	self	16	work/qa/marker/tour/album_photos.png	2 row(s), x96..224 on album page
+album-list	self	10	work/qa/marker/tour/album_records.png	1 row(s), x120..200 inside dark inset
+album-slot	self	8	work/qa/marker/tour/album_photos.png	1 row(s), x124..188, five rows
+location	self	10	work/qa/marker/tour/dungeon2.png	1 row(s), x204..284 in floor label
+list	self	16	work/qa/marker/tour/menu_help.png	1 row(s), x12..140 in scrolling menu
+encounter	self	11	work/qa/marker/tour/battle_list.png	1 row(s), x60..148 before next choice
+battle-name	self	6	work/qa/marker/tour/battle_zako.png	1 row(s), x52..100 on 56px pitch
+target	self	15	work/qa/marker/loot/final.png	1 row(s), x184..304 in target list after cursor
+loot	self	10	work/qa/marker/loot/f006400.png	1 row(s), x32..112 in spinning reward reel
+battle-text	self	30	work/qa/marker/tour/battle_zako.png	2 row(s), x32..288, reserve 16px beside advance arrow
+battle-command	self	9	work/qa/marker/fight/final.png	1 row(s), x12..84 left of proposals
+enemy	self	14	work/qa/marker/fight/final.png	1 row(s), x48..160 before action, reserve suffix
+spell	self	6	work/qa/marker/tour/battle_gozen.png	1 row(s), x108..156 in action, fixed field six bytes

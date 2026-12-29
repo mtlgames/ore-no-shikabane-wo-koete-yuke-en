@@ -5,5 +5,7 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
+| `tools/halfwidth.py` | Original glyph drawings made for this project, phase 5 | Project source | Yes | 8×16 ASCII in the marker build | Draws lowercase, backslash, grave accent and 7B–7E |
 
-None yet: fonts are chosen in phase 5.
+The remaining ASCII bitmaps come from the player's disc. The patch changes the dispatch table
+and only the listed glyphs. There is no separate font download. See [the engine notes](re/marker.md).

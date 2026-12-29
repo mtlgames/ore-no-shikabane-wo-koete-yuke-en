@@ -12,3 +12,6 @@ One line each: the reference file it belongs in, then the fact.
 - `references/emulator-qa.md`: PCSX-Redux warps can patch code and immediates in RAM from `L.on_frame` once an overlay loads (no `--debugger`), but a pointer read as the module starts is already consumed: redirect a later record.
 - `references/platform-ps1.md`: look for developer entries in the title-menu jump table and for a module dispatcher's mode word before building warps from RAM writes.
 - `references/pipeline.md` (Identity build): check for duplicate filenames at distinct offsets and preserve bytes after the name terminator. ORE1 repeats two modules and ORE2 has nonzero name padding.
+- `references/platform-ps1.md` — dumpsxiso 2.30 writes an XML beside the process even for readback. Pass `-s layout.xml` and run from the temporary extraction directory.
+- `references/emulator-qa.md` — schedule a dormant overlay task through the same scheduler as its retail counterpart. Calling the text roll directly made the interpreter log draws while the screen stayed black.
+- `references/pipeline.md` (Marker) — icon-only layouts can carry colour controls and variables. Check their geometry before replacing the apparent characters or a stat chart turns into a column of ID fragments.

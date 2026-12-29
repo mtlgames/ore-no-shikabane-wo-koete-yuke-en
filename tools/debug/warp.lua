@@ -130,9 +130,18 @@ local function pages_of(s)
 end
 
 -- without VIEW the viewer scene shows two strings from other modules, so that regenerating states tests it
-if SCENE == "viewer" and not VIEW then VIEW = "ORE3/TITLE.BIN:0x4940,SCPS_100.74:0x287c" end
+if SCENE == "viewer" and not VIEW and not PROBE then VIEW = "ORE3/TITLE.BIN:0x4940,SCPS_100.74:0x287c" end
 
 local view = {}
+-- A raw probe for the marker build. Supply one or more 09-delimited
+-- pages as hex, so that command-line quoting cannot eat punctuation.
+if PROBE then
+  assert(SCENE == "viewer" and not VIEW and #PROBE % 2 == 0 and not PROBE:find("%X"))
+  local raw = PROBE:gsub("%x%x", function(pair) return string.char(tonumber(pair, 16)) end)
+  for _, page in ipairs(pages_of(raw)) do
+    view[#view + 1] = "\10\5\1" .. page .. "\9\0"
+  end
+end
 for name, off in (VIEW or ""):gmatch("([^,:%s]+):(%w+)") do
   local path = ROOT .. (name == "SCPS_100.74" and "work/disc/" or "work/dat/") .. name
   local f = assert(io.open(path, "rb"), "warp.lua: cannot open " .. path)
@@ -173,6 +182,7 @@ L.on_frame(function(n)
   if view[1] and not viewing and warped and word(RECORD_PTR)[0] == RECORD then
     local at = VIEW_BUF
     for i, page in ipairs(view) do
+      assert(at + #page <= 0x801E0000, "viewer text exceeds available RAM")
       ffi.copy(PCSX.getMemPtr() + at % 0x200000, page, #page)
       word(RECORD_PTR + 12 * (i - 1))[0] = at
       at = at + #page

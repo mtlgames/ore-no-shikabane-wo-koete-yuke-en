@@ -24,6 +24,7 @@ In scope by ruling D5 unless the row says otherwise. Paths are under `work/dat/`
 
 | Group | What | Where (first copy: file, offset) | Copies |
 |---|---|---|---|
+| Status glyphs | Element, health and ability symbols in the stat charts. Check the rendered icons for Japanese lettering when redrawing the panels. | Resident custom glyphs at `0x80049B4C`, selected by ①–⑦. See `work/qa/marker/excluded.tsv` diagram rows, including MAIN 0x17CD4 | shared |
 | Command atlas | 当主 実戦 師事 自習 訓練 予定 奥義 武 飾 鎧 兜 武具 道具 状態一覧 切り替え 装備奥義 状態 隊長 討伐 一族系図 武具装備 道具装備 | `ORE1/CMDMOD.BIN` 0x1c164 | 6 |
 | Command buttons | 訓練 指導 隊長 出撃 自習 | `ORE1/CMDMOD.BIN` 0x1f0d4 | 6 |
 | Card | 心技体 | `ORE1/CMDMOD.BIN` 0xed5c | 7 |

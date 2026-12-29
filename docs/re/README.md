@@ -15,6 +15,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [disc.md](disc.md) | unpacking, archives, modules, load addresses, free space, developer symbols | phase 1; module bases partly guessed |
 | [text.md](text.md) | encoding, control codes, fonts, pointers | encoding verified on screen |
 | [extraction.md](extraction.md) | source script, exact ranges, fixed fields, references, repeats | phase 4 roundtrip |
+| [marker.md](marker.md) | 8×16 English, marker IDs, layout evidence and width limits | phase 5 |
 | [graphics.md](graphics.md) | image and LZ formats, survey of Japanese drawn as graphics, movies | decompressor only; title logo not located |
 | [debug.md](debug.md) | module dispatcher, warps, string viewer, developer screens | phase 2 done |
 | [prior-work.md](prior-work.md) | earlier patches and tools | none found |
