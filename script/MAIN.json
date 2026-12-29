@@ -10098,7 +10098,7 @@
   "jp": "　{c14}{c06}{c14}{x:18}{narrow}{c13:06}両{end}",
   "max": 11,
   "kind": "text",
-  "en": " <s>{c06}<s>{x:18}<n:6> ryo",
+  "en": " <s>{c06}<s>{x:30}<n:6> ryo",
   "status": "done",
   "notes": ""
  },

@@ -44,3 +44,4 @@ SCPS_100_003F04	105	item name cell: widen the column where there is room, else s
 SCPS_100_005EF4	96	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 SCPS_100_00550C	112	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 INFO_00020C	67	record value on the clan records page: start it 3 px further left
+DUEL_062834	208	equip report greeting: its window is 208 px (insert.py gives it six rows)

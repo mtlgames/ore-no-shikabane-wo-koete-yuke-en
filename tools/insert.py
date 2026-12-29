@@ -13,6 +13,8 @@ WINDOWS = [
     ("MAIN", 0x215D4, 0x24060070, 0x240600B0),  # home command menu: 112 -> 176 px wide
     ("MAIN", 0x2C864, 0x24060090, 0x240600B0),  # medicine list, one column: 144 -> 176 px
     ("MAIN", 0x2C83C, 0x24060120, 0x24060138),  # medicine list, two columns: 288 -> 312 px
+    ("MAIN", 0x24E10, 0x240600A0, 0x24060108),  # shop's buy list: 160 -> 264 px (the price column moved)
+    ("MAIN", 0x382C4, 0x24070040, 0x24070060),  # equip report, one item a line: 4 -> 6 rows
     # the status screen's header (name, gender, age): 80 -> 96 px, up to the portrait
     *((name, at, 0x24060050, 0x24060060) for name, at in
       (("MAIN", 0x3A16C), ("CMDMOD", 0x6224), ("CMDMOD2", 0x6268), ("KOSIN", 0xDD70), ("YOSHI", 0x62F4))),
@@ -25,6 +27,10 @@ PATCHES = [
     ("MAIN", 0xC274, b"\x0d\x07\x26\0", b"\x0d\x07\x27\0"),  # second column: x 152 -> 156
     ("MAIN", 0xC278, b"\x07\x16\0", b"\x07\x20\0"),  # first column's price: x 88 -> 128
     ("MAIN", 0xC27C, b"\x07\x3c\0", b"\x07\x46\0"),  # second column's price: x 240 -> 280
+    # equip report: the second item of a pair starts a line ({br}) instead of at x 104, which English names pass
+    ("MAIN", 0x17200, b"\x07\x1a\x14\0", b"\x0d\x14\0\0"),
+    # the "！" appended to each name there: a full-width glyph starts on a 4 px word and cuts the letter before it
+    ("MAIN", 0x17294, b"\x81\x49\0", b"!\0\0"),
 ]
 # The same header's format, a data row: name, column 16, gender. "Male" does not fit after column 16: the row takes the
 # narrow font (code 04, one byte of the padding after it) and column 15, past the longest names.

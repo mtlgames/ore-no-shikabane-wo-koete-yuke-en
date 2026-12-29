@@ -20215,7 +20215,7 @@
   "jp": "{clear}「{wide}{c14}{hira}」第{narrow}{c13:00}章{br}{kata}{wide}バーン{hira}と{kata}ォ！ {narrow}ロード{hira}{wide}します{kata}ネ？{br}{c14}{end}",
   "max": 39,
   "kind": "text",
-  "en": "\"<s>\", Chapter <n:0>. Ready to load it with a BANG!?\\n<s>",
+  "en": "\"<s>\", Chapter <n:0>.\\nLoad it with a BANG!?\\n<s>",
   "status": "done",
   "notes": ""
  },
