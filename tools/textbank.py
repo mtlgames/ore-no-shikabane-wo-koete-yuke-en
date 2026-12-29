@@ -1,0 +1,192 @@
+"""Put the English into the EXE and the modules. See docs/re/english.md §Room.
+
+A string that fits its place (with the word-alignment padding) is written there. A longer one leaves a stub in its
+place, so no pointer changes and indexed or unknown references keep working:
+  1B a b c 00   the English is at resident address 80000000 + abc, in the unused tail of another stubbed place of
+                the same file (tried first);
+  1A x y 00     the English is in the bank: one per module file, appended to it and copied to the top of the module's
+                data heap after the load (tools/asm/bank.asm).
+A swappable overlay's region (BTLMOD, CMDMOD) keeps its tails to its own strings: it is not always in memory.
+
+A bank is laid out as: the EXE's strings, then the swappable overlays the module loads (BTLMOD, CMDMOD), then its
+own. The EXE's and the overlays' offsets are therefore the same in every bank that holds them.
+"""
+import json
+import subprocess
+import tempfile
+from pathlib import Path
+from struct import pack_into
+
+import engtext
+from jpcodec import Codec
+from textrefs import BASE, EXE
+
+ROOT = Path(__file__).resolve().parents[1]
+HEAP_TOP = 0x801E0000
+TOPS = {"END": 0x801D0000}  # END keeps a second heap at 801D0000
+TABLE = 0x80049E70 - 0x8000F800
+HI = 0xA81F0  # EXE offsets from here on lie under the modules: stale copies of module strings, never shown
+FIXED = ("spell", "deity", "adoption", "keyboard")
+# Rows that are variables, not text: a two-byte word the modules load with lh (nothing takes its address). Writing
+# English over it crashed the home module. It was the only row referenced by loads alone.
+NOT_TEXT = {"SCPS_100_051D50"}
+MODULES = ("TITLE", "FIELD", "GOZEN", "MAIN", "BTL", "TOWN", "INFO", "OPEN", "KOSIN", *(f"DMAP{i}" for i in range(1, 10)),
+           "DMAP0", "YOSHI", "DINTER", "MAIN2", "END", "DUEL")  # the dispatcher's order
+OVERLAYS = {**{f"DMAP{i}": ("BTLMOD", "CMDMOD") for i in range(10)}, "GOZEN": ("BTLMOD2", "CMDMOD2")}
+UNDER = {"BTLMOD": (), "CMDMOD": ("BTLMOD",), "BTLMOD2": (), "CMDMOD2": ("BTLMOD2",)}
+# The room measured above each module's data heap with a first-month family (tools/debug/heap.lua); the build refuses
+# a bank that would take more than this.
+ROOM = {"TITLE": 0xE000, "FIELD": 0x40000, "MAIN": 0x23000, "MAIN2": 0x20000, "DMAP": 0xA800}
+
+
+OVERLAY = 180224  # bytes of the swappable region at the start of a DMAP or GOZEN module
+
+
+def digits(n, count=2):
+    """n in base 254, as bytes that are neither 0 nor '%'."""
+    out = []
+    for _ in range(count):
+        n, d = divmod(n, 254)
+        out.append(d + 1 if d + 1 < 0x25 else d + 2)
+    if n:
+        raise ValueError("offset too large")
+    return bytes(reversed(out))
+
+
+def pack(strings, base):
+    """Move long strings into the tails behind other long strings' stubs. Returns (writes, those left for the bank).
+    strings are (offset, room, bytes) of one resident stretch of one file, loaded at base + offset."""
+    writes, long = [], []
+    for s in strings:
+        (long if len(s[2]) > s[1] else writes).append(s)
+    free = [[at + 5, room - 5] for at, room, _ in long if room > 5]
+    placed, left, seen = [], [], {}
+    for at, room, raw in sorted(long, key=lambda s: (-len(s[2]), s[0])):
+        if room < 5:
+            left.append((at, room, raw))
+            continue
+        where = seen.get(raw)
+        if where is None:
+            slot = min((f for f in free if f[1] >= len(raw)), key=lambda f: (f[1], f[0]), default=None)
+            if slot is None:
+                left.append((at, room, raw))
+                continue
+            where = seen[raw] = slot[0]
+            placed.append((where, raw))
+            slot[0], slot[1] = slot[0] + len(raw), slot[1] - len(raw)
+        writes.append((at, room, b"\x1b" + digits(base + where - 0x80000000, 3) + b"\0"))
+    return writes, left, placed
+
+
+class Script:
+    def __init__(self, exe):
+        self.codec = Codec(exe)
+        self.banks = {p.stem: json.loads(p.read_text(encoding="utf8")) for p in (ROOT / "script").glob("*.json")}
+        self.by_id = {r["id"]: r for rows in self.banks.values() for r in rows}
+        self.cache = {}
+
+    def strings(self, key):
+        """[(offset, room, bytes)] of every translated string of one file."""
+        if key in self.cache:
+            return self.cache[key]
+        out, rows = [], self.banks[key]
+        starts = [int(r["id"].rsplit("_", 1)[1], 16) for r in rows]
+        for i, row in enumerate(rows):
+            at = starts[i]
+            if row["status"] == "data" or row["id"] in NOT_TEXT or key == EXE and at >= HI or row["kind"] == "keyboard":
+                continue
+            source = self.by_id[row["same"]] if row.get("same") and not row["en"] else row
+            if not source["en"]:
+                continue
+            raw = self.codec.encode(engtext.compose(row, engtext.row_boxes(row), source["en"]), row["kind"] == "sjis")
+            room = row["max"] + 1
+            if row["kind"] not in FIXED:
+                room = max(room, (at + room + 3 & ~3) - at)
+                if i + 1 < len(starts):
+                    room = min(room, starts[i + 1] - at)
+            out.append((at, room, raw))
+        self.cache[key] = out
+        return out
+
+    def resident(self, key):
+        """(writes in place, strings left for the bank, strings moved into tails) of one file."""
+        strings = self.strings(key)
+        base = 0x8000F800 if key == EXE else BASE
+        cut = OVERLAY if key in OVERLAYS else 0
+        parts = [pack([s for s in strings if s[0] < cut], base), pack([s for s in strings if s[0] >= cut], base)]
+        return [sum((p[i] for p in parts), []) for i in range(3)]
+
+
+class Bank:
+    def __init__(self, script):
+        self.script, self.data, self.seen = script, bytearray(), {}
+
+    def add(self, key):
+        """Lay out one file's long strings; returns (what to write at (offset, room), what to write in tails)."""
+        writes, left, placed = self.script.resident(key)
+        writes = list(writes)
+        for at, room, raw in left:
+            if room < 4:
+                raise ValueError(f"{key}_{at:06X}: no room for a stub")
+            where = self.seen.get(raw)
+            if where is None:
+                where = self.seen[raw] = len(self.data)
+                self.data += raw + b"\0" * (-len(raw) % 4)
+            writes.append((at, room, b"\x1a" + digits(where // 4) + b"\0"))
+        return writes, placed
+
+
+def write(data, laid):
+    writes, placed = laid
+    for at, room, raw in writes:
+        data[at:at + room] = raw.ljust(room, b"\0")
+    for at, raw in placed:  # after the places they lie in have been cleared
+        data[at:at + len(raw)] = raw
+
+
+def hooks(exe):
+    """Assemble tools/asm/bank.asm into the EXE image (a bytearray)."""
+    armips = next((ROOT / "tools/armips").rglob("armips.exe"))
+    with tempfile.TemporaryDirectory(dir=ROOT / "work") as tmp:
+        image = Path(tmp) / "exe.bin"
+        image.write_bytes(exe)
+        done = subprocess.run([armips, ROOT / "tools/asm/bank.asm", "-erroronwarning", "-strequ", "EXEFILE", "exe.bin",
+                               "-root", tmp], capture_output=True, text=True)
+        if done.returncode:
+            raise ValueError(done.stdout + done.stderr)
+        exe[:] = image.read_bytes()
+
+
+def install(exe, modules):
+    """Write the English into the EXE image and {path: bytearray} of module files; returns {module: bank bytes}."""
+    script = Script(bytes(exe))
+    hooks(exe)
+    done, sizes = {}, {}
+    for path, data in modules.items():
+        key = path.stem
+        if key not in script.banks or key == "DEVMOD":
+            continue
+        if key not in done:
+            bank = Bank(script)
+            bank.add(EXE)
+            for under in UNDER.get(key, OVERLAYS.get(key, ())):
+                bank.add(under)
+            writes = bank.add(key)
+            done[key] = writes, bytes(bank.data) if key in MODULES else b""
+        writes, blob = done[key]
+        length = len(data)
+        write(data, writes)
+        if not blob:
+            continue
+        blob = blob.ljust(len(blob) + 15 & ~15, b"\0")
+        room = ROOM.get(key.rstrip("0123456789") if key.startswith("DMAP") else key, 0x10000)
+        if len(blob) > room:
+            raise ValueError(f"{key}: bank of {len(blob)} bytes, the data heap has room for {room}")
+        start = length + 3 & ~3
+        data.extend(bytes(start - length) + blob)
+        top = TOPS.get(key, HEAP_TOP)
+        pack_into("<III", exe, TABLE + 12 * MODULES.index(key), BASE + start, len(blob), top - len(blob))
+        sizes[key] = len(blob)
+    bank = Bank(script)
+    write(exe, bank.add(EXE))
+    return sizes

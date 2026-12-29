@@ -1,4 +1,4 @@
-"""Disc roundtrip and failure cases for fixed-size edits."""
+"""Disc roundtrip, grown archive members and the verifier's failure cases."""
 import struct
 
 import pytest
@@ -25,9 +25,10 @@ def test_repack_preserves_name_padding_and_updates_every_copy(tmp_path):
     expected = original.copy()
     expected[2048:2051] = expected[4096:4099] = b"def"
     assert oredat.repack(original, tmp_path) == expected
-    member.write_bytes(b"long")
-    with pytest.raises(ValueError, match="expected 3 bytes"):
-        oredat.repack(original, tmp_path)
+    member.write_bytes(b"x" * 2049)  # a grown member moves what follows it, on sector boundaries
+    grown = oredat.repack(original, tmp_path)
+    assert oredat.entries(grown) == [("MOD.BIN", 2048, 2049), ("MOD.BIN", 6144, 2049)]
+    assert grown[6144:8193] == b"x" * 2049 and grown[12:16] == b"junk" and len(grown) == 10240
 
 
 @pytest.mark.parametrize("tail", [b"", b"b", b"aa"])

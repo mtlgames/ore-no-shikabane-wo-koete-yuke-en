@@ -37,11 +37,26 @@ Japanese (16 px a character). Reserved for what the game fills in: `<s>` and `%s
 A few budgets are wider than what was measured on the Japanese screens, because phase 7 widens the cell: month 52,
 album list 100, location 132, and the single lines of `docs/wider-cells.tsv`.
 
+## Room: stubs and text banks (`tools/textbank.py`, `tools/asm/bank.asm`)
+
+English is about 1.6 times the Japanese in bytes; some 20,000 rows do not fit their place. Nothing moves a pointer:
+a long string leaves a stub in its own place, and the interpreter follows it as it does a name insert.
+
+- `1B a b c 00`: the English lies in the unused tail behind another stub of the same file.
+- `1A x y 00`: it lies in the module's **bank**, appended to the module file, copied after the load to the top of the
+  module's data heap (`0x801E0000` down; `0x801D0000` for `END`, which keeps a second heap there). `InitHeap_dat` is
+  hooked to end the heap under it. The archives are laid out again (`oredat.repack`); the game finds files by name.
+- `sprintf` follows a stubbed format string. `strcpy` and `strcat` just carry the stub. `strlen` sees 3 or 4 bytes.
+- Hooks and the module table lie over the 35 small kanji of the 16x16 font (`0x80049E6C`), printed no more.
+- EXE strings from file offset `0xA81F0` up are stale copies under the modules, and `DEVMOD` is developer code: both
+  stay Japanese.
+- Room above the data heap was measured with a first-month family (`tools/debug/heap.lua`, under `--debugger`):
+  dungeons 45 KB (banks of 38 KB), `MAIN` 166 KB (132 KB), `TITLE` 60 KB (35 KB), others far more. Late-game
+  families load more faces: phase 8's stress saves have to run the probe again.
+
 ## To do in phase 7
 
-1. **Room.** English is one byte a letter and longer than the kana. Strings that no longer fit their place must move,
-   with their references (`extraction.md`). If a module runs out of space, bytes `0x80-0xFF` are free for a dictionary
-   (the Shift-JIS pairs are only needed by strings that stay Japanese).
+1. (done, see above)
 2. **Family names** are now up to 14 letters (`Shichihonmatsu`, 70 px); the Japanese is at most 3 characters, 6 bytes.
    Find the size of the name buffer at the start of the save structure (selector 80) and of the member name (selector
    81/82, up to 54 px) before choosing how to store them: a preset index with a lookup is the way out if they are short.

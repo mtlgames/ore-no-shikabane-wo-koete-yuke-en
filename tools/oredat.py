@@ -45,18 +45,27 @@ def unpack(outdir, disc=DISC):
 
 
 def repack(original, directory):
-    """Rebuild a fixed-layout DAT from its table and unpacked files, including repeated entries."""
+    """Rebuild a DAT from its table and unpacked files, including repeated entries. While every file keeps its size
+    the layout is the original's; a grown file moves everything after it, on sector boundaries."""
     rows = entries(original)
-    image = bytearray(len(original))
+    payloads = [(directory / name).read_bytes() for name, _, _ in rows]
+    offsets = [offset for _, offset, _ in rows]
+    if any(len(p) != size for p, (_, _, size) in zip(payloads, rows)):
+        order = sorted(range(len(rows)), key=offsets.__getitem__)
+        at = offsets[order[0]]
+        for i in order:
+            offsets[i] = at
+            at = at + len(payloads[i]) + 2047 & ~2047
+        length = at
+    else:
+        length = len(original)
+    image = bytearray(length)
     struct.pack_into("<I", image, 0, len(rows))
-    for i, (name, offset, size) in enumerate(rows):
-        payload = (directory / name).read_bytes()
-        if len(payload) != size:
-            raise ValueError(f"{directory.name}/{name}: expected {size} bytes, got {len(payload)}")
+    for i, payload in enumerate(payloads):
         # Some 16-byte fields contain nonzero bytes after the NUL. Keep those verbatim.
         pos = 4 + 24 * i
-        struct.pack_into("<16sII", image, pos, original[pos:pos + 16], offset, size)
-        image[offset:offset + size] = payload
+        struct.pack_into("<16sII", image, pos, original[pos:pos + 16], offsets[i], len(payload))
+        image[offsets[i]:offsets[i] + len(payload)] = payload
     return image
 
 

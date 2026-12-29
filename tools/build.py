@@ -48,7 +48,7 @@ def build(output, edit=None):
             path = archives / f"{arc}.DAT"
             original = path.read_bytes()
             packed = oredat.repack(original, dat / arc)
-            if len(packed) != len(original) or (not edit and packed != original):
+            if not edit and packed != original:
                 raise ValueError(f"{path.name} did not roundtrip")
             path.write_bytes(packed)
             print(f"{path.name}: {len(oredat.entries(original))} entries")
@@ -59,8 +59,6 @@ def build(output, edit=None):
                        cwd=stage, check=True, stdout=subprocess.DEVNULL)
         if not edit:
             verify(SOURCE, image)
-        elif image.stat().st_size != SOURCE.stat().st_size:
-            raise ValueError("edited disc changed size")
         output.mkdir(parents=True, exist_ok=True)
         image.replace(output / image.name)
         cue.replace(output / cue.name)
@@ -71,4 +69,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--identity", action="store_true", help="test the unmodified build in build/identity/")
     args = parser.parse_args()
-    build(ROOT / "build" / ("identity" if args.identity else ""))
+    if args.identity:
+        build(ROOT / "build" / "identity")
+    else:
+        import insert  # imports this module
+        build(ROOT / "build", insert.stage)
