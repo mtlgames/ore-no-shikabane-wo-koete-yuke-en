@@ -302,3 +302,21 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] TITLE_0006C0 - Birth date in era-year, month, day order - The alternate display has the same ambiguity - suggested EN: %s Year %2d Month %2d Day %2d
 - [x] TITLE_0006A8 - Birth date in era-year, month, day order - Dropping the date labels makes the three numbers ambiguous for American players. - suggested EN: %s Year {c06}%2d, Month {c06}%2d, Day {c06}%2d
 - [x] TITLE_0006C0 - Birth date in era-year, month, day order - The confirmation display has the same ambiguity. - suggested EN: %s Year %2d, Month %2d, Day %2d
+- [x] SCPS_100_0A979C - Please enjoy the rest in the full version - "For everything past this point" sounds stiff for Itsuka, especially beside her livelier voiced counterpart - suggested EN: Sooo... if you want to see what happens next, please, please play the full version!
+- [x] MAIN_008508 - Itsuka personally congratulates the newly grown clan member - "sends her warmest congratulations" sounds like a written greeting from someone absent - suggested EN: Itsuka's so happy for <s>-sama on their coming of age!
+- [x] MAIN_008CBC - Itsuka announces the manuals she found among the spoils - "Manuals for new classes found" slips into system-message language - suggested EN: Guess how many manuals for new classes I found among the spoils! <n:0>!
+- [x] MAIN_008CF8 - Itsuka announces the scrolls she found among the spoils - The same mechanical phrasing interrupts her spoken announcement - suggested EN: Guess how many scrolls for new spells I found among the spoils! <n:0>!
+- [x] MAIN_009104 - Itsuka reports the results of one member training another - The English mentions the training but leaves its results implicit - suggested EN: Here's how the training <s>-sama gave <s>-sama went.
+- [x] MAIN_00CAB4 - Confirming the number of lots purchased - The fixed plural produces "1 lots" for a single lot - suggested EN: {x:08}'<s>'\nA <n:0>-lot order comes to <n:0> ryo,\nfee included. Is that right?\n{x:06}<s>
+- [x] MAIN_00C798 - Easy profits on the commodity trade - The same singular/plural problem occurs here - suggested EN: <n:0>!! On that <n:0>-lot trade, we just dipped a wet hand in the <s> and <n:0> ryo stuck to it! Hooray!! Hooray!! Hooraaay!!
+- [x] SCPS_100_0037F8 - Peeled chestnut bowl - Generic "Nut" loses the chestnut motif shared by three bowls. - suggested EN: Peeled Chestnut Bowl
+- [x] SCPS_100_0036D8 - Chestnut in its spiny burr - Restore the shared chestnut motif. - suggested EN: Spiny Chestnut Bowl
+- [x] SCPS_100_0034A8 - Sweet chestnut bowl - Restore the shared chestnut motif. - suggested EN: Sweet Chestnut Bowl
+- [x] SCPS_100_005684 - Dragonbone hammer - Plain 槌 is generally rendered "Hammer" elsewhere, with "Maul" reserved for 大槌. - suggested EN: Dragonbone Hammer
+- [x] SCPS_100_005578 - Heavenly feather hammer - The same 槌 terminology drifts here. - suggested EN: Sky Feather Hammer
+- [x] MAIN_00A498 - Itsuka is spoiled for choice and has no idea what to buy first - The trailing "anymore" makes the punchline awkward - suggested EN: There's so much to choose from, Itsuka hasn't the faintest idea what to buy first!
+- [x] MAIN_00C928 - Expectations of future gains drive prices up - "Hopes are high, up" momentarily makes hopes sound like the quantity being measured - suggested EN: "<s>": high hopes for the future have sent prices up <n:0> ryo. A sharp jump to <n:0> ryo!
+- [x] MAIN_00C9CC - Uncertainty drives prices down - "Worries in the air, down" has the same awkward transition as the corresponding price rise - suggested EN: "<s>": uncertainty has driven prices down <n:0> ryo. A sharp drop to <n:0> ryo!
+- [x] SCPS_100_0A903C - Equipment and its conditions - “for” makes the equipment requirement label unnecessarily vague - suggested EN: `<s> gear, requirements: <s>`
+- [x] SCPS_100_0BD464 - Six-character Secret Art name - “Characters” is more precise than “Letters” for a text-entry limit - suggested EN: Secret Art Name, 6 Characters
+- [x] SCPS_100_0BE3BC - Cannon firing - The same sound is called “Cannon Fires” at SCPS_100_0BDD4C - suggested EN: Cannon Fires

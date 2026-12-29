@@ -13736,7 +13736,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥{br}{narrow}{c13:00}枚{wide}で 濡れ手で{c14}の{narrow}{c13:00}両{wide}！{br}万歳∥ 万歳∥ ばんざ～{kata}イ∥{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "<n:0>!! With <n:0> lots, we just dipped a wet hand in the <s> and <n:0> ryo stuck to it! Hooray!! Hooray!! Hooraaay!!",
+  "en": "<n:0>!! On that <n:0>-lot trade, we just dipped a wet hand in the <s> and <n:0> ryo stuck to it! Hooray!! Hooray!! Hooraaay!!",
   "status": "done",
   "notes": ""
  },
@@ -13974,7 +13974,7 @@
   "jp": "{x:08}『{c14}』を {narrow}{c13:00}枚{wide}だと{br}手数料込みで {narrow}{c13:00}両、{br}{wide}これで よろしいです{kata}ネ？{br}{x:06}{c14}{end}",
   "max": 54,
   "kind": "text",
-  "en": "{x:08}'<s>'\\nFor <n:0> lots, that'll be <n:0> ryo,\\nfee included. Is that right?\\n{x:06}<s>",
+  "en": "{x:08}'<s>'\\nA <n:0>-lot order comes to <n:0> ryo,\\nfee included. Is that right?\\n{x:06}<s>",
   "status": "done",
   "notes": ""
  },

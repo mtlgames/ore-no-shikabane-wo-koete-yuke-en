@@ -33,10 +33,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done in the latest session:** the status screen is right (header, ages, aptitude list; details in the last box
   of `docs/phase7.md`). All 56 warps and a save then load passed before that fix, and every proof shot was looked
   through; `tools/check.py`, `tools/writes.py` and the build pass after it.
-- **Next:** storehouse and travel bag columns (names up to 147 px in cells of about 80: two columns or scrolling),
-  the medicine and item shop price column, the credits roll, name widths, then the other layouts and panels.
+- **Done on 2026-12-30:** movie captions (the two movie warps crashed), medicine list, item lists in two columns,
+  shop buy list, equip report, load prompt, story review closed again (phase 6's check passes).
+- **Next:** the open boxes of `docs/phase7.md`: credits roll (the biggest), name widths (`KOSIN_00075C`, surnames in
+  `MAIN_017D94`), stat panels, wider cells, then the rest. `OPEN`'s movie after name entry has not been seen.
   A passing warp only says the scene was reached: look at the proof shots. `work/qa/p7/jp/` holds the Japanese
   disc's shots of the family, items, shop and restore menus to compare.
+- **Reaching menus with real stock:** the warps' first-month data leaves shop lists empty. Load
+  `work/saves/en_newgame.mcd` from the title (4500, start, circle, right, circle x4, 1500), then cross, down, down,
+  circle x7 (waits of 600) ends on the Trade errand menu. That save predates the name entry patch, so its 5-letter
+  name shows a white box: not a fault of the present build. Never `--state-in` a state made by an older build to
+  check a code change: the module in RAM is the old one.
+- **Engine limit found:** a full-width glyph drawn right after English text cuts up to 3 px off the last letter (the
+  16x16 path does not merge `vwf.asm`'s carry). Patched where seen (the equip report's `！`).
 - **Guess, unconfirmed:** `氏神７` in the god list is the developers' default data that only warps load (the strings
   sit with their names, `SCPS_100_0A9450..0A94CC`, and no code outside the stale copies was found referring to them).
   Check a real new game's god list before acting on it.

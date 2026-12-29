@@ -5,7 +5,9 @@
 - [x] Room for the longer text: stubs and per-module banks (`tools/textbank.py`, `tools/asm/bank.asm`).
 - [x] Proportional font and every redrawn picture but the credits and print plates go into the build (`tools/insert.py`).
 - [x] Home command menu: window widened to 176 px (`insert.WINDOWS`), seen on screen.
-- [ ] Look at every other menu for wrapped rows like the one the command menu had.
+- [ ] Look at every other menu for wrapped rows like the one the command menu had. Also fixed: the errand's equip
+  report (one item a line, six rows), the load prompt. To compose a row for its real window, add it to
+  `wider-cells.tsv` under the first id that holds its Japanese (`batches.index()`).
 - [x] Typing speed: `{pause:NN}` is a rate, and it was scaled the wrong way (`engtext.faster`).
 - [x] Save and load: the card header's title stays Japanese (`textbank.CARD`); a Japanese disc's save loads.
 - [x] Card header: the campaign title is the family name in full-width letters (`bank.asm`'s `card_name`); the game
@@ -18,7 +20,8 @@
   after "Your surname:" / "Your given name:" if the box allows.
 - [x] Latin name entry in place of the kana pages and kanji search (`re/english.md` §Name entry): seen in a new game
   (long surname, Delete, Auto, intro) and in `MAIN`'s copy.
-- [ ] Check the warps' default family (桝田, 省治, ...): the developer's names, hard-coded, not from the pools.
+- [x] Check the warps' default family (桝田, 省治, ...): the developer's names, hard-coded in the warps only; a real
+  new game takes them from the English pools (seen with `work/saves/en_newgame.mcd`).
 - [ ] Values filled in at run time that push a line past its window.
 - [ ] Stat panels: columns and header grids moved for word labels. The status screen is done; the other `panel` rows
   (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
@@ -43,7 +46,7 @@
   - god list: `氏神７`, `氏神４` entries are Japanese. The names are `SCPS_100_0A9484..0A94CC`, past `textbank.HI`, so
     not inserted; the game must copy them into the god records before the first module overwrites them (guess: find the
     copy and the field size). `Clan God 7` is 10 bytes, the Japanese 6;
-  - storehouse and travel bag: item names overlap in the three columns;
+  - (fixed, storehouse seen; travel bag unseen) item lists: two columns (`insert.item_lists`);
   - (fixed, seen) settings: the sound value `モノラル` (`insert.SOUND`, a table the extractor misses);
   - (fixed, seen) status screen: the header's name and gender (window 96 px, narrow row: `insert.HEADER`), the age's
     units (code `16 80-82`, `vwf.signs`), and the aptitude list (panel rows were re-wrapped and printed the view's
@@ -51,10 +54,12 @@
   - (fixed, seen) dungeon month dial: Roman numerals (`gfx/labels.tsv`);
   - (fixed, seen) title menu scrolls, family tree banner, status screen headings: 4bpp pictures the phase-6 survey
     missed (`docs/re/graphics.md`, `tools/sweep4.py`);
-  - item shop and medicine list: a long name runs into the price column (`Thousand-Gold C 98`);
+  - (fixed, medicine list and shop buy list seen) price columns moved and windows widened (`insert.WINDOWS`,
+    `PATCHES`). Still to check: the sell list, and the clan roster `KOSIN_00075C` (age column at x 64 after a
+    cursor; 105 of 955 given names are over 48 px);
   - battle setup (developer screen): `Halberdier` touches `Dancer`.
 - [x] New-game birth date: a space after the era.
-- [ ] See the other new `labels` pictures on screen (sale banner, dungeon doors, records headings, winner stamps,
+- [ ] See the other new `labels` pictures on screen (sale banner seen; dungeon doors, records headings, winner stamps,
   tournament title, art and teacher labels, spell lettering); no warp showed them yet.
 - [ ] Graphics with no palette of their own: about 1,000 images not looked through for 4bpp lettering
   (`sweep4.py` skips them); find any left by dumping VRAM on screens that still read as Japanese.
