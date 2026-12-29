@@ -20,7 +20,7 @@ SCPS_100_051FD4	113	same column as SCPS_100_051FE4
 SCPS_100_051FCC	112	same column as SCPS_100_051FE4
 SCPS_100_051FEC	121	same column as SCPS_100_051FE4
 SCPS_100_0031A4	98	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_003C00	147	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
+SCPS_100_003C00	136	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 SCPS_100_0038B8	113	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 SCPS_100_003454	114	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
 SCPS_100_00350C	86	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note

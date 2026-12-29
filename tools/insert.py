@@ -93,6 +93,48 @@ def patches(modules):
         data[at:at + len(new)] = new
 
 
+LIST_COLUMNS, LIST_PRINT = 0x8002C940, 0x8001E418  # list_columns(list, columns, rows) / print(format, a, b)
+TWO_COLUMNS = b"\x0e\x0d\x20\x06\x14\x07\x18\x20\x06\x14\0"  # the list widget's row of two cells
+
+
+def item_list_places(data):
+    """(offsets of the column counts of the 8-row, 3-column lists, offsets of the two-column row's print)."""
+    words = unpack_from(f"<{len(data) // 4}I", data)
+    counts, prints = [], []
+    for i, word in enumerate(words):
+        if word == jal(LIST_COLUMNS):
+            near = range(i - 8, i + 2)
+            three = [k for k in near if words[k] == 0x24050003]  # addiu a1, zero, 3
+            if three and any(words[k] == 0x24060008 for k in near):  # addiu a2, zero, 8
+                counts.append(three[-1] * 4)
+    at = data.find(TWO_COLUMNS)
+    if at >= 0:
+        address = textbank.BASE + at
+        lo, hi = address & 0xFFFF, (address + 0x8000) >> 16
+        for i, word in enumerate(words):
+            if word == 0x24840000 | lo and words[i - 1] == 0x3C040000 | hi:  # lui a0 / addiu a0
+                call = next(k for k in range(i + 1, i + 4) if words[k] == jal(LIST_PRINT))
+                prints.append(call * 4)
+    return counts, prints
+
+
+def item_lists(modules, symbols):
+    """The storehouse and travel bag lists: two columns, so item names fit."""
+    total = [0, 0]
+    for path, data in modules.items():
+        if path.suffix != ".BIN":
+            continue
+        counts, prints = item_list_places(data)
+        for at in counts:
+            pack_into("<I", data, at, 0x24050002)
+        for at in prints:
+            pack_into("<I", data, at, jal(symbols["list_print2"]))
+        total = [total[0] + len(counts), total[1] + len(prints)]
+    if not all(total):
+        raise ValueError(f"item lists not found: {total}")
+    print(f"item lists: {total[0]} set to two columns, {total[1]} row prints")
+
+
 def status_header(modules):
     old, new = HEADER
     hits = [data for path, data in modules.items() if path.suffix == ".BIN" and old in data]
@@ -181,6 +223,7 @@ def stage(exe, dat):
     relabel(modules)
     sound_values(modules)
     patches(modules)
+    item_lists(modules, textbank.SYMBOLS)
     status_header(modules)
     captions(modules, textbank.SYMBOLS)
     nameentry.patch(modules, textbank.SYMBOLS)

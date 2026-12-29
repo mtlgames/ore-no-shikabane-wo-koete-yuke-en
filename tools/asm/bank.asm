@@ -441,6 +441,24 @@ cap_advance:                    ; s1 = the character just printed, a1 = the prin
     jr ra
     sw t2, 0(a1)
 
+; Stands in for the list widget's print of a two-column row (insert.item_lists): the game's format puts the second
+; cell at x 96, too close in the wide windows that hold item names now. a0 = format, a1, a2 = the two cells.
+list_print2:
+    lw t0, 0x11B0(gp)           ; the window
+    nop
+    lh t0, 0x1C(t0)             ; its width
+    nop
+    slti t0, t0, 272
+    bnez t0, @@go
+    nop
+    li a0, wide_row
+@@go:
+    j 0x8001E418
+    nop
+wide_row:                       ; the game's two-column row with the second cell at x 152
+    .byte 0x0E, 0x0D, 0x20, 0x06, 0x14, 0x07, 0x26, 0x20, 0x06, 0x14, 0
+.align 4
+
 ; a1 = the units after 1D -> v0 = the name (one of four buffers in turn), a1 = the byte after the units
 name_decode:
     lui t0, hi(name_next)
