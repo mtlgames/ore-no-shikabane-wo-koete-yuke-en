@@ -297,6 +297,28 @@ def columns(text, jp, narrow):
     return text
 
 
+def mark_room(text, jp, narrow):
+    """A full-width blank before a later cursor mark on a line is room for the pointer, which otherwise covers the
+    entry before it ("Yes No"). The English gets the same 16 px a blank, unless the line would pass the Japanese's."""
+    source, lines = LINE.split(jp), LINE.split(text)
+    if len(source) != len(lines):
+        return text
+    for i, (old, line) in enumerate(zip(source, lines)):
+        gaps = [len(blanks) for blanks in re.findall(r"(　*)\{c06\}", old)]
+        if len(gaps) < 2 or len(gaps) != line.count("{c06}"):
+            continue
+        width = sum(8 if c.isascii() else 16 for c in CODE.sub("", old)) + 16 * len(gaps)
+        for n in range(1, len(gaps)):
+            marks = list(re.finditer(r" *\{c06\}", line))
+            padded = " " * -(-16 * gaps[n] // vwf.width(" ", narrow)) + "{c06}"
+            new = line[:marks[n].start()] + padded + line[marks[n].end():]
+            used = pixels(CODE.sub("", new), narrow) + 16 * len(gaps)
+            if gaps[n] and len(padded) > len(marks[n][0]) and used <= width:
+                line = new
+        lines[i] = line
+    return "\0".join(lines)
+
+
 def compose(row, boxes, en):
     """English in translator form -> jpcodec source notation, ready to encode."""
     jp = row["jp"]
@@ -326,7 +348,7 @@ def compose(row, boxes, en):
                 lines[i] = re.sub(r"^((?:\{[^}]*\})*)[ 　]*", lambda m: m[1] + blanks, line)
         text = "\0".join(lines)
     if "{c06}" in text and "{wait}" not in jp:
-        text = columns(text, clean, narrow)
+        text = columns(mark_room(text, clean, narrow), clean, narrow)
     marks = list(syncs(body))
     pieces_jp = re.split("|".join(map(re.escape, sorted(set(marks), key=len, reverse=True))), clean) if marks else [clean]
     pieces_en = text.split("|")

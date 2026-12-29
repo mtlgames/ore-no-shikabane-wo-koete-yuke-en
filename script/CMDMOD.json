@@ -127,7 +127,7 @@
   "jp": "{clear}　　現在→続行{x:1E}│{narrow}{c13:03}→{c14}{c13:03}{pop}{end}",
   "max": 26,
   "kind": "text",
-  "en": "  Now→If You Continue{x:1E}Attack <n:3>→<s><n:3>{pop}",
+  "en": "  Now→If Continued{x:1E}Attack <n:3>→<s><n:3>{pop}",
   "status": "done",
   "notes": ""
  },

@@ -47,12 +47,17 @@
   (`bank.asm`'s `space_wrap`, `tests/test_wrap.py`): at each space it measures the next word, the `14`, `13`, `18`
   inserts and stubs included, and starts a line there if it won't fit. A line too many scrolls the window, as the
   game's own per-glyph wrap already did.
-- [ ] Stat panels: columns and header grids moved for word labels. The status screen is done; the other `panel` rows
+- [x] Stat panels: columns and header grids moved for word labels. The status screen is done; the other `panel` rows
   (battle, training goals `Heart Now ...`, equipment change `Vigor <n>→<n>`) have not been seen. The composer no
   longer wraps them or fails on their width, so each needs looking at on screen. Done since: the status screen's
   Heart/Mind/Body by element table (`engtext.aptitudes`, seen). Seen since and right: the member stat panel
-  (Rearrange), the training-goal table (Spells), the Equip Gear stats, the battle panel. Left: the `X→Y` change rows
-  (`CMDMOD` `HP <n>→<n> ... {x:1E}Speed`), which training or a month's end shows.
+  (Rearrange), the training-goal table (Spells), the Equip Gear stats, the battle panel. The `X→Y` change rows
+  (`CMDMOD`, the dungeon camp's "Health Changes if Raid Continues") are **checked by measurement only**: no warp or
+  walk reaches them (the month's clock does not run while the party stands, and walking brings battles). In the
+  288 px window the second column (`{x:1E}`, 120 px) ends at 218 px at three digits; the heading was 128 px, past the
+  column, and is now "Now→If Continued" (110 px). Look at it in phase 8 if a playtester reaches a month's end there.
+- [x] Cursor pointer over the entry before it ("Yes" under the pointer on "No"): a blank before a later `{c06}` mark
+  now gets its 16 px (`engtext.mark_room`; seen on the new leader's confirmation).
 - [x] Dungeon loot reel (dungeon1 warp, keys `up up`): names take the narrow font (`insert.reel_names`), "Camphor
   Domaru" seen whole. The slot shows about 84 px and cannot widen (three span the screen): 22 of 626 item names are
   longer still ("Octagonal Side-Sickle Spear", 131 px) and are clipped there; see status "Waiting on the user".
