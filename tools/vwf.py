@@ -78,8 +78,23 @@ def width(text, narrow=False):
     return sum(table[c][0] for c in text)
 
 
+# "yr" in one 8 px slot: a three-column y and r, first row and MSB-left scanlines.
+YEAR = (8, "aaacaa6828c0")
+
+
+def signs(exe):
+    """The six small glyphs code 16 draws (codes 80-85 of the game's font), from the untouched EXE: the years sign
+    becomes "yr", the two signs of the months "m" and "o", the three arrows stay. The narrow font takes their slots."""
+    top, data = YEAR
+    year = (bytes(top) + bytes.fromhex(data)).ljust(15, b"\0") + bytes([8])
+    month = b"".join(cells + bytes([advance]) for advance, cells in (font(True)[c] for c in "mo"))
+    arrows = b"".join(exe[FONT + 16 * i:FONT + 16 * i + 15] + bytes([8]) for i in range(0x63, 0x66))
+    return year + month + arrows
+
+
 def install(exe):
     """Patch the resident EXE image (a bytearray): font slots, dispatch table, renderer."""
+    small = signs(exe)
     for i in range(192):
         code = 32 + i % 96
         advance, cells = font(i >= 96).get(chr(code), (1, bytes(15)))
@@ -96,6 +111,7 @@ def install(exe):
     with tempfile.TemporaryDirectory(dir=ROOT / "work") as tmp:
         image = Path(tmp) / "exe.bin"
         image.write_bytes(exe)
+        (Path(tmp) / "signs.bin").write_bytes(small)
         done = subprocess.run([armips, ROOT / "tools/asm/vwf.asm", "-erroronwarning", "-strequ", "EXEFILE", "exe.bin",
                                "-root", tmp], capture_output=True, text=True)
         if done.returncode:

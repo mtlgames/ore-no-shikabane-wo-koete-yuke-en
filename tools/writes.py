@@ -69,6 +69,9 @@ def main():
                 out += [(m.start(), len(old)) for old, _ in insert.SOUND for m in re.finditer(re.escape(old), data)]
             if key:
                 out += [(m.start(), 8) for m in re.finditer(re.escape(textbank.CARD_COPY), data)]
+            at = data.find(insert.HEADER[0]) if key else -1
+            if at >= 0:
+                out.append((at, len(insert.HEADER[0])))
             if key in textbank.POOLS:  # the name pools and the pointers into them
                 rows = [(int(r["id"].rsplit("_", 1)[1], 16), r["max"]) for r in script.banks[key] if textbank.is_name(r)]
                 pointers = {(textbank.BASE + at).to_bytes(4, "little") for at, _ in rows}

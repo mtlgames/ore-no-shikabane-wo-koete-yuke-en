@@ -11,7 +11,14 @@ import vwf
 # Immediates of window sizes the game's code holds: (module, file offset, the original instruction, the new one)
 WINDOWS = [
     ("MAIN", 0x215D4, 0x24060070, 0x240600B0),  # home command menu: 112 -> 176 px wide
+    # the status screen's header (name, gender, age): 80 -> 96 px, up to the portrait
+    *((name, at, 0x24060050, 0x24060060) for name, at in
+      (("MAIN", 0x3A16C), ("CMDMOD", 0x6224), ("CMDMOD2", 0x6268), ("KOSIN", 0xDD70), ("YOSHI", 0x62F4))),
 ]
+# The same header's format, a data row: name, column 16, gender. "Male" does not fit after column 16: the row takes the
+# narrow font (code 04, one byte of the padding after it) and column 15, past the longest names.
+HEADER = (b"\x0a\x14\x07\x10\x14\x0d\x20\x14\0\0", b"\x0a\x04\x14\x07\x0f\x14\x0d\x20\x14\0")
+HEADERS = 5
 
 
 STRLEN, MEASURE = 0x800418EC, 0x80049F90  # bank.asm's measure
@@ -67,6 +74,16 @@ def sound_values(modules):
             data[:] = data.replace(old, new)
 
 
+def status_header(modules):
+    old, new = HEADER
+    hits = [data for path, data in modules.items() if path.suffix == ".BIN" and old in data]
+    if len(hits) != HEADERS or any(data.count(old) != 1 for data in hits):
+        raise ValueError(f"{len(hits)} status headers instead of {HEADERS}")
+    for data in hits:
+        at = data.find(old)
+        data[at:at + len(new)] = new
+
+
 def stage(exe, dat):
     spots = pilot.pictures()
     count = sum(map(len, spots.values()))
@@ -87,6 +104,7 @@ def stage(exe, dat):
     widen(modules)
     relabel(modules)
     sound_values(modules)
+    status_header(modules)
     nameentry.patch(modules, textbank.SYMBOLS)
     faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives
     faces.write_bytes(gfx_faces.patched(faces.read_bytes()))

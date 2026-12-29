@@ -181,11 +181,15 @@ def layout(row, boxes, en):
     limit = max(limit, jp_pixels(row["jp"]), wider().get(row["jp"], 0))
     may_narrow = all(l[2] for l in limits)
     fixed = structured(row["jp"])
+    # A stat panel is a fixed layout: its lines are the source's (a " / " of the view is one), never re-wrapped.
+    panel = "panel" in boxes
+    if panel and not fixed:
+        en = en.replace(" / ", "\\n")
     best = None
     for narrow in (False, True) if may_narrow else (False,):
         pages, bad = [], []
         for page in en.split("{page}"):
-            if fixed:
+            if fixed or panel:
                 lines = page.split("\\n")
             elif rows == 1 and "{br}" not in row["jp"]:
                 lines = [page]
@@ -206,7 +210,8 @@ def layout(row, boxes, en):
         if not bad or developer(row):
             return narrow, pages, []
         best = narrow, pages, bad
-    return best
+    # panel widths depend on the columns around them: checked on screen
+    return (best[0], best[1], []) if panel else best
 
 
 def jp_cells(text):

@@ -24,7 +24,16 @@ moji816_put:
     sw    s0, 0x18(sp)
     lui   v0, hi(MODE)
     lbu   v0, lo(MODE)(v0)
+    andi  t0, a0, 0xFF
+    addiu t0, t0, -0x80         ; code 16 asks for 80-85: the small signs, whatever the mode
+    sltiu t1, t0, 6
+    beqz  t1, @@text
     addiu v1, zero, 1
+    sll   t0, t0, 4
+    li    s0, EXTRA
+    j     @@glyph
+    addu  s0, s0, t0
+@@text:
     bne   v0, v1, @@normal
     addiu s0, a0, -0x20
     addiu s0, s0, 0x60
@@ -37,6 +46,7 @@ moji816_put:
 @@inrange:
     li    v0, FONT
     addu  s0, s0, v0            ; s0 = glyph
+@@glyph:
     lbu   s1, 15(s0)            ; s1 = advance
     addiu a1, zero, 0x10
     jal   0x8001AF24            ; new line when it does not fit
@@ -164,5 +174,7 @@ moji816_put:
 .align 4
 CARRY:                          ; 16 halfwords, window, x, y
     .fill 0x28, 0
+EXTRA:                          ; glyphs 80-85 of code 16 (tools/vwf.py signs)
+    .incbin "signs.bin"
 .endarea
 .close
