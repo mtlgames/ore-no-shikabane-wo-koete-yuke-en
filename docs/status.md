@@ -37,7 +37,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   shop buy list, equip report, load prompt, story review closed again (phase 6's check passes).
 - **Credits (done on 2026-12-30):** the roll is in English and was watched to its end on the `credits` warp
   (`tools/creditroll.py`, `docs/re/english.md` item 5).
-- **Found on 2026-12-30:** the boot's `MARS.STR` sting shows a Japanese credit (open box in `docs/phase7.md`).
+- **Latest session (2026-12-30):** the boot's `MARS.STR` credit is in English (`tools/marsmovie.py`, seen on a cold
+  boot); leading blanks of menu labels keep their 16 px (`Gene Info`); redraw borders checked (`tools/borders.py`); all
+  56 warps passed before the blank fix and their shots were looked through (`tools/warpsheet.py`): nothing new.
+  The `氏神` god-list entries are warp-only data.
 - **Next:** the open boxes of `docs/phase7.md`: name widths (`KOSIN_00075C`, surnames in
   `MAIN_017D94`), stat panels, wider cells, then the rest. `OPEN`'s movie after name entry has not been seen.
   A passing warp only says the scene was reached: look at the proof shots. `work/qa/p7/jp/` holds the Japanese
@@ -49,15 +52,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   check a code change: the module in RAM is the old one.
 - **Engine limit found:** a full-width glyph drawn right after English text cuts up to 3 px off the last letter (the
   16x16 path does not merge `vwf.asm`'s carry). Patched where seen (the equip report's `！`).
-- **Guess, unconfirmed:** `氏神７` in the god list is the developers' default data that only warps load (the strings
-  sit with their names, `SCPS_100_0A9450..0A94CC`, and no code outside the stale copies was found referring to them).
-  Check a real new game's god list before acting on it.
 - **Polish:** closed on 2026-12-29: real faults fixed, the rest ticked unchanged, all 31 chapters pass on the present
   text, phase 6's check and `tools/writes.py` pass. If a later text change makes `review.py verdicts` add lines, tick
   them without changing the text (no suffix on the line, or the next run adds it again) unless one is a real fault.
   After changing a movie caption run `tools/captions.py pace`.
-- **Warps:** all 56 and a save then load passed on 2026-12-29, before the polish edits (text only). The proof shots in
-  `work/states/` have not been looked through again since.
+- **Driving a real save:** from the title `play.py ... --sav work/saves/en_newgame.mcd --wait 4500`, then
+  `start circle right circle*6 circle circle circle` (wait 1500) and `circle*4` (gap 90) ends on the home menu.
 - **Traps:** a boot crash at `pc 80000098` came from writing English over an EXE word that is a variable
   (`textbank.NOT_TEXT`). `tools/debug/heap.lua` measures the room a bank has. Emulator runs can starve (exit 124)
   when other agents load the machine: rerun with `--timeout 1500`.

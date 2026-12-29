@@ -83,7 +83,7 @@ def frame(card, number):
         dark = np.asarray(card.convert("L"))[:, LEFT - 5:] < 200
         right = LEFT - 5 + int(np.nonzero(dark.any(0))[0].max())
         edge = LEFT + (WIPE[number] - LEFT) * (right - LEFT) // (FULL - LEFT) + 1
-        image.paste((255, 255, 255), (edge, 0, WIDTH, HEIGHT))
+        image.paste((255, 255, 255), (edge, 80, WIDTH, 146))  # the credit's rows, inside the black bars
     if number in FADE:
         image = image.point(lambda v: round(v * FADE[number]))
     return image

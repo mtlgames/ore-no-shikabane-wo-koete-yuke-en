@@ -244,10 +244,12 @@ def compose(row, boxes, en):
         text = text.replace("%", "[25]")  # a printed percent sign, not the start of a printf format
     # English has more characters for the same speech, so speed codes go up by the same factor.
     clean = FONT_CODES.sub("", body)
-    # Full-width blanks at the start of a label are room for a button icon or the cursor: the English keeps all of it.
+    # Full-width blanks at the start of a label are room for a button icon or the cursor. The proportional font draws a
+    # blank only a few pixels wide, so the English gets as many as fill the same 16 px each.
     room = re.match(r"(?:\{[^}]*\})*(　+)", clean)
     if room and "{wait}" not in jp:
-        text = re.sub(r"^((?:\{[^}]*\})*) +", lambda m: m[1] + room[1], text)
+        blanks = " " * -(-16 * len(room[1]) // vwf.width(" ", narrow))
+        text = re.sub(r"^((?:\{[^}]*\})*)[ 　]+", lambda m: m[1] + blanks, text)
     marks = list(syncs(body))
     pieces_jp = re.split("|".join(map(re.escape, sorted(set(marks), key=len, reverse=True))), clean) if marks else [clean]
     pieces_en = text.split("|")

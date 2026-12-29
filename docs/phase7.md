@@ -13,7 +13,10 @@
 - [x] Card header: the campaign title is the family name in full-width letters (`bank.asm`'s `card_name`); the game
   name stays Japanese (D20).
 - [ ] Other strings code copies byte for byte instead of printing (stubs break them): find them among the `sjis`
-  literals.
+  literals. Plain string copies are safe (a stub is a null-terminated string the printer follows); only fixed-length
+  copies and per-character readers can break. A scan of which function gets each `sjis` literal (2026-12-30) left
+  these unread: `80106CD4`, `801318D4`, `8001D330`, `800C2F08`, `8004195C`, `800243F4`, `800E9248`, and the
+  single-caller ones.
 - [x] Family and member names: stored in the 6-byte fields (`tools/namecode.py`, `re/english.md` §Names); seen in a
   new game, its save and the load screen.
 - [ ] Name widths: surname window, family tree, member lists with the longest names (`Shichihonmatsu`), and a space
@@ -33,7 +36,7 @@
 - [x] `MARS.STR`, the boot logo sting: its Japanese design credit is re-encoded in English (`tools/marsmovie.py`,
   frames 14-49). `ALOGO.STR` holds only the kept Alfa System watermark (D13).
 - [x] Redraw borders: `tools/borders.py`, exceptions in `docs/re/graphics.md` §Redraw borders.
-- [ ] Look on screen: button glyph space on Status and Switch, tournament title, title-menu labels.
+- [ ] Look on screen: tournament title, title-menu labels (button glyph space on Status and Switch: seen, fine).
 - [x] Writes outside the allowed ranges: `tools/writes.py` (in the phase check). It found text written into
   `DUEL.DAT`, `GOZEN.DAT` and `OPEN.DAT`, which had also pointed those modules' banks at the wrong place.
 - [ ] Remaining kana in the compact alphabet on screen (rows with no `en`): they now draw as small letters.
@@ -46,9 +49,11 @@
   - other windows may carry a Japanese byte count in the code the same way (look for `addiu a1, zero, N` before a
     window call);
   - (fixed, seen) god list heading: the column moved left (`{x:NN}` may now differ from the Japanese);
-  - god list: `氏神７`, `氏神４` entries are Japanese. The names are `SCPS_100_0A9484..0A94CC`, past `textbank.HI`, so
-    not inserted; the game must copy them into the god records before the first module overwrites them (guess: find the
-    copy and the field size). `Clan God 7` is 10 bytes, the Japanese 6;
+  - (no fault) god list: the `氏神７`, `氏神４` entries are the warps' developer data; a real new game's list (loaded
+    `work/saves/en_newgame.mcd`) has none;
+  - (fixed, seen) labels that open with a blank for a button icon or cursor (`Gene Info` was under the △ icon):
+    `engtext.compose` pads them to the Japanese's 16 px a blank. Mid-line full-width blanks still draw 3-4 px wide:
+    look for rows that used one as a column;
   - (fixed, storehouse seen; travel bag unseen) item lists: two columns (`insert.item_lists`);
   - (fixed, seen) settings: the sound value `モノラル` (`insert.SOUND`, a table the extractor misses);
   - (fixed, seen) status screen: the header's name and gender (window 96 px, narrow row: `insert.HEADER`), the age's
