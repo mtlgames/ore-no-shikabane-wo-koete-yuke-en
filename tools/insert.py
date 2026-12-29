@@ -36,6 +36,12 @@ WINDOWS = [
     # god list (header and list), 176 -> 184 px: the cost and element columns moved right (PATCHES)
     *(("KOSIN", at, 0x240600B0, 0x240600B8) for at in (0x3AA0, 0x3ADC)),
     *(("YOSHI", at, 0x240600B0, 0x240600B8) for at in (0x3700, 0x3734)),
+    # tournament bracket's team names, one sprite window each: left at x 8, 96 -> 104 px up to the lines; right at
+    # x 208, 112 px to the screen's edge (narrow font, closer letters when too long: bank.asm's labels)
+    ("GOZEN", 0x67848, 0x2404200F, 0x24042008),
+    ("GOZEN", 0x67854, 0x24060060, 0x24060068),
+    ("GOZEN", 0x67910, 0x240420D1, 0x240420D0),
+    ("GOZEN", 0x6791C, 0x24060060, 0x24060070),
 ]
 # The battle panel prints a column a member (56 px apart): its name row, {y:20}<s><s>{c06}<s>, takes the narrow font
 # (code 04, in the string's padding) before the name, so that given names fit.
@@ -92,6 +98,27 @@ def relabel(modules):
                 count += 1
     if not count:
         raise ValueError("no dungeon labels found")
+
+
+# The new game's fire screen (TITLE) writes the campaign title down a 32x192 canvas, one Shift-JIS glyph at a time. An
+# English title is too long for that and its letters are single bytes: the canvas becomes a 288x16 line across the
+# screen's middle (window flags without 10, vertical) and bank.asm's title_centre prints the whole title on it.
+FIRE_WINDOW = [(0xA35C, 0x24041008, 0x24041000), (0xA364, 0x24060020, 0x24060120), (0xA36C, 0x24030233, 0x24030223),
+               (0xA37C, 0x240700C0, 0x24070010)]
+FIRE_LOOP = (0xA648, 0x800C20F0)  # after `addiu s0, v0, 0x1a` (the title); where the glyph loop ends
+
+
+def fire_title(modules, symbols):
+    data = next(data for path, data in modules.items() if path.name == "TITLE.BIN")
+    for at, old, new in FIRE_WINDOW:
+        if unpack_from("<I", data, at)[0] != old:
+            raise ValueError(f"fire title {at:#x}: not the expected instruction")
+        pack_into("<I", data, at, new)
+    at, end = FIRE_LOOP
+    if unpack_from("<I", data, at - 4)[0] != 0x2450001A:
+        raise ValueError("fire title loop not found")
+    # jal title_centre / a0 = s0 / j past the loop / nop
+    pack_into("<4I", data, at, jal(symbols["title_centre"]), 0x02002021, jal(end) & 0x03FFFFFF | 0x08000000, 0)
 
 
 def widen(modules):
@@ -299,6 +326,7 @@ def stage(exe, dat):
     name_rows(modules)
     panel_window(modules)
     captions(modules, textbank.SYMBOLS)
+    fire_title(modules, textbank.SYMBOLS)
     creditroll.place(modules)
     nameentry.patch(modules, textbank.SYMBOLS)
     faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives

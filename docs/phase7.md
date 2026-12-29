@@ -26,7 +26,9 @@
   - (fixed, seen) tree portrait labels, 48 px: a name too long for one is drawn with its letters a pixel closer
     (`bank.asm`'s `space_wrap`);
   - a space after "Your surname:" / "Your given name:" if the box allows;
-  - `MAIN`'s own member lists, tournament team names.
+  - (fixed, seen) tournament bracket team names: windows widened (`insert.WINDOWS`, `GOZEN`), narrow font, closer
+    letters when still too long;
+  - `MAIN`'s own member lists.
 - [x] Latin name entry in place of the kana pages and kanji search (`re/english.md` §Name entry): seen in a new game
   (long surname, Delete, Auto, intro) and in `MAIN`'s copy.
 - [x] Check the warps' default family (桝田, 省治, ...): the developer's names, hard-coded in the warps only; a real
@@ -82,6 +84,9 @@
     cursor; 105 of 955 given names are over 48 px);
   - battle setup (developer screen): `Halberdier` touches `Dancer`.
 - [x] New-game birth date: a space after the era.
+- [x] The campaign title on the new game's fire screen: it was a column of Shift-JIS glyphs (English showed as white
+  blocks); now one centred line (`insert.fire_title`). The memory card header takes the family name (D20), not the
+  title (`card_name`).
 - [ ] See the other new `labels` pictures on screen (sale banner seen; dungeon doors, records headings, winner stamps,
   tournament title, art and teacher labels, spell lettering); no warp showed them yet.
 - [ ] Graphics with no palette of their own: about 1,000 images not looked through for 4bpp lettering

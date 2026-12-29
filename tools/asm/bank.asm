@@ -284,12 +284,21 @@ load_hook:                      ; a0, a1 = prog_read's arguments
 .org 0x8004A2EC
 .area 88 * 32 - 136, 0          ; the last 136 bytes are vwf.asm's: its carry and small signs
 ; Stands in for the modules' copy of the campaign title into the memory card header (keep it first, textbank.py
-; jumps here). a0 = 24 bytes on the caller's stack, a1 = title -> v0 = a0, the family name in Shift-JIS. The title is
-; "<name> ..." in letters or a name code; a Japanese save's is Shift-JIS already.
+; jumps here). a0 = 24 bytes on the caller's stack, a1 = title -> v0 = a0, the family name in Shift-JIS. An English
+; title ("Eerie <name> War Tales") is too long for the header: the family name (save + 4: letters or a name code) goes
+; there instead. A Japanese save's title is Shift-JIS and is kept.
 card_name:
     move t9, ra
     move a3, a0
     li t8, 11                   ; characters that fit
+    lbu t0, 0(a1)
+    nop
+    sltiu t1, t0, 0x80
+    beqz t1, @@next
+    lui t0, 0x8006
+    lw a1, 0x1C18(t0)           ; the save
+    nop
+    addiu a1, a1, 4
     lbu t0, 0(a1)
     li t1, 0x1D
     bne t0, t1, @@next
@@ -445,6 +454,28 @@ cap_advance:                    ; s1 = the character just printed, a1 = the prin
     jr ra
     sw t2, 0(a1)
 
+; The fire screen's campaign title (insert.fire_title): print a0 centred on the current window's line, 288 px.
+title_centre:
+    addiu sp, sp, -0x18
+    sw ra, 0x14(sp)
+    sw a0, 0x10(sp)
+    jal measure                 ; v0 = its width in 8 px cells, under 36 (the titles are short)
+    nop
+    lw t1, 0x11B0(gp)
+    li t0, 160                  ; (288 - width) / 2, plus what measure over-counts: 16 px a half-width blank
+    sll v0, v0, 2
+    subu t0, t0, v0
+    sh t0, 0x24(t1)
+    sh zero, 0x26(t1)
+    lw a0, 0x10(sp)
+    move a1, zero
+    jal 0x8001E418
+    move a2, zero
+    lw ra, 0x14(sp)
+    addiu sp, sp, 0x18
+    jr ra
+    nop
+
 ; Stands in for the list widget's print of a two-column row (insert.item_lists): the game's format puts the second
 ; cell at x 96, too close in the wide windows that hold item names now. a0 = format, a1, a2 = the two cells.
 list_print2:
@@ -487,20 +518,28 @@ space_wrap:
     nop
     j @@enter
     li t7, 0
-@@label:
-    li t0, 48
-    bne t6, t0, @@plain
-    nop
+@@label:                        ; a one-line label: KOSIN's 48 px, or the tournament bracket's (GOZEN) 104 and 112
     lui t0, hi(MODULE)
     lw t0, lo(MODULE)(t0)
-    li t1, 8
+    nop
     srl t0, t0, 4
+    sll t0, t0, 12
+    addu t0, t0, t6             ; module and width in one
+    li t1, 8 << 12 | 48
+    beq t0, t1, @@ours
+    li t1, 2 << 12 | 104
+    beq t0, t1, @@ours
+    li t1, 2 << 12 | 112
     bne t0, t1, @@plain
     nop
+@@ours:
     bne t4, t5, @@tightness
     nop
+    lui t0, hi(CURSOR)
+    li t1, 1
+    sb t1, lo(CURSOR) + 0x51(t0) ; labels in the narrow font
     j @@enter
-    li t7, 1
+    move t7, t6
 @@tightness:
     lui t0, hi(label_tight)
     lw a1, lo(label_tight)(t0)
@@ -508,7 +547,7 @@ space_wrap:
     j 0x8001B2F4
     nop
 
-@@enter:                        ; t7 = 0: a space, 1: a label's first letter
+@@enter:                        ; t7 = 0: a space, else: a label's first letter, t7 its width
     addiu sp, sp, -0x40
     sw ra, 0x3C(sp)
     sw a0, 0x38(sp)
@@ -541,6 +580,8 @@ space_wrap:
     bnez t2, @@control
     sltiu t2, t0, 0x7F
     beqz t2, @@wide
+    nop
+@@glyph:
     addiu t0, t0, -0x20
     addu t0, t0, s2
     sll t0, t0, 4
@@ -558,9 +599,14 @@ space_wrap:
     j @@next
     addiu s0, s0, 1
 @@control:
-    li t2, 0x20                 ; the next space ends the word
-    beq t0, t2, @@measured
+    li t2, 0x20                 ; the next space ends the word; a label is measured whole
+    bne t0, t2, @@not_space
     sltiu t2, t0, 0x0E
+    bnez s5, @@glyph
+    nop
+    j @@measured
+    nop
+@@not_space:
     li t3, 0x27A0               ; 05 07 08 09 0A 0D: another font, a column or a line end it too
     srlv t3, t3, t0
     and t3, t3, t2
@@ -652,10 +698,10 @@ space_wrap:
 @@measured:                     ; s1 = the word's pixels
     beqz s5, @@space
     nop
-    slti t0, s1, 49
+    slt t0, s5, s1              ; wider than the label
     lui t1, hi(label_tight)
     move t2, zero
-    bnez t0, @@keep
+    beqz t0, @@keep
     nop
     li t2, TIGHT
 @@keep:

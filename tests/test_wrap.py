@@ -72,6 +72,25 @@ def width(text, narrow=False):
     return vwf.width(text, narrow)
 
 
+def test_the_card_header_takes_the_family_name(exe):
+    """The English campaign title is long: the memory card header gets the family name, a Japanese title stays."""
+
+    def header(title, family):
+        mu = unicorn.Uc(unicorn.UC_ARCH_MIPS, unicorn.UC_MODE_MIPS32 | unicorn.UC_MODE_LITTLE_ENDIAN)
+        mu.mem_map(0, 0x200000)
+        for address, data in ((0x8000F800, exe), (TEXT, title + b"\0"), (ARGS + 4, family + b"\0"),
+                              (0x80061C18, struct.pack("<I", ARGS))):
+            mu.mem_write(address & 0x1FFFFFFF, data)
+        for reg, value in ((mips.UC_MIPS_REG_A0, ITEM), (mips.UC_MIPS_REG_A1, TEXT), (mips.UC_MIPS_REG_RA, STOP),
+                           (mips.UC_MIPS_REG_SP, 0x801F0000)):
+            mu.reg_write(reg, value)
+        mu.emu_start(textbank.CARD_NAME, STOP, count=2000)
+        return bytes(mu.mem_read(ITEM & 0x1FFFFFFF, 24)).split(b"\0")[0].decode("shift_jis")
+
+    assert header(b"Eerie\xa0Ayako\xa0War\xa0Tales", b"Abe") == "Ａｂｅ"
+    assert header("妖説桝田戦記".encode("shift_jis"), b"Abe") == "妖説桝田戦記"
+
+
 def test_the_interpreter_calls_it(exe):
     """English letters and the space reach space_wrap (vwf.asm's dispatch), or none of this runs in the game."""
     word = lambda address: struct.unpack_from("<I", exe, address - 0x8000F800)[0]
