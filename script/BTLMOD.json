@@ -1,0 +1,8057 @@
+[
+ {
+  "id": "BTLMOD_000004",
+  "ptr": [
+   "h3A20+3A24"
+  ],
+  "jp": "malloc BTL_CHAR %d byte{lf}{end}",
+  "max": 24,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000020",
+  "ptr": [
+   "h4034+403C"
+  ],
+  "jp": "先手を 取った！{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000020"
+ },
+ {
+  "id": "BTLMOD_000030",
+  "ptr": [
+   "h4048+404C"
+  ],
+  "jp": "背後から 敵襲∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000030"
+ },
+ {
+  "id": "BTLMOD_000040",
+  "ptr": [
+   "h41F0+41F4"
+  ],
+  "jp": "{lf}%sが行動した(%d){end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000040"
+ },
+ {
+  "id": "BTLMOD_000054",
+  "ptr": [
+   "h4538+454C"
+  ],
+  "jp": "M %04x{lf}p {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000060",
+  "ptr": [],
+  "jp": "%04x:%2d {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00006C",
+  "ptr": [
+   "h45C4+45E0"
+  ],
+  "jp": "{clear}Ｅ　{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00006C"
+ },
+ {
+  "id": "BTLMOD_000070",
+  "ptr": [
+   "h4618+4628"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000074",
+  "ptr": [
+   "h486C+4870"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000078",
+  "ptr": [],
+  "jp": "{x:2A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00007C",
+  "ptr": [],
+  "jp": "{x:1C}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000080",
+  "ptr": [],
+  "jp": "{x:0E}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000084",
+  "ptr": [],
+  "jp": "{x:00}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000088",
+  "ptr": [
+   "h4B10+4B14"
+  ],
+  "jp": "{y:00}{c14}{c14}③ {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000088"
+ },
+ {
+  "id": "BTLMOD_000094",
+  "ptr": [
+   "h4B2C+4B30"
+  ],
+  "jp": "{y:10}{c14}{c14}② {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000094"
+ },
+ {
+  "id": "BTLMOD_0000A0",
+  "ptr": [],
+  "jp": "{y:20}{c14}{c14}{c06}{c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0000A8",
+  "ptr": [
+   "h4CA4+4CBC"
+  ],
+  "jp": "party num = %2d:(start %2d) (exp %5d):(kill %2d)(total DMG %4d)(行動 %2d回){lf}{end}",
+  "max": 76,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0000A8"
+ },
+ {
+  "id": "BTLMOD_0000F8",
+  "ptr": [],
+  "jp": "敵を一掃∥ 完全勝利∥{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0000F8"
+ },
+ {
+  "id": "BTLMOD_000110",
+  "ptr": [],
+  "jp": "敵の大将を 討ち取った∥{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000110"
+ },
+ {
+  "id": "BTLMOD_000124",
+  "ptr": [],
+  "jp": "敵を蹴散らした∥{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000124"
+ },
+ {
+  "id": "BTLMOD_000134",
+  "ptr": [],
+  "jp": "無事に逃げ出した{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000134"
+ },
+ {
+  "id": "BTLMOD_000144",
+  "ptr": [],
+  "jp": "何とか逃げ延びた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000144"
+ },
+ {
+  "id": "BTLMOD_000150",
+  "ptr": [],
+  "jp": "敵全員逃げた{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000150"
+ },
+ {
+  "id": "BTLMOD_00015C",
+  "ptr": [],
+  "jp": "謎{narrow}（継続中）{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00015C"
+ },
+ {
+  "id": "BTLMOD_000168",
+  "ptr": [],
+  "jp": "哀れ{name:80}一族{narrow}、{br}京{wide}へと敗走{sj}…{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000168"
+ },
+ {
+  "id": "BTLMOD_000180",
+  "ptr": [
+   "h5298+529C"
+  ],
+  "jp": "{c14}{wide}{hira}を{c14}討ち取った∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000180"
+ },
+ {
+  "id": "BTLMOD_000190",
+  "ptr": [
+   "h52C0+52D8"
+  ],
+  "jp": "{c14}{wait}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000194",
+  "ptr": [],
+  "jp": "阿朱羅{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000194"
+ },
+ {
+  "id": "BTLMOD_00019C",
+  "ptr": [],
+  "jp": "八{kata}ツ髪・朱点童子{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00019C"
+ },
+ {
+  "id": "BTLMOD_0001AC",
+  "ptr": [],
+  "jp": "大八手{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001AC"
+ },
+ {
+  "id": "BTLMOD_0001B4",
+  "ptr": [],
+  "jp": "大百足{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001B4"
+ },
+ {
+  "id": "BTLMOD_0001BC",
+  "ptr": [],
+  "jp": "三途の渡し・脱衣婆{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001BC"
+ },
+ {
+  "id": "BTLMOD_0001CC",
+  "ptr": [],
+  "jp": "七{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001CC"
+ },
+ {
+  "id": "BTLMOD_0001D4",
+  "ptr": [],
+  "jp": "崇良親王{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001D4"
+ },
+ {
+  "id": "BTLMOD_0001E0",
+  "ptr": [],
+  "jp": "{kata}アガラ封印像{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001E0"
+ },
+ {
+  "id": "BTLMOD_0001EC",
+  "ptr": [],
+  "jp": "土偶器４体{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001EC"
+ },
+ {
+  "id": "BTLMOD_0001F8",
+  "ptr": [],
+  "jp": "一{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001F8"
+ },
+ {
+  "id": "BTLMOD_000200",
+  "ptr": [],
+  "jp": "赤猫お夏{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000200"
+ },
+ {
+  "id": "BTLMOD_000208",
+  "ptr": [],
+  "jp": "鳴神小太郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000208"
+ },
+ {
+  "id": "BTLMOD_000214",
+  "ptr": [],
+  "jp": "四{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000214"
+ },
+ {
+  "id": "BTLMOD_00021C",
+  "ptr": [],
+  "jp": "大江{kata}ノ捨丸{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00021C"
+ },
+ {
+  "id": "BTLMOD_000228",
+  "ptr": [],
+  "jp": "右{kata}カイナ・左カイナ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000228"
+ },
+ {
+  "id": "BTLMOD_000238",
+  "ptr": [],
+  "jp": "恨み足{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000238"
+ },
+ {
+  "id": "BTLMOD_000240",
+  "ptr": [],
+  "jp": "五{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000240"
+ },
+ {
+  "id": "BTLMOD_000248",
+  "ptr": [],
+  "jp": "氷{kata}ノ皇子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000248"
+ },
+ {
+  "id": "BTLMOD_000254",
+  "ptr": [],
+  "jp": "敦賀{kata}ノ真名姫{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000254"
+ },
+ {
+  "id": "BTLMOD_000264",
+  "ptr": [],
+  "jp": "三{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000264"
+ },
+ {
+  "id": "BTLMOD_00026C",
+  "ptr": [],
+  "jp": "九尾吊りお紺{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00026C"
+ },
+ {
+  "id": "BTLMOD_000278",
+  "ptr": [],
+  "jp": "稲荷{kata}ノ狐次郎{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000278"
+ },
+ {
+  "id": "BTLMOD_000288",
+  "ptr": [],
+  "jp": "六{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000288"
+ },
+ {
+  "id": "BTLMOD_000290",
+  "ptr": [],
+  "jp": "太刀風五郎・雷電五郎{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000290"
+ },
+ {
+  "id": "BTLMOD_0002A4",
+  "ptr": [],
+  "jp": "七天斎八起{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002A4"
+ },
+ {
+  "id": "BTLMOD_0002B0",
+  "ptr": [],
+  "jp": "二{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002B0"
+ },
+ {
+  "id": "BTLMOD_0002B8",
+  "ptr": [],
+  "jp": "片羽{kata}ノ{hira}お業{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002B8"
+ },
+ {
+  "id": "BTLMOD_0002C4",
+  "ptr": [],
+  "jp": "歓喜の舞４体{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002C4"
+ },
+ {
+  "id": "BTLMOD_0002D0",
+  "ptr": [],
+  "jp": "朱点童子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002D0"
+ },
+ {
+  "id": "BTLMOD_0002DC",
+  "ptr": [],
+  "jp": "石猿田衛門{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002DC"
+ },
+ {
+  "id": "BTLMOD_0002E8",
+  "ptr": [],
+  "jp": "痩せ仁王・太り仁王{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002E8"
+ },
+ {
+  "id": "BTLMOD_0002F8",
+  "ptr": [
+   "h533C+5340"
+  ],
+  "jp": "{kata}ボス{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002F8"
+ },
+ {
+  "id": "BTLMOD_0002FC",
+  "ptr": [
+   "h5390+5398"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000300",
+  "ptr": [
+   "h539C+53A0"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00044C",
+  "ptr": [
+   "h6468+646C"
+  ],
+  "jp": "turn base %d{lf}{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00045C",
+  "ptr": [
+   "h6580+6584"
+  ],
+  "jp": "{lf}%dターン目{lf}{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00045C"
+ },
+ {
+  "id": "BTLMOD_00046C",
+  "ptr": [
+   "h66D8+66E0"
+  ],
+  "jp": "turn_effect error{lf}{end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000480",
+  "ptr": [
+   "h6958+695C"
+  ],
+  "jp": "HUMAN %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00048C",
+  "ptr": [
+   "h6978+6980"
+  ],
+  "jp": "パーティリーダー発見{lf}{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00048C"
+ },
+ {
+  "id": "BTLMOD_0004A4",
+  "ptr": [
+   "h6A5C+6A64",
+   "h6C04+6C0C"
+  ],
+  "jp": "先頭のキャラをリーダーにします。{lf}{end}",
+  "max": 33,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004A4"
+ },
+ {
+  "id": "BTLMOD_0004C8",
+  "ptr": [],
+  "jp": "封印{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004C8"
+ },
+ {
+  "id": "BTLMOD_0004D0",
+  "ptr": [],
+  "jp": "混乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004D0"
+ },
+ {
+  "id": "BTLMOD_0004D8",
+  "ptr": [],
+  "jp": "眠り{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004D8"
+ },
+ {
+  "id": "BTLMOD_0004E0",
+  "ptr": [],
+  "jp": "毒{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004E0"
+ },
+ {
+  "id": "BTLMOD_0004E4",
+  "ptr": [],
+  "jp": "試作２０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004E4"
+ },
+ {
+  "id": "BTLMOD_0004EC",
+  "ptr": [],
+  "jp": "変身後{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004EC"
+ },
+ {
+  "id": "BTLMOD_0004F4",
+  "ptr": [],
+  "jp": "試作１８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004F4"
+ },
+ {
+  "id": "BTLMOD_0004FC",
+  "ptr": [],
+  "jp": "試作１７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004FC"
+ },
+ {
+  "id": "BTLMOD_000504",
+  "ptr": [],
+  "jp": "試作１６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000504"
+ },
+ {
+  "id": "BTLMOD_00050C",
+  "ptr": [],
+  "jp": "試作１５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00050C"
+ },
+ {
+  "id": "BTLMOD_000514",
+  "ptr": [],
+  "jp": "試作１４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000514"
+ },
+ {
+  "id": "BTLMOD_00051C",
+  "ptr": [],
+  "jp": "試作１３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00051C"
+ },
+ {
+  "id": "BTLMOD_000524",
+  "ptr": [],
+  "jp": "試作１２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000524"
+ },
+ {
+  "id": "BTLMOD_00052C",
+  "ptr": [],
+  "jp": "試作１１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00052C"
+ },
+ {
+  "id": "BTLMOD_000534",
+  "ptr": [],
+  "jp": "試作１０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000534"
+ },
+ {
+  "id": "BTLMOD_00053C",
+  "ptr": [],
+  "jp": "試作０９{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00053C"
+ },
+ {
+  "id": "BTLMOD_000544",
+  "ptr": [],
+  "jp": "試作０８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000544"
+ },
+ {
+  "id": "BTLMOD_00054C",
+  "ptr": [],
+  "jp": "試作０７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00054C"
+ },
+ {
+  "id": "BTLMOD_000554",
+  "ptr": [],
+  "jp": "試作０６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000554"
+ },
+ {
+  "id": "BTLMOD_00055C",
+  "ptr": [],
+  "jp": "試作０５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00055C"
+ },
+ {
+  "id": "BTLMOD_000564",
+  "ptr": [],
+  "jp": "試作０４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000564"
+ },
+ {
+  "id": "BTLMOD_00056C",
+  "ptr": [],
+  "jp": "試作０３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00056C"
+ },
+ {
+  "id": "BTLMOD_000574",
+  "ptr": [],
+  "jp": "試作０２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000574"
+ },
+ {
+  "id": "BTLMOD_00057C",
+  "ptr": [],
+  "jp": "試作０１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00057C"
+ },
+ {
+  "id": "BTLMOD_000584",
+  "ptr": [],
+  "jp": "分裂屋{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000584"
+ },
+ {
+  "id": "BTLMOD_00058C",
+  "ptr": [],
+  "jp": "土鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00058C"
+ },
+ {
+  "id": "BTLMOD_000594",
+  "ptr": [],
+  "jp": "風鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000594"
+ },
+ {
+  "id": "BTLMOD_00059C",
+  "ptr": [],
+  "jp": "水鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00059C"
+ },
+ {
+  "id": "BTLMOD_0005A4",
+  "ptr": [],
+  "jp": "火鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005A4"
+ },
+ {
+  "id": "BTLMOD_0005AC",
+  "ptr": [],
+  "jp": "経験値{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005AC"
+ },
+ {
+  "id": "BTLMOD_0005B4",
+  "ptr": [],
+  "jp": "かたいコウレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005B4"
+ },
+ {
+  "id": "BTLMOD_0005C4",
+  "ptr": [],
+  "jp": "かたいゼンレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005C4"
+ },
+ {
+  "id": "BTLMOD_0005D4",
+  "ptr": [],
+  "jp": "かたいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005D4"
+ },
+ {
+  "id": "BTLMOD_0005E0",
+  "ptr": [],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0005E4",
+  "ptr": [],
+  "jp": "よわいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005E4"
+ },
+ {
+  "id": "BTLMOD_0005F0",
+  "ptr": [],
+  "jp": "さんす゛のわたし{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005F0"
+ },
+ {
+  "id": "BTLMOD_0005FC",
+  "ptr": [],
+  "jp": "三途の渡し{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005FC"
+ },
+ {
+  "id": "BTLMOD_000608",
+  "ptr": [],
+  "jp": "た゛つえは゛あ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000608"
+ },
+ {
+  "id": "BTLMOD_000610",
+  "ptr": [],
+  "jp": "脱衣婆{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000610"
+ },
+ {
+  "id": "BTLMOD_000618",
+  "ptr": [],
+  "jp": "ふつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000618"
+ },
+ {
+  "id": "BTLMOD_000620",
+  "ptr": [],
+  "jp": "二ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000620"
+ },
+ {
+  "id": "BTLMOD_000628",
+  "ptr": [],
+  "jp": "みつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000628"
+ },
+ {
+  "id": "BTLMOD_000630",
+  "ptr": [],
+  "jp": "三ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000630"
+ },
+ {
+  "id": "BTLMOD_000638",
+  "ptr": [],
+  "jp": "いつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000638"
+ },
+ {
+  "id": "BTLMOD_000640",
+  "ptr": [],
+  "jp": "五ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000640"
+ },
+ {
+  "id": "BTLMOD_000648",
+  "ptr": [],
+  "jp": "むつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000648"
+ },
+ {
+  "id": "BTLMOD_000650",
+  "ptr": [],
+  "jp": "六ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000650"
+ },
+ {
+  "id": "BTLMOD_000658",
+  "ptr": [],
+  "jp": "ひつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000658"
+ },
+ {
+  "id": "BTLMOD_000660",
+  "ptr": [],
+  "jp": "一ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000660"
+ },
+ {
+  "id": "BTLMOD_000668",
+  "ptr": [],
+  "jp": "ななつか゛み{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000668"
+ },
+ {
+  "id": "BTLMOD_000670",
+  "ptr": [],
+  "jp": "七ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000670"
+ },
+ {
+  "id": "BTLMOD_000678",
+  "ptr": [],
+  "jp": "よつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000678"
+ },
+ {
+  "id": "BTLMOD_000680",
+  "ptr": [],
+  "jp": "四ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000680"
+ },
+ {
+  "id": "BTLMOD_000688",
+  "ptr": [],
+  "jp": "あしゅら{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000688"
+ },
+ {
+  "id": "BTLMOD_000690",
+  "ptr": [],
+  "jp": "阿朱羅{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000690"
+ },
+ {
+  "id": "BTLMOD_000698",
+  "ptr": [],
+  "jp": "やつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000698"
+ },
+ {
+  "id": "BTLMOD_0006A0",
+  "ptr": [],
+  "jp": "八ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006A0"
+ },
+ {
+  "id": "BTLMOD_0006A8",
+  "ptr": [],
+  "jp": "しゅてんと゛うし゛{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006A8"
+ },
+ {
+  "id": "BTLMOD_0006B4",
+  "ptr": [],
+  "jp": "朱点童子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006B4"
+ },
+ {
+  "id": "BTLMOD_0006C0",
+  "ptr": [],
+  "jp": "らいて゛んこ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006C0"
+ },
+ {
+  "id": "BTLMOD_0006CC",
+  "ptr": [],
+  "jp": "雷電五郎{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006CC"
+ },
+ {
+  "id": "BTLMOD_0006D8",
+  "ptr": [],
+  "jp": "たちかせ゛こ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006D8"
+ },
+ {
+  "id": "BTLMOD_0006E4",
+  "ptr": [],
+  "jp": "太刀風五郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006E4"
+ },
+ {
+  "id": "BTLMOD_0006F0",
+  "ptr": [],
+  "jp": "おおえのすてまるみき゛{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006F0"
+ },
+ {
+  "id": "BTLMOD_0006FC",
+  "ptr": [],
+  "jp": "大江ノ捨丸右{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006FC"
+ },
+ {
+  "id": "BTLMOD_00070C",
+  "ptr": [],
+  "jp": "おおえのすてまるひた゛り{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00070C"
+ },
+ {
+  "id": "BTLMOD_00071C",
+  "ptr": [],
+  "jp": "大江ノ捨丸左{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00071C"
+ },
+ {
+  "id": "BTLMOD_00072C",
+  "ptr": [],
+  "jp": "おおえのすてまるなか{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00072C"
+ },
+ {
+  "id": "BTLMOD_000738",
+  "ptr": [],
+  "jp": "大江ノ捨丸中{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000738"
+ },
+ {
+  "id": "BTLMOD_000748",
+  "ptr": [],
+  "jp": "あかねこおなつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000748"
+ },
+ {
+  "id": "BTLMOD_000750",
+  "ptr": [],
+  "jp": "赤猫お夏{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000750"
+ },
+ {
+  "id": "BTLMOD_00075C",
+  "ptr": [],
+  "jp": "あか゛らしんのう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00075C"
+ },
+ {
+  "id": "BTLMOD_000768",
+  "ptr": [],
+  "jp": "崇良親王{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000768"
+ },
+ {
+  "id": "BTLMOD_000774",
+  "ptr": [],
+  "jp": "こおりのおうし゛{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000774"
+ },
+ {
+  "id": "BTLMOD_000780",
+  "ptr": [],
+  "jp": "氷ノ皇子{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000780"
+ },
+ {
+  "id": "BTLMOD_00078C",
+  "ptr": [],
+  "jp": "かたはのおこ゛う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00078C"
+ },
+ {
+  "id": "BTLMOD_000798",
+  "ptr": [],
+  "jp": "片羽ノお業{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000798"
+ },
+ {
+  "id": "BTLMOD_0007A4",
+  "ptr": [],
+  "jp": "くひ゛つりおこん{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007A4"
+ },
+ {
+  "id": "BTLMOD_0007B0",
+  "ptr": [],
+  "jp": "九尾吊りお紺{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007B0"
+ },
+ {
+  "id": "BTLMOD_0007C0",
+  "ptr": [],
+  "jp": "おおた゛こ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007C0"
+ },
+ {
+  "id": "BTLMOD_0007C8",
+  "ptr": [],
+  "jp": "大八手{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007C8"
+ },
+ {
+  "id": "BTLMOD_0007D0",
+  "ptr": [],
+  "jp": "おおむかて゛{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007D0"
+ },
+ {
+  "id": "BTLMOD_0007D8",
+  "ptr": [],
+  "jp": "大百足{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007D8"
+ },
+ {
+  "id": "BTLMOD_0007E0",
+  "ptr": [],
+  "jp": "あか゛らふういんそ゛う{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007E0"
+ },
+ {
+  "id": "BTLMOD_0007EC",
+  "ptr": [],
+  "jp": "アガラ封印像{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007EC"
+ },
+ {
+  "id": "BTLMOD_0007FC",
+  "ptr": [],
+  "jp": "さんしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007FC"
+ },
+ {
+  "id": "BTLMOD_000808",
+  "ptr": [],
+  "jp": "参式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000808"
+ },
+ {
+  "id": "BTLMOD_000814",
+  "ptr": [],
+  "jp": "にしきと゛く゛うき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000814"
+ },
+ {
+  "id": "BTLMOD_000820",
+  "ptr": [],
+  "jp": "弐式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000820"
+ },
+ {
+  "id": "BTLMOD_00082C",
+  "ptr": [],
+  "jp": "いちしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00082C"
+ },
+ {
+  "id": "BTLMOD_000838",
+  "ptr": [],
+  "jp": "壱式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000838"
+ },
+ {
+  "id": "BTLMOD_000844",
+  "ptr": [],
+  "jp": "せ゛ろしきと゛く゛うき{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000844"
+ },
+ {
+  "id": "BTLMOD_000850",
+  "ptr": [],
+  "jp": "零式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000850"
+ },
+ {
+  "id": "BTLMOD_00085C",
+  "ptr": [],
+  "jp": "なるか゛みこたろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00085C"
+ },
+ {
+  "id": "BTLMOD_000868",
+  "ptr": [],
+  "jp": "鳴神小太郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000868"
+ },
+ {
+  "id": "BTLMOD_000874",
+  "ptr": [],
+  "jp": "ひた゛りかいな{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000874"
+ },
+ {
+  "id": "BTLMOD_00087C",
+  "ptr": [],
+  "jp": "左カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00087C"
+ },
+ {
+  "id": "BTLMOD_000888",
+  "ptr": [],
+  "jp": "みき゛かいな{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000888"
+ },
+ {
+  "id": "BTLMOD_000890",
+  "ptr": [],
+  "jp": "右カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000890"
+ },
+ {
+  "id": "BTLMOD_00089C",
+  "ptr": [],
+  "jp": "うらみあし{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00089C"
+ },
+ {
+  "id": "BTLMOD_0008A4",
+  "ptr": [],
+  "jp": "恨み足{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008A4"
+ },
+ {
+  "id": "BTLMOD_0008AC",
+  "ptr": [],
+  "jp": "つるか゛のまなひめ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008AC"
+ },
+ {
+  "id": "BTLMOD_0008B8",
+  "ptr": [],
+  "jp": "敦賀ノ真名姫{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008B8"
+ },
+ {
+  "id": "BTLMOD_0008C8",
+  "ptr": [],
+  "jp": "いなりのこし゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008C8"
+ },
+ {
+  "id": "BTLMOD_0008D4",
+  "ptr": [],
+  "jp": "稲荷ノ狐次郎{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008D4"
+ },
+ {
+  "id": "BTLMOD_0008E4",
+  "ptr": [],
+  "jp": "しちてんさいはっき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008E4"
+ },
+ {
+  "id": "BTLMOD_0008F0",
+  "ptr": [],
+  "jp": "七天斎八起{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008F0"
+ },
+ {
+  "id": "BTLMOD_0008FC",
+  "ptr": [],
+  "jp": "かんきのまいＤ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008FC"
+ },
+ {
+  "id": "BTLMOD_000904",
+  "ptr": [],
+  "jp": "歓喜の舞D{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000904"
+ },
+ {
+  "id": "BTLMOD_000910",
+  "ptr": [],
+  "jp": "かんきのまいＣ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000910"
+ },
+ {
+  "id": "BTLMOD_000918",
+  "ptr": [],
+  "jp": "歓喜の舞C{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000918"
+ },
+ {
+  "id": "BTLMOD_000924",
+  "ptr": [],
+  "jp": "かんきのまいＢ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000924"
+ },
+ {
+  "id": "BTLMOD_00092C",
+  "ptr": [],
+  "jp": "歓喜の舞B{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00092C"
+ },
+ {
+  "id": "BTLMOD_000938",
+  "ptr": [],
+  "jp": "かんきのまいＡ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000938"
+ },
+ {
+  "id": "BTLMOD_000940",
+  "ptr": [],
+  "jp": "歓喜の舞A{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000940"
+ },
+ {
+  "id": "BTLMOD_00094C",
+  "ptr": [],
+  "jp": "いしさ゛るて゛んえもん{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00094C"
+ },
+ {
+  "id": "BTLMOD_000958",
+  "ptr": [],
+  "jp": "石猿田衛門{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000958"
+ },
+ {
+  "id": "BTLMOD_000964",
+  "ptr": [],
+  "jp": "ふとりにおう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000964"
+ },
+ {
+  "id": "BTLMOD_00096C",
+  "ptr": [],
+  "jp": "太り仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00096C"
+ },
+ {
+  "id": "BTLMOD_000978",
+  "ptr": [],
+  "jp": "やせにおう{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000978"
+ },
+ {
+  "id": "BTLMOD_000980",
+  "ptr": [],
+  "jp": "痩せ仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000980"
+ },
+ {
+  "id": "BTLMOD_00098C",
+  "ptr": [],
+  "jp": "なそ゛{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00098C"
+ },
+ {
+  "id": "BTLMOD_000990",
+  "ptr": [],
+  "jp": "謎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000990"
+ },
+ {
+  "id": "BTLMOD_000994",
+  "ptr": [
+   "h82A0+82A8"
+  ],
+  "jp": "BS%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00099C",
+  "ptr": [
+   "h8310+8314"
+  ],
+  "jp": "%c{end}",
+  "max": 2,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0009A0",
+  "ptr": [
+   "h82E0+82E4"
+  ],
+  "jp": "BM%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0009A8",
+  "ptr": [
+   "h86F8+86FC"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0009AC",
+  "ptr": [
+   "h8770+8784"
+  ],
+  "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0009AC"
+ },
+ {
+  "id": "BTLMOD_0009D8",
+  "ptr": [
+   "h8788+8790",
+   "h87B0+87B8"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0009DC",
+  "ptr": [
+   "h8794+8798",
+   "h87C8+87CC"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0009F8",
+  "ptr": [
+   "h8DA4+8DA8"
+  ],
+  "jp": "{color:0D}{c06}道具{br}{c06}装備{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0009F8"
+ },
+ {
+  "id": "BTLMOD_000A08",
+  "ptr": [
+   "h8FD8+8FE4"
+  ],
+  "jp": "{lf}cur win %p;choose %p{lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000A20",
+  "ptr": [
+   "h9254+9258"
+  ],
+  "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A20"
+ },
+ {
+  "id": "BTLMOD_000A5C",
+  "ptr": [],
+  "jp": "装飾品{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A5C"
+ },
+ {
+  "id": "BTLMOD_000A64",
+  "ptr": [],
+  "jp": "頭部防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A64"
+ },
+ {
+  "id": "BTLMOD_000A70",
+  "ptr": [],
+  "jp": "胴体防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A70"
+ },
+ {
+  "id": "BTLMOD_000A7C",
+  "ptr": [],
+  "jp": "武器{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A7C"
+ },
+ {
+  "id": "BTLMOD_000A84",
+  "ptr": [
+   "h92D0+92D4"
+  ],
+  "jp": "{c14}は {c14}を{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A84"
+ },
+ {
+  "id": "BTLMOD_000A8C",
+  "ptr": [
+   "h92FC+9304"
+  ],
+  "jp": "解除した{wait}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A8C"
+ },
+ {
+  "id": "BTLMOD_000A94",
+  "ptr": [
+   "h9318+931C"
+  ],
+  "jp": "『{c14}』に変更{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A94"
+ },
+ {
+  "id": "BTLMOD_000AA0",
+  "ptr": [
+   "h9374+93AC",
+   "h9428+942C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000AA4",
+  "ptr": [
+   "h93D8+93DC"
+  ],
+  "jp": " {c14} {x:18}{narrow}（{c14}）{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000AA4"
+ },
+ {
+  "id": "BTLMOD_000AB0",
+  "ptr": [
+   "h93F4+93F8"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000AB4",
+  "ptr": [
+   "h9468+946C"
+  ],
+  "jp": "{x:08}{c06}  {c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000ABC",
+  "ptr": [
+   "h949C+94A0"
+  ],
+  "jp": "{x:28}{c06}  {c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000B14",
+  "ptr": [
+   "h9774+9778"
+  ],
+  "jp": "{c06}自動{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B14"
+ },
+ {
+  "id": "BTLMOD_000B1C",
+  "ptr": [
+   "h9820+9824"
+  ],
+  "jp": "{c06}全体{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B1C"
+ },
+ {
+  "id": "BTLMOD_000B24",
+  "ptr": [
+   "h98FC+9900"
+  ],
+  "jp": "{c06}敵全体{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B24"
+ },
+ {
+  "id": "BTLMOD_000B2C",
+  "ptr": [
+   "h99D8+99DC"
+  ],
+  "jp": "{c06}敵前列{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B2C"
+ },
+ {
+  "id": "BTLMOD_000B34",
+  "ptr": [
+   "h9B2C+9B34",
+   "h9EB4+9EBC",
+   "h9FF8+A000",
+   "hA144+A14C",
+   "hA298+A2A0",
+   "hA430+A434"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000B38",
+  "ptr": [
+   "h9B74+9B7C"
+  ],
+  "jp": "{c06}敵前列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B38"
+ },
+ {
+  "id": "BTLMOD_000B44",
+  "ptr": [
+   "h9B80+9B88"
+  ],
+  "jp": "{c06}敵後列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B44"
+ },
+ {
+  "id": "BTLMOD_000B50",
+  "ptr": [],
+  "jp": "{c06}謎{br}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B50"
+ },
+ {
+  "id": "BTLMOD_000B58",
+  "ptr": [
+   "h9C94+9C98"
+  ],
+  "jp": "{c06}味方全体{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B58"
+ },
+ {
+  "id": "BTLMOD_000B64",
+  "ptr": [
+   "h9D7C+9D98",
+   "h9ECC+9EE4",
+   "hA010+A028",
+   "hA15C+A174",
+   "hA2B0+A2C8",
+   "hA454+A46C"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000B88",
+  "ptr": [
+   "hABC0+ABC8"
+  ],
+  "jp": "{clear}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000B8C",
+  "ptr": [
+   "hAC08+AC18"
+  ],
+  "jp": "②{narrow}　{c13:03}／{c13:03}{color:0F}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B8C"
+ },
+ {
+  "id": "BTLMOD_000B98",
+  "ptr": [
+   "hAC2C+AC34"
+  ],
+  "jp": "③{narrow}　{c14}{c13:03}／{c13:03}{color:0F}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B98"
+ },
+ {
+  "id": "BTLMOD_000BA8",
+  "ptr": [
+   "hAC68+AC70"
+  ],
+  "jp": "{color:05}毒{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BA8"
+ },
+ {
+  "id": "BTLMOD_000BB0",
+  "ptr": [
+   "hAC80+AC88"
+  ],
+  "jp": "{color:0B}眠{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BB0"
+ },
+ {
+  "id": "BTLMOD_000BB8",
+  "ptr": [
+   "hAC98+ACA0"
+  ],
+  "jp": "{color:07}乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BB8"
+ },
+ {
+  "id": "BTLMOD_000BC0",
+  "ptr": [
+   "hACB0+ACB8"
+  ],
+  "jp": "{color:0F}封{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BC0"
+ },
+ {
+  "id": "BTLMOD_000BC8",
+  "ptr": [
+   "hACC8+ACD0"
+  ],
+  "jp": "{color:0A}影{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BC8"
+ },
+ {
+  "id": "BTLMOD_000BD0",
+  "ptr": [
+   "hAD0C+AD10"
+  ],
+  "jp": "{narrow}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000BD4",
+  "ptr": [
+   "hAD40+AD50"
+  ],
+  "jp": "{br}②{narrow}　{c13:05}／{c13:05}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BD4"
+ },
+ {
+  "id": "BTLMOD_000BE0",
+  "ptr": [
+   "hAD64+AD68"
+  ],
+  "jp": "{br}③{narrow}　{c14}{c13:05}／{c13:05}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BE0"
+ },
+ {
+  "id": "BTLMOD_000BEC",
+  "ptr": [
+   "hB7DC+B7E0"
+  ],
+  "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BEC"
+ },
+ {
+  "id": "BTLMOD_000C0C",
+  "ptr": [
+   "hB8C4+B8C8"
+  ],
+  "jp": "{clear}{color:0D}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C10",
+  "ptr": [
+   "hB914+B918"
+  ],
+  "jp": "{x:08}{c06}  {c14}{c14}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C18",
+  "ptr": [
+   "hB954+B958"
+  ],
+  "jp": "{x:28}{c06}  {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C24",
+  "ptr": [
+   "hB9F8+BA34"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C28",
+  "ptr": [
+   "hBA6C+BA70"
+  ],
+  "jp": "{c14}{narrow}（{c14}）{br}{wide}{hira}{c14}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C28"
+ },
+ {
+  "id": "BTLMOD_000C34",
+  "ptr": [
+   "hBC60+BC64"
+  ],
+  "jp": "{c14}は術を修得していない{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C34"
+ },
+ {
+  "id": "BTLMOD_000C44",
+  "ptr": [
+   "hBF2C+BF34"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C48",
+  "ptr": [
+   "hBF50+BF54"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C4C",
+  "ptr": [
+   "hBF78+BF80"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C50",
+  "ptr": [],
+  "jp": "{color:0B}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C54",
+  "ptr": [],
+  "jp": "{color:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C58",
+  "ptr": [],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C5C",
+  "ptr": [],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C60",
+  "ptr": [
+   "hC0A4+C0A8"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C64",
+  "ptr": [
+   "hC0FC+C100"
+  ],
+  "jp": " {c14}{narrow}（{c14}）{x:30}②{narrow}{c13:03}／{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C64"
+ },
+ {
+  "id": "BTLMOD_000C74",
+  "ptr": [
+   "hC11C+C124"
+  ],
+  "jp": "{x:30}②{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C74"
+ },
+ {
+  "id": "BTLMOD_000C7C",
+  "ptr": [
+   "hC130+C13C"
+  ],
+  "jp": "{x:3C}{narrow}{c13:03}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C84",
+  "ptr": [
+   "hC160+C16C"
+  ],
+  "jp": "{br}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000C88",
+  "ptr": [
+   "hC258+C25C"
+  ],
+  "jp": "{color:0D}{c06}単独{br}{c06}併せ{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C88"
+ },
+ {
+  "id": "BTLMOD_000C98",
+  "ptr": [
+   "hC380+C388"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態  {end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C98"
+ },
+ {
+  "id": "BTLMOD_000CA8",
+  "ptr": [
+   "hC38C+C390"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態{x:28}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000CA8"
+ },
+ {
+  "id": "BTLMOD_000CB8",
+  "ptr": [
+   "hC3AC+C3B4",
+   "hC7BC+C7C4"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000CBC",
+  "ptr": [
+   "hC3B8+C3BC",
+   "hC7C8+C7CC"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000CC0",
+  "ptr": [
+   "hC3C0+C3C8"
+  ],
+  "jp": "{c14}{c15:02}陣形{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000CC0"
+ },
+ {
+  "id": "BTLMOD_000CC8",
+  "ptr": [
+   "hC3DC+C3E4"
+  ],
+  "jp": "{y:10}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000CD0",
+  "ptr": [
+   "hC3FC+C404"
+  ],
+  "jp": "{y:10}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000CD8",
+  "ptr": [
+   "hC418+C420"
+  ],
+  "jp": "{y:20}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000CE0",
+  "ptr": [
+   "hC434+C43C"
+  ],
+  "jp": "{y:20}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000CE8",
+  "ptr": [
+   "hC47C+C484"
+  ],
+  "jp": "{y:00}{x:28}{c15:06}{c14}当主{kata}ノ指輪{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000CE8"
+ },
+ {
+  "id": "BTLMOD_000D1C",
+  "ptr": [
+   "hC79C+C7B8"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000D20",
+  "ptr": [
+   "hC888+C88C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_000D24",
+  "ptr": [
+   "hC8C8+C8D0"
+  ],
+  "jp": "現在の状態を 詳しく確認{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000D24"
+ },
+ {
+  "id": "BTLMOD_000D38",
+  "ptr": [
+   "hC8D4+C8DC"
+  ],
+  "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000D38"
+ },
+ {
+  "id": "BTLMOD_000D54",
+  "ptr": [
+   "hC958+C964"
+  ],
+  "jp": "{c14}{br}{x:28}健康度{narrow}{c13:02}{wide}～{narrow}{c13:02}／{c13:03}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000D54"
+ },
+ {
+  "id": "BTLMOD_000D6C",
+  "ptr": [
+   "hC9B4+C9B8"
+  ],
+  "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000D6C"
+ },
+ {
+  "id": "BTLMOD_000DA4",
+  "ptr": [
+   "hCB4C+CB54"
+  ],
+  "jp": "{color:0D}{c06}後列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000DA4"
+ },
+ {
+  "id": "BTLMOD_000DB4",
+  "ptr": [
+   "hCB58+CB5C"
+  ],
+  "jp": "{color:0D}{c06}前列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000DB4"
+ },
+ {
+  "id": "BTLMOD_000DC4",
+  "ptr": [
+   "hCC14+CC1C"
+  ],
+  "jp": "{c06}勝ち{br}{c06}{narrow}ＨＰ１{br}{c06}負{wide}け{br}{c06}親神{br}{c06}復活{br}{c06}{kata}パス{br}{c06}逃{hira}げ{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000DC4"
+ },
+ {
+  "id": "BTLMOD_000E40",
+  "ptr": [],
+  "jp": "{lf}ここでは処理出来ない{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000E40"
+ },
+ {
+  "id": "BTLMOD_000E58",
+  "ptr": [
+   "h1047C+10490"
+  ],
+  "jp": "地形効果　（火　%d）（土　%d）（風　%d）（水　%d）{clear}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000E58"
+ },
+ {
+  "id": "BTLMOD_000E80",
+  "ptr": [],
+  "jp": "{c14}の 攻撃力を増加{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000E80"
+ },
+ {
+  "id": "BTLMOD_000E90",
+  "ptr": [],
+  "jp": "{c14}を 行動不能に{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000E90"
+ },
+ {
+  "id": "BTLMOD_000EA0",
+  "ptr": [],
+  "jp": "{c14}に 体力の半分を移譲{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EA0"
+ },
+ {
+  "id": "BTLMOD_000EB4",
+  "ptr": [],
+  "jp": "{c14}に 強風{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EB4"
+ },
+ {
+  "id": "BTLMOD_000EBC",
+  "ptr": [],
+  "jp": "{c14}に ３連発{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EBC"
+ },
+ {
+  "id": "BTLMOD_000EC8",
+  "ptr": [],
+  "jp": "{c14}に 必殺の蹴り{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EC8"
+ },
+ {
+  "id": "BTLMOD_000ED4",
+  "ptr": [],
+  "jp": "{c14}に 捨て身の一撃{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000ED4"
+ },
+ {
+  "id": "BTLMOD_000EE4",
+  "ptr": [],
+  "jp": "“気”を溜めて 攻守の力を増加{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EE4"
+ },
+ {
+  "id": "BTLMOD_000EFC",
+  "ptr": [],
+  "jp": "自陣への攻撃を 無効に{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EFC"
+ },
+ {
+  "id": "BTLMOD_000F10",
+  "ptr": [],
+  "jp": "{c14}に 特攻の一撃{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F10"
+ },
+ {
+  "id": "BTLMOD_000F20",
+  "ptr": [],
+  "jp": "自分への攻撃を 無効に{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F20"
+ },
+ {
+  "id": "BTLMOD_000F34",
+  "ptr": [],
+  "jp": "敵陣に走る 強烈な閃光{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F34"
+ },
+ {
+  "id": "BTLMOD_000F48",
+  "ptr": [],
+  "jp": "{c14}に“気”を放つ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F48"
+ },
+ {
+  "id": "BTLMOD_000F54",
+  "ptr": [],
+  "jp": "{c14}に 続けて発砲{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F54"
+ },
+ {
+  "id": "BTLMOD_000F60",
+  "ptr": [],
+  "jp": "{c14}に 水を噴射{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F60"
+ },
+ {
+  "id": "BTLMOD_000F6C",
+  "ptr": [],
+  "jp": "{c14}に 火炎放射{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F6C"
+ },
+ {
+  "id": "BTLMOD_000F78",
+  "ptr": [],
+  "jp": "{c14}に 混乱{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F78"
+ },
+ {
+  "id": "BTLMOD_000F88",
+  "ptr": [],
+  "jp": "{c14}に 気絶{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F88"
+ },
+ {
+  "id": "BTLMOD_000F98",
+  "ptr": [],
+  "jp": "{c14}を 完全粉砕{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F98"
+ },
+ {
+  "id": "BTLMOD_000FA4",
+  "ptr": [],
+  "jp": "{c14}に 地震で大{kata}ダメージ{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FA4"
+ },
+ {
+  "id": "BTLMOD_000FB4",
+  "ptr": [],
+  "jp": "{c14}に {kata}ダメージ反射{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FB4"
+ },
+ {
+  "id": "BTLMOD_000FC4",
+  "ptr": [],
+  "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FC4"
+ },
+ {
+  "id": "BTLMOD_000FDC",
+  "ptr": [],
+  "jp": "衝撃波が 敵陣を襲う{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FDC"
+ },
+ {
+  "id": "BTLMOD_000FF0",
+  "ptr": [],
+  "jp": "敵前列を 素早く２度なぎ払う{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FF0"
+ },
+ {
+  "id": "BTLMOD_001008",
+  "ptr": [],
+  "jp": "{c14}を 貫く一線の矢{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001008"
+ },
+ {
+  "id": "BTLMOD_001018",
+  "ptr": [],
+  "jp": "敵陣に 燃え拡がる炎{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001018"
+ },
+ {
+  "id": "BTLMOD_001028",
+  "ptr": [],
+  "jp": "{c14}に ３連の矢{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001028"
+ },
+ {
+  "id": "BTLMOD_001034",
+  "ptr": [],
+  "jp": "敵陣に降り注ぐ 無数の矢{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001034"
+ },
+ {
+  "id": "BTLMOD_001048",
+  "ptr": [],
+  "jp": "{c14}に {kata}ダメージ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001048"
+ },
+ {
+  "id": "BTLMOD_001054",
+  "ptr": [],
+  "jp": "{c14}を 切り裂く風{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001054"
+ },
+ {
+  "id": "BTLMOD_001060",
+  "ptr": [],
+  "jp": "{c14}に 大{kata}ダメージ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001060"
+ },
+ {
+  "id": "BTLMOD_00106C",
+  "ptr": [],
+  "jp": "{c14}に 即座に報復{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00106C"
+ },
+ {
+  "id": "BTLMOD_00107C",
+  "ptr": [
+   "h1099C+109A0"
+  ],
+  "jp": "{clear}奥義「{c14}何もしない」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00107C"
+ },
+ {
+  "id": "BTLMOD_00108C",
+  "ptr": [
+   "h10B68+10B6C"
+  ],
+  "jp": "{clear}{c14}の奥義「{c14}」{br}{c14}∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00108C"
+ },
+ {
+  "id": "BTLMOD_00109C",
+  "ptr": [
+   "h10BE0+10BF0"
+  ],
+  "jp": "{clear}奥義「{c14}制作中」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00109C"
+ },
+ {
+  "id": "BTLMOD_001110",
+  "ptr": [
+   "h11550+11554"
+  ],
+  "jp": "{clear}{c14}は、未定義処理をした{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001110"
+ },
+ {
+  "id": "BTLMOD_0012F8",
+  "ptr": [
+   "h11694+1169C"
+  ],
+  "jp": "{clear}そして、{c14}に{br}貫通した{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0012F8"
+ },
+ {
+  "id": "BTLMOD_001308",
+  "ptr": [
+   "h118A0+118A8"
+  ],
+  "jp": "は 骨片を吐いた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001308"
+ },
+ {
+  "id": "BTLMOD_001314",
+  "ptr": [
+   "h118AC+118B4"
+  ],
+  "jp": "の {kata}カマイタチ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001314"
+ },
+ {
+  "id": "BTLMOD_001320",
+  "ptr": [
+   "h118B8+118C0"
+  ],
+  "jp": "の 鋭い爪{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001320"
+ },
+ {
+  "id": "BTLMOD_001328",
+  "ptr": [
+   "h118C4+118CC"
+  ],
+  "jp": "の 矛が一閃{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001328"
+ },
+ {
+  "id": "BTLMOD_001334",
+  "ptr": [
+   "h11954+11958"
+  ],
+  "jp": "の 攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001334"
+ },
+ {
+  "id": "BTLMOD_00133C",
+  "ptr": [
+   "h118D0+118D8"
+  ],
+  "jp": "の 連続攻撃{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00133C"
+ },
+ {
+  "id": "BTLMOD_001348",
+  "ptr": [
+   "h118DC+118E4"
+  ],
+  "jp": "の 扇が舞う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001348"
+ },
+ {
+  "id": "BTLMOD_001354",
+  "ptr": [
+   "h118E8+118F0"
+  ],
+  "jp": "の 引っ掻き{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001354"
+ },
+ {
+  "id": "BTLMOD_001360",
+  "ptr": [
+   "h118F4+118FC"
+  ],
+  "jp": "の 剣がうなる{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001360"
+ },
+ {
+  "id": "BTLMOD_00136C",
+  "ptr": [
+   "h11900+11908"
+  ],
+  "jp": "の 必殺の突き{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00136C"
+ },
+ {
+  "id": "BTLMOD_001378",
+  "ptr": [
+   "h1190C+11914"
+  ],
+  "jp": "、地獄の投げ輪{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001378"
+ },
+ {
+  "id": "BTLMOD_001384",
+  "ptr": [
+   "h11918+11920"
+  ],
+  "jp": "の げんこつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001384"
+ },
+ {
+  "id": "BTLMOD_00138C",
+  "ptr": [
+   "h11924+1192C"
+  ],
+  "jp": "の 昇天蹴り{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00138C"
+ },
+ {
+  "id": "BTLMOD_001398",
+  "ptr": [
+   "h11930+11938"
+  ],
+  "jp": "の 剣が踊る{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001398"
+ },
+ {
+  "id": "BTLMOD_0013A4",
+  "ptr": [
+   "h1193C+11944"
+  ],
+  "jp": "の 爪が切り裂く{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0013A4"
+ },
+ {
+  "id": "BTLMOD_0013B0",
+  "ptr": [
+   "h11948+11950"
+  ],
+  "jp": "の 狂った光{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0013B0"
+ },
+ {
+  "id": "BTLMOD_0013BC",
+  "ptr": [
+   "h11964+11968"
+  ],
+  "jp": "{clear}{c14}{c14}∥{br}{c14}{hira}に {kata}ダメージ∥{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0013BC"
+ },
+ {
+  "id": "BTLMOD_001484",
+  "ptr": [
+   "h119DC+119E4"
+  ],
+  "jp": "敵前列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001484"
+ },
+ {
+  "id": "BTLMOD_00148C",
+  "ptr": [
+   "h119E8+119F0"
+  ],
+  "jp": "敵後列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00148C"
+ },
+ {
+  "id": "BTLMOD_001494",
+  "ptr": [
+   "h119F4+119FC"
+  ],
+  "jp": "敵全員{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001494"
+ },
+ {
+  "id": "BTLMOD_00149C",
+  "ptr": [
+   "h11A00+11A08"
+  ],
+  "jp": "仲間前列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00149C"
+ },
+ {
+  "id": "BTLMOD_0014A8",
+  "ptr": [
+   "h11A0C+11A14"
+  ],
+  "jp": "仲間後列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0014A8"
+ },
+ {
+  "id": "BTLMOD_0014B4",
+  "ptr": [
+   "h11A18+11A20"
+  ],
+  "jp": "仲間全員{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0014B4"
+ },
+ {
+  "id": "BTLMOD_0014C0",
+  "ptr": [
+   "h11A34+11A3C"
+  ],
+  "jp": "おかしな{kata}ターゲット{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0014C0"
+ },
+ {
+  "id": "BTLMOD_0014CC",
+  "ptr": [
+   "h11A60+11A68"
+  ],
+  "jp": "自分{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0014CC"
+ },
+ {
+  "id": "BTLMOD_001510",
+  "ptr": [
+   "h12180+12188"
+  ],
+  "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001510"
+ },
+ {
+  "id": "BTLMOD_001520",
+  "ptr": [
+   "h1218C+12190"
+  ],
+  "jp": "{clear}{c14}は 前列に進み出た{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001520"
+ },
+ {
+  "id": "BTLMOD_001534",
+  "ptr": [],
+  "jp": "影縫い{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001534"
+ },
+ {
+  "id": "BTLMOD_00153C",
+  "ptr": [],
+  "jp": "大逆転{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00153C"
+ },
+ {
+  "id": "BTLMOD_001544",
+  "ptr": [],
+  "jp": "力溜め{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001544"
+ },
+ {
+  "id": "BTLMOD_00154C",
+  "ptr": [],
+  "jp": "自爆{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00154C"
+ },
+ {
+  "id": "BTLMOD_001554",
+  "ptr": [],
+  "jp": "持逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001554"
+ },
+ {
+  "id": "BTLMOD_00155C",
+  "ptr": [],
+  "jp": "持逃中{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00155C"
+ },
+ {
+  "id": "BTLMOD_001564",
+  "ptr": [],
+  "jp": "持逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001564"
+ },
+ {
+  "id": "BTLMOD_00156C",
+  "ptr": [],
+  "jp": "盗逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00156C"
+ },
+ {
+  "id": "BTLMOD_001574",
+  "ptr": [],
+  "jp": "盗逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001574"
+ },
+ {
+  "id": "BTLMOD_00157C",
+  "ptr": [],
+  "jp": "背水の陣{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00157C"
+ },
+ {
+  "id": "BTLMOD_001588",
+  "ptr": [],
+  "jp": "撤退命令{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001588"
+ },
+ {
+  "id": "BTLMOD_001594",
+  "ptr": [],
+  "jp": "集中攻撃指示{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001594"
+ },
+ {
+  "id": "BTLMOD_0015A4",
+  "ptr": [],
+  "jp": "合体{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015A4"
+ },
+ {
+  "id": "BTLMOD_0015AC",
+  "ptr": [],
+  "jp": "分裂{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015AC"
+ },
+ {
+  "id": "BTLMOD_0015B4",
+  "ptr": [],
+  "jp": "援軍別{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015B4"
+ },
+ {
+  "id": "BTLMOD_0015BC",
+  "ptr": [],
+  "jp": "援軍大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015BC"
+ },
+ {
+  "id": "BTLMOD_0015C4",
+  "ptr": [],
+  "jp": "援軍小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015C4"
+ },
+ {
+  "id": "BTLMOD_0015CC",
+  "ptr": [],
+  "jp": "変身{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015CC"
+ },
+ {
+  "id": "BTLMOD_0015D8",
+  "ptr": [
+   "h125B0+125B4"
+  ],
+  "jp": "{clear}{c14}は、未定義怪物処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015D8"
+ },
+ {
+  "id": "BTLMOD_001640",
+  "ptr": [
+   "h125F8+12600"
+  ],
+  "jp": "{clear}{c14}は 笑っている{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001640"
+ },
+ {
+  "id": "BTLMOD_00164C",
+  "ptr": [
+   "h12604+12608"
+  ],
+  "jp": "{clear}{c14}は 何もしない{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00164C"
+ },
+ {
+  "id": "BTLMOD_001658",
+  "ptr": [
+   "h1263C+12640"
+  ],
+  "jp": "{c14}は 自爆∥{br}{c14}に {kata}ダメージ∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001658"
+ },
+ {
+  "id": "BTLMOD_001670",
+  "ptr": [
+   "h12A8C+12A90"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を盗んで逃げた！{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001670"
+ },
+ {
+  "id": "BTLMOD_001688",
+  "ptr": [
+   "h12D94+12D98"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を持ち逃げした！{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001688"
+ },
+ {
+  "id": "BTLMOD_0016A0",
+  "ptr": [
+   "h12DB0+12DB8",
+   "h12E84+12E8C"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0016A4",
+  "ptr": [
+   "h12E6C+12E70"
+  ],
+  "jp": "{c14}は{narrow}、{br}敵{wide}の宝全部を 持ち逃げした！{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0016A4"
+ },
+ {
+  "id": "BTLMOD_0016C0",
+  "ptr": [
+   "h12F78+12F7C"
+  ],
+  "jp": "{c14}は{br}集中攻撃作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0016C0"
+ },
+ {
+  "id": "BTLMOD_0016DC",
+  "ptr": [
+   "h13044+13048"
+  ],
+  "jp": "{c14}は{br}撤退命令作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0016DC"
+ },
+ {
+  "id": "BTLMOD_0016F8",
+  "ptr": [
+   "h130B0+130B4"
+  ],
+  "jp": "{c14}は{br}背水の陣作戦を 指示した{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0016F8"
+ },
+ {
+  "id": "BTLMOD_001710",
+  "ptr": [
+   "h13190+13194"
+  ],
+  "jp": "{c14}は{br}{c14}の 力を吸収∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001710"
+ },
+ {
+  "id": "BTLMOD_001724",
+  "ptr": [
+   "h133D0+133D4"
+  ],
+  "jp": "{c14}は{narrow}、{br}{wide}２体に分裂∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001724"
+ },
+ {
+  "id": "BTLMOD_001738",
+  "ptr": [
+   "h134A0+134A4"
+  ],
+  "jp": "{c14}の『大逆転』∥{br}前後列が 入れ換えられた∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001738"
+ },
+ {
+  "id": "BTLMOD_00175C",
+  "ptr": [
+   "h135EC+135F0"
+  ],
+  "jp": "{c14}の影縫い！{br}{c14}を 釘付けに∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00175C"
+ },
+ {
+  "id": "BTLMOD_001774",
+  "ptr": [
+   "h1363C+13640"
+  ],
+  "jp": "{c14}は{br}力を 溜めはじめた∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001774"
+ },
+ {
+  "id": "BTLMOD_001788",
+  "ptr": [
+   "h1379C+137A0",
+   "h13960+13964"
+  ],
+  "jp": "{c14}の『変身』∥{br}敵陣に {c14}が出現∥{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001788"
+ },
+ {
+  "id": "BTLMOD_0017A8",
+  "ptr": [
+   "h13A6C+13A70",
+   "h13B0C+13B10"
+  ],
+  "jp": "{c14}は 援軍を呼んだ∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0017A8"
+ },
+ {
+  "id": "BTLMOD_0017B8",
+  "ptr": [
+   "h1402C+14030"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}始{wide}め∥{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0017B8"
+ },
+ {
+  "id": "BTLMOD_0017D0",
+  "ptr": [
+   "h14108+1410C"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0017D0"
+ },
+ {
+  "id": "BTLMOD_0017EC",
+  "ptr": [
+   "h14320+14324"
+  ],
+  "jp": "{clear}{c14}の術 『{c14}』∥{br}{wide}{c13:00}人併せて 効果{c13:00}倍∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0017EC"
+ },
+ {
+  "id": "BTLMOD_001810",
+  "ptr": [
+   "h14804+14810"
+  ],
+  "jp": "counter task(%p){lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001824",
+  "ptr": [
+   "h14AD8+14ADC"
+  ],
+  "jp": "{clear}%s反撃設定{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001824"
+ },
+ {
+  "id": "BTLMOD_001830",
+  "ptr": [
+   "h1529C+152A0"
+  ],
+  "jp": "{clear}{c14}は 退却出来ない！{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001830"
+ },
+ {
+  "id": "BTLMOD_001844",
+  "ptr": [
+   "h152E0+152E4"
+  ],
+  "jp": "{clear}{c14}は 退却した{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001844"
+ },
+ {
+  "id": "BTLMOD_001850",
+  "ptr": [
+   "h15344+1534C"
+  ],
+  "jp": "逃げられない{wait}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001850"
+ },
+ {
+  "id": "BTLMOD_00185C",
+  "ptr": [
+   "h15360+15364"
+  ],
+  "jp": "{c14}は 引波の御守を使った∥{br}仲間全員{narrow}、退却∥{wait}{end}",
+  "max": 37,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00185C"
+ },
+ {
+  "id": "BTLMOD_001884",
+  "ptr": [
+   "h15444+15448"
+  ],
+  "jp": "{clear}{c14}は 退却準備{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001884"
+ },
+ {
+  "id": "BTLMOD_001894",
+  "ptr": [
+   "h155B0+155B4"
+  ],
+  "jp": "{clear}{c14}は{c14}{c14}をかばった{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001894"
+ },
+ {
+  "id": "BTLMOD_0018A0",
+  "ptr": [
+   "h155CC+155D4"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0018A4",
+  "ptr": [
+   "h155D8+155DC"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0018A8",
+  "ptr": [
+   "h158B4+158B8"
+  ],
+  "jp": "{clear}しかし{c14}は、{br} {c14}に守られている{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0018A8"
+ },
+ {
+  "id": "BTLMOD_0018BC",
+  "ptr": [
+   "h1592C+15930"
+  ],
+  "jp": "{clear}{c14}は 守りに徹した{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0018BC"
+ },
+ {
+  "id": "BTLMOD_0018EC",
+  "ptr": [
+   "h16474+16478"
+  ],
+  "jp": "{clear}{c14}の式神が、{c14}を襲う{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0018EC"
+ },
+ {
+  "id": "BTLMOD_0018FC",
+  "ptr": [],
+  "jp": "{clear}{c14}は、未定義道具処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0018FC"
+ },
+ {
+  "id": "BTLMOD_0019F4",
+  "ptr": [],
+  "jp": "母親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0019F4"
+ },
+ {
+  "id": "BTLMOD_0019FC",
+  "ptr": [],
+  "jp": "父親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0019FC"
+ },
+ {
+  "id": "BTLMOD_001A04",
+  "ptr": [],
+  "jp": "剣士４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A04"
+ },
+ {
+  "id": "BTLMOD_001A0C",
+  "ptr": [],
+  "jp": "剣士３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A0C"
+ },
+ {
+  "id": "BTLMOD_001A14",
+  "ptr": [],
+  "jp": "剣士２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A14"
+ },
+ {
+  "id": "BTLMOD_001A1C",
+  "ptr": [],
+  "jp": "阿倍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A1C"
+ },
+ {
+  "id": "BTLMOD_001A24",
+  "ptr": [],
+  "jp": "踊り屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A24"
+ },
+ {
+  "id": "BTLMOD_001A2C",
+  "ptr": [],
+  "jp": "拳法家{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A2C"
+ },
+ {
+  "id": "BTLMOD_001A34",
+  "ptr": [],
+  "jp": "槍使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A34"
+ },
+ {
+  "id": "BTLMOD_001A3C",
+  "ptr": [],
+  "jp": "大筒士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A3C"
+ },
+ {
+  "id": "BTLMOD_001A44",
+  "ptr": [],
+  "jp": "壊し屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A44"
+ },
+ {
+  "id": "BTLMOD_001A4C",
+  "ptr": [],
+  "jp": "薙刀士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A4C"
+ },
+ {
+  "id": "BTLMOD_001A54",
+  "ptr": [],
+  "jp": "弓使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A54"
+ },
+ {
+  "id": "BTLMOD_001A5C",
+  "ptr": [],
+  "jp": "剣士{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A5C"
+ },
+ {
+  "id": "BTLMOD_001A64",
+  "ptr": [
+   "h169C4+169E8"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001A68",
+  "ptr": [
+   "h169F8+169FC"
+  ],
+  "jp": "{x:04}{c14} {c14} {x:20}{c14} {x:28}{wide}{c14}{br}{end}",
+  "max": 15,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001A78",
+  "ptr": [
+   "h16A18+16A20"
+  ],
+  "jp": "男{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A78"
+ },
+ {
+  "id": "BTLMOD_001A7C",
+  "ptr": [
+   "h16A24+16A28"
+  ],
+  "jp": "女{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A7C"
+ },
+ {
+  "id": "BTLMOD_001A80",
+  "ptr": [
+   "h16A4C+16A54"
+  ],
+  "jp": "{y:18}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001A84",
+  "ptr": [
+   "h16A5C+16A74"
+  ],
+  "jp": " ③─ {narrow}{c13:03}／{c13:03}　②─　{narrow}{c13:03}／{c13:03}{br}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A84"
+ },
+ {
+  "id": "BTLMOD_001AA0",
+  "ptr": [
+   "h16A94+16A98"
+  ],
+  "jp": " │┌ {narrow}{c13:07}　┬┤　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001AA0"
+ },
+ {
+  "id": "BTLMOD_001AB4",
+  "ptr": [
+   "h16AE0+16AE4"
+  ],
+  "jp": " ┐┘ {narrow}{c13:07}　┴①　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001AB4"
+ },
+ {
+  "id": "BTLMOD_001AC8",
+  "ptr": [
+   "h16B10+16B14"
+  ],
+  "jp": " └├ {narrow}{c13:07}　┼━　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001AC8"
+ },
+ {
+  "id": "BTLMOD_001ADC",
+  "ptr": [
+   "h16B28+16B30"
+  ],
+  "jp": "{y:60}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001AE0",
+  "ptr": [
+   "h16B34+16B3C"
+  ],
+  "jp": "{x:0A}   {color:01}④{pop}   {color:07}⑤{pop}   {color:05}⑥{pop}   {color:03}⑦{pop}{br}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001AE0"
+ },
+ {
+  "id": "BTLMOD_001B04",
+  "ptr": [
+   "h16B90+16B94"
+  ],
+  "jp": "{color:0F}{x:06}① {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001B04"
+ },
+ {
+  "id": "BTLMOD_001B24",
+  "ptr": [
+   "h16BEC+16BF4"
+  ],
+  "jp": "{color:0F}{x:06}② {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001B24"
+ },
+ {
+  "id": "BTLMOD_001B44",
+  "ptr": [
+   "h16C54+16C6C"
+  ],
+  "jp": "{color:0F}{x:06}③ {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001B44"
+ },
+ {
+  "id": "BTLMOD_001B64",
+  "ptr": [
+   "h16C70+16C78"
+  ],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001B68",
+  "ptr": [
+   "h16C90+16C94"
+  ],
+  "jp": "{x:06}{c14}{x:1E}{c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001B70",
+  "ptr": [
+   "h16D30+16D3C"
+  ],
+  "jp": "%s %s{end}",
+  "max": 5,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001BA0",
+  "ptr": [
+   "h18040+18050"
+  ],
+  "jp": "mons HP = %d->%d{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001DF0",
+  "ptr": [
+   "h1B3B0+1B3B4"
+  ],
+  "jp": "データ番号未定義[%s]{end}",
+  "max": 20,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001DF0"
+ },
+ {
+  "id": "BTLMOD_001E08",
+  "ptr": [
+   "h1B4A0+1B4C8"
+  ],
+  "jp": "dummy data free(%p){end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001E1C",
+  "ptr": [
+   "h1C2D0+1C2F0"
+  ],
+  "jp": "pos  =(%4x,%4x)projection=(%5x){lf}{end}",
+  "max": 32,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001E40",
+  "ptr": [
+   "h1C2F4+1C30C"
+  ],
+  "jp": "     =(%4x,%4x){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001E54",
+  "ptr": [
+   "h1C310+1C32C"
+  ],
+  "jp": "angle=(%4x,%4x,%4x){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001E6C",
+  "ptr": [
+   "h1C330+1C344"
+  ],
+  "jp": "scale=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001E7C",
+  "ptr": [
+   "h1C34C+1C360"
+  ],
+  "jp": "frame=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001F4C",
+  "ptr": [
+   "h1DE1C+1DE20"
+  ],
+  "jp": "{c14}に{c14}猛毒の{kata}ダメージ∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F4C"
+ },
+ {
+  "id": "BTLMOD_001F60",
+  "ptr": [
+   "h1DE34+1DE3C"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001F64",
+  "ptr": [
+   "h1DE40+1DE44"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001F68",
+  "ptr": [
+   "h1E080+1E084"
+  ],
+  "jp": "{c14}は 行動不能{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F68"
+ },
+ {
+  "id": "BTLMOD_001F78",
+  "ptr": [],
+  "jp": "{c14}は 行動再開！{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F78"
+ },
+ {
+  "id": "BTLMOD_001F88",
+  "ptr": [
+   "h1E2AC+1E2B0"
+  ],
+  "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F88"
+ },
+ {
+  "id": "BTLMOD_001F9C",
+  "ptr": [
+   "h1E468+1E46C",
+   "h1E500+1E504"
+  ],
+  "jp": "{c14}は、{br} 混乱している{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F9C"
+ },
+ {
+  "id": "BTLMOD_001FAC",
+  "ptr": [],
+  "jp": "{c14}は、{br} 混乱が解けた{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001FAC"
+ },
+ {
+  "id": "BTLMOD_001FBC",
+  "ptr": [
+   "h1E938+1E93C"
+  ],
+  "jp": "{c14}は、{br} 能力転写が解けた{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001FBC"
+ },
+ {
+  "id": "BTLMOD_001FD0",
+  "ptr": [
+   "h1E9D0+1E9D8"
+  ],
+  "jp": "%d copy level{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001FF8",
+  "ptr": [
+   "h1F69C+1F6A0"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_001FFC",
+  "ptr": [
+   "p2024"
+  ],
+  "jp": "{color:01}④{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001FFC"
+ },
+ {
+  "id": "BTLMOD_002004",
+  "ptr": [
+   "p2028"
+  ],
+  "jp": "{color:07}⑤{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002004"
+ },
+ {
+  "id": "BTLMOD_00200C",
+  "ptr": [
+   "p202C"
+  ],
+  "jp": "{color:05}⑥{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00200C"
+ },
+ {
+  "id": "BTLMOD_002014",
+  "ptr": [
+   "p2030"
+  ],
+  "jp": "{color:03}⑦{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002014"
+ },
+ {
+  "id": "BTLMOD_00201C",
+  "ptr": [
+   "p2034"
+  ],
+  "jp": "{color:0F}○{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00201C"
+ },
+ {
+  "id": "BTLMOD_002038",
+  "ptr": [
+   "h1F758+1F76C"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00203C",
+  "ptr": [
+   "h1F770+1F778"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002040",
+  "ptr": [],
+  "jp": "前列で {end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002040"
+ },
+ {
+  "id": "BTLMOD_002048",
+  "ptr": [],
+  "jp": "後列で {end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002048"
+ },
+ {
+  "id": "BTLMOD_002050",
+  "ptr": [],
+  "jp": "{narrow}（前）{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002050"
+ },
+ {
+  "id": "BTLMOD_002058",
+  "ptr": [],
+  "jp": "{narrow}（後）{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002058"
+ },
+ {
+  "id": "BTLMOD_002060",
+  "ptr": [
+   "h1F868+1F870"
+  ],
+  "jp": "やる気無し{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002060"
+ },
+ {
+  "id": "BTLMOD_00206C",
+  "ptr": [
+   "h1F874+1F87C"
+  ],
+  "jp": "{color:03}退却準備{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00206C"
+ },
+ {
+  "id": "BTLMOD_002078",
+  "ptr": [
+   "h1F888+1F890"
+  ],
+  "jp": "{color:03}{c14}を 防御{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002078"
+ },
+ {
+  "id": "BTLMOD_002084",
+  "ptr": [
+   "h1F894+1F89C"
+  ],
+  "jp": "{color:03}防御して様子を見る{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002084"
+ },
+ {
+  "id": "BTLMOD_002098",
+  "ptr": [
+   "h1F8A8+1F8B0"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002098"
+ },
+ {
+  "id": "BTLMOD_0020A4",
+  "ptr": [
+   "h1F8BC+1F8CC",
+   "h1F8D8+1F8DC"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{c14}{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020A4"
+ },
+ {
+  "id": "BTLMOD_0020B0",
+  "ptr": [
+   "h1F920+1F924"
+  ],
+  "jp": "{color:01}{c14}の併せ {c13:00}人目{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020B0"
+ },
+ {
+  "id": "BTLMOD_0020C0",
+  "ptr": [
+   "h1F958+1F960"
+  ],
+  "jp": "{color:03}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020C0"
+ },
+ {
+  "id": "BTLMOD_0020C8",
+  "ptr": [
+   "h1F9AC+1F9C0",
+   "h1F9E0+1F9E4"
+  ],
+  "jp": "{color:03}{c14}に {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020C8"
+ },
+ {
+  "id": "BTLMOD_0020D4",
+  "ptr": [
+   "h1FA20+1FA28"
+  ],
+  "jp": "{color:03}防御に専念する{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020D4"
+ },
+ {
+  "id": "BTLMOD_0020E4",
+  "ptr": [
+   "h1FA34+1FA38"
+  ],
+  "jp": "{color:03}{c14}を かばう{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020E4"
+ },
+ {
+  "id": "BTLMOD_0020F0",
+  "ptr": [
+   "h1FA4C+1FA50"
+  ],
+  "jp": "謎{br}{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020F0"
+ },
+ {
+  "id": "BTLMOD_0021D4",
+  "ptr": [
+   "h1FAB0+1FAB8"
+  ],
+  "jp": "{color:05}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0021D8",
+  "ptr": [
+   "h1FABC+1FAC0"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0021DC",
+  "ptr": [
+   "h1FAEC+1FAF0"
+  ],
+  "jp": "{c14}に {c14}{x:34}{color:0D}{narrow}{c13:02}／{c13:03}{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0021DC"
+ },
+ {
+  "id": "BTLMOD_0021EC",
+  "ptr": [
+   "h1FB48+1FB4C"
+  ],
+  "jp": "{color:09}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0021EC"
+ },
+ {
+  "id": "BTLMOD_002534",
+  "ptr": [
+   "h2706C+27070"
+  ],
+  "jp": "{clear}{color:0F} {c14}{br}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00253C",
+  "ptr": [
+   "h27084+27088"
+  ],
+  "jp": "{c15:09}★{c14}{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00253C"
+ },
+ {
+  "id": "BTLMOD_002544",
+  "ptr": [
+   "h270E0+270E8"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002548",
+  "ptr": [
+   "h270FC+27104"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00254C",
+  "ptr": [
+   "h27118+27120"
+  ],
+  "jp": "{c15:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002550",
+  "ptr": [
+   "h27150+27158"
+  ],
+  "jp": "{color:0D}{c15:04}無し{x:12}{c15:04}逃げ{br}{c15:04}ＡＩ判断{x:12}{c15:04}自分攻撃{br}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002550"
+ },
+ {
+  "id": "BTLMOD_002578",
+  "ptr": [
+   "h271B8+271C0"
+  ],
+  "jp": "{color:0D}{c15:08}{kata}リーダー持{hira}ち逃げ{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002578"
+ },
+ {
+  "id": "BTLMOD_00258C",
+  "ptr": [
+   "h27330+27338"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002590",
+  "ptr": [
+   "h27348+27354"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002594",
+  "ptr": [
+   "h27440+27444",
+   "h274E4+274EC",
+   "h274F8+274FC"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002598",
+  "ptr": [
+   "h27490+2749C"
+  ],
+  "jp": "援軍{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002598"
+ },
+ {
+  "id": "BTLMOD_0025A0",
+  "ptr": [
+   "h274AC+274B8"
+  ],
+  "jp": "変身{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025A0"
+ },
+ {
+  "id": "BTLMOD_0025A8",
+  "ptr": [
+   "h274C8+274D4"
+  ],
+  "jp": "変身２{narrow}：{c14}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025A8"
+ },
+ {
+  "id": "BTLMOD_0025B4",
+  "ptr": [],
+  "jp": "{c13:03}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0025B8",
+  "ptr": [
+   "h27514+27520"
+  ],
+  "jp": "{narrow}{x:1E}{c13:01}／８{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025B8"
+ },
+ {
+  "id": "BTLMOD_0025C4",
+  "ptr": [
+   "h2755C+27564"
+  ],
+  "jp": "無し{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025C4"
+ },
+ {
+  "id": "BTLMOD_0025C8",
+  "ptr": [
+   "h27568+27570"
+  ],
+  "jp": "攻撃{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025C8"
+ },
+ {
+  "id": "BTLMOD_0025D0",
+  "ptr": [
+   "h27574+2757C"
+  ],
+  "jp": "通常１{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025D0"
+ },
+ {
+  "id": "BTLMOD_0025D8",
+  "ptr": [
+   "h27580+27588"
+  ],
+  "jp": "通常２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025D8"
+ },
+ {
+  "id": "BTLMOD_0025E0",
+  "ptr": [
+   "h2758C+27594"
+  ],
+  "jp": "通常３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025E0"
+ },
+ {
+  "id": "BTLMOD_0025E8",
+  "ptr": [
+   "h27598+275A0"
+  ],
+  "jp": "通常４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025E8"
+ },
+ {
+  "id": "BTLMOD_0025F0",
+  "ptr": [
+   "h275A4+275AC"
+  ],
+  "jp": "通常１止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025F0"
+ },
+ {
+  "id": "BTLMOD_0025F8",
+  "ptr": [
+   "h275B0+275B8"
+  ],
+  "jp": "通常２止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025F8"
+ },
+ {
+  "id": "BTLMOD_002600",
+  "ptr": [
+   "h275BC+275C4"
+  ],
+  "jp": "通常３止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002600"
+ },
+ {
+  "id": "BTLMOD_002608",
+  "ptr": [
+   "h275C8+275D0"
+  ],
+  "jp": "通常４止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002608"
+ },
+ {
+  "id": "BTLMOD_002610",
+  "ptr": [
+   "h275D4+275DC"
+  ],
+  "jp": "骨吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002610"
+ },
+ {
+  "id": "BTLMOD_002618",
+  "ptr": [
+   "h275E0+275E8"
+  ],
+  "jp": "真空波{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002618"
+ },
+ {
+  "id": "BTLMOD_002620",
+  "ptr": [
+   "h275EC+275F4"
+  ],
+  "jp": "竜巻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002620"
+ },
+ {
+  "id": "BTLMOD_002628",
+  "ptr": [
+   "h275F8+27600"
+  ],
+  "jp": "鋭い爪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002628"
+ },
+ {
+  "id": "BTLMOD_002630",
+  "ptr": [
+   "h27604+2760C"
+  ],
+  "jp": "落雷{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002630"
+ },
+ {
+  "id": "BTLMOD_002638",
+  "ptr": [
+   "h27610+27618"
+  ],
+  "jp": "矛一閃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002638"
+ },
+ {
+  "id": "BTLMOD_002640",
+  "ptr": [
+   "h2761C+27624"
+  ],
+  "jp": "大地震{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002640"
+ },
+ {
+  "id": "BTLMOD_002648",
+  "ptr": [
+   "h27628+27630"
+  ],
+  "jp": "指攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002648"
+ },
+ {
+  "id": "BTLMOD_002650",
+  "ptr": [
+   "h27634+2763C"
+  ],
+  "jp": "連続攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002650"
+ },
+ {
+  "id": "BTLMOD_002658",
+  "ptr": [
+   "h27640+27648"
+  ],
+  "jp": "冷凍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002658"
+ },
+ {
+  "id": "BTLMOD_002660",
+  "ptr": [
+   "h2764C+27654"
+  ],
+  "jp": "扇攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002660"
+ },
+ {
+  "id": "BTLMOD_002668",
+  "ptr": [
+   "h27658+27660"
+  ],
+  "jp": "お色気{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002668"
+ },
+ {
+  "id": "BTLMOD_002670",
+  "ptr": [
+   "h27664+2766C"
+  ],
+  "jp": "黒猫攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002670"
+ },
+ {
+  "id": "BTLMOD_002678",
+  "ptr": [
+   "h27670+27678"
+  ],
+  "jp": "手招き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002678"
+ },
+ {
+  "id": "BTLMOD_002680",
+  "ptr": [
+   "h2767C+27684"
+  ],
+  "jp": "傷なめ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002680"
+ },
+ {
+  "id": "BTLMOD_002688",
+  "ptr": [
+   "h27688+27690"
+  ],
+  "jp": "剣攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002688"
+ },
+ {
+  "id": "BTLMOD_002690",
+  "ptr": [
+   "h27694+2769C"
+  ],
+  "jp": "槍攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002690"
+ },
+ {
+  "id": "BTLMOD_002698",
+  "ptr": [
+   "h276A0+276A8"
+  ],
+  "jp": "投げ輪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002698"
+ },
+ {
+  "id": "BTLMOD_0026A0",
+  "ptr": [
+   "h276AC+276B4"
+  ],
+  "jp": "殴る{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026A0"
+ },
+ {
+  "id": "BTLMOD_0026A4",
+  "ptr": [
+   "h276B8+276C0"
+  ],
+  "jp": "{kata}ゲップ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026A4"
+ },
+ {
+  "id": "BTLMOD_0026AC",
+  "ptr": [
+   "h276C4+276CC"
+  ],
+  "jp": "重い尻{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026AC"
+ },
+ {
+  "id": "BTLMOD_0026B4",
+  "ptr": [
+   "h276D0+276D8"
+  ],
+  "jp": "爪攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026B4"
+ },
+ {
+  "id": "BTLMOD_0026BC",
+  "ptr": [
+   "h276DC+276E4"
+  ],
+  "jp": "狂気光{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026BC"
+ },
+ {
+  "id": "BTLMOD_0026C4",
+  "ptr": [
+   "h276E8+276F0"
+  ],
+  "jp": "{narrow}（無{wide}し{narrow}）{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026C4"
+ },
+ {
+  "id": "BTLMOD_0026D0",
+  "ptr": [
+   "h276F4+276FC"
+  ],
+  "jp": "接吻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026D0"
+ },
+ {
+  "id": "BTLMOD_0026D8",
+  "ptr": [
+   "h27700+27708"
+  ],
+  "jp": "大変身{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026D8"
+ },
+ {
+  "id": "BTLMOD_0026E0",
+  "ptr": [
+   "h2770C+27714"
+  ],
+  "jp": "昇天蹴{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026E0"
+ },
+ {
+  "id": "BTLMOD_0026E8",
+  "ptr": [
+   "h27718+27720"
+  ],
+  "jp": "霊剣薙ぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026E8"
+ },
+ {
+  "id": "BTLMOD_0026F0",
+  "ptr": [
+   "h27724+2772C"
+  ],
+  "jp": "術封の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026F0"
+ },
+ {
+  "id": "BTLMOD_0026FC",
+  "ptr": [
+   "h27730+27738"
+  ],
+  "jp": "混乱の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026FC"
+ },
+ {
+  "id": "BTLMOD_002708",
+  "ptr": [
+   "h2773C+27744"
+  ],
+  "jp": "火吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002708"
+ },
+ {
+  "id": "BTLMOD_002710",
+  "ptr": [
+   "h27748+27750"
+  ],
+  "jp": "氷吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002710"
+ },
+ {
+  "id": "BTLMOD_002718",
+  "ptr": [
+   "h27754+2775C"
+  ],
+  "jp": "煙吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002718"
+ },
+ {
+  "id": "BTLMOD_002720",
+  "ptr": [
+   "h27760+27768"
+  ],
+  "jp": "岩吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002720"
+ },
+ {
+  "id": "BTLMOD_002728",
+  "ptr": [
+   "h2776C+27774"
+  ],
+  "jp": "{narrow}？{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002728"
+ },
+ {
+  "id": "BTLMOD_002900",
+  "ptr": [
+   "h278C0+278C4"
+  ],
+  "jp": "{lf}else id=%d{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002A54",
+  "ptr": [
+   "h2A508+2A50C"
+  ],
+  "jp": "{lf}サーチ%s{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002A54"
+ },
+ {
+  "id": "BTLMOD_002DD8",
+  "ptr": [
+   "h2AC98+2ACA0"
+  ],
+  "jp": "{lf}%3d ->術 %3dに差し替え{end}",
+  "max": 23,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002DD8"
+ },
+ {
+  "id": "BTLMOD_002EAC",
+  "ptr": [
+   "h2AEA8+2AEAC"
+  ],
+  "jp": "anmobj alloc error %08x byte{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002ECC",
+  "ptr": [],
+  "jp": "slot error{lf}{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002ED8",
+  "ptr": [],
+  "jp": "{color:0F}{kata}ハズレ{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002ED8"
+ },
+ {
+  "id": "BTLMOD_002EE0",
+  "ptr": [],
+  "jp": "{x:08}{color:01}★{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002EE0"
+ },
+ {
+  "id": "BTLMOD_002EE8",
+  "ptr": [],
+  "jp": "{color:05}{c14}{br}{end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002EF0",
+  "ptr": [],
+  "jp": "{c14}{br}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002EF4",
+  "ptr": [],
+  "jp": "{lf}戦利品スロット番号 (%d){end}",
+  "max": 24,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002EF4"
+ },
+ {
+  "id": "BTLMOD_002F10",
+  "ptr": [],
+  "jp": "{clear}{wait}戦利品決定{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F10"
+ },
+ {
+  "id": "BTLMOD_002F20",
+  "ptr": [],
+  "jp": "{lf}%d:%s{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002F28",
+  "ptr": [],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002F2C",
+  "ptr": [],
+  "jp": "{lf}%d:{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002F34",
+  "ptr": [],
+  "jp": "{lf}スロット連続{lf}{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F34"
+ },
+ {
+  "id": "BTLMOD_002F44",
+  "ptr": [],
+  "jp": "{lf}スロット連続2{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F44"
+ },
+ {
+  "id": "BTLMOD_002F54",
+  "ptr": [],
+  "jp": "%s は、{end}",
+  "max": 7,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F54"
+ },
+ {
+  "id": "BTLMOD_002F5C",
+  "ptr": [],
+  "jp": "入手済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F5C"
+ },
+ {
+  "id": "BTLMOD_002F68",
+  "ptr": [],
+  "jp": "種別不明{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F68"
+ },
+ {
+  "id": "BTLMOD_002F74",
+  "ptr": [],
+  "jp": "{sj}Ｏ{sj}Ｋ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F74"
+ },
+ {
+  "id": "BTLMOD_002F7C",
+  "ptr": [],
+  "jp": "{color:01}★{color:0F}が３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F7C"
+ },
+ {
+  "id": "BTLMOD_002F9C",
+  "ptr": [],
+  "jp": "３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F9C"
+ },
+ {
+  "id": "BTLMOD_002FB4",
+  "ptr": [],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_002FB8",
+  "ptr": [],
+  "jp": "{clear}{c14}は{narrow}、死地{wide}を脱した！{br}現体力１{narrow}、現技力{wide}０{narrow}、健康度{wide}０{end}",
+  "max": 44,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002FB8"
+ },
+ {
+  "id": "BTLMOD_002FE8",
+  "ptr": [],
+  "jp": "{lf}(3*5*%2d)/(4*8*%2d)=%3d(exp %5d->{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00300C",
+  "ptr": [],
+  "jp": "%5d){end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003014",
+  "ptr": [],
+  "jp": "{lf}face(%08x) (%d,%d){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00302C",
+  "ptr": [],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003030",
+  "ptr": [],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003034",
+  "ptr": [],
+  "jp": "{clear}成長終了{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003034"
+ },
+ {
+  "id": "BTLMOD_003050",
+  "ptr": [],
+  "jp": "{clear}次の成長まで{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003050"
+ },
+ {
+  "id": "BTLMOD_003070",
+  "ptr": [],
+  "jp": "①{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003070"
+ },
+ {
+  "id": "BTLMOD_003074",
+  "ptr": [],
+  "jp": "②{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003074"
+ },
+ {
+  "id": "BTLMOD_003078",
+  "ptr": [],
+  "jp": "③{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003078"
+ },
+ {
+  "id": "BTLMOD_00307C",
+  "ptr": [],
+  "jp": "{clear}{color:0F}{c14}は{narrow}、奥義{wide}を{br}編み出した！{br}ひと呼んで{sj}…{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00307C"
+ },
+ {
+  "id": "BTLMOD_0030A0",
+  "ptr": [],
+  "jp": "{clear} {br}『{c14}』{br} {end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0030A0"
+ },
+ {
+  "id": "BTLMOD_0030AC",
+  "ptr": [],
+  "jp": "{clear}{color:0F}{c14}は ついに{br}幻の奥義を{br}自力で 修得∥{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0030AC"
+ },
+ {
+  "id": "BTLMOD_0030D0",
+  "ptr": [],
+  "jp": "{clear} {br}『{c14}』{br}　ここに復活∥{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0030D0"
+ },
+ {
+  "id": "BTLMOD_0030E4",
+  "ptr": [],
+  "jp": "{color:0F}{c14}{color:01}{narrow}{c13:03}　{color:07}{narrow}{c13:03}　{color:05}{narrow}{c13:03}　{color:03}{narrow}{c13:03}　{end}",
+  "max": 27,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003100",
+  "ptr": [],
+  "jp": "{clear}戦勝点 奉納点獲得{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003100"
+ },
+ {
+  "id": "BTLMOD_003114",
+  "ptr": [],
+  "jp": "          {narrow}{c13:07}{br}{end}",
+  "max": 14,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003124",
+  "ptr": [],
+  "jp": "{y:20}戦勝点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003124"
+ },
+ {
+  "id": "BTLMOD_003138",
+  "ptr": [],
+  "jp": "{y:38}奉納点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003138"
+ },
+ {
+  "id": "BTLMOD_00314C",
+  "ptr": [],
+  "jp": "{y:50}戦利品{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00314C"
+ },
+ {
+  "id": "BTLMOD_003158",
+  "ptr": [],
+  "jp": "{x:0C}{c06}{c14}{br}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003160",
+  "ptr": [],
+  "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003160"
+ },
+ {
+  "id": "BTLMOD_003178",
+  "ptr": [],
+  "jp": "{y:B0}所持金  {narrow}{c13:07}両{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003178"
+ },
+ {
+  "id": "BTLMOD_0031D8",
+  "ptr": [],
+  "jp": "ＥＬＥＭＥＮＴ　ＥＲＲＯＲ{clear}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0031D8"
+ },
+ {
+  "id": "BTLMOD_0031E8",
+  "ptr": [],
+  "jp": "{clear}{c14}は、未定義呪文処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0031E8"
+ },
+ {
+  "id": "BTLMOD_003200",
+  "ptr": [],
+  "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003200"
+ },
+ {
+  "id": "BTLMOD_003214",
+  "ptr": [],
+  "jp": "{clear}{c14}は、{c14}を使った{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003214"
+ },
+ {
+  "id": "BTLMOD_003220",
+  "ptr": [],
+  "jp": "{clear}{c14}の術「{c14}」∥{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003220"
+ },
+ {
+  "id": "BTLMOD_00322C",
+  "ptr": [],
+  "jp": "の {c14}を減少∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00322C"
+ },
+ {
+  "id": "BTLMOD_003238",
+  "ptr": [],
+  "jp": "の {c14}を増加∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003238"
+ },
+ {
+  "id": "BTLMOD_003244",
+  "ptr": [],
+  "jp": "の ？？{wait}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003244"
+ },
+ {
+  "id": "BTLMOD_00324C",
+  "ptr": [],
+  "jp": "に {kata}ダメージ∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00324C"
+ },
+ {
+  "id": "BTLMOD_003258",
+  "ptr": [],
+  "jp": "の 体力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003258"
+ },
+ {
+  "id": "BTLMOD_003268",
+  "ptr": [],
+  "jp": "の 技力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003268"
+ },
+ {
+  "id": "BTLMOD_003278",
+  "ptr": [],
+  "jp": "の 技力奪取∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003278"
+ },
+ {
+  "id": "BTLMOD_003288",
+  "ptr": [],
+  "jp": "に 技力譲渡∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003288"
+ },
+ {
+  "id": "BTLMOD_003298",
+  "ptr": [],
+  "jp": "攻撃力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003298"
+ },
+ {
+  "id": "BTLMOD_0032A0",
+  "ptr": [],
+  "jp": "防御力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032A0"
+ },
+ {
+  "id": "BTLMOD_0032A8",
+  "ptr": [],
+  "jp": "敏速性{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032A8"
+ },
+ {
+  "id": "BTLMOD_0032B0",
+  "ptr": [],
+  "jp": "命中率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032B0"
+ },
+ {
+  "id": "BTLMOD_0032B8",
+  "ptr": [],
+  "jp": "回避率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032B8"
+ },
+ {
+  "id": "BTLMOD_0032C0",
+  "ptr": [],
+  "jp": "技の火{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032C0"
+ },
+ {
+  "id": "BTLMOD_0032C8",
+  "ptr": [],
+  "jp": "技の土{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032C8"
+ },
+ {
+  "id": "BTLMOD_0032D0",
+  "ptr": [],
+  "jp": "技の風{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032D0"
+ },
+ {
+  "id": "BTLMOD_0032D8",
+  "ptr": [],
+  "jp": "技の水{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032D8"
+ },
+ {
+  "id": "BTLMOD_0032E0",
+  "ptr": [],
+  "jp": "全部の技{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032E0"
+ },
+ {
+  "id": "BTLMOD_0032E8",
+  "ptr": [],
+  "jp": "何？{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032E8"
+ },
+ {
+  "id": "BTLMOD_0032EC",
+  "ptr": [],
+  "jp": "に 猛毒∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032EC"
+ },
+ {
+  "id": "BTLMOD_0032F8",
+  "ptr": [],
+  "jp": "に 強風∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032F8"
+ },
+ {
+  "id": "BTLMOD_003304",
+  "ptr": [],
+  "jp": "の 術を封印∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003304"
+ },
+ {
+  "id": "BTLMOD_003314",
+  "ptr": [],
+  "jp": "を 行動不能に∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003314"
+ },
+ {
+  "id": "BTLMOD_003324",
+  "ptr": [],
+  "jp": "を 混乱に∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003324"
+ },
+ {
+  "id": "BTLMOD_003330",
+  "ptr": [],
+  "jp": "を 釘付けに∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003330"
+ },
+ {
+  "id": "BTLMOD_00333C",
+  "ptr": [],
+  "jp": "の 状態は正常に∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00333C"
+ },
+ {
+  "id": "BTLMOD_00334C",
+  "ptr": [],
+  "jp": "の 力を転写∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00334C"
+ },
+ {
+  "id": "BTLMOD_00335C",
+  "ptr": [],
+  "jp": "{narrow}？？{wait}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00335C"
+ },
+ {
+  "id": "BTLMOD_003364",
+  "ptr": [],
+  "jp": "{clear}{c14}は 当主{kata}ノ指輪{hira}を{br}天に掲げた{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003364"
+ },
+ {
+  "id": "BTLMOD_003380",
+  "ptr": [],
+  "jp": "OYAJI STR = %d{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003390",
+  "ptr": [],
+  "jp": "oyaji dmg(%d) (%d * %d / %d) = %d{lf}{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0033B4",
+  "ptr": [],
+  "jp": "{c14}は『{c14}』を使った！{br}『{c14}』降臨∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0033B4"
+ },
+ {
+  "id": "BTLMOD_0033D0",
+  "ptr": [],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0033D0"
+ },
+ {
+  "id": "BTLMOD_003404",
+  "ptr": [],
+  "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003404"
+ },
+ {
+  "id": "BTLMOD_003478",
+  "ptr": [],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003478"
+ },
+ {
+  "id": "BTLMOD_00349C",
+  "ptr": [],
+  "jp": "無敵設定{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00349C"
+ },
+ {
+  "id": "BTLMOD_0034A8",
+  "ptr": [],
+  "jp": "cover %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0034C4",
+  "ptr": [],
+  "jp": "%d]{end}",
+  "max": 3,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0034C8",
+  "ptr": [],
+  "jp": "{clear}{c14}の 竜巻攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0034C8"
+ },
+ {
+  "id": "BTLMOD_0034D8",
+  "ptr": [],
+  "jp": "{clear}{c14}の 落雷攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0034D8"
+ },
+ {
+  "id": "BTLMOD_0034FC",
+  "ptr": [],
+  "jp": "{clear}{c14}の 大地震∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0034FC"
+ },
+ {
+  "id": "BTLMOD_00350C",
+  "ptr": [],
+  "jp": "{clear}{c14}の 冷凍攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00350C"
+ },
+ {
+  "id": "BTLMOD_00351C",
+  "ptr": [],
+  "jp": "{clear}{c14}の 色仕掛け∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00351C"
+ },
+ {
+  "id": "BTLMOD_00352C",
+  "ptr": [],
+  "jp": "{clear}{c14}の 手招き！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00352C"
+ },
+ {
+  "id": "BTLMOD_003538",
+  "ptr": [],
+  "jp": "{clear}{c14}は 傷をなめた{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003538"
+ },
+ {
+  "id": "BTLMOD_003544",
+  "ptr": [],
+  "jp": "{clear}{c14}の くさい息！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003544"
+ },
+ {
+  "id": "BTLMOD_003550",
+  "ptr": [],
+  "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003550"
+ },
+ {
+  "id": "BTLMOD_003560",
+  "ptr": [],
+  "jp": "%3d:%3d:%3d:%3d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003574",
+  "ptr": [],
+  "jp": "{clear}{c14}の 呪い攻撃∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003574"
+ },
+ {
+  "id": "BTLMOD_003584",
+  "ptr": [],
+  "jp": "岩{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003584"
+ },
+ {
+  "id": "BTLMOD_003588",
+  "ptr": [],
+  "jp": "煙{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003588"
+ },
+ {
+  "id": "BTLMOD_00358C",
+  "ptr": [],
+  "jp": "氷{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00358C"
+ },
+ {
+  "id": "BTLMOD_003590",
+  "ptr": [],
+  "jp": "炎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003590"
+ },
+ {
+  "id": "BTLMOD_003594",
+  "ptr": [],
+  "jp": "{clear}{c14}は {c14}を吐いた∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003594"
+ },
+ {
+  "id": "BTLMOD_0035A4",
+  "ptr": [],
+  "jp": "{clear}お輪は 自らの命を託した！{br}全員の体力技力を 全回復∥{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0035A4"
+ },
+ {
+  "id": "BTLMOD_0035D0",
+  "ptr": [],
+  "jp": "{clear}{c14}{narrow}、死{wide}の接吻！{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0035D0"
+ },
+ {
+  "id": "BTLMOD_0035E0",
+  "ptr": [],
+  "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0035E0"
+ },
+ {
+  "id": "BTLMOD_0035F8",
+  "ptr": [],
+  "jp": "error {lf}{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003600",
+  "ptr": [],
+  "jp": "MoveImage( (%d,%d,%d,%d),%d,%d){end}",
+  "max": 31,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003620",
+  "ptr": [],
+  "jp": "..end{lf}{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003628",
+  "ptr": [],
+  "jp": "{lf}mons_no (%d){end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003638",
+  "ptr": [],
+  "jp": "{lf}-----{lf}entry end{lf}-----{lf}{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003650",
+  "ptr": [],
+  "jp": "取り敢えず敵リーダー決定{lf}{end}",
+  "max": 25,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003650"
+ },
+ {
+  "id": "BTLMOD_00366C",
+  "ptr": [],
+  "jp": "{lf}chk (%d,%d){end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00367C",
+  "ptr": [],
+  "jp": "start entry dump{lf}party no=%d{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00369C",
+  "ptr": [],
+  "jp": "%d type monster{{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0036B0",
+  "ptr": [],
+  "jp": "pos(%02d) %2d/%2d: ratio(%2d){lf}{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_0036D0",
+  "ptr": [],
+  "jp": "｝{clear}{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0036D0"
+ },
+ {
+  "id": "BTLMOD_0036D4",
+  "ptr": [],
+  "jp": "{name:80}一族よ 棄権するのか？{br}{color:0D}{x:04}{c06}は　い{x:18}{c06}いいえ{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0036D4"
+ },
+ {
+  "id": "BTLMOD_0036F8",
+  "ptr": [],
+  "jp": "おりん{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0036F8"
+ },
+ {
+  "id": "BTLMOD_0036FC",
+  "ptr": [],
+  "jp": "お輪{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0036FC"
+ },
+ {
+  "id": "BTLMOD_003704",
+  "ptr": [],
+  "jp": "け゛んそ゛う{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003704"
+ },
+ {
+  "id": "BTLMOD_00370C",
+  "ptr": [],
+  "jp": "源太{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00370C"
+ },
+ {
+  "id": "BTLMOD_003714",
+  "ptr": [],
+  "jp": "{clear}%s　復活{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003714"
+ },
+ {
+  "id": "BTLMOD_003720",
+  "ptr": [],
+  "jp": "{lf}神様復活はdmapで{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003720"
+ },
+ {
+  "id": "BTLMOD_003734",
+  "ptr": [],
+  "jp": "復帰済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003734"
+ },
+ {
+  "id": "BTLMOD_003740",
+  "ptr": [],
+  "jp": "{lf}%s:%d/16{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_00374C",
+  "ptr": [],
+  "jp": "復活{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00374C"
+ },
+ {
+  "id": "BTLMOD_003754",
+  "ptr": [],
+  "jp": "%sは欠損神では無い{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003754"
+ },
+ {
+  "id": "BTLMOD_003768",
+  "ptr": [],
+  "jp": "技の火比較 %d,%d{lf}{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003768"
+ },
+ {
+  "id": "BTLMOD_00377C",
+  "ptr": [],
+  "jp": "{lf}id%3d->%3d{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003788",
+  "ptr": [],
+  "jp": "{lf}id=%3d{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003790",
+  "ptr": [],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD_003794",
+  "ptr": [],
+  "jp": "呪{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003794"
+ },
+ {
+  "id": "BTLMOD_003798",
+  "ptr": [],
+  "jp": "%sは装備混乱{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003798"
+ },
+ {
+  "id": "BTLMOD_003864",
+  "ptr": [],
+  "jp": "%d両入手{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003864"
+ },
+ {
+  "id": "BTLMOD_003870",
+  "ptr": [],
+  "jp": "ガマに効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003870"
+ },
+ {
+  "id": "BTLMOD_003880",
+  "ptr": [],
+  "jp": "女性に効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003880"
+ },
+ {
+  "id": "BTLMOD_003890",
+  "ptr": [],
+  "jp": "ヲロチに効果的{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003890"
+ },
+ {
+  "id": "BTLMOD_0038A0",
+  "ptr": [],
+  "jp": "ヌエに効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038A0"
+ },
+ {
+  "id": "BTLMOD_0038B0",
+  "ptr": [],
+  "jp": "毒の追加効果{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038B0"
+ },
+ {
+  "id": "BTLMOD_0038C0",
+  "ptr": [],
+  "jp": "混乱の追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038C0"
+ },
+ {
+  "id": "BTLMOD_0038D0",
+  "ptr": [],
+  "jp": "眠りの追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038D0"
+ },
+ {
+  "id": "BTLMOD_0038E0",
+  "ptr": [],
+  "jp": "封印の追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038E0"
+ },
+ {
+  "id": "BTLMOD_00396C",
+  "ptr": [],
+  "jp": "きゅうとく{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00396C"
+ },
+ {
+  "id": "BTLMOD_003974",
+  "ptr": [],
+  "jp": "九徳{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003974"
+ },
+ {
+  "id": "BTLMOD_00397C",
+  "ptr": [],
+  "jp": "いまわ{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00397C"
+ },
+ {
+  "id": "BTLMOD_003980",
+  "ptr": [],
+  "jp": "イマワ{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003980"
+ },
+ {
+  "id": "BTLMOD_003988",
+  "ptr": [],
+  "jp": "わるいゆめ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003988"
+ },
+ {
+  "id": "BTLMOD_003990",
+  "ptr": [],
+  "jp": "悪い夢{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003990"
+ },
+ {
+  "id": "BTLMOD_003998",
+  "ptr": [],
+  "jp": "たまてのおに{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003998"
+ },
+ {
+  "id": "BTLMOD_0039A0",
+  "ptr": [],
+  "jp": "玉手の鬼{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039A0"
+ },
+ {
+  "id": "BTLMOD_0039AC",
+  "ptr": [],
+  "jp": "しにけ゛しょう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039AC"
+ },
+ {
+  "id": "BTLMOD_0039B4",
+  "ptr": [],
+  "jp": "死に化粧{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039B4"
+ },
+ {
+  "id": "BTLMOD_0039C0",
+  "ptr": [],
+  "jp": "し゛ょうと゛のひ゛わ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039C0"
+ },
+ {
+  "id": "BTLMOD_0039CC",
+  "ptr": [],
+  "jp": "浄土の琵琶{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039CC"
+ },
+ {
+  "id": "BTLMOD_0039D8",
+  "ptr": [],
+  "jp": "いぬし゛もの{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039D8"
+ },
+ {
+  "id": "BTLMOD_0039E0",
+  "ptr": [],
+  "jp": "犬じもの{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039E0"
+ },
+ {
+  "id": "BTLMOD_0039EC",
+  "ptr": [],
+  "jp": "めいと゛みやけ゛{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039EC"
+ },
+ {
+  "id": "BTLMOD_0039F8",
+  "ptr": [],
+  "jp": "冥土みやげ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039F8"
+ }
+]

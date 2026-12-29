@@ -1,0 +1,11875 @@
+[
+ {
+  "id": "GOZEN_000004",
+  "ptr": [
+   "h370C+3710"
+  ],
+  "jp": "malloc BTL_CHAR %d byte{lf}{end}",
+  "max": 24,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000020",
+  "ptr": [
+   "h3C24+3C2C"
+  ],
+  "jp": "先手を 取った！{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000030",
+  "ptr": [
+   "h3C38+3C3C"
+  ],
+  "jp": "背後から 敵襲∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000040",
+  "ptr": [
+   "h3DE0+3DE4"
+  ],
+  "jp": "{lf}%sが行動した(%d){end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000054",
+  "ptr": [
+   "h4128+413C"
+  ],
+  "jp": "M %04x{lf}p {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000060",
+  "ptr": [],
+  "jp": "%04x:%2d {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00006C",
+  "ptr": [
+   "h41B4+41D0"
+  ],
+  "jp": "{clear}Ｅ　{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000070",
+  "ptr": [
+   "h4208+4218"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000074",
+  "ptr": [
+   "h445C+4460"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000078",
+  "ptr": [
+   "p4E244"
+  ],
+  "jp": "{x:2A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00007C",
+  "ptr": [
+   "p4E240"
+  ],
+  "jp": "{x:1C}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000080",
+  "ptr": [
+   "p4E23C"
+  ],
+  "jp": "{x:0E}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000084",
+  "ptr": [
+   "p4E238"
+  ],
+  "jp": "{x:00}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000088",
+  "ptr": [
+   "h4700+4704"
+  ],
+  "jp": "{y:00}{c14}{c14}③ {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000094",
+  "ptr": [
+   "h471C+4720"
+  ],
+  "jp": "{y:10}{c14}{c14}② {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0000A0",
+  "ptr": [],
+  "jp": "{y:20}{c14}{c14}{c06}{c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0000A8",
+  "ptr": [
+   "h4894+48AC"
+  ],
+  "jp": "party num = %2d:(start %2d) (exp %5d):(kill %2d)(total DMG %4d)(行動 %2d回){lf}{end}",
+  "max": 76,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0000F8",
+  "ptr": [
+   "p4E274"
+  ],
+  "jp": "敵を一掃∥ 完全勝利∥{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000110",
+  "ptr": [
+   "p4E270"
+  ],
+  "jp": "敵の大将を 討ち取った∥{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000124",
+  "ptr": [
+   "p4E26C"
+  ],
+  "jp": "敵を蹴散らした∥{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000134",
+  "ptr": [
+   "p4E268"
+  ],
+  "jp": "無事に逃げ出した{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000144",
+  "ptr": [
+   "p4E264"
+  ],
+  "jp": "何とか逃げ延びた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000150",
+  "ptr": [
+   "p4E260"
+  ],
+  "jp": "敵全員逃げた{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00015C",
+  "ptr": [
+   "p4E25C"
+  ],
+  "jp": "謎{narrow}（継続中）{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000168",
+  "ptr": [
+   "p4E254",
+   "p4E258"
+  ],
+  "jp": "哀れ{name:80}一族{narrow}、{br}京{wide}へと敗走{sj}…{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000180",
+  "ptr": [
+   "h4E14+4E38"
+  ],
+  "jp": "{c14}{wait}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0001D0",
+  "ptr": [
+   "h5970+5974"
+  ],
+  "jp": "turn base %d{lf}{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0001E0",
+  "ptr": [
+   "h5A88+5A8C"
+  ],
+  "jp": "{lf}%dターン目{lf}{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0001F0",
+  "ptr": [
+   "h5BE0+5BE8"
+  ],
+  "jp": "turn_effect error{lf}{end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000204",
+  "ptr": [
+   "h5E60+5E64"
+  ],
+  "jp": "HUMAN %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000210",
+  "ptr": [
+   "h5E80+5E88"
+  ],
+  "jp": "パーティリーダー発見{lf}{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000228",
+  "ptr": [
+   "h5F64+5F6C",
+   "h610C+6114"
+  ],
+  "jp": "先頭のキャラをリーダーにします。{lf}{end}",
+  "max": 33,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00024C",
+  "ptr": [
+   "p5038C",
+   "p517E0"
+  ],
+  "jp": "封印{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000254",
+  "ptr": [
+   "p50360",
+   "p517B4"
+  ],
+  "jp": "混乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00025C",
+  "ptr": [
+   "p50334",
+   "p51788"
+  ],
+  "jp": "眠り{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000264",
+  "ptr": [
+   "p50308",
+   "p5175C"
+  ],
+  "jp": "毒{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000268",
+  "ptr": [
+   "p502DC",
+   "p51730"
+  ],
+  "jp": "試作２０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000270",
+  "ptr": [
+   "p502B0",
+   "p51704"
+  ],
+  "jp": "変身後{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000278",
+  "ptr": [
+   "p50284",
+   "p516D8"
+  ],
+  "jp": "試作１８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000280",
+  "ptr": [
+   "p50258",
+   "p516AC"
+  ],
+  "jp": "試作１７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000288",
+  "ptr": [
+   "p5022C",
+   "p51680"
+  ],
+  "jp": "試作１６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000290",
+  "ptr": [
+   "p50200",
+   "p51654"
+  ],
+  "jp": "試作１５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000298",
+  "ptr": [
+   "p501D4",
+   "p51628"
+  ],
+  "jp": "試作１４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002A0",
+  "ptr": [
+   "p501A8",
+   "p515FC"
+  ],
+  "jp": "試作１３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002A8",
+  "ptr": [
+   "p5017C",
+   "p515D0"
+  ],
+  "jp": "試作１２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002B0",
+  "ptr": [
+   "p50150",
+   "p515A4"
+  ],
+  "jp": "試作１１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002B8",
+  "ptr": [
+   "p50124",
+   "p51578"
+  ],
+  "jp": "試作１０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002C0",
+  "ptr": [
+   "p500F8",
+   "p5154C"
+  ],
+  "jp": "試作０９{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002C8",
+  "ptr": [
+   "p500CC",
+   "p51520"
+  ],
+  "jp": "試作０８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002D0",
+  "ptr": [
+   "p500A0",
+   "p514F4"
+  ],
+  "jp": "試作０７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002D8",
+  "ptr": [
+   "p50074",
+   "p514C8"
+  ],
+  "jp": "試作０６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002E0",
+  "ptr": [
+   "p50048",
+   "p5149C"
+  ],
+  "jp": "試作０５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002E8",
+  "ptr": [
+   "p5001C",
+   "p51470"
+  ],
+  "jp": "試作０４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002F0",
+  "ptr": [
+   "p4FFF0",
+   "p51444"
+  ],
+  "jp": "試作０３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0002F8",
+  "ptr": [
+   "p4FFC4",
+   "p51418"
+  ],
+  "jp": "試作０２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000300",
+  "ptr": [
+   "p4FF98",
+   "p513EC"
+  ],
+  "jp": "試作０１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000308",
+  "ptr": [
+   "p4FF6C",
+   "p513C0"
+  ],
+  "jp": "分裂屋{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000310",
+  "ptr": [
+   "p4FF14",
+   "p51368"
+  ],
+  "jp": "土鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000318",
+  "ptr": [
+   "p4FEE8",
+   "p4FF40",
+   "p5133C",
+   "p51394"
+  ],
+  "jp": "風鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000320",
+  "ptr": [
+   "p4FEBC",
+   "p51310"
+  ],
+  "jp": "水鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000328",
+  "ptr": [
+   "p4FE90",
+   "p512E4"
+  ],
+  "jp": "火鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000330",
+  "ptr": [
+   "p4FE64",
+   "p512B8"
+  ],
+  "jp": "経験値{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000338",
+  "ptr": [
+   "p4FE38",
+   "p5128C"
+  ],
+  "jp": "かたいコウレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000348",
+  "ptr": [
+   "p4FE0C",
+   "p51260"
+  ],
+  "jp": "かたいゼンレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000358",
+  "ptr": [
+   "p4FDE0",
+   "p51234"
+  ],
+  "jp": "かたいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000364",
+  "ptr": [
+   "p4FDB8",
+   "p4FDE4",
+   "p4FE10",
+   "p4FE3C",
+   "p4FE68",
+   "p4FE94",
+   "p4FEC0",
+   "p4FEEC",
+   "p4FF18",
+   "p4FF44",
+   "p4FF70",
+   "p4FF9C",
+   "p4FFC8",
+   "p4FFF4",
+   "p50020",
+   "p5004C",
+   "p50078",
+   "p500A4",
+   "p500D0",
+   "p500FC",
+   "p50128",
+   "p50154",
+   "p50180",
+   "p501AC",
+   "p501D8",
+   "p50204",
+   "p50230",
+   "p5025C",
+   "p50288",
+   "p502B4",
+   "p502E0",
+   "p5030C",
+   "p50338",
+   "p50364",
+   "p50390",
+   "p5120C",
+   "p51238",
+   "p51264",
+   "p51290",
+   "p512BC",
+   "p512E8",
+   "p51314",
+   "p51340",
+   "p5136C",
+   "p51398",
+   "p513C4",
+   "p513F0",
+   "p5141C",
+   "p51448",
+   "p51474",
+   "p514A0",
+   "p514CC",
+   "p514F8",
+   "p51524",
+   "p51550",
+   "p5157C",
+   "p515A8",
+   "p515D4",
+   "p51600",
+   "p5162C",
+   "p51658",
+   "p51684",
+   "p516B0",
+   "p516DC",
+   "p51708",
+   "p51734",
+   "p51760",
+   "p5178C",
+   "p517B8",
+   "p517E4"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000368",
+  "ptr": [
+   "p4FDB4",
+   "p51208"
+  ],
+  "jp": "よわいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000374",
+  "ptr": [
+   "p4FD8C",
+   "p511E0"
+  ],
+  "jp": "さんす゛のわたし{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000380",
+  "ptr": [
+   "p4FD88",
+   "p511DC"
+  ],
+  "jp": "三途の渡し{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00038C",
+  "ptr": [
+   "p4FD60",
+   "p511B4"
+  ],
+  "jp": "た゛つえは゛あ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000394",
+  "ptr": [
+   "p4FD5C",
+   "p511B0"
+  ],
+  "jp": "脱衣婆{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00039C",
+  "ptr": [
+   "p4FD34",
+   "p51188"
+  ],
+  "jp": "ふつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003A4",
+  "ptr": [
+   "p4FD30",
+   "p51184"
+  ],
+  "jp": "二ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003AC",
+  "ptr": [
+   "p4FD08",
+   "p5115C"
+  ],
+  "jp": "みつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003B4",
+  "ptr": [
+   "p4FD04",
+   "p51158"
+  ],
+  "jp": "三ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003BC",
+  "ptr": [
+   "p4FCDC",
+   "p51130"
+  ],
+  "jp": "いつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003C4",
+  "ptr": [
+   "p4FCD8",
+   "p5112C"
+  ],
+  "jp": "五ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003CC",
+  "ptr": [
+   "p4FCB0",
+   "p51104"
+  ],
+  "jp": "むつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003D4",
+  "ptr": [
+   "p4FCAC",
+   "p51100"
+  ],
+  "jp": "六ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003DC",
+  "ptr": [
+   "p4FC84",
+   "p510D8"
+  ],
+  "jp": "ひつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003E4",
+  "ptr": [
+   "p4FC80",
+   "p510D4"
+  ],
+  "jp": "一ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003EC",
+  "ptr": [
+   "p4FC58",
+   "p510AC"
+  ],
+  "jp": "ななつか゛み{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003F4",
+  "ptr": [
+   "p4FC54",
+   "p510A8"
+  ],
+  "jp": "七ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0003FC",
+  "ptr": [
+   "p4FC2C",
+   "p51080"
+  ],
+  "jp": "よつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000404",
+  "ptr": [
+   "p4FC28",
+   "p5107C"
+  ],
+  "jp": "四ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00040C",
+  "ptr": [
+   "p4FC00",
+   "p51054"
+  ],
+  "jp": "あしゅら{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000414",
+  "ptr": [
+   "p4FBFC",
+   "p51050"
+  ],
+  "jp": "阿朱羅{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00041C",
+  "ptr": [
+   "p4FBD4",
+   "p51028"
+  ],
+  "jp": "やつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000424",
+  "ptr": [
+   "p4FBD0",
+   "p51024"
+  ],
+  "jp": "八ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00042C",
+  "ptr": [
+   "p4FB7C",
+   "p4FBA8",
+   "p50FD0",
+   "p50FFC"
+  ],
+  "jp": "しゅてんと゛うし゛{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000438",
+  "ptr": [
+   "p4FB78",
+   "p4FBA4",
+   "p50FCC",
+   "p50FF8"
+  ],
+  "jp": "朱点童子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000444",
+  "ptr": [
+   "p4FB50",
+   "p50FA4"
+  ],
+  "jp": "らいて゛んこ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000450",
+  "ptr": [
+   "p4FB4C",
+   "p50FA0"
+  ],
+  "jp": "雷電五郎{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00045C",
+  "ptr": [
+   "p4FB24",
+   "p50F78"
+  ],
+  "jp": "たちかせ゛こ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000468",
+  "ptr": [
+   "p4FB20",
+   "p50F74"
+  ],
+  "jp": "太刀風五郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000474",
+  "ptr": [
+   "p4FAF8",
+   "p50F4C"
+  ],
+  "jp": "おおえのすてまるみき゛{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000480",
+  "ptr": [
+   "p4FAF4",
+   "p50F48"
+  ],
+  "jp": "大江ノ捨丸右{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000490",
+  "ptr": [
+   "p4FACC",
+   "p50F20"
+  ],
+  "jp": "おおえのすてまるひた゛り{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0004A0",
+  "ptr": [
+   "p4FAC8",
+   "p50F1C"
+  ],
+  "jp": "大江ノ捨丸左{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0004B0",
+  "ptr": [
+   "p4FAA0",
+   "p50EF4"
+  ],
+  "jp": "おおえのすてまるなか{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0004BC",
+  "ptr": [
+   "p4FA9C",
+   "p50EF0"
+  ],
+  "jp": "大江ノ捨丸中{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0004CC",
+  "ptr": [
+   "p4FA74",
+   "p50EC8"
+  ],
+  "jp": "あかねこおなつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0004D4",
+  "ptr": [
+   "p4FA70",
+   "p50EC4"
+  ],
+  "jp": "赤猫お夏{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0004E0",
+  "ptr": [
+   "p4FA48",
+   "p50E9C"
+  ],
+  "jp": "あか゛らしんのう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0004EC",
+  "ptr": [
+   "p4FA44",
+   "p50E98"
+  ],
+  "jp": "崇良親王{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0004F8",
+  "ptr": [
+   "p4FA1C",
+   "p50E70"
+  ],
+  "jp": "こおりのおうし゛{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000504",
+  "ptr": [
+   "p4FA18",
+   "p50E6C"
+  ],
+  "jp": "氷ノ皇子{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000510",
+  "ptr": [
+   "p4F9C4",
+   "p4F9F0",
+   "p50E18",
+   "p50E44"
+  ],
+  "jp": "かたはのおこ゛う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00051C",
+  "ptr": [
+   "p4F9C0",
+   "p4F9EC",
+   "p50E14",
+   "p50E40"
+  ],
+  "jp": "片羽ノお業{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000528",
+  "ptr": [
+   "p4F998",
+   "p50DEC"
+  ],
+  "jp": "くひ゛つりおこん{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000534",
+  "ptr": [
+   "p4F994",
+   "p50DE8"
+  ],
+  "jp": "九尾吊りお紺{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000544",
+  "ptr": [
+   "p4F96C",
+   "p50DC0"
+  ],
+  "jp": "おおた゛こ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00054C",
+  "ptr": [
+   "p4F968",
+   "p50DBC"
+  ],
+  "jp": "大八手{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000554",
+  "ptr": [
+   "p4F940",
+   "p50D94"
+  ],
+  "jp": "おおむかて゛{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00055C",
+  "ptr": [
+   "p4F93C",
+   "p50D90"
+  ],
+  "jp": "大百足{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000564",
+  "ptr": [
+   "p4F914",
+   "p50D68"
+  ],
+  "jp": "あか゛らふういんそ゛う{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000570",
+  "ptr": [
+   "p4F910",
+   "p50D64"
+  ],
+  "jp": "アガラ封印像{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000580",
+  "ptr": [
+   "p4F8E8",
+   "p50D3C"
+  ],
+  "jp": "さんしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00058C",
+  "ptr": [
+   "p4F8E4",
+   "p50D38"
+  ],
+  "jp": "参式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000598",
+  "ptr": [
+   "p4F8BC",
+   "p50D10"
+  ],
+  "jp": "にしきと゛く゛うき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0005A4",
+  "ptr": [
+   "p4F8B8",
+   "p50D0C"
+  ],
+  "jp": "弐式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0005B0",
+  "ptr": [
+   "p4F890",
+   "p50CE4"
+  ],
+  "jp": "いちしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0005BC",
+  "ptr": [
+   "p4F88C",
+   "p50CE0"
+  ],
+  "jp": "壱式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0005C8",
+  "ptr": [
+   "p4F864",
+   "p50CB8"
+  ],
+  "jp": "せ゛ろしきと゛く゛うき{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0005D4",
+  "ptr": [
+   "p4F860",
+   "p50CB4"
+  ],
+  "jp": "零式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0005E0",
+  "ptr": [
+   "p4F838",
+   "p50C8C"
+  ],
+  "jp": "なるか゛みこたろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0005EC",
+  "ptr": [
+   "p4F834",
+   "p50C88"
+  ],
+  "jp": "鳴神小太郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0005F8",
+  "ptr": [
+   "p4F7E0",
+   "p4F80C",
+   "p50C34",
+   "p50C60"
+  ],
+  "jp": "ひた゛りかいな{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000600",
+  "ptr": [
+   "p4F7DC",
+   "p4F808",
+   "p50C30",
+   "p50C5C"
+  ],
+  "jp": "左カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00060C",
+  "ptr": [
+   "p4F788",
+   "p4F7B4",
+   "p50BDC",
+   "p50C08"
+  ],
+  "jp": "みき゛かいな{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000614",
+  "ptr": [
+   "p4F784",
+   "p4F7B0",
+   "p50BD8",
+   "p50C04"
+  ],
+  "jp": "右カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000620",
+  "ptr": [
+   "p4F75C",
+   "p50BB0"
+  ],
+  "jp": "うらみあし{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000628",
+  "ptr": [
+   "p4F758",
+   "p50BAC"
+  ],
+  "jp": "恨み足{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000630",
+  "ptr": [
+   "p4F730",
+   "p50B84"
+  ],
+  "jp": "つるか゛のまなひめ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00063C",
+  "ptr": [
+   "p4F72C",
+   "p50B80"
+  ],
+  "jp": "敦賀ノ真名姫{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00064C",
+  "ptr": [
+   "p4F704",
+   "p50B58"
+  ],
+  "jp": "いなりのこし゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000658",
+  "ptr": [
+   "p4F700",
+   "p50B54"
+  ],
+  "jp": "稲荷ノ狐次郎{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000668",
+  "ptr": [
+   "p4F6D8",
+   "p50B2C"
+  ],
+  "jp": "しちてんさいはっき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000674",
+  "ptr": [
+   "p4F6D4",
+   "p50B28"
+  ],
+  "jp": "七天斎八起{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000680",
+  "ptr": [
+   "p4F6AC",
+   "p50B00"
+  ],
+  "jp": "かんきのまいＤ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000688",
+  "ptr": [
+   "p4F6A8",
+   "p50AFC"
+  ],
+  "jp": "歓喜の舞D{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000694",
+  "ptr": [
+   "p4F680",
+   "p50AD4"
+  ],
+  "jp": "かんきのまいＣ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00069C",
+  "ptr": [
+   "p4F67C",
+   "p50AD0"
+  ],
+  "jp": "歓喜の舞C{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006A8",
+  "ptr": [
+   "p4F654",
+   "p50AA8"
+  ],
+  "jp": "かんきのまいＢ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006B0",
+  "ptr": [
+   "p4F650",
+   "p50AA4"
+  ],
+  "jp": "歓喜の舞B{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006BC",
+  "ptr": [
+   "p4F628",
+   "p50A7C"
+  ],
+  "jp": "かんきのまいＡ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006C4",
+  "ptr": [
+   "p4F624",
+   "p50A78"
+  ],
+  "jp": "歓喜の舞A{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006D0",
+  "ptr": [
+   "p4F5FC",
+   "p503BC",
+   "p50A50",
+   "p51810"
+  ],
+  "jp": "いしさ゛るて゛んえもん{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006DC",
+  "ptr": [
+   "p4F5F8",
+   "p503B8",
+   "p50A4C",
+   "p5180C"
+  ],
+  "jp": "石猿田衛門{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006E8",
+  "ptr": [
+   "p4F5D0",
+   "p50A24"
+  ],
+  "jp": "ふとりにおう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006F0",
+  "ptr": [
+   "p4F5CC",
+   "p50A20"
+  ],
+  "jp": "太り仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0006FC",
+  "ptr": [
+   "p4F5A4",
+   "p509F8"
+  ],
+  "jp": "やせにおう{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000704",
+  "ptr": [
+   "p4F5A0",
+   "p509F4"
+  ],
+  "jp": "痩せ仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000710",
+  "ptr": [
+   "p4F578",
+   "p509CC"
+  ],
+  "jp": "なそ゛{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000714",
+  "ptr": [
+   "p4F574",
+   "p509C8"
+  ],
+  "jp": "謎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000718",
+  "ptr": [
+   "h77A8+77B0"
+  ],
+  "jp": "BS%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000720",
+  "ptr": [
+   "h7818+781C"
+  ],
+  "jp": "%c{end}",
+  "max": 2,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000724",
+  "ptr": [
+   "h77E8+77EC"
+  ],
+  "jp": "BM%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00072C",
+  "ptr": [
+   "h7C00+7C04"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000730",
+  "ptr": [
+   "h7C78+7C8C"
+  ],
+  "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00075C",
+  "ptr": [
+   "h7C90+7C98",
+   "h7CB8+7CC0"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000760",
+  "ptr": [
+   "h7C9C+7CA0",
+   "h7CD0+7CD4"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00077C",
+  "ptr": [
+   "h82AC+82B0"
+  ],
+  "jp": "{color:0D}{c06}道具{br}{c06}装備{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00078C",
+  "ptr": [
+   "h84E0+84EC"
+  ],
+  "jp": "{lf}cur win %p;choose %p{lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0007A4",
+  "ptr": [
+   "h875C+8760"
+  ],
+  "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0007E0",
+  "ptr": [
+   "p5184C"
+  ],
+  "jp": "装飾品{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0007E8",
+  "ptr": [
+   "p51848"
+  ],
+  "jp": "頭部防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0007F4",
+  "ptr": [
+   "p51844"
+  ],
+  "jp": "胴体防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000800",
+  "ptr": [
+   "p51840"
+  ],
+  "jp": "武器{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000808",
+  "ptr": [
+   "h87D8+87DC"
+  ],
+  "jp": "{c14}は {c14}を{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000810",
+  "ptr": [
+   "h8804+880C"
+  ],
+  "jp": "解除した{wait}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000818",
+  "ptr": [
+   "h8820+8824"
+  ],
+  "jp": "『{c14}』に変更{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000824",
+  "ptr": [
+   "h887C+88B4",
+   "h8930+8934"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000828",
+  "ptr": [
+   "h88E0+88E4"
+  ],
+  "jp": " {c14} {x:18}{narrow}（{c14}）{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000834",
+  "ptr": [
+   "h88FC+8900"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000838",
+  "ptr": [
+   "h8970+8974"
+  ],
+  "jp": "{x:08}{c06}  {c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000840",
+  "ptr": [
+   "h89A4+89A8"
+  ],
+  "jp": "{x:28}{c06}  {c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000898",
+  "ptr": [
+   "h8C7C+8C80"
+  ],
+  "jp": "{c06}自動{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008A0",
+  "ptr": [
+   "h8D28+8D2C"
+  ],
+  "jp": "{c06}全体{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008A8",
+  "ptr": [
+   "h8E04+8E08"
+  ],
+  "jp": "{c06}敵全体{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008B0",
+  "ptr": [
+   "h8EE0+8EE4"
+  ],
+  "jp": "{c06}敵前列{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008B8",
+  "ptr": [
+   "h9034+903C",
+   "h93BC+93C4",
+   "h9500+9508",
+   "h964C+9654",
+   "h97A0+97A8",
+   "h9938+993C"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008BC",
+  "ptr": [
+   "h907C+9084"
+  ],
+  "jp": "{c06}敵前列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008C8",
+  "ptr": [
+   "h9088+9090"
+  ],
+  "jp": "{c06}敵後列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008D4",
+  "ptr": [],
+  "jp": "{c06}謎{br}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008DC",
+  "ptr": [
+   "h919C+91A0"
+  ],
+  "jp": "{c06}味方全体{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0008E8",
+  "ptr": [
+   "h9284+92A0",
+   "h93D4+93EC",
+   "h9518+9530",
+   "h9664+967C",
+   "h97B8+97D0",
+   "h995C+9974"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00090C",
+  "ptr": [
+   "hA0C8+A0D0"
+  ],
+  "jp": "{clear}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000910",
+  "ptr": [
+   "hA110+A120"
+  ],
+  "jp": "②{narrow}　{c13:03}／{c13:03}{color:0F}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00091C",
+  "ptr": [
+   "hA134+A13C"
+  ],
+  "jp": "③{narrow}　{c14}{c13:03}／{c13:03}{color:0F}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00092C",
+  "ptr": [
+   "hA170+A178"
+  ],
+  "jp": "{color:05}毒{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000934",
+  "ptr": [
+   "hA188+A190"
+  ],
+  "jp": "{color:0B}眠{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00093C",
+  "ptr": [
+   "hA1A0+A1A8"
+  ],
+  "jp": "{color:07}乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000944",
+  "ptr": [
+   "hA1B8+A1C0"
+  ],
+  "jp": "{color:0F}封{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00094C",
+  "ptr": [
+   "hA1D0+A1D8"
+  ],
+  "jp": "{color:0A}影{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000954",
+  "ptr": [
+   "hA214+A218"
+  ],
+  "jp": "{narrow}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000958",
+  "ptr": [
+   "hA248+A258"
+  ],
+  "jp": "{br}②{narrow}　{c13:05}／{c13:05}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000964",
+  "ptr": [
+   "hA26C+A270"
+  ],
+  "jp": "{br}③{narrow}　{c14}{c13:05}／{c13:05}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000970",
+  "ptr": [
+   "hACE4+ACE8"
+  ],
+  "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000990",
+  "ptr": [
+   "hADCC+ADD0"
+  ],
+  "jp": "{clear}{color:0D}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000994",
+  "ptr": [
+   "hAE1C+AE20"
+  ],
+  "jp": "{x:08}{c06}  {c14}{c14}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00099C",
+  "ptr": [
+   "hAE5C+AE60"
+  ],
+  "jp": "{x:28}{c06}  {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009A8",
+  "ptr": [
+   "hAF00+AF3C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009AC",
+  "ptr": [
+   "hAF74+AF78"
+  ],
+  "jp": "{c14}{narrow}（{c14}）{br}{wide}{hira}{c14}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009B8",
+  "ptr": [
+   "hB168+B16C"
+  ],
+  "jp": "{c14}は術を修得していない{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009C8",
+  "ptr": [
+   "hB434+B43C"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009CC",
+  "ptr": [
+   "hB458+B45C"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009D0",
+  "ptr": [
+   "hB480+B488"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009D4",
+  "ptr": [
+   "p51880"
+  ],
+  "jp": "{color:0B}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009D8",
+  "ptr": [
+   "p5187C"
+  ],
+  "jp": "{color:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009DC",
+  "ptr": [
+   "p51878"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009E0",
+  "ptr": [
+   "p51874"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009E4",
+  "ptr": [
+   "hB5AC+B5B0"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009E8",
+  "ptr": [
+   "hB604+B608"
+  ],
+  "jp": " {c14}{narrow}（{c14}）{x:30}②{narrow}{c13:03}／{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0009F8",
+  "ptr": [
+   "hB624+B62C"
+  ],
+  "jp": "{x:30}②{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A00",
+  "ptr": [
+   "hB638+B644"
+  ],
+  "jp": "{x:3C}{narrow}{c13:03}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A08",
+  "ptr": [
+   "hB668+B674"
+  ],
+  "jp": "{br}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A0C",
+  "ptr": [
+   "hB760+B764"
+  ],
+  "jp": "{color:0D}{c06}単独{br}{c06}併せ{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A1C",
+  "ptr": [
+   "hB888+B890"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態  {end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A2C",
+  "ptr": [
+   "hB894+B898"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態{x:28}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A3C",
+  "ptr": [
+   "hB8B4+B8BC",
+   "hBCC4+BCCC"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A40",
+  "ptr": [
+   "hB8C0+B8C4",
+   "hBCD0+BCD4"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A44",
+  "ptr": [
+   "hB8C8+B8D0"
+  ],
+  "jp": "{c14}{c15:02}陣形{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A4C",
+  "ptr": [
+   "hB8E4+B8EC"
+  ],
+  "jp": "{y:10}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A54",
+  "ptr": [
+   "hB904+B90C"
+  ],
+  "jp": "{y:10}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A5C",
+  "ptr": [
+   "hB920+B928"
+  ],
+  "jp": "{y:20}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A64",
+  "ptr": [
+   "hB93C+B944"
+  ],
+  "jp": "{y:20}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000A6C",
+  "ptr": [
+   "hB984+B98C"
+  ],
+  "jp": "{y:00}{x:28}{c15:06}{c14}当主{kata}ノ指輪{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000AA0",
+  "ptr": [
+   "hBCA4+BCC0"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000AA4",
+  "ptr": [
+   "hBD90+BD94"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000AA8",
+  "ptr": [
+   "hBDD0+BDD8"
+  ],
+  "jp": "現在の状態を 詳しく確認{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000ABC",
+  "ptr": [
+   "hBDDC+BDE4"
+  ],
+  "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000AD8",
+  "ptr": [
+   "hBE60+BE6C"
+  ],
+  "jp": "{c14}{br}{x:28}健康度{narrow}{c13:02}{wide}～{narrow}{c13:02}／{c13:03}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000AF0",
+  "ptr": [
+   "hBEBC+BEC0"
+  ],
+  "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000B28",
+  "ptr": [
+   "hC054+C05C"
+  ],
+  "jp": "{color:0D}{c06}後列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000B38",
+  "ptr": [
+   "hC060+C064"
+  ],
+  "jp": "{color:0D}{c06}前列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000B48",
+  "ptr": [
+   "hC11C+C124"
+  ],
+  "jp": "{c06}勝ち{br}{c06}{narrow}ＨＰ１{br}{c06}負{wide}け{br}{c06}親神{br}{c06}復活{br}{c06}{kata}パス{br}{c06}逃{hira}げ{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000BC4",
+  "ptr": [],
+  "jp": "{lf}ここでは処理出来ない{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000BDC",
+  "ptr": [
+   "hF984+F998"
+  ],
+  "jp": "地形効果　（火　%d）（土　%d）（風　%d）（水　%d）{clear}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C04",
+  "ptr": [
+   "p51F74"
+  ],
+  "jp": "{c14}の 攻撃力を増加{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C14",
+  "ptr": [
+   "p51F70"
+  ],
+  "jp": "{c14}を 行動不能に{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C24",
+  "ptr": [
+   "p51F6C"
+  ],
+  "jp": "{c14}に 体力の半分を移譲{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C38",
+  "ptr": [
+   "p51F68"
+  ],
+  "jp": "{c14}に 強風{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C40",
+  "ptr": [
+   "p51F64"
+  ],
+  "jp": "{c14}に ３連発{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C4C",
+  "ptr": [
+   "p51F60"
+  ],
+  "jp": "{c14}に 必殺の蹴り{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C58",
+  "ptr": [
+   "p51F5C"
+  ],
+  "jp": "{c14}に 捨て身の一撃{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C68",
+  "ptr": [
+   "p51F58"
+  ],
+  "jp": "“気”を溜めて 攻守の力を増加{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C80",
+  "ptr": [
+   "p51F54"
+  ],
+  "jp": "自陣への攻撃を 無効に{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000C94",
+  "ptr": [
+   "p51F50"
+  ],
+  "jp": "{c14}に 特攻の一撃{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000CA4",
+  "ptr": [
+   "p51F4C"
+  ],
+  "jp": "自分への攻撃を 無効に{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000CB8",
+  "ptr": [
+   "p51F48"
+  ],
+  "jp": "敵陣に走る 強烈な閃光{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000CCC",
+  "ptr": [
+   "p51F44"
+  ],
+  "jp": "{c14}に“気”を放つ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000CD8",
+  "ptr": [
+   "p51F40"
+  ],
+  "jp": "{c14}に 続けて発砲{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000CE4",
+  "ptr": [
+   "p51F3C"
+  ],
+  "jp": "{c14}に 水を噴射{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000CF0",
+  "ptr": [
+   "p51F38"
+  ],
+  "jp": "{c14}に 火炎放射{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000CFC",
+  "ptr": [
+   "p51F34"
+  ],
+  "jp": "{c14}に 混乱{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D0C",
+  "ptr": [
+   "p51F30"
+  ],
+  "jp": "{c14}に 気絶{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D1C",
+  "ptr": [
+   "p51F2C"
+  ],
+  "jp": "{c14}を 完全粉砕{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D28",
+  "ptr": [
+   "p51F28"
+  ],
+  "jp": "{c14}に 地震で大{kata}ダメージ{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D38",
+  "ptr": [
+   "p51F24"
+  ],
+  "jp": "{c14}に {kata}ダメージ反射{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D48",
+  "ptr": [
+   "p51F20"
+  ],
+  "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D60",
+  "ptr": [
+   "p51F1C"
+  ],
+  "jp": "衝撃波が 敵陣を襲う{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D74",
+  "ptr": [
+   "p51F18"
+  ],
+  "jp": "敵前列を 素早く２度なぎ払う{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D8C",
+  "ptr": [
+   "p51F14"
+  ],
+  "jp": "{c14}を 貫く一線の矢{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000D9C",
+  "ptr": [
+   "p51F10"
+  ],
+  "jp": "敵陣に 燃え拡がる炎{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000DAC",
+  "ptr": [
+   "p51F0C"
+  ],
+  "jp": "{c14}に ３連の矢{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000DB8",
+  "ptr": [
+   "p51F08"
+  ],
+  "jp": "敵陣に降り注ぐ 無数の矢{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000DCC",
+  "ptr": [
+   "p51F04"
+  ],
+  "jp": "{c14}に {kata}ダメージ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000DD8",
+  "ptr": [
+   "p51F00"
+  ],
+  "jp": "{c14}を 切り裂く風{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000DE4",
+  "ptr": [
+   "p51EFC"
+  ],
+  "jp": "{c14}に 大{kata}ダメージ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000DF0",
+  "ptr": [
+   "p51EF8"
+  ],
+  "jp": "{c14}に 即座に報復{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000E00",
+  "ptr": [
+   "hFEA4+FEA8"
+  ],
+  "jp": "{clear}奥義「{c14}何もしない」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000E10",
+  "ptr": [
+   "h10070+10074"
+  ],
+  "jp": "{clear}{c14}の奥義「{c14}」{br}{c14}∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000E20",
+  "ptr": [
+   "h100E8+100F8"
+  ],
+  "jp": "{clear}奥義「{c14}制作中」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_000E94",
+  "ptr": [
+   "h10A58+10A5C"
+  ],
+  "jp": "{clear}{c14}は、未定義処理をした{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00107C",
+  "ptr": [
+   "h10B9C+10BA4"
+  ],
+  "jp": "{clear}そして、{c14}に{br}貫通した{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00108C",
+  "ptr": [
+   "h10DA8+10DB0"
+  ],
+  "jp": "は 骨片を吐いた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001098",
+  "ptr": [
+   "h10DB4+10DBC"
+  ],
+  "jp": "の {kata}カマイタチ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010A4",
+  "ptr": [
+   "h10DC0+10DC8"
+  ],
+  "jp": "の 鋭い爪{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010AC",
+  "ptr": [
+   "h10DCC+10DD4"
+  ],
+  "jp": "の 矛が一閃{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010B8",
+  "ptr": [
+   "h10E5C+10E60"
+  ],
+  "jp": "の 攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010C0",
+  "ptr": [
+   "h10DD8+10DE0"
+  ],
+  "jp": "の 連続攻撃{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010CC",
+  "ptr": [
+   "h10DE4+10DEC"
+  ],
+  "jp": "の 扇が舞う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010D8",
+  "ptr": [
+   "h10DF0+10DF8"
+  ],
+  "jp": "の 引っ掻き{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010E4",
+  "ptr": [
+   "h10DFC+10E04"
+  ],
+  "jp": "の 剣がうなる{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010F0",
+  "ptr": [
+   "h10E08+10E10"
+  ],
+  "jp": "の 必殺の突き{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0010FC",
+  "ptr": [
+   "h10E14+10E1C"
+  ],
+  "jp": "、地獄の投げ輪{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001108",
+  "ptr": [
+   "h10E20+10E28"
+  ],
+  "jp": "の げんこつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001110",
+  "ptr": [
+   "h10E2C+10E34"
+  ],
+  "jp": "の 昇天蹴り{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00111C",
+  "ptr": [
+   "h10E38+10E40"
+  ],
+  "jp": "の 剣が踊る{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001128",
+  "ptr": [
+   "h10E44+10E4C"
+  ],
+  "jp": "の 爪が切り裂く{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001134",
+  "ptr": [
+   "h10E50+10E58"
+  ],
+  "jp": "の 狂った光{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001140",
+  "ptr": [
+   "h10E6C+10E70"
+  ],
+  "jp": "{clear}{c14}{c14}∥{br}{c14}{hira}に {kata}ダメージ∥{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001208",
+  "ptr": [
+   "h10EE4+10EEC"
+  ],
+  "jp": "敵前列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001210",
+  "ptr": [
+   "h10EF0+10EF8"
+  ],
+  "jp": "敵後列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001218",
+  "ptr": [
+   "h10EFC+10F04"
+  ],
+  "jp": "敵全員{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001220",
+  "ptr": [
+   "h10F08+10F10"
+  ],
+  "jp": "仲間前列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00122C",
+  "ptr": [
+   "h10F14+10F1C"
+  ],
+  "jp": "仲間後列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001238",
+  "ptr": [
+   "h10F20+10F28"
+  ],
+  "jp": "仲間全員{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001244",
+  "ptr": [
+   "h10F3C+10F44"
+  ],
+  "jp": "おかしな{kata}ターゲット{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001250",
+  "ptr": [
+   "h10F68+10F70"
+  ],
+  "jp": "自分{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001294",
+  "ptr": [
+   "h11688+11690"
+  ],
+  "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012A4",
+  "ptr": [
+   "h11694+11698"
+  ],
+  "jp": "{clear}{c14}は 前列に進み出た{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012B8",
+  "ptr": [
+   "p52010"
+  ],
+  "jp": "影縫い{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012C0",
+  "ptr": [
+   "p52008"
+  ],
+  "jp": "大逆転{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012C8",
+  "ptr": [
+   "p52000"
+  ],
+  "jp": "力溜め{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012D0",
+  "ptr": [
+   "p51FF8"
+  ],
+  "jp": "自爆{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012D8",
+  "ptr": [
+   "p51FF0"
+  ],
+  "jp": "持逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012E0",
+  "ptr": [
+   "p51FE8"
+  ],
+  "jp": "持逃中{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012E8",
+  "ptr": [
+   "p51FE0"
+  ],
+  "jp": "持逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012F0",
+  "ptr": [
+   "p51FD8"
+  ],
+  "jp": "盗逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0012F8",
+  "ptr": [
+   "p51FD0"
+  ],
+  "jp": "盗逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001300",
+  "ptr": [
+   "p51FC8"
+  ],
+  "jp": "背水の陣{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00130C",
+  "ptr": [
+   "p51FC0"
+  ],
+  "jp": "撤退命令{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001318",
+  "ptr": [
+   "p51FB8"
+  ],
+  "jp": "集中攻撃指示{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001328",
+  "ptr": [
+   "p51FB0"
+  ],
+  "jp": "合体{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001330",
+  "ptr": [
+   "p51FA8"
+  ],
+  "jp": "分裂{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001338",
+  "ptr": [
+   "p51FA0"
+  ],
+  "jp": "援軍別{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001340",
+  "ptr": [
+   "p51F98"
+  ],
+  "jp": "援軍大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001348",
+  "ptr": [
+   "p51F90"
+  ],
+  "jp": "援軍小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001350",
+  "ptr": [
+   "p51F88",
+   "p52018"
+  ],
+  "jp": "変身{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00135C",
+  "ptr": [
+   "h11AB8+11ABC"
+  ],
+  "jp": "{clear}{c14}は、未定義怪物処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0013C4",
+  "ptr": [
+   "h11B00+11B08"
+  ],
+  "jp": "{clear}{c14}は 笑っている{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0013D0",
+  "ptr": [
+   "h11B0C+11B10"
+  ],
+  "jp": "{clear}{c14}は 何もしない{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0013DC",
+  "ptr": [
+   "h11B44+11B48"
+  ],
+  "jp": "{c14}は 自爆∥{br}{c14}に {kata}ダメージ∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0013F4",
+  "ptr": [
+   "h11F94+11F98"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を盗んで逃げた！{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00140C",
+  "ptr": [
+   "h1229C+122A0"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を持ち逃げした！{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001424",
+  "ptr": [
+   "h122B8+122C0",
+   "h1238C+12394"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001428",
+  "ptr": [
+   "h12374+12378"
+  ],
+  "jp": "{c14}は{narrow}、{br}敵{wide}の宝全部を 持ち逃げした！{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001444",
+  "ptr": [
+   "h12480+12484"
+  ],
+  "jp": "{c14}は{br}集中攻撃作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001460",
+  "ptr": [
+   "h1254C+12550"
+  ],
+  "jp": "{c14}は{br}撤退命令作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00147C",
+  "ptr": [
+   "h125B8+125BC"
+  ],
+  "jp": "{c14}は{br}背水の陣作戦を 指示した{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001494",
+  "ptr": [
+   "h12698+1269C"
+  ],
+  "jp": "{c14}は{br}{c14}の 力を吸収∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0014A8",
+  "ptr": [
+   "h128D8+128DC"
+  ],
+  "jp": "{c14}は{narrow}、{br}{wide}２体に分裂∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0014BC",
+  "ptr": [
+   "h129A8+129AC"
+  ],
+  "jp": "{c14}の『大逆転』∥{br}前後列が 入れ換えられた∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0014E0",
+  "ptr": [
+   "h12AF4+12AF8"
+  ],
+  "jp": "{c14}の影縫い！{br}{c14}を 釘付けに∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0014F8",
+  "ptr": [
+   "h12B44+12B48"
+  ],
+  "jp": "{c14}は{br}力を 溜めはじめた∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00150C",
+  "ptr": [
+   "h12CA4+12CA8",
+   "h12E68+12E6C"
+  ],
+  "jp": "{c14}の『変身』∥{br}敵陣に {c14}が出現∥{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00152C",
+  "ptr": [
+   "h12F74+12F78",
+   "h13014+13018"
+  ],
+  "jp": "{c14}は 援軍を呼んだ∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00153C",
+  "ptr": [
+   "h13534+13538"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}始{wide}め∥{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001554",
+  "ptr": [
+   "h13610+13614"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001570",
+  "ptr": [
+   "h13828+1382C"
+  ],
+  "jp": "{clear}{c14}の術 『{c14}』∥{br}{wide}{c13:00}人併せて 効果{c13:00}倍∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001594",
+  "ptr": [
+   "h13D0C+13D18"
+  ],
+  "jp": "counter task(%p){lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0015A8",
+  "ptr": [
+   "h13F94+13F98"
+  ],
+  "jp": "{clear}%s反撃設定{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0015B4",
+  "ptr": [
+   "h14758+1475C"
+  ],
+  "jp": "{clear}{c14}は 退却出来ない！{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0015C8",
+  "ptr": [
+   "h1479C+147A0"
+  ],
+  "jp": "{clear}{c14}は 退却した{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0015D4",
+  "ptr": [
+   "h14800+14808"
+  ],
+  "jp": "逃げられない{wait}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0015E0",
+  "ptr": [
+   "h1481C+14820"
+  ],
+  "jp": "{c14}は 引波の御守を使った∥{br}仲間全員{narrow}、退却∥{wait}{end}",
+  "max": 37,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001608",
+  "ptr": [
+   "h14900+14904"
+  ],
+  "jp": "{clear}{c14}は 退却準備{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001618",
+  "ptr": [
+   "h14A6C+14A70"
+  ],
+  "jp": "{clear}{c14}は{c14}{c14}をかばった{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001624",
+  "ptr": [
+   "h14A88+14A90"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001628",
+  "ptr": [
+   "h14A94+14A98"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00162C",
+  "ptr": [
+   "h14D70+14D74"
+  ],
+  "jp": "{clear}しかし{c14}は、{br} {c14}に守られている{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001640",
+  "ptr": [
+   "h14DE8+14DEC"
+  ],
+  "jp": "{clear}{c14}は 守りに徹した{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001670",
+  "ptr": [
+   "h15930+15934"
+  ],
+  "jp": "{clear}{c14}の式神が、{c14}を襲う{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001680",
+  "ptr": [],
+  "jp": "{clear}{c14}は、未定義道具処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001778",
+  "ptr": [
+   "p52124"
+  ],
+  "jp": "母親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001780",
+  "ptr": [
+   "p52120"
+  ],
+  "jp": "父親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001788",
+  "ptr": [
+   "p5211C"
+  ],
+  "jp": "剣士４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001790",
+  "ptr": [
+   "p52118"
+  ],
+  "jp": "剣士３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001798",
+  "ptr": [
+   "p52114"
+  ],
+  "jp": "剣士２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017A0",
+  "ptr": [
+   "p52110"
+  ],
+  "jp": "阿倍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017A8",
+  "ptr": [
+   "p5210C"
+  ],
+  "jp": "踊り屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017B0",
+  "ptr": [
+   "p52108"
+  ],
+  "jp": "拳法家{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017B8",
+  "ptr": [
+   "p52104"
+  ],
+  "jp": "槍使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017C0",
+  "ptr": [
+   "p52100"
+  ],
+  "jp": "大筒士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017C8",
+  "ptr": [
+   "p520FC"
+  ],
+  "jp": "壊し屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017D0",
+  "ptr": [
+   "p520F8"
+  ],
+  "jp": "薙刀士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017D8",
+  "ptr": [
+   "p520F4"
+  ],
+  "jp": "弓使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017E0",
+  "ptr": [
+   "p520F0"
+  ],
+  "jp": "剣士{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017E8",
+  "ptr": [
+   "h15E80+15EA4"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017EC",
+  "ptr": [
+   "h15EB4+15EB8"
+  ],
+  "jp": "{x:04}{c14} {c14} {x:20}{c14} {x:28}{wide}{c14}{br}{end}",
+  "max": 15,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0017FC",
+  "ptr": [
+   "h15ED4+15EDC"
+  ],
+  "jp": "男{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001800",
+  "ptr": [
+   "h15EE0+15EE4"
+  ],
+  "jp": "女{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001804",
+  "ptr": [
+   "h15F08+15F10"
+  ],
+  "jp": "{y:18}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001808",
+  "ptr": [
+   "h15F18+15F30"
+  ],
+  "jp": " ③─ {narrow}{c13:03}／{c13:03}　②─　{narrow}{c13:03}／{c13:03}{br}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001824",
+  "ptr": [
+   "h15F50+15F54"
+  ],
+  "jp": " │┌ {narrow}{c13:07}　┬┤　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001838",
+  "ptr": [
+   "h15F9C+15FA0"
+  ],
+  "jp": " ┐┘ {narrow}{c13:07}　┴①　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00184C",
+  "ptr": [
+   "h15FCC+15FD0"
+  ],
+  "jp": " └├ {narrow}{c13:07}　┼━　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001860",
+  "ptr": [
+   "h15FE4+15FEC"
+  ],
+  "jp": "{y:60}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001864",
+  "ptr": [
+   "h15FF0+15FF8"
+  ],
+  "jp": "{x:0A}   {color:01}④{pop}   {color:07}⑤{pop}   {color:05}⑥{pop}   {color:03}⑦{pop}{br}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001888",
+  "ptr": [
+   "h1604C+16050"
+  ],
+  "jp": "{color:0F}{x:06}① {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0018A8",
+  "ptr": [
+   "h160A8+160B0"
+  ],
+  "jp": "{color:0F}{x:06}② {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0018C8",
+  "ptr": [
+   "h16110+16128"
+  ],
+  "jp": "{color:0F}{x:06}③ {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0018E8",
+  "ptr": [
+   "h1612C+16134"
+  ],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0018EC",
+  "ptr": [
+   "h1614C+16150"
+  ],
+  "jp": "{x:06}{c14}{x:1E}{c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0018F4",
+  "ptr": [
+   "h161EC+161F8"
+  ],
+  "jp": "%s %s{end}",
+  "max": 5,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001924",
+  "ptr": [
+   "h174FC+1750C"
+  ],
+  "jp": "mons HP = %d->%d{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001B74",
+  "ptr": [
+   "h1A64C+1A650"
+  ],
+  "jp": "データ番号未定義[%s]{end}",
+  "max": 20,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001B8C",
+  "ptr": [
+   "h1A73C+1A764"
+  ],
+  "jp": "dummy data free(%p){end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001BA0",
+  "ptr": [
+   "h1B56C+1B58C"
+  ],
+  "jp": "pos  =(%4x,%4x)projection=(%5x){lf}{end}",
+  "max": 32,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001BC4",
+  "ptr": [
+   "h1B590+1B5A8"
+  ],
+  "jp": "     =(%4x,%4x){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001BD8",
+  "ptr": [
+   "h1B5AC+1B5C8"
+  ],
+  "jp": "angle=(%4x,%4x,%4x){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001BF0",
+  "ptr": [
+   "h1B5CC+1B5E0"
+  ],
+  "jp": "scale=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001C00",
+  "ptr": [
+   "h1B5E8+1B5FC"
+  ],
+  "jp": "frame=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001CD0",
+  "ptr": [
+   "h1D0B8+1D0BC"
+  ],
+  "jp": "{c14}に{c14}猛毒の{kata}ダメージ∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001CE4",
+  "ptr": [
+   "h1D0D0+1D0D8"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001CE8",
+  "ptr": [
+   "h1D0DC+1D0E0"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001CEC",
+  "ptr": [
+   "h1D31C+1D320"
+  ],
+  "jp": "{c14}は 行動不能{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001CFC",
+  "ptr": [],
+  "jp": "{c14}は 行動再開！{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D0C",
+  "ptr": [
+   "h1D548+1D54C"
+  ],
+  "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D20",
+  "ptr": [
+   "h1D704+1D708",
+   "h1D79C+1D7A0"
+  ],
+  "jp": "{c14}は、{br} 混乱している{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D30",
+  "ptr": [],
+  "jp": "{c14}は、{br} 混乱が解けた{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D40",
+  "ptr": [
+   "h1DBD4+1DBD8"
+  ],
+  "jp": "{c14}は、{br} 能力転写が解けた{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D54",
+  "ptr": [
+   "h1DC6C+1DC74"
+  ],
+  "jp": "%d copy level{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D7C",
+  "ptr": [
+   "h1E938+1E93C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D80",
+  "ptr": [
+   "p1DA8"
+  ],
+  "jp": "{color:01}④{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D88",
+  "ptr": [
+   "p1DAC"
+  ],
+  "jp": "{color:07}⑤{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D90",
+  "ptr": [
+   "p1DB0"
+  ],
+  "jp": "{color:05}⑥{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001D98",
+  "ptr": [
+   "p1DB4"
+  ],
+  "jp": "{color:03}⑦{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DA0",
+  "ptr": [
+   "p1DB8"
+  ],
+  "jp": "{color:0F}○{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DBC",
+  "ptr": [
+   "h1E9F4+1EA08"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DC0",
+  "ptr": [
+   "h1EA0C+1EA14"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DC4",
+  "ptr": [
+   "p52390"
+  ],
+  "jp": "前列で {end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DCC",
+  "ptr": [
+   "p52394"
+  ],
+  "jp": "後列で {end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DD4",
+  "ptr": [
+   "p52398"
+  ],
+  "jp": "{narrow}（前）{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DDC",
+  "ptr": [
+   "p5239C"
+  ],
+  "jp": "{narrow}（後）{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DE4",
+  "ptr": [
+   "h1EB04+1EB0C"
+  ],
+  "jp": "やる気無し{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DF0",
+  "ptr": [
+   "h1EB10+1EB18"
+  ],
+  "jp": "{color:03}退却準備{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001DFC",
+  "ptr": [
+   "h1EB24+1EB2C"
+  ],
+  "jp": "{color:03}{c14}を 防御{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E08",
+  "ptr": [
+   "h1EB30+1EB38"
+  ],
+  "jp": "{color:03}防御して様子を見る{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E1C",
+  "ptr": [
+   "h1EB44+1EB4C"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E28",
+  "ptr": [
+   "h1EB58+1EB68",
+   "h1EB74+1EB78"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{c14}{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E34",
+  "ptr": [
+   "h1EBBC+1EBC0"
+  ],
+  "jp": "{color:01}{c14}の併せ {c13:00}人目{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E44",
+  "ptr": [
+   "h1EBF4+1EBFC"
+  ],
+  "jp": "{color:03}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E4C",
+  "ptr": [
+   "h1EC48+1EC5C",
+   "h1EC7C+1EC80"
+  ],
+  "jp": "{color:03}{c14}に {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E58",
+  "ptr": [
+   "h1ECBC+1ECC4"
+  ],
+  "jp": "{color:03}防御に専念する{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E68",
+  "ptr": [
+   "h1ECD0+1ECD4"
+  ],
+  "jp": "{color:03}{c14}を かばう{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001E74",
+  "ptr": [
+   "h1ECE8+1ECEC"
+  ],
+  "jp": "謎{br}{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001F58",
+  "ptr": [
+   "h1ED4C+1ED54"
+  ],
+  "jp": "{color:05}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001F5C",
+  "ptr": [
+   "h1ED58+1ED5C"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001F60",
+  "ptr": [
+   "h1ED88+1ED8C"
+  ],
+  "jp": "{c14}に {c14}{x:34}{color:0D}{narrow}{c13:02}／{c13:03}{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_001F70",
+  "ptr": [
+   "h1EDE4+1EDE8"
+  ],
+  "jp": "{color:09}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0022B8",
+  "ptr": [
+   "h26308+2630C"
+  ],
+  "jp": "{clear}{color:0F} {c14}{br}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0022C0",
+  "ptr": [
+   "h26320+26324"
+  ],
+  "jp": "{c15:09}★{c14}{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0022C8",
+  "ptr": [
+   "h2637C+26384"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0022CC",
+  "ptr": [
+   "h26398+263A0"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0022D0",
+  "ptr": [
+   "h263B4+263BC"
+  ],
+  "jp": "{c15:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0022D4",
+  "ptr": [
+   "h263EC+263F4"
+  ],
+  "jp": "{color:0D}{c15:04}無し{x:12}{c15:04}逃げ{br}{c15:04}ＡＩ判断{x:12}{c15:04}自分攻撃{br}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0022FC",
+  "ptr": [
+   "h26454+2645C"
+  ],
+  "jp": "{color:0D}{c15:08}{kata}リーダー持{hira}ち逃げ{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002310",
+  "ptr": [
+   "h265CC+265D4"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002314",
+  "ptr": [
+   "h265E4+265F0"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002318",
+  "ptr": [
+   "h266DC+266E0",
+   "h26780+26788",
+   "h26794+26798"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00231C",
+  "ptr": [
+   "h2672C+26738"
+  ],
+  "jp": "援軍{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002324",
+  "ptr": [
+   "h26748+26754"
+  ],
+  "jp": "変身{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00232C",
+  "ptr": [
+   "h26764+26770"
+  ],
+  "jp": "変身２{narrow}：{c14}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002338",
+  "ptr": [],
+  "jp": "{c13:03}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00233C",
+  "ptr": [
+   "h267B0+267BC"
+  ],
+  "jp": "{narrow}{x:1E}{c13:01}／８{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002348",
+  "ptr": [
+   "h267F8+26800"
+  ],
+  "jp": "無し{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00234C",
+  "ptr": [
+   "h26804+2680C"
+  ],
+  "jp": "攻撃{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002354",
+  "ptr": [
+   "h26810+26818"
+  ],
+  "jp": "通常１{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00235C",
+  "ptr": [
+   "h2681C+26824"
+  ],
+  "jp": "通常２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002364",
+  "ptr": [
+   "h26828+26830"
+  ],
+  "jp": "通常３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00236C",
+  "ptr": [
+   "h26834+2683C"
+  ],
+  "jp": "通常４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002374",
+  "ptr": [
+   "h26840+26848"
+  ],
+  "jp": "通常１止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00237C",
+  "ptr": [
+   "h2684C+26854"
+  ],
+  "jp": "通常２止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002384",
+  "ptr": [
+   "h26858+26860"
+  ],
+  "jp": "通常３止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00238C",
+  "ptr": [
+   "h26864+2686C"
+  ],
+  "jp": "通常４止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002394",
+  "ptr": [
+   "h26870+26878"
+  ],
+  "jp": "骨吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00239C",
+  "ptr": [
+   "h2687C+26884"
+  ],
+  "jp": "真空波{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023A4",
+  "ptr": [
+   "h26888+26890"
+  ],
+  "jp": "竜巻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023AC",
+  "ptr": [
+   "h26894+2689C"
+  ],
+  "jp": "鋭い爪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023B4",
+  "ptr": [
+   "h268A0+268A8"
+  ],
+  "jp": "落雷{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023BC",
+  "ptr": [
+   "h268AC+268B4"
+  ],
+  "jp": "矛一閃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023C4",
+  "ptr": [
+   "h268B8+268C0"
+  ],
+  "jp": "大地震{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023CC",
+  "ptr": [
+   "h268C4+268CC"
+  ],
+  "jp": "指攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023D4",
+  "ptr": [
+   "h268D0+268D8"
+  ],
+  "jp": "連続攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023DC",
+  "ptr": [
+   "h268DC+268E4"
+  ],
+  "jp": "冷凍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023E4",
+  "ptr": [
+   "h268E8+268F0"
+  ],
+  "jp": "扇攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023EC",
+  "ptr": [
+   "h268F4+268FC"
+  ],
+  "jp": "お色気{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023F4",
+  "ptr": [
+   "h26900+26908"
+  ],
+  "jp": "黒猫攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0023FC",
+  "ptr": [
+   "h2690C+26914"
+  ],
+  "jp": "手招き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002404",
+  "ptr": [
+   "h26918+26920"
+  ],
+  "jp": "傷なめ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00240C",
+  "ptr": [
+   "h26924+2692C"
+  ],
+  "jp": "剣攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002414",
+  "ptr": [
+   "h26930+26938"
+  ],
+  "jp": "槍攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00241C",
+  "ptr": [
+   "h2693C+26944"
+  ],
+  "jp": "投げ輪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002424",
+  "ptr": [
+   "h26948+26950"
+  ],
+  "jp": "殴る{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002428",
+  "ptr": [
+   "h26954+2695C"
+  ],
+  "jp": "{kata}ゲップ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002430",
+  "ptr": [
+   "h26960+26968"
+  ],
+  "jp": "重い尻{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002438",
+  "ptr": [
+   "h2696C+26974"
+  ],
+  "jp": "爪攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002440",
+  "ptr": [
+   "h26978+26980"
+  ],
+  "jp": "狂気光{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002448",
+  "ptr": [
+   "h26984+2698C"
+  ],
+  "jp": "{narrow}（無{wide}し{narrow}）{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002454",
+  "ptr": [
+   "h26990+26998"
+  ],
+  "jp": "接吻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00245C",
+  "ptr": [
+   "h2699C+269A4"
+  ],
+  "jp": "大変身{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002464",
+  "ptr": [
+   "h269A8+269B0"
+  ],
+  "jp": "昇天蹴{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00246C",
+  "ptr": [
+   "h269B4+269BC"
+  ],
+  "jp": "霊剣薙ぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002474",
+  "ptr": [
+   "h269C0+269C8"
+  ],
+  "jp": "術封の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002480",
+  "ptr": [
+   "h269CC+269D4"
+  ],
+  "jp": "混乱の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00248C",
+  "ptr": [
+   "h269D8+269E0"
+  ],
+  "jp": "火吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002494",
+  "ptr": [
+   "h269E4+269EC"
+  ],
+  "jp": "氷吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00249C",
+  "ptr": [
+   "h269F0+269F8"
+  ],
+  "jp": "煙吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0024A4",
+  "ptr": [
+   "h269FC+26A04"
+  ],
+  "jp": "岩吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0024AC",
+  "ptr": [
+   "h26A08+26A10"
+  ],
+  "jp": "{narrow}？{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002684",
+  "ptr": [
+   "h26B5C+26B60"
+  ],
+  "jp": "{lf}else id=%d{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0027D8",
+  "ptr": [
+   "h297A4+297A8"
+  ],
+  "jp": "{lf}サーチ%s{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002B5C",
+  "ptr": [
+   "h29F34+29F3C"
+  ],
+  "jp": "{lf}%3d ->術 %3dに差し替え{end}",
+  "max": 23,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002C30",
+  "ptr": [
+   "h2A144+2A148"
+  ],
+  "jp": "anmobj alloc error %08x byte{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002C50",
+  "ptr": [
+   "h2CADC+2CAE4"
+  ],
+  "jp": "slot error{lf}{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002C5C",
+  "ptr": [
+   "h2CB78+2CB80"
+  ],
+  "jp": "{color:0F}{kata}ハズレ{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002C64",
+  "ptr": [
+   "h2CB8C+2CB94"
+  ],
+  "jp": "{x:08}{color:01}★{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002C6C",
+  "ptr": [
+   "h2CBA8+2CBB0"
+  ],
+  "jp": "{color:05}{c14}{br}{end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002C74",
+  "ptr": [
+   "h2CBBC+2CBC0"
+  ],
+  "jp": "{c14}{br}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002C78",
+  "ptr": [
+   "h2CEBC+2CEC8"
+  ],
+  "jp": "{lf}戦利品スロット番号 (%d){end}",
+  "max": 24,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002C94",
+  "ptr": [
+   "h2CFA8+2CFB0"
+  ],
+  "jp": "{clear}{wait}戦利品決定{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CA4",
+  "ptr": [
+   "h2CFE4+2CFE8"
+  ],
+  "jp": "{lf}%d:%s{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CAC",
+  "ptr": [
+   "h2D004+2D00C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CB0",
+  "ptr": [
+   "h2D20C+2D210"
+  ],
+  "jp": "{lf}%d:{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CB8",
+  "ptr": [
+   "h2D428+2D42C"
+  ],
+  "jp": "{lf}スロット連続{lf}{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CC8",
+  "ptr": [
+   "h2D4D8+2D4DC"
+  ],
+  "jp": "{lf}スロット連続2{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CD8",
+  "ptr": [
+   "h2D664+2D668"
+  ],
+  "jp": "%s は、{end}",
+  "max": 7,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CE0",
+  "ptr": [
+   "h2D73C+2D744"
+  ],
+  "jp": "入手済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CEC",
+  "ptr": [],
+  "jp": "種別不明{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002CF8",
+  "ptr": [
+   "h2D7D4+2D7DC"
+  ],
+  "jp": "{sj}Ｏ{sj}Ｋ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002D00",
+  "ptr": [
+   "h2DA90+2DA98"
+  ],
+  "jp": "{color:01}★{color:0F}が３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002D20",
+  "ptr": [
+   "h2DAA0+2DAA4"
+  ],
+  "jp": "３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002D38",
+  "ptr": [
+   "h2DAB8+2DAC0",
+   "h2ED40+2ED48"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002D3C",
+  "ptr": [
+   "h2E118+2E11C"
+  ],
+  "jp": "{clear}{c14}は{narrow}、死地{wide}を脱した！{br}現体力１{narrow}、現技力{wide}０{narrow}、健康度{wide}０{end}",
+  "max": 44,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002D6C",
+  "ptr": [
+   "h2E2F4+2E2F8"
+  ],
+  "jp": "{lf}(3*5*%2d)/(4*8*%2d)=%3d(exp %5d->{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002D90",
+  "ptr": [
+   "h2E334+2E338"
+  ],
+  "jp": "%5d){end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002D98",
+  "ptr": [
+   "h2E5E8+2E610"
+  ],
+  "jp": "{lf}face(%08x) (%d,%d){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002DB0",
+  "ptr": [
+   "h2E714+2E71C"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002DB4",
+  "ptr": [
+   "h2E720+2E724"
+  ],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002DB8",
+  "ptr": [
+   "h2E7AC+2E7B0"
+  ],
+  "jp": "{clear}成長終了{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002DD4",
+  "ptr": [
+   "h2E834+2E838"
+  ],
+  "jp": "{clear}次の成長まで{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002DF4",
+  "ptr": [
+   "h2EA70+2EA74"
+  ],
+  "jp": "①{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002DF8",
+  "ptr": [
+   "h2EA80+2EA84"
+  ],
+  "jp": "②{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002DFC",
+  "ptr": [
+   "h2EA90+2EA94"
+  ],
+  "jp": "③{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002E00",
+  "ptr": [
+   "h2ECA0+2ECA4"
+  ],
+  "jp": "{clear}{color:0F}{c14}は{narrow}、奥義{wide}を{br}編み出した！{br}ひと呼んで{sj}…{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002E24",
+  "ptr": [
+   "h2ECD0+2ECD8"
+  ],
+  "jp": "{clear} {br}『{c14}』{br} {end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002E30",
+  "ptr": [
+   "h2ECEC+2ECF0"
+  ],
+  "jp": "{clear}{color:0F}{c14}は ついに{br}幻の奥義を{br}自力で 修得∥{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002E54",
+  "ptr": [
+   "h2ED1C+2ED24"
+  ],
+  "jp": "{clear} {br}『{c14}』{br}　ここに復活∥{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002E68",
+  "ptr": [
+   "h2EE44+2EE58"
+  ],
+  "jp": "{color:0F}{c14}{color:01}{narrow}{c13:03}　{color:07}{narrow}{c13:03}　{color:05}{narrow}{c13:03}　{color:03}{narrow}{c13:03}　{end}",
+  "max": 27,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002E84",
+  "ptr": [
+   "h2EE84+2EE88"
+  ],
+  "jp": "{clear}戦勝点 奉納点獲得{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002E98",
+  "ptr": [
+   "h2EEBC+2EEC8"
+  ],
+  "jp": "          {narrow}{c13:07}{br}{end}",
+  "max": 14,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002EA8",
+  "ptr": [
+   "h2EED0+2EEDC"
+  ],
+  "jp": "{y:20}戦勝点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002EBC",
+  "ptr": [
+   "h2EEEC+2EEF8"
+  ],
+  "jp": "{y:38}奉納点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002ED0",
+  "ptr": [
+   "h2EEFC+2EF04"
+  ],
+  "jp": "{y:50}戦利品{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002EDC",
+  "ptr": [
+   "h2EF24+2EF28"
+  ],
+  "jp": "{x:0C}{c06}{c14}{br}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002EE4",
+  "ptr": [
+   "h2EF88+2EF8C"
+  ],
+  "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002EFC",
+  "ptr": [
+   "h2EF98+2EFB0"
+  ],
+  "jp": "{y:B0}所持金  {narrow}{c13:07}両{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002F5C",
+  "ptr": [],
+  "jp": "ＥＬＥＭＥＮＴ　ＥＲＲＯＲ{clear}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002F6C",
+  "ptr": [
+   "h3B1A0+3B1B0"
+  ],
+  "jp": "{clear}{c14}は、未定義呪文処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002F84",
+  "ptr": [
+   "h3B1E0+3B1E4"
+  ],
+  "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002F98",
+  "ptr": [
+   "h3B388+3B38C"
+  ],
+  "jp": "{clear}{c14}は、{c14}を使った{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002FA4",
+  "ptr": [
+   "h3B3D0+3B3D4"
+  ],
+  "jp": "{clear}{c14}の術「{c14}」∥{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002FB0",
+  "ptr": [
+   "h3B4B4+3B4BC"
+  ],
+  "jp": "の {c14}を減少∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002FBC",
+  "ptr": [
+   "h3B4C8+3B4CC"
+  ],
+  "jp": "の {c14}を増加∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002FC8",
+  "ptr": [
+   "h3B47C+3B484"
+  ],
+  "jp": "の ？？{wait}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002FD0",
+  "ptr": [
+   "h3B560+3B568"
+  ],
+  "jp": "に {kata}ダメージ∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002FDC",
+  "ptr": [
+   "h3B56C+3B574"
+  ],
+  "jp": "の 体力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002FEC",
+  "ptr": [],
+  "jp": "の 技力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_002FFC",
+  "ptr": [
+   "h3B580+3B588"
+  ],
+  "jp": "の 技力奪取∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00300C",
+  "ptr": [
+   "h3B58C+3B594"
+  ],
+  "jp": "に 技力譲渡∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00301C",
+  "ptr": [
+   "h3B668+3B670"
+  ],
+  "jp": "攻撃力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003024",
+  "ptr": [],
+  "jp": "防御力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00302C",
+  "ptr": [],
+  "jp": "敏速性{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003034",
+  "ptr": [
+   "h3B684+3B68C"
+  ],
+  "jp": "命中率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00303C",
+  "ptr": [],
+  "jp": "回避率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003044",
+  "ptr": [],
+  "jp": "技の火{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00304C",
+  "ptr": [
+   "h3B6A0+3B6A8"
+  ],
+  "jp": "技の土{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003054",
+  "ptr": [],
+  "jp": "技の風{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00305C",
+  "ptr": [],
+  "jp": "技の水{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003064",
+  "ptr": [
+   "h3B6BC+3B6C4"
+  ],
+  "jp": "全部の技{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00306C",
+  "ptr": [],
+  "jp": "何？{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003070",
+  "ptr": [
+   "h3B774+3B77C"
+  ],
+  "jp": "に 猛毒∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00307C",
+  "ptr": [],
+  "jp": "に 強風∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003088",
+  "ptr": [],
+  "jp": "の 術を封印∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003098",
+  "ptr": [
+   "h3B790+3B798"
+  ],
+  "jp": "を 行動不能に∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0030A8",
+  "ptr": [],
+  "jp": "を 混乱に∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0030B4",
+  "ptr": [],
+  "jp": "を 釘付けに∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0030C0",
+  "ptr": [],
+  "jp": "の 状態は正常に∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0030D0",
+  "ptr": [
+   "h3B7B4+3B7BC"
+  ],
+  "jp": "の 力を転写∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0030E0",
+  "ptr": [],
+  "jp": "{narrow}？？{wait}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0030E8",
+  "ptr": [
+   "h3CE30+3CE34"
+  ],
+  "jp": "{clear}{c14}は 当主{kata}ノ指輪{hira}を{br}天に掲げた{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003104",
+  "ptr": [
+   "h3D7C0+3D7C4"
+  ],
+  "jp": "OYAJI STR = %d{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003114",
+  "ptr": [
+   "h3D900+3D904"
+  ],
+  "jp": "oyaji dmg(%d) (%d * %d / %d) = %d{lf}{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003138",
+  "ptr": [
+   "h3DA94+3DA98"
+  ],
+  "jp": "{c14}は『{c14}』を使った！{br}『{c14}』降臨∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003154",
+  "ptr": [
+   "h3E780+3E784"
+  ],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003188",
+  "ptr": [
+   "h3F794+3F7A0"
+  ],
+  "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0031FC",
+  "ptr": [
+   "h41FC0+41FC4"
+  ],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003220",
+  "ptr": [
+   "h428FC+4290C"
+  ],
+  "jp": "無敵設定{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00322C",
+  "ptr": [
+   "h430B0+430D0"
+  ],
+  "jp": "cover %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003248",
+  "ptr": [
+   "h44064+44068"
+  ],
+  "jp": "%d]{end}",
+  "max": 3,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00324C",
+  "ptr": [
+   "h4528C+45290"
+  ],
+  "jp": "{clear}{c14}の 竜巻攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00325C",
+  "ptr": [
+   "h456CC+456D0"
+  ],
+  "jp": "{clear}{c14}の 落雷攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003280",
+  "ptr": [
+   "h45D24+45D28"
+  ],
+  "jp": "{clear}{c14}の 大地震∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003290",
+  "ptr": [
+   "h46344+46348"
+  ],
+  "jp": "{clear}{c14}の 冷凍攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0032A0",
+  "ptr": [
+   "h465EC+465F0"
+  ],
+  "jp": "{clear}{c14}の 色仕掛け∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0032B0",
+  "ptr": [
+   "h46914+46918"
+  ],
+  "jp": "{clear}{c14}の 手招き！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0032BC",
+  "ptr": [
+   "h469E4+469E8"
+  ],
+  "jp": "{clear}{c14}は 傷をなめた{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0032C8",
+  "ptr": [
+   "h46B00+46B04"
+  ],
+  "jp": "{clear}{c14}の くさい息！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0032D4",
+  "ptr": [
+   "h46E10+46E14"
+  ],
+  "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0032E4",
+  "ptr": [
+   "h46F08+46F1C"
+  ],
+  "jp": "%3d:%3d:%3d:%3d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0032F8",
+  "ptr": [
+   "h472D8+472DC"
+  ],
+  "jp": "{clear}{c14}の 呪い攻撃∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003308",
+  "ptr": [
+   "p552E0"
+  ],
+  "jp": "岩{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00330C",
+  "ptr": [
+   "p552DC"
+  ],
+  "jp": "煙{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003310",
+  "ptr": [
+   "p552D8"
+  ],
+  "jp": "氷{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003314",
+  "ptr": [
+   "p552D4"
+  ],
+  "jp": "炎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003318",
+  "ptr": [
+   "h4759C+475A0"
+  ],
+  "jp": "{clear}{c14}は {c14}を吐いた∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003328",
+  "ptr": [
+   "h47FA4+47FAC"
+  ],
+  "jp": "{clear}お輪は 自らの命を託した！{br}全員の体力技力を 全回復∥{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003354",
+  "ptr": [
+   "h48928+4892C"
+  ],
+  "jp": "{clear}{c14}{narrow}、死{wide}の接吻！{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003364",
+  "ptr": [
+   "h48B60+48B64"
+  ],
+  "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00337C",
+  "ptr": [
+   "h4A12C+4A134"
+  ],
+  "jp": "error {lf}{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003384",
+  "ptr": [
+   "h4A160+4A16C",
+   "h4A52C+4A538"
+  ],
+  "jp": "MoveImage( (%d,%d,%d,%d),%d,%d){end}",
+  "max": 31,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0033A4",
+  "ptr": [
+   "h4A1D0+4A1D8",
+   "h4A564+4A56C"
+  ],
+  "jp": "..end{lf}{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0033AC",
+  "ptr": [
+   "h4AF94+4AF98"
+  ],
+  "jp": "{lf}mons_no (%d){end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0033BC",
+  "ptr": [],
+  "jp": "{lf}-----{lf}entry end{lf}-----{lf}{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0033D4",
+  "ptr": [
+   "h4B04C+4B054"
+  ],
+  "jp": "取り敢えず敵リーダー決定{lf}{end}",
+  "max": 25,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0033F0",
+  "ptr": [
+   "h4B170+4B180"
+  ],
+  "jp": "{lf}chk (%d,%d){end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003400",
+  "ptr": [
+   "h4B2F0+4B2FC"
+  ],
+  "jp": "start entry dump{lf}party no=%d{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003420",
+  "ptr": [
+   "h4B300+4B30C"
+  ],
+  "jp": "%d type monster{{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003434",
+  "ptr": [
+   "h4B330+4B344"
+  ],
+  "jp": "pos(%02d) %2d/%2d: ratio(%2d){lf}{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003454",
+  "ptr": [
+   "h4B374+4B37C"
+  ],
+  "jp": "｝{clear}{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003458",
+  "ptr": [
+   "h4BCC4+4BCC8"
+  ],
+  "jp": "{name:80}一族よ 棄権するのか？{br}{color:0D}{x:04}{c06}は　い{x:18}{c06}いいえ{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00347C",
+  "ptr": [
+   "p64098"
+  ],
+  "jp": "おりん{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003480",
+  "ptr": [
+   "p64094"
+  ],
+  "jp": "お輪{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003488",
+  "ptr": [
+   "p64074"
+  ],
+  "jp": "け゛んそ゛う{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003490",
+  "ptr": [
+   "p64070"
+  ],
+  "jp": "源太{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003498",
+  "ptr": [
+   "h4C090+4C094"
+  ],
+  "jp": "{clear}%s　復活{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0034A4",
+  "ptr": [],
+  "jp": "{lf}神様復活はdmapで{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0034B8",
+  "ptr": [],
+  "jp": "復帰済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0034C4",
+  "ptr": [
+   "h4C1F0+4C1F4"
+  ],
+  "jp": "{lf}%s:%d/16{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0034D0",
+  "ptr": [
+   "h4C22C+4C234"
+  ],
+  "jp": "復活{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0034D8",
+  "ptr": [
+   "h4C248+4C24C"
+  ],
+  "jp": "%sは欠損神では無い{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0034EC",
+  "ptr": [
+   "h4C768+4C76C"
+  ],
+  "jp": "技の火比較 %d,%d{lf}{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003500",
+  "ptr": [
+   "h4D2A8+4D2B4",
+   "h4D31C+4D328"
+  ],
+  "jp": "{lf}id%3d->%3d{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00350C",
+  "ptr": [
+   "h4D3F4+4D400"
+  ],
+  "jp": "{lf}id=%3d{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003514",
+  "ptr": [
+   "h4D808+4D80C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003518",
+  "ptr": [
+   "h4D83C+4D844"
+  ],
+  "jp": "呪{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_00351C",
+  "ptr": [
+   "h4D858+4D85C"
+  ],
+  "jp": "%sは装備混乱{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0035E8",
+  "ptr": [
+   "h4DB60+4DB64"
+  ],
+  "jp": "%d両入手{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0035F4",
+  "ptr": [
+   "h4DB8C+4DB94"
+  ],
+  "jp": "ガマに効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003604",
+  "ptr": [
+   "h4DBA8+4DBB0"
+  ],
+  "jp": "女性に効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003614",
+  "ptr": [
+   "h4DBC0+4DBC8"
+  ],
+  "jp": "ヲロチに効果的{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003624",
+  "ptr": [
+   "h4DBE4+4DBE8"
+  ],
+  "jp": "ヌエに効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003634",
+  "ptr": [
+   "h4DD10+4DD18"
+  ],
+  "jp": "毒の追加効果{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003644",
+  "ptr": [
+   "h4DD2C+4DD34"
+  ],
+  "jp": "混乱の追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003654",
+  "ptr": [
+   "h4DD48+4DD50"
+  ],
+  "jp": "眠りの追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_003664",
+  "ptr": [
+   "h4DD64+4DD6C"
+  ],
+  "jp": "封印の追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065090",
+  "ptr": [
+   "p6BD48"
+  ],
+  "jp": "円山町愚連隊{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0650A0",
+  "ptr": [
+   "p6BD44"
+  ],
+  "jp": "茶屋町自治会{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0650B0",
+  "ptr": [
+   "p6BD40"
+  ],
+  "jp": "京極町内会{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0650BC",
+  "ptr": [
+   "p6BD3C"
+  ],
+  "jp": "本願院選抜{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0650C8",
+  "ptr": [
+   "p6BD38"
+  ],
+  "jp": "洛楽倶楽部{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0650D4",
+  "ptr": [
+   "p6BD34"
+  ],
+  "jp": "太秦剣友会{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0650E0",
+  "ptr": [
+   "p6BD30"
+  ],
+  "jp": "池田本家代表{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0650F0",
+  "ptr": [
+   "p6BD2C"
+  ],
+  "jp": "桃組{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0650F8",
+  "ptr": [
+   "p6BD28"
+  ],
+  "jp": "同志舎拳闘会{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065108",
+  "ptr": [
+   "p6BD24"
+  ],
+  "jp": "向日町決起隊{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065118",
+  "ptr": [
+   "p6BD20"
+  ],
+  "jp": "一番星特攻隊{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065128",
+  "ptr": [
+   "p6BD1C"
+  ],
+  "jp": "白百合互助会{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065138",
+  "ptr": [
+   "p6BD18"
+  ],
+  "jp": "下鴨遊撃隊{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065144",
+  "ptr": [
+   "p6BD14"
+  ],
+  "jp": "石火矢保存会{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065154",
+  "ptr": [
+   "p6BD10"
+  ],
+  "jp": "三十三間会{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065160",
+  "ptr": [
+   "p6BD0C"
+  ],
+  "jp": "あさひ突撃隊{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06516C",
+  "ptr": [
+   "p6BD08"
+  ],
+  "jp": "桜花攻撃班{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065178",
+  "ptr": [
+   "p6BD04"
+  ],
+  "jp": "大原野魔術団{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065188",
+  "ptr": [
+   "p6BD00"
+  ],
+  "jp": "ぽんと自警団{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065194",
+  "ptr": [
+   "p6BCFC"
+  ],
+  "jp": "京阪傭兵組合{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0651A4",
+  "ptr": [
+   "p6BCF8"
+  ],
+  "jp": "戻橋警護隊{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0651B0",
+  "ptr": [
+   "p6BCF4"
+  ],
+  "jp": "伏見道場代表{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0651C0",
+  "ptr": [
+   "p6BCF0"
+  ],
+  "jp": "比影山僧兵軍{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0651D0",
+  "ptr": [
+   "p6BCEC"
+  ],
+  "jp": "毘沙門会{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0651DC",
+  "ptr": [
+   "p6BCE8"
+  ],
+  "jp": "立命冠三本槍{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0651EC",
+  "ptr": [
+   "p6BCE4"
+  ],
+  "jp": "誠心女子有志{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0651FC",
+  "ptr": [
+   "p6BCE0"
+  ],
+  "jp": "憂国舞踏団{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065208",
+  "ptr": [
+   "p6BCDC"
+  ],
+  "jp": "帝都防衛軍{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065214",
+  "ptr": [
+   "p6BCD8"
+  ],
+  "jp": "朱雀門守備隊{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065224",
+  "ptr": [
+   "p6BCD4"
+  ],
+  "jp": "金太郎本舗{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065230",
+  "ptr": [
+   "p6BCD0"
+  ],
+  "jp": "卜部渡辺連合{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065240",
+  "ptr": [
+   "p6BCCC"
+  ],
+  "jp": "頼満一党{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06524C",
+  "ptr": [
+   "p6BCC8"
+  ],
+  "jp": "阿部晴明社中{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06525C",
+  "ptr": [
+   "p6BCC4"
+  ],
+  "jp": "{name:80}一族{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065264",
+  "ptr": [
+   "h66A40+66A48"
+  ],
+  "jp": "Error. check FL_GOZEN_CHECK{lf}{end}",
+  "max": 28,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065284",
+  "ptr": [
+   "p6BD54"
+  ],
+  "jp": "CMDMOD2.BIN{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065290",
+  "ptr": [
+   "p6BD50"
+  ],
+  "jp": "BTLMOD2.BIN{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06529C",
+  "ptr": [
+   "h66D34+66D48"
+  ],
+  "jp": "%d %d %s{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0652A8",
+  "ptr": [
+   "h671DC+671E0"
+  ],
+  "jp": "%d %d %s{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0652B4",
+  "ptr": [
+   "h673C4+673D0"
+  ],
+  "jp": "{clear}{pause:E0}ではこれより 決勝戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
+  "max": 51,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0652E8",
+  "ptr": [
+   "h67464+67470"
+  ],
+  "jp": "{clear}{pause:E0}ではこれより ３位決定戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065320",
+  "ptr": [
+   "h6750C+67518"
+  ],
+  "jp": "{clear}{pause:E0}ではこれより １回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065354",
+  "ptr": [
+   "h675A0+675AC"
+  ],
+  "jp": "{clear}{pause:E0}ではこれより ２回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065388",
+  "ptr": [
+   "h675EC+675F8"
+  ],
+  "jp": "{clear}{pause:E0}ではこれより ３回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0653BC",
+  "ptr": [
+   "h6788C+67898",
+   "h67954+67960"
+  ],
+  "jp": "{color:09}{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0653C0",
+  "ptr": [
+   "h678A0+678A4",
+   "h67968+6796C"
+  ],
+  "jp": "{color:0A}{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0653C4",
+  "ptr": [
+   "h68940+68948"
+  ],
+  "jp": "{clear}{pause:E0}ではこれをもって 春の{br}「朱点童子公式討伐隊 選考試合」{br}第{c13:00}回大会の 閉幕を宣言する！{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06540C",
+  "ptr": [
+   "h68960+68964"
+  ],
+  "jp": "{clear}{pause:E0}ではこれをもって 夏の{br}「朱点童子公式討伐隊 選考試合」{br}第{c13:00}回大会の 閉幕を宣言する！{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065454",
+  "ptr": [
+   "h689B0+689B8"
+  ],
+  "jp": "{clear}{pause:E0}皆の者{narrow}、大儀{wide}であった！{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06546C",
+  "ptr": [
+   "h689BC+689C4"
+  ],
+  "jp": "{clear}{pause:E0}皆の者{narrow}、{wide}ご苦労であった{br}今晩はゆるりと 休むがよい{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065494",
+  "ptr": [
+   "h689C8+689D0"
+  ],
+  "jp": "{clear}{pause:E0}今日{narrow}、公式討伐隊{wide}に 選ばれた者より{br}１日でも早く 朗報が届くことを{br}心待ちにしておるぞよ！{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0654D8",
+  "ptr": [],
+  "jp": "{clear}{pause:E0}これからも 日々の精進を忘れず{br}おのが技を磨くことを{br}皆の者に 強く希望するぞよ{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065514",
+  "ptr": [
+   "h68BF4+68BFC"
+  ],
+  "jp": "{clear}{pause:E0}決勝進出には 及ばなかったものの{br}「{name:80}一族」の力{narrow}、捨{wide}て難し∥{br}よって特別公認討伐隊に 任命する{wait}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065560",
+  "ptr": [
+   "h68C00+68C08"
+  ],
+  "jp": "{clear}{pause:E0}ついては「{name:80}一族」には{br}支度金と３位入賞の賞品を 遣わすぞ{wait}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065590",
+  "ptr": [
+   "h68C88+68C90"
+  ],
+  "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、次{wide}の機会には{br}上位入賞を 目指すがよい！{wait}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0655C0",
+  "ptr": [
+   "h68C94+68C9C"
+  ],
+  "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、{br}{wide}さらなる精進を 期待しておるぞ{wait}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0655E8",
+  "ptr": [
+   "h68CA0+68CA8"
+  ],
+  "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、{br}勝負{wide}は時の運{narrow}、{wide}されど運も実力のうち{br}次回には 万全の力で臨むがよい{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06562C",
+  "ptr": [
+   "h68CAC+68CB4"
+  ],
+  "jp": "{clear}{pause:E0}「{name:80}一族」よ{narrow}、{br}{wide}そちたちは ようするに力不足じゃ！{br}出直して参れ{wait}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06565C",
+  "ptr": [
+   "h68CB8+68CC0"
+  ],
+  "jp": "{clear}{pause:E0}「{name:80}一族」か{sj}…{br}名前は覚えておくぞよ{wait}{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06567C",
+  "ptr": [
+   "h68CC4+68CCC"
+  ],
+  "jp": "{clear}{pause:E0}惨敗も惜敗も 負けは負けじゃ{br}そのこと 肝に銘じておくがよいぞ{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0656A8",
+  "ptr": [
+   "h68CD0+68CD8"
+  ],
+  "jp": "{clear}{pause:E0}もっと上まで行くかと 思うたが{br}わしの{kata}メガネ違{hira}いで あったかな{sj}…{br}残念至極じゃ{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0656E0",
+  "ptr": [
+   "h68CDC+68CE0"
+  ],
+  "jp": "{clear}{pause:E0}これが あの源太とお輪の子孫の{br}実力とは 信じたくないの{kata}ォ{sj}…{wait}{end}",
+  "max": 44,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065734",
+  "ptr": [
+   "h68D38+68D4C"
+  ],
+  "jp": "{clear}{pause:E0}{c14}{narrow}、{br}{wide}{hira}{c14}{narrow}、{br}最後{wide}まで よく戦ったぞよ！{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065754",
+  "ptr": [
+   "h68D78+68D80"
+  ],
+  "jp": "{clear}{pause:E0}では第{c13:00}回 春の{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065768",
+  "ptr": [
+   "h68D98+68D9C"
+  ],
+  "jp": "{clear}{pause:E0}では第{c13:00}回 夏の{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06577C",
+  "ptr": [
+   "h68DA8+68DB0"
+  ],
+  "jp": "{pause:E0}「朱点童子公式討伐隊 選考試合」{br}最終結果の発表じゃ！{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0657B0",
+  "ptr": [
+   "h68E38+68E40"
+  ],
+  "jp": "{clear}{pause:E0}さあ「{name:80}一族」よ{narrow}、近{wide}う寄れ！{br}支度金と 優勝の賞品を{br}取らせようぞ！{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0657E8",
+  "ptr": [
+   "h68E44+68E48"
+  ],
+  "jp": "{clear}{pause:E0}さあ「{name:80}一族」よ{narrow}、{br}支度金{wide}と準優勝の賞品を 授けるぞよ{wait}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065818",
+  "ptr": [
+   "h68E6C+68E9C"
+  ],
+  "jp": "{clear}{pause:E0}最後に {kata}シ烈{hira}な試合を制し{br}頂点を極めし者に 惜しみない拍手を！{br}優勝は{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…〆{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065864",
+  "ptr": [
+   "h68EF0+68EF4"
+  ],
+  "jp": "{color:0A}優　勝{br}　　{c14}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065870",
+  "ptr": [
+   "h68F08+68F0C"
+  ],
+  "jp": "{clear}{pause:E0}{c14}じゃ！{wait}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06587C",
+  "ptr": [
+   "h68F70+68F78"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」{kata}アッパレ{hira}じゃ∥{br}その力があれば 朱点打倒も近いな！{br}期待しておるぞよ{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0658B4",
+  "ptr": [
+   "h68F7C+68F84"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」∥{br}そちたちの力で 今年こそ京に平和を{br}取り戻してくれい∥ 頼むぞ{wait}{end}",
+  "max": 51,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0658E8",
+  "ptr": [
+   "h68F88+68F90"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」見事である∥{br}しかし優勝に 満足することなかれ{narrow}、{br}終着点{wide}は 朱点童子打倒なるぞよ∥{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06592C",
+  "ptr": [
+   "h68F94+68F9C"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」おめでとう∥{br}朱点童子を討ち果たした あかつきには{br}望みのほうびを とらせようぞ∥{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065968",
+  "ptr": [
+   "h68FA0+68FA8"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」ようやったな∥{br}きっとそちたちなら 朱点童子打倒を{br}果たしてくれるであろう！{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0659A0",
+  "ptr": [
+   "h68FAC+68FB4"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」{kata}アッパレ{hira}じゃ∥{br}都の未来は そちたちの働きいかんに{br}かかっておる！ 頑張ってくれい{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0659DC",
+  "ptr": [
+   "h68FB8+68FC0"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」∥{br}次に会うときは 朱点童子の首を{br}土産に持って参れ！ 頼んだぞよ{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065A14",
+  "ptr": [
+   "h68FC4+68FC8"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」おめでとう∥{br}今よいは勝利の美酒に酔い{narrow}、明日{wide}からは{br}朱点童子打倒に まい進するがよい！{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065A5C",
+  "ptr": [
+   "h68FD4+68FD8"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」{br}筆頭公式討伐隊の 任を命ず！{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065A98",
+  "ptr": [
+   "h68FF8+69028"
+  ],
+  "jp": "{clear}{pause:E0}準優勝は{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…〆{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065AB4",
+  "ptr": [
+   "h6907C+69080"
+  ],
+  "jp": "{color:0A}準優勝{br}　　{c14}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065AC4",
+  "ptr": [
+   "h690D0+690D8"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」∥{br}試合で 出し切れなかった力は{br}朱点童子討伐に 向けるがよい！{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065AFC",
+  "ptr": [
+   "h690DC+690E4"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」∥{br}決勝戦は 見ごたえがあったぞよ！{br}討伐隊として 力を振るってくれい{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065B34",
+  "ptr": [
+   "h690E8+690F0"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」∥{br}朱点の首を挙げた者こそ 真の勝者！{br}討伐隊として 頑張ってくれい{wait}{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065B6C",
+  "ptr": [],
+  "jp": "{clear}{pause:E0}「{c14}」∥{br}準優勝とはいえ 実力は十二分！{br}討伐隊としての活躍 期待しておるぞ{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065BA8",
+  "ptr": [
+   "h69108+6910C"
+  ],
+  "jp": "{clear}{pause:E0}「{c14}」に{br}公式討伐隊の任を命ず！{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065BC4",
+  "ptr": [
+   "h69248+6924C"
+  ],
+  "jp": "{clear}{pause:E0}賞品は この中より{br}望みの物を {c13:00}つ選ぶがよい{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065BE8",
+  "ptr": [
+   "h692C0+692C4"
+  ],
+  "jp": "{clear}{pause:E0}なに？ 「賞品はもういらぬ」とな{narrow}、{br}本心{wide}から 申しておるのじゃな？{br}{c14}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065C18",
+  "ptr": [
+   "h69340+69344"
+  ],
+  "jp": "{clear}{pause:E0}賞品は この中より{br}望みの物を {c13:00}つ選ぶがよい{end}",
+  "max": 33,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065C3C",
+  "ptr": [
+   "h69388+69390"
+  ],
+  "jp": "{clear}{pause:E0}あと４つ選べるぞ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065C4C",
+  "ptr": [
+   "h69394+6939C"
+  ],
+  "jp": "{clear}{pause:E0}さ{kata}ッ{narrow}、残{hira}{wide}りは３つ{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065C60",
+  "ptr": [
+   "h693A0+693A8"
+  ],
+  "jp": "{clear}{pause:E0}あと ふたつじゃぞ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065C70",
+  "ptr": [],
+  "jp": "{clear}{pause:E0}最後のひとつじゃ 慎重にな{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065C88",
+  "ptr": [
+   "h69584+69588"
+  ],
+  "jp": "{clear}{color:0D}{x:04}{c06}{c14}{x:1C}{c06}{c14}{x:34}{c06}{c14}{br}{x:04}{c06}{c14}{x:1C}{c06}{c14}{x:34}{c06}{c14}{br}{x:04}{c06}{c14}{x:1C}{c06}{c14}{x:34}{c06}{c14}{end}",
+  "max": 41,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065CB4",
+  "ptr": [
+   "h698B4+698B8"
+  ],
+  "jp": "{clear}{pause:E0}支度金{narrow}{c13:00}両{wide}を頂戴した！{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065D14",
+  "ptr": [
+   "h69E0C+69E10"
+  ],
+  "jp": "賞金総額　%d{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065D20",
+  "ptr": [
+   "h69EA8+69EB0"
+  ],
+  "jp": "{clear}{pause:E0}見事一本勝ちを収めた{br}「{name:80}一族」には{br}“一本勝ち賞”をくれてやろう！{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065D58",
+  "ptr": [
+   "h69EB4+69EB8"
+  ],
+  "jp": "{clear}金一封{c13:00}両を頂戴した！{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065D70",
+  "ptr": [
+   "h69EEC+69EF0"
+  ],
+  "jp": "{clear}{pause:E0}次の試合に向け 準備はよろしいか{narrow}、{br}体力回復、棄権{wide}の申請など行うかな？{br}{c14}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065DAC",
+  "ptr": [
+   "h69F44+69F4C"
+  ],
+  "jp": "{clear}{pause:E0}なお敗者 {name:80}一族は{br}参加賞を 受け取った後{br}すみやかに立ち去るがよい！{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065DE4",
+  "ptr": [
+   "p6D6AC"
+  ],
+  "jp": "く゛れんたいへい{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065DF0",
+  "ptr": [
+   "p6D6A8"
+  ],
+  "jp": "愚連隊丙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065DFC",
+  "ptr": [
+   "p6D688"
+  ],
+  "jp": "く゛れんたいおつ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E08",
+  "ptr": [
+   "p6D684"
+  ],
+  "jp": "愚連隊乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E14",
+  "ptr": [
+   "p6D664"
+  ],
+  "jp": "く゛れんたいこう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E20",
+  "ptr": [
+   "p6D660"
+  ],
+  "jp": "愚連隊甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E2C",
+  "ptr": [
+   "p6D640"
+  ],
+  "jp": "く゛れんたいたいしょう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E38",
+  "ptr": [
+   "p6D63C"
+  ],
+  "jp": "愚連隊大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E44",
+  "ptr": [
+   "p6D61C"
+  ],
+  "jp": "ちゃやまちおつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E4C",
+  "ptr": [
+   "p6D618"
+  ],
+  "jp": "茶屋町乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E58",
+  "ptr": [
+   "p6D5F8"
+  ],
+  "jp": "ちゃやまちこう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E60",
+  "ptr": [
+   "p6D5F4"
+  ],
+  "jp": "茶屋町甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E6C",
+  "ptr": [
+   "p6D5D4"
+  ],
+  "jp": "ちゃやまちたいしょう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E78",
+  "ptr": [
+   "p6D5D0"
+  ],
+  "jp": "茶屋町大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E84",
+  "ptr": [
+   "p6D5B0"
+  ],
+  "jp": "きょうこ゛くへい{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E90",
+  "ptr": [
+   "p6D5AC"
+  ],
+  "jp": "京極丙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065E98",
+  "ptr": [
+   "p6D58C"
+  ],
+  "jp": "きょうこ゛くおつ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065EA4",
+  "ptr": [
+   "p6D588"
+  ],
+  "jp": "京極乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065EAC",
+  "ptr": [
+   "p6D568"
+  ],
+  "jp": "きょうこ゛くこう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065EB8",
+  "ptr": [
+   "p6D564"
+  ],
+  "jp": "京極甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065EC0",
+  "ptr": [
+   "p6D544"
+  ],
+  "jp": "きょうこ゛くたいしょう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065ECC",
+  "ptr": [
+   "p6D540"
+  ],
+  "jp": "京極大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065ED8",
+  "ptr": [
+   "p6D520"
+  ],
+  "jp": "ほんか゛んいんおつ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065EE4",
+  "ptr": [
+   "p6D51C"
+  ],
+  "jp": "本願院乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065EF0",
+  "ptr": [
+   "p6D4FC"
+  ],
+  "jp": "ほんか゛んいんこう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065EFC",
+  "ptr": [
+   "p6D4F8"
+  ],
+  "jp": "本願院甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F08",
+  "ptr": [
+   "p6D4D8"
+  ],
+  "jp": "ほんか゛んいんたいしょう{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F18",
+  "ptr": [
+   "p6D4D4"
+  ],
+  "jp": "本願院大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F24",
+  "ptr": [
+   "p6D4B4"
+  ],
+  "jp": "らくらくおつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F2C",
+  "ptr": [
+   "p6D4B0"
+  ],
+  "jp": "洛楽乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F34",
+  "ptr": [
+   "p6D490"
+  ],
+  "jp": "らくらくこう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F3C",
+  "ptr": [
+   "p6D48C"
+  ],
+  "jp": "洛楽甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F44",
+  "ptr": [
+   "p6D46C"
+  ],
+  "jp": "らくらくたいしょう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F50",
+  "ptr": [
+   "p6D468"
+  ],
+  "jp": "洛楽大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F5C",
+  "ptr": [
+   "p6D448"
+  ],
+  "jp": "うす゛まさへい{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F64",
+  "ptr": [
+   "p6D444"
+  ],
+  "jp": "太泰丙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F6C",
+  "ptr": [
+   "p6D424"
+  ],
+  "jp": "うす゛まさおつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F74",
+  "ptr": [
+   "p6D420"
+  ],
+  "jp": "太泰乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F7C",
+  "ptr": [
+   "p6D400"
+  ],
+  "jp": "うす゛まさこう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F84",
+  "ptr": [
+   "p6D3FC"
+  ],
+  "jp": "太泰甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F8C",
+  "ptr": [
+   "p6D3DC"
+  ],
+  "jp": "うす゛まさたいしょう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065F98",
+  "ptr": [
+   "p6D3D8"
+  ],
+  "jp": "太泰大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FA4",
+  "ptr": [
+   "p6D3B8"
+  ],
+  "jp": "いけた゛こう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FAC",
+  "ptr": [
+   "p6D3B4"
+  ],
+  "jp": "池田甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FB4",
+  "ptr": [
+   "p6D394"
+  ],
+  "jp": "いけた゛たいしょう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FC0",
+  "ptr": [
+   "p6D390"
+  ],
+  "jp": "池田大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FCC",
+  "ptr": [
+   "p6D370"
+  ],
+  "jp": "ももく゛みへい{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FD4",
+  "ptr": [
+   "p6D36C"
+  ],
+  "jp": "桃組丙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FDC",
+  "ptr": [
+   "p6D34C"
+  ],
+  "jp": "ももく゛みおつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FE4",
+  "ptr": [
+   "p6D348"
+  ],
+  "jp": "桃組乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FEC",
+  "ptr": [
+   "p6D328"
+  ],
+  "jp": "ももく゛みこう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FF4",
+  "ptr": [
+   "p6D324"
+  ],
+  "jp": "桃組甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_065FFC",
+  "ptr": [
+   "p6D304"
+  ],
+  "jp": "ももく゛みたいしょう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066008",
+  "ptr": [
+   "p6D300"
+  ],
+  "jp": "桃組大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066014",
+  "ptr": [
+   "p6D2E0"
+  ],
+  "jp": "けんとうかいおつ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066020",
+  "ptr": [
+   "p6D2DC"
+  ],
+  "jp": "拳闘会乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06602C",
+  "ptr": [
+   "p6D2BC"
+  ],
+  "jp": "けんとうかいこう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066038",
+  "ptr": [
+   "p6D2B8"
+  ],
+  "jp": "拳闘会甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066044",
+  "ptr": [
+   "p6D298"
+  ],
+  "jp": "けんとうかいたいしょう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066050",
+  "ptr": [
+   "p6D294"
+  ],
+  "jp": "拳闘会大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06605C",
+  "ptr": [
+   "p6D274"
+  ],
+  "jp": "むこうまちおつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066064",
+  "ptr": [
+   "p6D270"
+  ],
+  "jp": "向日町乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066070",
+  "ptr": [
+   "p6D250"
+  ],
+  "jp": "むこうまちこう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066078",
+  "ptr": [
+   "p6D24C"
+  ],
+  "jp": "向日町甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066084",
+  "ptr": [
+   "p6D22C"
+  ],
+  "jp": "むこうまちたいしょう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066090",
+  "ptr": [
+   "p6D228"
+  ],
+  "jp": "向日町大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06609C",
+  "ptr": [
+   "p6D208"
+  ],
+  "jp": "いちは゛んほ゛しへい{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0660A8",
+  "ptr": [
+   "p6D204"
+  ],
+  "jp": "一番星丙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0660B4",
+  "ptr": [
+   "p6D1E4"
+  ],
+  "jp": "いちは゛んほ゛しおつ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0660C0",
+  "ptr": [
+   "p6D1E0"
+  ],
+  "jp": "一番星乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0660CC",
+  "ptr": [
+   "p6D1C0"
+  ],
+  "jp": "いちは゛んほ゛しこう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0660D8",
+  "ptr": [
+   "p6D1BC"
+  ],
+  "jp": "一番星甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0660E4",
+  "ptr": [
+   "p6D19C"
+  ],
+  "jp": "いちは゛んほ゛したいしょう{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0660F4",
+  "ptr": [
+   "p6D198"
+  ],
+  "jp": "一番星大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066100",
+  "ptr": [
+   "p6D178"
+  ],
+  "jp": "こ゛し゛ょかいへい{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06610C",
+  "ptr": [
+   "p6D174"
+  ],
+  "jp": "互助会丙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066118",
+  "ptr": [
+   "p6D154"
+  ],
+  "jp": "こ゛し゛ょかいおつ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066124",
+  "ptr": [
+   "p6D150"
+  ],
+  "jp": "互助会乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066130",
+  "ptr": [
+   "p6D130"
+  ],
+  "jp": "こ゛し゛ょかいこう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06613C",
+  "ptr": [
+   "p6D12C"
+  ],
+  "jp": "互助会甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066148",
+  "ptr": [
+   "p6D10C"
+  ],
+  "jp": "こ゛し゛ょかいたいしょう{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066158",
+  "ptr": [
+   "p6D108"
+  ],
+  "jp": "互助会大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066164",
+  "ptr": [
+   "p6D0E8"
+  ],
+  "jp": "しもか゛もへい{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06616C",
+  "ptr": [
+   "p6D0E4"
+  ],
+  "jp": "下鴨丙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066174",
+  "ptr": [
+   "p6D0C4"
+  ],
+  "jp": "しもか゛もおつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06617C",
+  "ptr": [
+   "p6D0C0"
+  ],
+  "jp": "下鴨乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066184",
+  "ptr": [
+   "p6D0A0"
+  ],
+  "jp": "しもか゛もこう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06618C",
+  "ptr": [
+   "p6D09C"
+  ],
+  "jp": "下鴨甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066194",
+  "ptr": [
+   "p6D07C"
+  ],
+  "jp": "しもか゛もたいしょう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661A0",
+  "ptr": [
+   "p6D078"
+  ],
+  "jp": "下鴨大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661AC",
+  "ptr": [
+   "p6D058"
+  ],
+  "jp": "いしひやおつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661B4",
+  "ptr": [
+   "p6D054"
+  ],
+  "jp": "石火矢乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661C0",
+  "ptr": [
+   "p6D034"
+  ],
+  "jp": "いしひやこう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661C8",
+  "ptr": [
+   "p6D030"
+  ],
+  "jp": "石火矢甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661D4",
+  "ptr": [
+   "p6D010"
+  ],
+  "jp": "いしひやたいしょう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661E0",
+  "ptr": [
+   "p6D00C"
+  ],
+  "jp": "石火矢大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661EC",
+  "ptr": [
+   "p6CFEC"
+  ],
+  "jp": "さんし゛ゅうさんおつ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0661F8",
+  "ptr": [
+   "p6CFE8"
+  ],
+  "jp": "三十三乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066204",
+  "ptr": [
+   "p6CFC8"
+  ],
+  "jp": "さんし゛ゅうさんこう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066210",
+  "ptr": [
+   "p6CFC4"
+  ],
+  "jp": "三十三甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06621C",
+  "ptr": [
+   "p6CFA4"
+  ],
+  "jp": "さんし゛ゅうさんたいしょう{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06622C",
+  "ptr": [
+   "p6CFA0"
+  ],
+  "jp": "三十三大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066238",
+  "ptr": [
+   "p6CF80"
+  ],
+  "jp": "あさひおつ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066240",
+  "ptr": [
+   "p6CF7C"
+  ],
+  "jp": "あさひ乙{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06624C",
+  "ptr": [
+   "p6CF5C"
+  ],
+  "jp": "あさひこう{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066254",
+  "ptr": [
+   "p6CF58"
+  ],
+  "jp": "あさひ甲{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066260",
+  "ptr": [
+   "p6CF38"
+  ],
+  "jp": "あさひたいしょう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06626C",
+  "ptr": [
+   "p6CF34"
+  ],
+  "jp": "あさひ大将{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066278",
+  "ptr": [
+   "p6CF14"
+  ],
+  "jp": "おうかおつ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066280",
+  "ptr": [
+   "p6CF10"
+  ],
+  "jp": "桜花乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066288",
+  "ptr": [
+   "p6CEF0"
+  ],
+  "jp": "おうかこう{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066290",
+  "ptr": [
+   "p6CEEC"
+  ],
+  "jp": "桜花甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066298",
+  "ptr": [
+   "p6CECC"
+  ],
+  "jp": "おうかたいしょう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0662A4",
+  "ptr": [
+   "p6CEC8"
+  ],
+  "jp": "桜花大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0662B0",
+  "ptr": [
+   "p6CEA8"
+  ],
+  "jp": "まし゛ゅつた゛んおつ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0662BC",
+  "ptr": [
+   "p6CEA4"
+  ],
+  "jp": "魔術団乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0662C8",
+  "ptr": [
+   "p6CE84"
+  ],
+  "jp": "まし゛ゅつた゛んこう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0662D4",
+  "ptr": [
+   "p6CE80"
+  ],
+  "jp": "魔術団甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0662E0",
+  "ptr": [
+   "p6CE60"
+  ],
+  "jp": "まし゛ゅつた゛んたいしょう{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0662F0",
+  "ptr": [
+   "p6CE5C"
+  ],
+  "jp": "魔術団大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0662FC",
+  "ptr": [
+   "p6CE3C"
+  ],
+  "jp": "ほ゜んとおつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066304",
+  "ptr": [
+   "p6CE38"
+  ],
+  "jp": "ぽんと乙{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066310",
+  "ptr": [
+   "p6CE18"
+  ],
+  "jp": "ほ゜んとこう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066318",
+  "ptr": [
+   "p6CE14"
+  ],
+  "jp": "ぽんと甲{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066324",
+  "ptr": [
+   "p6CDF4"
+  ],
+  "jp": "ほ゜んとたいしょう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066330",
+  "ptr": [
+   "p6CDF0"
+  ],
+  "jp": "ぽんと大将{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06633C",
+  "ptr": [
+   "p6CDD0"
+  ],
+  "jp": "ようへいへい{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066344",
+  "ptr": [
+   "p6CDCC"
+  ],
+  "jp": "傭兵丙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06634C",
+  "ptr": [
+   "p6CDAC"
+  ],
+  "jp": "ようへいおつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066354",
+  "ptr": [
+   "p6CDA8"
+  ],
+  "jp": "傭兵乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06635C",
+  "ptr": [
+   "p6CD88"
+  ],
+  "jp": "ようへいこう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066364",
+  "ptr": [
+   "p6CD84"
+  ],
+  "jp": "傭兵甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06636C",
+  "ptr": [
+   "p6CD64"
+  ],
+  "jp": "ようへいたいしょう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066378",
+  "ptr": [
+   "p6CD60"
+  ],
+  "jp": "傭兵大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066384",
+  "ptr": [
+   "p6CD40"
+  ],
+  "jp": "もと゛りは゛しおつ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066390",
+  "ptr": [
+   "p6CD3C"
+  ],
+  "jp": "戻橋乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066398",
+  "ptr": [
+   "p6CD1C"
+  ],
+  "jp": "もと゛りは゛しこう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663A4",
+  "ptr": [
+   "p6CD18"
+  ],
+  "jp": "戻橋甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663AC",
+  "ptr": [
+   "p6CCF8"
+  ],
+  "jp": "もと゛りは゛したいしょう{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663BC",
+  "ptr": [
+   "p6CCF4"
+  ],
+  "jp": "戻橋大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663C8",
+  "ptr": [
+   "p6CCD4"
+  ],
+  "jp": "ふしみへい{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663D0",
+  "ptr": [
+   "p6CCD0"
+  ],
+  "jp": "伏見丙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663D8",
+  "ptr": [
+   "p6CCB0"
+  ],
+  "jp": "ふしみおつ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663E0",
+  "ptr": [
+   "p6CCAC"
+  ],
+  "jp": "伏見乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663E8",
+  "ptr": [
+   "p6CC8C"
+  ],
+  "jp": "ふしみこう{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663F0",
+  "ptr": [
+   "p6CC88"
+  ],
+  "jp": "伏見甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0663F8",
+  "ptr": [
+   "p6CC68"
+  ],
+  "jp": "ふしみたいしょう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066404",
+  "ptr": [
+   "p6CC64"
+  ],
+  "jp": "伏見大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066410",
+  "ptr": [
+   "p6CC44"
+  ],
+  "jp": "ひえいさ゛んへい{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06641C",
+  "ptr": [
+   "p6CC40"
+  ],
+  "jp": "比影山丙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066428",
+  "ptr": [
+   "p6CC20"
+  ],
+  "jp": "ひえいさ゛んおつ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066434",
+  "ptr": [
+   "p6CC1C"
+  ],
+  "jp": "比影山乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066440",
+  "ptr": [
+   "p6CBFC"
+  ],
+  "jp": "ひえいさ゛んこう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06644C",
+  "ptr": [
+   "p6CBF8"
+  ],
+  "jp": "比影山甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066458",
+  "ptr": [
+   "p6CBD8"
+  ],
+  "jp": "ひえいさ゛んたいしょう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066464",
+  "ptr": [
+   "p6CBD4"
+  ],
+  "jp": "比影山大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066470",
+  "ptr": [
+   "p6CBB4"
+  ],
+  "jp": "ひ゛しゃもんへい{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06647C",
+  "ptr": [
+   "p6CBB0"
+  ],
+  "jp": "毘沙門丙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066488",
+  "ptr": [
+   "p6CB90"
+  ],
+  "jp": "ひ゛しゃもんおつ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066494",
+  "ptr": [
+   "p6CB8C"
+  ],
+  "jp": "毘沙門乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0664A0",
+  "ptr": [
+   "p6CB6C"
+  ],
+  "jp": "ひ゛しゃもんこう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0664AC",
+  "ptr": [
+   "p6CB68"
+  ],
+  "jp": "毘沙門甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0664B8",
+  "ptr": [
+   "p6CB48"
+  ],
+  "jp": "ひ゛しゃもんたいしょう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0664C4",
+  "ptr": [
+   "p6CB44"
+  ],
+  "jp": "毘沙門大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0664D0",
+  "ptr": [
+   "p6CB24"
+  ],
+  "jp": "りつめいかんおつ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0664DC",
+  "ptr": [
+   "p6CB20"
+  ],
+  "jp": "立命冠乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0664E8",
+  "ptr": [
+   "p6CB00"
+  ],
+  "jp": "りつめいかんこう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0664F4",
+  "ptr": [
+   "p6CAFC"
+  ],
+  "jp": "立命冠甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066500",
+  "ptr": [
+   "p6CADC"
+  ],
+  "jp": "りつめいかんたいしょう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06650C",
+  "ptr": [
+   "p6CAD8"
+  ],
+  "jp": "立命冠大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066518",
+  "ptr": [
+   "p6CAB8"
+  ],
+  "jp": "せいしんおつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066520",
+  "ptr": [
+   "p6CAB4"
+  ],
+  "jp": "誠心乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066528",
+  "ptr": [
+   "p6CA94"
+  ],
+  "jp": "せいしんこう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066530",
+  "ptr": [
+   "p6CA90"
+  ],
+  "jp": "誠心甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066538",
+  "ptr": [
+   "p6CA70"
+  ],
+  "jp": "せいしんたいしょう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066544",
+  "ptr": [
+   "p6CA6C"
+  ],
+  "jp": "誠心大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066550",
+  "ptr": [
+   "p6CA4C"
+  ],
+  "jp": "ふ゛とうた゛んへい{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06655C",
+  "ptr": [
+   "p6CA48"
+  ],
+  "jp": "舞踏団丙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066568",
+  "ptr": [
+   "p6CA28"
+  ],
+  "jp": "ふ゛とうた゛んおつ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066574",
+  "ptr": [
+   "p6CA24"
+  ],
+  "jp": "舞踏団乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066580",
+  "ptr": [
+   "p6CA04"
+  ],
+  "jp": "ふ゛とうた゛んこう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06658C",
+  "ptr": [
+   "p6CA00"
+  ],
+  "jp": "舞踏団甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066598",
+  "ptr": [
+   "p6C9E0"
+  ],
+  "jp": "ふ゛とうた゛んたいしょう{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0665A8",
+  "ptr": [
+   "p6C9DC"
+  ],
+  "jp": "舞踏団大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0665B4",
+  "ptr": [
+   "p6C9BC"
+  ],
+  "jp": "ほ゛うえいく゛んへい{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0665C0",
+  "ptr": [
+   "p6C9B8"
+  ],
+  "jp": "防衛軍丙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0665CC",
+  "ptr": [
+   "p6C998"
+  ],
+  "jp": "ほ゛うえいく゛んおつ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0665D8",
+  "ptr": [
+   "p6C994"
+  ],
+  "jp": "防衛軍乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0665E4",
+  "ptr": [
+   "p6C974"
+  ],
+  "jp": "ほ゛うえいく゛んこう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0665F0",
+  "ptr": [
+   "p6C970"
+  ],
+  "jp": "防衛軍甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0665FC",
+  "ptr": [
+   "p6C950"
+  ],
+  "jp": "ほ゛うえいく゛んたいしょう{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06660C",
+  "ptr": [
+   "p6C94C"
+  ],
+  "jp": "防衛軍大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066618",
+  "ptr": [
+   "p6C92C"
+  ],
+  "jp": "すさ゛くもんへい{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066624",
+  "ptr": [
+   "p6C928"
+  ],
+  "jp": "朱雀門丙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066630",
+  "ptr": [
+   "p6C908"
+  ],
+  "jp": "すさ゛くもんおつ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06663C",
+  "ptr": [
+   "p6C904"
+  ],
+  "jp": "朱雀門乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066648",
+  "ptr": [
+   "p6C8E4"
+  ],
+  "jp": "すさ゛くもんこう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066654",
+  "ptr": [
+   "p6C8E0"
+  ],
+  "jp": "朱雀門甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066660",
+  "ptr": [
+   "p6C8C0"
+  ],
+  "jp": "すさ゛くもんたいしょう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06666C",
+  "ptr": [
+   "p6C8BC"
+  ],
+  "jp": "朱雀門大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066678",
+  "ptr": [
+   "p6C89C"
+  ],
+  "jp": "きんたろうおつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066680",
+  "ptr": [
+   "p6C898"
+  ],
+  "jp": "金太郎乙{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06668C",
+  "ptr": [
+   "p6C878"
+  ],
+  "jp": "きんたろうこう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066694",
+  "ptr": [
+   "p6C874"
+  ],
+  "jp": "金太郎甲{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666A0",
+  "ptr": [
+   "p6C854"
+  ],
+  "jp": "きんたろうたいしょう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666AC",
+  "ptr": [
+   "p6C850"
+  ],
+  "jp": "金太郎大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666B8",
+  "ptr": [
+   "p6C830"
+  ],
+  "jp": "れんこ゛うおつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666C0",
+  "ptr": [
+   "p6C82C"
+  ],
+  "jp": "連合乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666C8",
+  "ptr": [
+   "p6C80C"
+  ],
+  "jp": "れんこ゛うこう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666D0",
+  "ptr": [
+   "p6C808"
+  ],
+  "jp": "連合甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666D8",
+  "ptr": [
+   "p6C7E8"
+  ],
+  "jp": "れんこ゛うたいしょう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666E4",
+  "ptr": [
+   "p6C7E4"
+  ],
+  "jp": "連合大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666F0",
+  "ptr": [
+   "p6C7C4"
+  ],
+  "jp": "よりみつおつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0666F8",
+  "ptr": [
+   "p6C7C0"
+  ],
+  "jp": "頼満乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066700",
+  "ptr": [
+   "p6C7A0"
+  ],
+  "jp": "よりみつこう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066708",
+  "ptr": [
+   "p6C79C"
+  ],
+  "jp": "頼満甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066710",
+  "ptr": [
+   "p6C77C"
+  ],
+  "jp": "よりみつたいしょう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_06671C",
+  "ptr": [
+   "p6C778"
+  ],
+  "jp": "頼満大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066728",
+  "ptr": [
+   "p6C758"
+  ],
+  "jp": "あへ゛のへい{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066730",
+  "ptr": [
+   "p6C754"
+  ],
+  "jp": "阿部丙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066738",
+  "ptr": [
+   "p6C734"
+  ],
+  "jp": "あへ゛のおつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066740",
+  "ptr": [
+   "p6C730"
+  ],
+  "jp": "阿部乙{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066748",
+  "ptr": [
+   "p6C710"
+  ],
+  "jp": "あへ゛のこう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066750",
+  "ptr": [
+   "p6C70C"
+  ],
+  "jp": "阿部甲{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066758",
+  "ptr": [
+   "p6C6EC"
+  ],
+  "jp": "あへ゛のせいめい{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066764",
+  "ptr": [
+   "p6C6E8"
+  ],
+  "jp": "阿部晴明{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0667A4",
+  "ptr": [
+   "h6B810+6B814"
+  ],
+  "jp": "{clear}『{c14}』を頂戴した！{br}だが携帯袋は満杯{narrow}、何{wide}か捨てますか？{br}{c14}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0667D0",
+  "ptr": [
+   "h6B864+6B868"
+  ],
+  "jp": "{clear}『{c14}』を辞退しますか？{br}{c14}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0667E4",
+  "ptr": [
+   "h6B898+6B89C"
+  ],
+  "jp": "{clear}『{c14}』を頂戴した！{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0667F4",
+  "ptr": [
+   "h6BAE0+6BAE8"
+  ],
+  "jp": "{clear}{pause:E0}ここに集めたものは いずれも{br}その道の達人！ 日ごろ鍛えし腕前{br}存分に競い合うがよかろう{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066834",
+  "ptr": [
+   "h6BB04+6BB0C"
+  ],
+  "jp": "{clear}{pause:E0}では第{c13:00}回 春の{br}「朱点童子公式討伐隊 選考試合」{br}開催を宣言する！！{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_066874",
+  "ptr": [
+   "h6BB10+6BB18"
+  ],
+  "jp": "{clear}{pause:E0}正々堂々の 悔いなき戦いを{br}出場者全員に希望するぞよ{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0668A0",
+  "ptr": [
+   "h6BB34+6BB38"
+  ],
+  "jp": "{clear}{pause:E0}ではこれより 夏の{br}「朱点童子公式討伐隊 選考試合」{br}第{c13:00}回大会を 開催する！{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GOZEN_0668E4",
+  "ptr": [
+   "h6BB44+6BB4C"
+  ],
+  "jp": "{clear}{pause:E0}まずは組合せの発表じゃ！{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

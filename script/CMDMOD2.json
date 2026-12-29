@@ -1,0 +1,3144 @@
+[
+ {
+  "id": "CMDMOD2_000004",
+  "ptr": [
+   "h1C28+1C2C"
+  ],
+  "jp": "command_exe(){lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000014",
+  "ptr": [
+   "h1D90+1D94"
+  ],
+  "jp": "ごめんネ！{tab}{end}",
+  "max": 11,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000014"
+ },
+ {
+  "id": "CMDMOD2_000048",
+  "ptr": [
+   "h1E44+1E50"
+  ],
+  "jp": "cm_menu(){lf}{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000054",
+  "ptr": [
+   "h1ED8+1EE0"
+  ],
+  "jp": "{color:0D}{c06}状態　{c06}装備{br}{c06} 術 　{c06}道具{br}{c06}陣形　{c06}予定{br}{c06}設定　{c06}棄権{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0000A8",
+  "ptr": [
+   "h2610+2614"
+  ],
+  "jp": "{clear}③─{narrow}{c13:03}／{c13:03}　┬┤{c14}{narrow}{c13:03}{pop}　│{narrow}{c13:03}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0000A8"
+ },
+ {
+  "id": "CMDMOD2_0000C4",
+  "ptr": [
+   "h2660+2664"
+  ],
+  "jp": "{br}②─{narrow}{c13:03}／{c13:03}　┴①{narrow}{c13:03}　┐{narrow}{c13:03}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0000C4"
+ },
+ {
+  "id": "CMDMOD2_0000E0",
+  "ptr": [
+   "h26C0+26C8"
+  ],
+  "jp": "{br}　　成長まで{narrow}{c13:05}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0000E0"
+ },
+ {
+  "id": "CMDMOD2_0000F0",
+  "ptr": [
+   "h26CC+26D0"
+  ],
+  "jp": "{br}　　成長終了{narrow}{c13:05}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0000F0"
+ },
+ {
+  "id": "CMDMOD2_000100",
+  "ptr": [
+   "h26E4+26E8"
+  ],
+  "jp": "{br}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000104",
+  "ptr": [
+   "h2704+2708"
+  ],
+  "jp": "{x:28}└{narrow}{c13:03}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000104"
+ },
+ {
+  "id": "CMDMOD2_00010C",
+  "ptr": [
+   "h2864+2868"
+  ],
+  "jp": "{clear}　　現在→続行{x:1E}│{narrow}{c13:03}→{c14}{c13:03}{pop}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00010C"
+ },
+ {
+  "id": "CMDMOD2_000128",
+  "ptr": [
+   "h289C+28A0"
+  ],
+  "jp": "{br}┬┤ {narrow}{c13:03}→{c14}{c13:03}{pop}{x:1E}┐{narrow}{c13:03}→{c14}{c13:03}{pop}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000128"
+ },
+ {
+  "id": "CMDMOD2_000148",
+  "ptr": [
+   "h2904+2908"
+  ],
+  "jp": "{br}③─ {narrow}{c13:03}→{c14}{c13:03}{pop}{x:1E}└{narrow}{c13:03}→{c14}{c13:03}{pop}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000148"
+ },
+ {
+  "id": "CMDMOD2_000168",
+  "ptr": [
+   "h29E0+29E4"
+  ],
+  "jp": "{clear}① {color:01}④{pop}{narrow}{c13:03}　{color:07}⑤{pop}{narrow}{c13:03}　{color:05}⑥{pop}{narrow}{c13:03}　{color:03}⑦{pop}{narrow}{c13:03}{color:0F}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000168"
+ },
+ {
+  "id": "CMDMOD2_000194",
+  "ptr": [
+   "h2A2C+2A30"
+  ],
+  "jp": "{br}② {color:01}④{pop}{narrow}{c13:03}　{color:07}⑤{pop}{narrow}{c13:03}　{color:05}⑥{pop}{narrow}{c13:03}　{color:03}⑦{pop}{narrow}{c13:03}{color:0F}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000194"
+ },
+ {
+  "id": "CMDMOD2_0001C0",
+  "ptr": [
+   "h2A78+2A7C"
+  ],
+  "jp": "{br}③ {color:01}④{pop}{narrow}{c13:03}　{color:07}⑤{pop}{narrow}{c13:03}　{color:05}⑥{pop}{narrow}{c13:03}　{color:03}⑦{pop}{narrow}{c13:03}{color:0F}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0001C0"
+ },
+ {
+  "id": "CMDMOD2_0001EC",
+  "ptr": [
+   "h2AD8+2ADC"
+  ],
+  "jp": "{clear}{x:04}{c14}{x:1E}{c14}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0001F4",
+  "ptr": [
+   "h2B04+2B08"
+  ],
+  "jp": "{br}{x:04}{c14}{x:1E}{c14}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0001FC",
+  "ptr": [
+   "h2C30+2C34"
+  ],
+  "jp": "棄権しても 今月は経過します{br}試合を途中「棄権」しますか？{br}{x:08}{c14}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00022C",
+  "ptr": [
+   "h2CDC+2CE4"
+  ],
+  "jp": "{color:05}毒{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00022C"
+ },
+ {
+  "id": "CMDMOD2_000234",
+  "ptr": [
+   "h2CFC+2D04"
+  ],
+  "jp": "{color:03}遅{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000234"
+ },
+ {
+  "id": "CMDMOD2_00023C",
+  "ptr": [
+   "h2D1C+2D24"
+  ],
+  "jp": "{color:07}乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00023C"
+ },
+ {
+  "id": "CMDMOD2_000244",
+  "ptr": [
+   "h2D3C+2D44"
+  ],
+  "jp": "{color:0D}暗{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000244"
+ },
+ {
+  "id": "CMDMOD2_00024C",
+  "ptr": [
+   "h2D5C+2D64"
+  ],
+  "jp": "{color:0B}眠{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00024C"
+ },
+ {
+  "id": "CMDMOD2_000254",
+  "ptr": [
+   "h2E1C+2E20"
+  ],
+  "jp": "奉納点{narrow}{c13:08}{wide}　{br}携帯袋空き{narrow}{c13:04}個{br}所持金{narrow}{c13:08}両{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000254"
+ },
+ {
+  "id": "CMDMOD2_00027C",
+  "ptr": [
+   "h304C+3050"
+  ],
+  "jp": "{clear}　これでも一所懸命{narrow}、{br}整理中{wide}な{kata}ン{hira}ですってば！{br}{x:10}{narrow}{c13:04}{end}",
+  "max": 40,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00027C"
+ },
+ {
+  "id": "CMDMOD2_0002A8",
+  "ptr": [
+   "h3440+3444"
+  ],
+  "jp": "{c14}{narrow}（{c14}）{br}{wide}{hira}{c14}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0002A8"
+ },
+ {
+  "id": "CMDMOD2_0002B4",
+  "ptr": [
+   "h34E0+34E4"
+  ],
+  "jp": "fa_items{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0002C0",
+  "ptr": [
+   "h3518+351C"
+  ],
+  "jp": "{color:0D}{c06}使　う　{c06}整　理　{c06}捨てる{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0002C0"
+ },
+ {
+  "id": "CMDMOD2_0003B8",
+  "ptr": [
+   "h3850+3854"
+  ],
+  "jp": "{color:0D}{c06}自分で{br}{c06}強い順{br}{c06}多い順{br}{c06}{narrow}５０音順{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0003B8"
+ },
+ {
+  "id": "CMDMOD2_0003D8",
+  "ptr": [
+   "h3A1C+3A24"
+  ],
+  "jp": "「{c14}」を{c14}{br}{x:06}よろしいですか？{br}{x:06}{c14}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0003D8"
+ },
+ {
+  "id": "CMDMOD2_0003F0",
+  "ptr": [
+   "h3AAC+3AB4"
+  ],
+  "jp": "渡します{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0003F0"
+ },
+ {
+  "id": "CMDMOD2_0003F8",
+  "ptr": [
+   "h3AB8+3ABC"
+  ],
+  "jp": "捨てます{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0003F8"
+ },
+ {
+  "id": "CMDMOD2_000400",
+  "ptr": [
+   "h3BA0+3BA8"
+  ],
+  "jp": " 携帯袋{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000400"
+ },
+ {
+  "id": "CMDMOD2_00040C",
+  "ptr": [
+   "h43A8+43B4"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000410",
+  "ptr": [
+   "h4618+461C"
+  ],
+  "jp": "im_setup(%p,%p){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000424",
+  "ptr": [
+   "h4BA8+4BAC"
+  ],
+  "jp": "{color:0D}　{c06}{c14}{x:1C}{narrow}{c13:06}{end}",
+  "max": 10,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000430",
+  "ptr": [
+   "h4BC4+4BCC"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000434",
+  "ptr": [
+   "h4C4C+4C50"
+  ],
+  "jp": "{color:0D}　{c06}{c14}{x:18}　{c06}{c14}{end}",
+  "max": 10,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000440",
+  "ptr": [
+   "h4D18+4D1C"
+  ],
+  "jp": "{color:0D}　{c06}{c14}{x:18}　{c06}{c14}{x:30}　{c06}{c14}{end}",
+  "max": 15,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000450",
+  "ptr": [
+   "h50B4+50B8"
+  ],
+  "jp": "im_max %d{lf}{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00045C",
+  "ptr": [
+   "h5160+5168"
+  ],
+  "jp": " 携帯袋{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00045C"
+ },
+ {
+  "id": "CMDMOD2_000464",
+  "ptr": [
+   "h516C+5170"
+  ],
+  "jp": "蔵内{narrow}{c13:02}個{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000464"
+ },
+ {
+  "id": "CMDMOD2_000470",
+  "ptr": [
+   "h5154+515C"
+  ],
+  "jp": "携帯{narrow}{c13:02}個{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000470"
+ },
+ {
+  "id": "CMDMOD2_00047C",
+  "ptr": [
+   "h519C+51A0"
+  ],
+  "jp": "im_mark_on(%d){lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00048C",
+  "ptr": [
+   "h5214+522C"
+  ],
+  "jp": "im_mark_off(%p){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0004A0",
+  "ptr": [
+   "h5278+5290"
+  ],
+  "jp": "_mark_set(%d,%d){lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0004B4",
+  "ptr": [
+   "h52F8+5300"
+  ],
+  "jp": "{color:09}装備を外す{pop}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0004B4"
+ },
+ {
+  "id": "CMDMOD2_0004C4",
+  "ptr": [
+   "h60EC+60F0"
+  ],
+  "jp": "{clear}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0004C8",
+  "ptr": [
+   "h6154+6158"
+  ],
+  "jp": "{clear}{c14}{x:0C}{c14}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0004D0",
+  "ptr": [
+   "h618C+6190"
+  ],
+  "jp": "{clear}{c14}{x:0E}┬{c14}{narrow}{c13:03}{pop}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0004D0"
+ },
+ {
+  "id": "CMDMOD2_0004DC",
+  "ptr": [],
+  "jp": "{clear}{c14}{x:0E}┴{narrow}{c13:03}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0004DC"
+ },
+ {
+  "id": "CMDMOD2_0004E8",
+  "ptr": [
+   "h63B4+63BC"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0004EC",
+  "ptr": [
+   "h6590+65A4"
+  ],
+  "jp": "{sj}？{sj}？{sj}？{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0004EC"
+ },
+ {
+  "id": "CMDMOD2_0004F4",
+  "ptr": [
+   "h6634+6638"
+  ],
+  "jp": "{clear}{c14}{x:10}{c14}{br}　{c14}{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000500",
+  "ptr": [
+   "h666C+6680"
+  ],
+  "jp": "{br} 親{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000500"
+ },
+ {
+  "id": "CMDMOD2_000508",
+  "ptr": [
+   "h669C+66A4"
+  ],
+  "jp": "{br}　{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00050C",
+  "ptr": [
+   "h67CC+67D0"
+  ],
+  "jp": "{clear}　{br}③─{narrow}{c13:04}／{c13:03}　②─{narrow}{c13:04}／{c13:03}{br}│┌{narrow}{c13:08}　┬┤{narrow}{c14}{c13:08}{pop}{br}┐┘{narrow}{c13:08}　┴①{narrow}{c13:08}{br}└├{narrow}{c13:08}　┼━{narrow}{c13:08}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00050C"
+ },
+ {
+  "id": "CMDMOD2_000558",
+  "ptr": [
+   "h68CC+68D0"
+  ],
+  "jp": "{clear}　{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{end}",
+  "max": 30,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000578",
+  "ptr": [
+   "h6A78+6A7C"
+  ],
+  "jp": "{clear}　　　　① 　　② 　　③{br}　　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}{br}{wide}　　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}{br}{wide}　　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}{br}{wide}　　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}{end}",
+  "max": 136,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000578"
+ },
+ {
+  "id": "CMDMOD2_000604",
+  "ptr": [
+   "h6BA0+6BA4"
+  ],
+  "jp": "{color:07}{wide}装備なし{pop}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000604"
+ },
+ {
+  "id": "CMDMOD2_000610",
+  "ptr": [
+   "h7224+7228"
+  ],
+  "jp": "{clear}{color:0F}│┌{narrow}{c13:04}{br}┐┘{narrow}{c13:04}{br}└├{narrow}{c13:04}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000610"
+ },
+ {
+  "id": "CMDMOD2_00062C",
+  "ptr": [
+   "h7338+733C"
+  ],
+  "jp": "{y:00}{x:10}{narrow}{c14}{c13:03}{br}{x:10}{narrow}{c14}{c13:03}{br}{x:10}{narrow}{c14}{c13:03}{color:0F}{end}",
+  "max": 24,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000648",
+  "ptr": [
+   "h73A0+73A4"
+  ],
+  "jp": "{br}{y:50}{c14}{color:0F}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000650",
+  "ptr": [
+   "h73C0+73C8"
+  ],
+  "jp": "{br}{y:30}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000654",
+  "ptr": [
+   "h746C+7474"
+  ],
+  "jp": "{color:03}{glyph:84}{end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00065C",
+  "ptr": [
+   "h748C+7494"
+  ],
+  "jp": "{color:0F} {end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000660",
+  "ptr": [
+   "h7480+7488"
+  ],
+  "jp": "{color:09}{glyph:85}{end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00066C",
+  "ptr": [
+   "h7518+7520"
+  ],
+  "jp": " ┨①{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00066C"
+ },
+ {
+  "id": "CMDMOD2_000674",
+  "ptr": [
+   "h7538+753C"
+  ],
+  "jp": " ┷┿{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000674"
+ },
+ {
+  "id": "CMDMOD2_00067C",
+  "ptr": [
+   "h754C+7554"
+  ],
+  "jp": " {color:01}④{pop}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00067C"
+ },
+ {
+  "id": "CMDMOD2_000684",
+  "ptr": [
+   "h7568+7570"
+  ],
+  "jp": " {color:07}⑤{pop}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000684"
+ },
+ {
+  "id": "CMDMOD2_00068C",
+  "ptr": [
+   "h7584+758C"
+  ],
+  "jp": " {color:05}⑥{pop}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00068C"
+ },
+ {
+  "id": "CMDMOD2_000694",
+  "ptr": [
+   "h75A0+75A8"
+  ],
+  "jp": " {color:03}⑦{pop}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000694"
+ },
+ {
+  "id": "CMDMOD2_00069C",
+  "ptr": [
+   "h75C4+75CC"
+  ],
+  "jp": " ┠┯{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00069C"
+ },
+ {
+  "id": "CMDMOD2_0006A4",
+  "ptr": [
+   "h75E0+75E4"
+  ],
+  "jp": " ┫┻{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0006A4"
+ },
+ {
+  "id": "CMDMOD2_0006AC",
+  "ptr": [
+   "h7600+7608"
+  ],
+  "jp": " {color:0B}┝{pop}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0006AC"
+ },
+ {
+  "id": "CMDMOD2_0006B4",
+  "ptr": [
+   "h761C+7624"
+  ],
+  "jp": " {color:03}┰{pop}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0006B4"
+ },
+ {
+  "id": "CMDMOD2_0006BC",
+  "ptr": [
+   "h778C+7790"
+  ],
+  "jp": "{br}{c14}{c14}{narrow}{c13:04}{c14}{narrow}{c13:03}{color:0F}{end}",
+  "max": 12,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0006CC",
+  "ptr": [
+   "h779C+77A4"
+  ],
+  "jp": "①{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0006CC"
+ },
+ {
+  "id": "CMDMOD2_0006D0",
+  "ptr": [
+   "h77A8+77AC"
+  ],
+  "jp": "②{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0006D0"
+ },
+ {
+  "id": "CMDMOD2_0006D4",
+  "ptr": [
+   "h78CC+78D4"
+  ],
+  "jp": "{br}②┳    {color:03}{narrow}＋１５０{pop}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0006D4"
+ },
+ {
+  "id": "CMDMOD2_0006E8",
+  "ptr": [
+   "h7920+7928"
+  ],
+  "jp": "{br}②┳    {color:09}{narrow}－１５０{x:00}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0006E8"
+ },
+ {
+  "id": "CMDMOD2_0006FC",
+  "ptr": [
+   "h79C4+79C8"
+  ],
+  "jp": "{br}②{c14}    {c14}{narrow}{c13:03}{color:0F}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0006FC"
+ },
+ {
+  "id": "CMDMOD2_00070C",
+  "ptr": [
+   "h79E4+79EC"
+  ],
+  "jp": "{color:09}{narrow}－{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00070C"
+ },
+ {
+  "id": "CMDMOD2_000714",
+  "ptr": [
+   "h79F0+79F4"
+  ],
+  "jp": "{color:03}{narrow}＋{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_000714"
+ },
+ {
+  "id": "CMDMOD2_00071C",
+  "ptr": [
+   "h7A88+7A8C"
+  ],
+  "jp": "{clear}{x:04}{c06}{c14}{x:1C}{c06}{c14}{end}",
+  "max": 9,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000728",
+  "ptr": [
+   "h7AC4+7AC8"
+  ],
+  "jp": "{br}{x:04}{c06}{c14}{x:1C}{c06}{c14}{end}",
+  "max": 9,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000734",
+  "ptr": [
+   "h7B0C+7B14"
+  ],
+  "jp": "{clear}{y:28}{x:08}{color:0F}［携帯袋／蔵］{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000748",
+  "ptr": [
+   "h7BF8+7C00"
+  ],
+  "jp": "{pause:E0}『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000788",
+  "ptr": [
+   "h7C2C+7C34"
+  ],
+  "jp": "{pause:E0}携帯袋 満杯のため{br}外した装備を入れる 空きなし{narrow}、{br}装備{wide}を外すには 道具の処分が必要{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0007CC",
+  "ptr": [
+   "p2B998"
+  ],
+  "jp": "周囲の敵の動きが しばらく混乱{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0007E4",
+  "ptr": [
+   "p2B990"
+  ],
+  "jp": "周囲の敵の数を 半減する{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0007F8",
+  "ptr": [
+   "p2B988"
+  ],
+  "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効にする{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000814",
+  "ptr": [
+   "p2B980"
+  ],
+  "jp": "周囲の敵の動きが しばらく停止{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00082C",
+  "ptr": [
+   "p2B978"
+  ],
+  "jp": "周囲の敵の動きが 一瞬だけ停止{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000844",
+  "ptr": [
+   "p2B970"
+  ],
+  "jp": "敵の接近を しばらく防ぐ{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000858",
+  "ptr": [
+   "p2B968"
+  ],
+  "jp": "周囲の敵の動きが しばらく遅鈍{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000870",
+  "ptr": [
+   "p2B960"
+  ],
+  "jp": "長時間{narrow}、移動速度{wide}が増加{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000888",
+  "ptr": [
+   "p2B958"
+  ],
+  "jp": "わずかの間{narrow}、移動速度{wide}が増加{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0008A0",
+  "ptr": [
+   "p2B950"
+  ],
+  "jp": "敵や宝箱の位置を しばらく表示{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0008B8",
+  "ptr": [
+   "p2B948"
+  ],
+  "jp": "迷宮の構造を しばらく表示{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0008CC",
+  "ptr": [
+   "p2B940"
+  ],
+  "jp": "地形の{kata}ダメージ{hira}を しばらく無効に{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0008E4",
+  "ptr": [],
+  "jp": "{c14}は {c14}の術を{br}まだ 修得していない{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0008FC",
+  "ptr": [
+   "h8050+8054"
+  ],
+  "jp": "{c14}は ②─が足りなくて{br}{c14}の術を 使えない{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000918",
+  "ptr": [
+   "h8098+80A0"
+  ],
+  "jp": "戦闘中にのみ 効果を発揮{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000930",
+  "ptr": [
+   "h80DC+80E0"
+  ],
+  "jp": "{c14}の術は 移動中に使用{narrow}、{br}今{wide}は 使えない{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000950",
+  "ptr": [
+   "h8318+831C"
+  ],
+  "jp": "{c14}{narrow}（{c14}）{narrow}{x:2D}{c14}②{c13:03}／{c13:03}{br}{color:0F}{hira}{wide}{c14}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000968",
+  "ptr": [
+   "h8444+844C"
+  ],
+  "jp": "{clear}{x:10}{color:01}④{pop}　{color:07}⑤{pop}　{color:05}⑥{pop}　{color:03}⑦{pop}{br}{color:0F}①┓┛{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00098C",
+  "ptr": [
+   "h845C+8464",
+   "h8500+8508"
+  ],
+  "jp": "　　　　　　　　{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000998",
+  "ptr": [],
+  "jp": "{narrow}{c13:04}{c13:04}{c13:04}{c13:04}{end}",
+  "max": 9,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0009A4",
+  "ptr": [
+   "h84C8+84D8"
+  ],
+  "jp": "{br}{color:0F}①┃┏{narrow}{c14}{c13:04}{c14}{c13:04}{c14}{c13:04}{c14}{c13:04}{br}{color:0F}②┓┛{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0009C4",
+  "ptr": [
+   "h856C+857C"
+  ],
+  "jp": "{br}{color:0F}②┃┏{narrow}{c14}{c13:04}{c14}{c13:04}{c14}{c13:04}{c14}{c13:04}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0009DC",
+  "ptr": [
+   "h8664+8668"
+  ],
+  "jp": "{x:03}{c06}{c14}{x:15}{c06}{c14}{x:27}{c06}{c14}{x:39}{c06}{c14}{end}",
+  "max": 16,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A08",
+  "ptr": [
+   "p2B9B0"
+  ],
+  "jp": "{hira}遅い{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A10",
+  "ptr": [
+   "p2B9AC"
+  ],
+  "jp": "{wide}普通{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A18",
+  "ptr": [
+   "p2B9A8"
+  ],
+  "jp": "{hira}速い{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A20",
+  "ptr": [
+   "p2B9A4"
+  ],
+  "jp": "{wide}最速{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A28",
+  "ptr": [
+   "p2B9DC"
+  ],
+  "jp": "{wide}{hira}どっぷり{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A30",
+  "ptr": [
+   "p2B9D8"
+  ],
+  "jp": "{wide}{hira}じっくり{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A38",
+  "ptr": [
+   "p2B9D4"
+  ],
+  "jp": "{wide}{hira}しっかり{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A40",
+  "ptr": [
+   "p2B9D0"
+  ],
+  "jp": "{wide}{hira}あっさり{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000A48",
+  "ptr": [
+   "h9288+929C"
+  ],
+  "jp": "{clear}{color:0F} 　　　設定{br}{color:0D}{c06}{kata}サウンド：{c14}{br}{c06}会話表示：{c14}{br}{c06}戦闘表示：{c14}{br}{c06}{narrow}ナレーション{wide}　：{c14}{br}{wide}{kata}{c06}モード　：{c14}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000AC0",
+  "ptr": [
+   "h96A0+96A4"
+  ],
+  "jp": "{clear}{color:0D}{c06}{narrow}ＤＥＢＵＧ　ＭＥＮＵ　　　　　　{c14}{br}{c06}ＰＲＩＮＴ　　　　　　　　　　　{c14}{br}{c06}ＰＲＯＧ　ＲＥＡＤ　ＦＲＯＭ　　{c14}{br}{c06}ＤＡＴＡ　ＲＥＡＤ　ＦＲＯＭ　　{c14}{br}{c06}ＰＲＯＣＥＳＳ　ＭＥＴＥＲ　　　{c14}{br}{c06}ＰＯＬＬＨＯＳＴ　　　　　　　　{c14}{br}{c06}ＶＲＡＭ　ＶＩＥＷ　　　　　　　{c14}{br}{c06}ＢＡＴＴＬＥ　ＤＥＢＵＧ　　　　{c14}{br}{c06}ＭＥＭＯＲＹ　ＣＨＥＣＫ　　　　{c14}{br}{c06}ＳＥＴＧＲＡＰＨＤＥＢＵＧ　　　{c13:02}{br}{c06}ＤＳＳＥＴＤＥＢＵＧ　　　　　　{c13:02}{br}{c06}ＳＯＵＮＤ　ＣＨＥＣＫ{br}{c06}ＦＬＡＧ　ＣＨＥＣＫ{end}",
+  "max": 239,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000BE8",
+  "ptr": [
+   "h9B08+9B14"
+  ],
+  "jp": "{clear}{color:0D}{c06}蛇１ {c13:01} {c06}蛇２ {c13:01} {c06}蛇３ {c13:01} {c06}蛇４ {c13:01} {br}{c06}蛇５ {c13:01} {c06}蛇６ {c13:01} {c06}蛇７ {c13:01} {c06}蛇８ {c13:01} {br}{c06}仁王 {c13:01} {c06}猿　 {c13:01} {c06}でぶ {c13:01} {c06}象　 {c13:01} {br}{c06}天女 {c13:01} {c06}達磨 {c13:01} {c06}風雷 {c13:01} {c06}３狐 {c13:01} {br}{c06}お紺 {c13:01} {c06}人魚 {c13:01} {c06}氷皇 {c13:01} {c06}骨足 {c13:01} {br}{c06}骨手 {c13:01} {c06}骨王 {c13:01} {c06}鳴神 {c13:01} {c06}赤猫 {c13:01} {br}{c06}土小 {c13:01} {c06}土大 {c13:01} {c06}魔神 {c13:01} {c06}渡婆 {c13:01} {br}{c06}百足 {c13:01} {c06}蛸　 {c13:01} {c06}朱点 {c13:01} {end}",
+  "max": 274,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000CFC",
+  "ptr": [
+   "h9C94+9CA0"
+  ],
+  "jp": "{clear}{color:0D}{c06}猿　 {c13:01} {c06}３狐 {c13:01} {c06}達磨 {c13:01} {c06}氷皇 {c13:01} {br}{c06}風雷 {c13:01} {c06}人魚 {c13:01} {c06}お紺 {c13:01} {c06}天女 {c13:01} {br}{c06}赤猫 {c13:01} {c06}鳴神 {c13:01} {c06}骨王 {c13:01} {c06}魔神 {c13:01} {br}{c06}百足 {c13:01} {c06}蛸　 {c13:01} {end}",
+  "max": 128,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000DBC",
+  "ptr": [
+   "h9E64+9E68"
+  ],
+  "jp": "{clear}{color:0D}{c06}剣士　 {c13:01}{br}{c06}弓使い {c13:01}{br}{c06}薙刀士 {c13:01}{br}{c06}壊し屋 {c13:01}{br}{c06}大筒士 {c13:01}{br}{c06}槍使い {c13:01}{br}{c06}拳法家 {c13:01}{br}{c06}踊り屋 {c13:01}{end}",
+  "max": 85,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E14",
+  "ptr": [
+   "p2BA00"
+  ],
+  "jp": "{x:38}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E18",
+  "ptr": [
+   "p2B9FC"
+  ],
+  "jp": "{x:2A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E1C",
+  "ptr": [
+   "p2B9F8"
+  ],
+  "jp": "{x:1C}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E20",
+  "ptr": [
+   "p2B9F4"
+  ],
+  "jp": "{x:0E}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E24",
+  "ptr": [
+   "p2B9F0"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E28",
+  "ptr": [
+   "h9FB0+9FBC"
+  ],
+  "jp": "{c14}{c06}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E2C",
+  "ptr": [
+   "h9FF4+9FF8"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E30",
+  "ptr": [
+   "hA01C+A020"
+  ],
+  "jp": "{c14}{narrow}（全部）{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E3C",
+  "ptr": [
+   "hA158+A15C"
+  ],
+  "jp": " {c15:02}{c14}{c14}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E44",
+  "ptr": [
+   "hA200+A208"
+  ],
+  "jp": " {c15:03}{c14}{narrow}（全部）{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E50",
+  "ptr": [
+   "p2BA54"
+  ],
+  "jp": "{sj}Ｂ{sj}Ｕ{sj}Ｇ{sj}０{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E5C",
+  "ptr": [
+   "p2BA50"
+  ],
+  "jp": "開発版{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E64",
+  "ptr": [
+   "p2BA4C"
+  ],
+  "jp": "{sj}Ｓ{sj}Ｅ{sj}Ｏ{sj}Ｆ{sj}Ｆ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E70",
+  "ptr": [
+   "p2BA48"
+  ],
+  "jp": "体験版{sj}３{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E7C",
+  "ptr": [
+   "p2BA44"
+  ],
+  "jp": "体験版{sj}２{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E88",
+  "ptr": [
+   "p2BA40"
+  ],
+  "jp": "体験版{sj}１{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E94",
+  "ptr": [
+   "p2BA3C"
+  ],
+  "jp": "製品版{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000E9C",
+  "ptr": [
+   "hA39C+A3A0"
+  ],
+  "jp": "{clear}{color:0D}{c15:07}{kata}ボス打倒フラグ{br}{c15:06}ボス打倒回数{br}{c15:03}指南書　{c15:02}昇天{br}{c15:07}{narrow}ＨＥＬＰ　ＤＥＢＵＧ　{c14}{br}{c15:07}姿絵　ＤＥＢＵＧ　{c14}{br}{c15:07}復興　ＤＥＢＵＧ　{c14}{br}{c15:07}鬼録　ＤＥＢＵＧ　{c14}{br}{c15:03}巻物{wide}１ {c15:03}巻物２{br}{c15:07}○{narrow}ボタン・リピート　{c14}{br}{c15:07}{c14}{end}",
+  "max": 142,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000F5C",
+  "ptr": [
+   "hA534+A53C"
+  ],
+  "jp": "{narrow}ＯＮ{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000F60",
+  "ptr": [
+   "hA540+A548"
+  ],
+  "jp": "{narrow}ＯＦＦ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000F68",
+  "ptr": [
+   "hA574+A57C"
+  ],
+  "jp": "ＰＣ{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000F6C",
+  "ptr": [
+   "hA580+A588"
+  ],
+  "jp": "ＣＤ{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000F8C",
+  "ptr": [
+   "hA758+A75C"
+  ],
+  "jp": "{clear}{color:0D}{c06}大筒士発射音 {c14}{wide}{br}{c06}爆発{kata}ヒット音 {c14}{br}{c06}{narrow}エンカウント太鼓　　　{c14}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_000FC0",
+  "ptr": [
+   "hA8C0+A8D4"
+  ],
+  "jp": "{clear}{c06}{kata}アイテム{br}{c06}所持金{narrow}{c13:08}{br}{c06}奉納点{narrow}{c13:08}{br}{c06}{wide}レベルアップ{br}{narrow}{c13:03}{c13:03}{c13:03}{c13:03}{br}{c06}ＤＥＢＳＷ{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001010",
+  "ptr": [
+   "hAAB4+AABC"
+  ],
+  "jp": "{c06}装備{br}{c06}道具{br}{c06}名品{br}{c06}巻物{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001028",
+  "ptr": [
+   "hAB88+AB8C"
+  ],
+  "jp": "　{c06}{narrow}{c13:03}{wide}～{narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001034",
+  "ptr": [
+   "p2BA70"
+  ],
+  "jp": "{x:30}{c06}{c14}{end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00103C",
+  "ptr": [
+   "p2BA6C"
+  ],
+  "jp": "{x:18}{c06}{c14}{end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001044",
+  "ptr": [
+   "p2BA68"
+  ],
+  "jp": "{br}{c06}{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001048",
+  "ptr": [
+   "hAD14+AD18"
+  ],
+  "jp": "ごめんネ！{tab}{end}",
+  "max": 11,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001054",
+  "ptr": [
+   "hB29C+B2A0"
+  ],
+  "jp": "{clear}③─ {narrow}{c13:03}　│┌　{narrow}{c13:03}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001068",
+  "ptr": [
+   "hB2C8+B2CC"
+  ],
+  "jp": "{br}②─ {narrow}{c13:03}　┐┘　{narrow}{c13:03}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00107C",
+  "ptr": [
+   "hB2FC+B300"
+  ],
+  "jp": "{br}{c14}{x:12}└├ {narrow}{c13:03}{wide}　┗　┣{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001090",
+  "ptr": [
+   "hB34C+B354"
+  ],
+  "jp": "　どなたを 隊長に{br}任命なさいますか？{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0010AC",
+  "ptr": [
+   "hB3E8+B3F0"
+  ],
+  "jp": "討伐隊の並びを{br}入れ替えます{br}入れ替える２人を{br}選んでください{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0010D8",
+  "ptr": [
+   "hB574+B57C"
+  ],
+  "jp": "　前列後列の 変更指示を{br}○{kata}ボタン{hira}で お願いします{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001100",
+  "ptr": [
+   "hB718+B71C"
+  ],
+  "jp": "{c14}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00114C",
+  "ptr": [
+   "p2BACC"
+  ],
+  "jp": "③の{color:03}⑦{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001158",
+  "ptr": [
+   "p2BAC8"
+  ],
+  "jp": "③の{color:05}⑥{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001164",
+  "ptr": [
+   "p2BAC4"
+  ],
+  "jp": "③の{color:07}⑤{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001170",
+  "ptr": [
+   "p2BAC0"
+  ],
+  "jp": "③の{color:01}④{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00117C",
+  "ptr": [
+   "p2BABC"
+  ],
+  "jp": "②の{color:03}⑦{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001188",
+  "ptr": [
+   "p2BAB8"
+  ],
+  "jp": "②の{color:05}⑥{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001194",
+  "ptr": [
+   "p2BAB4"
+  ],
+  "jp": "②の{color:07}⑤{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0011A0",
+  "ptr": [
+   "p2BAB0"
+  ],
+  "jp": "②の{color:01}④{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0011AC",
+  "ptr": [
+   "p2BAAC"
+  ],
+  "jp": "①の{color:03}⑦{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0011B8",
+  "ptr": [
+   "p2BAA8"
+  ],
+  "jp": "①の{color:05}⑥{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0011C4",
+  "ptr": [
+   "p2BAA4"
+  ],
+  "jp": "①の{color:07}⑤{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0011D0",
+  "ptr": [
+   "p2BAA0"
+  ],
+  "jp": "①の{color:01}④{pop}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0011DC",
+  "ptr": [
+   "hBD98+BDA0"
+  ],
+  "jp": "{br}周囲の敵の動きが しばらく停止∥{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0011F8",
+  "ptr": [
+   "hBDD8+BDE0"
+  ],
+  "jp": "{br}周囲の敵の動きが しばらく混乱∥{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001214",
+  "ptr": [
+   "hBE18+BE20"
+  ],
+  "jp": "{br}周囲の宝箱などの{kata}ワナ{hira}が 無効に∥{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001230",
+  "ptr": [
+   "hBE58+BE60"
+  ],
+  "jp": "{br}敵は しばらく接近できない∥{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001248",
+  "ptr": [
+   "hBE98+BEA0"
+  ],
+  "jp": "{br}周囲の敵の数が 半減∥{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001260",
+  "ptr": [
+   "hBED8+BEE0"
+  ],
+  "jp": "{br}最寄りの進入口まで 瞬時撤退∥{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00127C",
+  "ptr": [
+   "hBF18+BF20"
+  ],
+  "jp": "{br}移動速度が しばらく倍加∥{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001294",
+  "ptr": [
+   "hBF58+BF60"
+  ],
+  "jp": "{br}周囲の敵の動きが しばらく遅鈍に∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0012B0",
+  "ptr": [
+   "hBF98+BFA0"
+  ],
+  "jp": "{br}迷宮の構造が しばらく判明∥{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0012C8",
+  "ptr": [
+   "hBFE0+BFE8"
+  ],
+  "jp": "{br}地形の{kata}ダメージ{hira}を しばらく無効に∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0012E4",
+  "ptr": [
+   "hC03C+C044"
+  ],
+  "jp": "{br}今月の経過時間が 過去へ逆流∥{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001304",
+  "ptr": [
+   "hC07C+C084"
+  ],
+  "jp": "{br}次回戦闘の 戦勝点{narrow}・奉納点{wide}が倍に∥{wait}{end}",
+  "max": 33,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_001330",
+  "ptr": [
+   "hC198+C19C"
+  ],
+  "jp": "{br}{c14}の {c14}を{c13:00}増加∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00130C"
+ },
+ {
+  "id": "CMDMOD2_001428",
+  "ptr": [
+   "hC224+C230"
+  ],
+  "jp": "x{end}",
+  "max": 1,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_00142C",
+  "ptr": [
+   "hC294+C298"
+  ],
+  "jp": "『{c14}』を 使いますか？{br}{x:08}{c14}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001408"
+ },
+ {
+  "id": "CMDMOD2_001440",
+  "ptr": [
+   "hC2E4+C2E8"
+  ],
+  "jp": "{clear}{name:82}は『{c14}』を使った！{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00141C"
+ },
+ {
+  "id": "CMDMOD2_001450",
+  "ptr": [
+   "hC34C+C350"
+  ],
+  "jp": "{clear}『{c14}』は 割れてしまった{sj}…{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00142C"
+ },
+ {
+  "id": "CMDMOD2_001464",
+  "ptr": [
+   "hC3D4+C3D8"
+  ],
+  "jp": "{br}{c14}の 健康度全快∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001440"
+ },
+ {
+  "id": "CMDMOD2_001478",
+  "ptr": [
+   "hC3F4+C3F8"
+  ],
+  "jp": "{br}{c14}の健康度を {narrow}{c13:00}回復∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001454"
+ },
+ {
+  "id": "CMDMOD2_001490",
+  "ptr": [
+   "hC488+C48C"
+  ],
+  "jp": "{br}{c14}の 体力全快∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00146C"
+ },
+ {
+  "id": "CMDMOD2_0014A0",
+  "ptr": [
+   "hC4B4+C4B8"
+  ],
+  "jp": "{br}{c14}の体力 {narrow}{c13:00}回復∥{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00147C"
+ },
+ {
+  "id": "CMDMOD2_0014B4",
+  "ptr": [
+   "hC538+C53C"
+  ],
+  "jp": "{br}{c14}の 技力全快∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001490"
+ },
+ {
+  "id": "CMDMOD2_0014C4",
+  "ptr": [
+   "hC564+C568"
+  ],
+  "jp": "{br}{c14}の技力 {narrow}{c13:00}回復∥{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0014A0"
+ },
+ {
+  "id": "CMDMOD2_0014D8",
+  "ptr": [
+   "hC658+C65C"
+  ],
+  "jp": "{br}{c14}の 状態は正常に∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0014B4"
+ },
+ {
+  "id": "CMDMOD2_0014EC",
+  "ptr": [
+   "p2BADC"
+  ],
+  "jp": "{x:36}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0014F0",
+  "ptr": [
+   "p2BAD8"
+  ],
+  "jp": "{x:26}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0014F4",
+  "ptr": [
+   "p2BAD4"
+  ],
+  "jp": "{x:16}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0014F8",
+  "ptr": [
+   "p2BAD0"
+  ],
+  "jp": "{x:06}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "CMDMOD2_0014FC",
+  "ptr": [
+   "hC728+C730"
+  ],
+  "jp": "{clear}{color:0F}　{br}③{br}②{br}┬{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0014D8"
+ },
+ {
+  "id": "CMDMOD2_00150C",
+  "ptr": [
+   "hC7F8+C7FC"
+  ],
+  "jp": "{y:00}{narrow}{c14}{c14}　{c06}{c14}{br}{c14}{c13:03}／{c13:03}{br}{c14}{c13:03}／{c13:03}{br}{c14}{c14}{c13:07}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0014E8"
+ },
+ {
+  "id": "CMDMOD2_0016F0",
+  "ptr": [
+   "hCDF8+CDFC"
+  ],
+  "jp": "{c14}の 現在の健康度{narrow}{c13:00}{br}{c14}{wide}の術は 使えない{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0016CC"
+ },
+ {
+  "id": "CMDMOD2_001710",
+  "ptr": [
+   "hCF18+CF20"
+  ],
+  "jp": "{br}迷宮の構造が しばらく判明∥{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0016EC"
+ },
+ {
+  "id": "CMDMOD2_001728",
+  "ptr": [
+   "hCF64+CF6C"
+  ],
+  "jp": "{br}敵と宝箱の位置が しばらく判明∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001704"
+ },
+ {
+  "id": "CMDMOD2_001744",
+  "ptr": [
+   "hCFB0+CFB8"
+  ],
+  "jp": "{br}敵は しばらく接近できない∥{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001720"
+ },
+ {
+  "id": "CMDMOD2_00175C",
+  "ptr": [
+   "hCFFC+D004"
+  ],
+  "jp": "{br}移動速度が しばらく増加∥{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001738"
+ },
+ {
+  "id": "CMDMOD2_001774",
+  "ptr": [
+   "hD048+D050"
+  ],
+  "jp": "{br}移動速度が しばらく倍加∥{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001750"
+ },
+ {
+  "id": "CMDMOD2_00178C",
+  "ptr": [
+   "hD094+D09C"
+  ],
+  "jp": "{br}周囲の敵の動きが しばらく遅鈍に∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001768"
+ },
+ {
+  "id": "CMDMOD2_0017A8",
+  "ptr": [
+   "hD0E0+D0E8"
+  ],
+  "jp": "{br}周囲の敵の数が 半減∥{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001784"
+ },
+ {
+  "id": "CMDMOD2_0017C0",
+  "ptr": [
+   "hD12C+D134"
+  ],
+  "jp": "{br}周囲の宝箱などの{kata}ワナ{hira}が 無効に∥{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00179C"
+ },
+ {
+  "id": "CMDMOD2_0017DC",
+  "ptr": [
+   "hD178+D180"
+  ],
+  "jp": "{br}周囲の敵の動きが 瞬間的に停止∥{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0017B8"
+ },
+ {
+  "id": "CMDMOD2_0017FC",
+  "ptr": [
+   "hD1C4+D1CC"
+  ],
+  "jp": "{br}周囲の敵の動きが しばらく停止∥{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0017D8"
+ },
+ {
+  "id": "CMDMOD2_001818",
+  "ptr": [
+   "hD210+D218"
+  ],
+  "jp": "{br}周囲の敵が しばらく混乱∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0017F4"
+ },
+ {
+  "id": "CMDMOD2_001830",
+  "ptr": [
+   "hD25C+D264"
+  ],
+  "jp": "{br}地形の{kata}ダメージ{hira}が しばらく無効に∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_00180C"
+ },
+ {
+  "id": "CMDMOD2_001908",
+  "ptr": [
+   "hD3CC+D3D0"
+  ],
+  "jp": "{c14}は『{c14}』の{br}術を 使いますか？{br}{x:04}{c14}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0018E4"
+ },
+ {
+  "id": "CMDMOD2_001924",
+  "ptr": [
+   "hD434+D438"
+  ],
+  "jp": "{clear}{c14}の術『{c14}』！{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001900"
+ },
+ {
+  "id": "CMDMOD2_001974",
+  "ptr": [
+   "hDABC+DAC0"
+  ],
+  "jp": "{br}{c14}の技力 {narrow}{c13:00}低下、{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001950"
+ },
+ {
+  "id": "CMDMOD2_001988",
+  "ptr": [
+   "hDB1C+DB24"
+  ],
+  "jp": "{br}{c14}の健康度 {narrow}{c13:00}低下、{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001964"
+ },
+ {
+  "id": "CMDMOD2_00199C",
+  "ptr": [
+   "hDC5C+DC64"
+  ],
+  "jp": "全員の体力{narrow}、万全∥{br}{wide}これ以上の回復は できません{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001978"
+ },
+ {
+  "id": "CMDMOD2_0019C4",
+  "ptr": [
+   "hDCD4+DCDC"
+  ],
+  "jp": "全員とも正常∥{br}状態に 憂いなし∥{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0019A0"
+ },
+ {
+  "id": "CMDMOD2_0019E0",
+  "ptr": [
+   "hDD2C+DD34"
+  ],
+  "jp": "周囲の敵の動きが しばらく停止{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0019BC"
+ },
+ {
+  "id": "CMDMOD2_0019F8",
+  "ptr": [
+   "hDD38+DD40"
+  ],
+  "jp": "周囲の敵の動きが しばらく混乱{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0019D4"
+ },
+ {
+  "id": "CMDMOD2_001A10",
+  "ptr": [
+   "hDD44+DD4C"
+  ],
+  "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効に{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_0019EC"
+ },
+ {
+  "id": "CMDMOD2_001A28",
+  "ptr": [
+   "hDD50+DD58"
+  ],
+  "jp": "敵の接近を しばらく防ぐ{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001A04"
+ },
+ {
+  "id": "CMDMOD2_001A3C",
+  "ptr": [
+   "hDD5C+DD64"
+  ],
+  "jp": "周囲の敵の数を 半減する{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001A18"
+ },
+ {
+  "id": "CMDMOD2_001A50",
+  "ptr": [
+   "hDD68+DD70"
+  ],
+  "jp": "最寄りの進入口へ 瞬時に戻る{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001A2C"
+ },
+ {
+  "id": "CMDMOD2_001A68",
+  "ptr": [
+   "hDD74+DD7C"
+  ],
+  "jp": "仲間の移動速度を しばらく大増加{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001A44"
+ },
+ {
+  "id": "CMDMOD2_001A84",
+  "ptr": [
+   "hDD80+DD88"
+  ],
+  "jp": "周囲の敵の動きが しばらく遅鈍{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001A60"
+ },
+ {
+  "id": "CMDMOD2_001A9C",
+  "ptr": [
+   "hDD8C+DD94"
+  ],
+  "jp": "迷宮の構造を しばらく表示{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001A78"
+ },
+ {
+  "id": "CMDMOD2_001B24",
+  "ptr": [
+   "hDFAC+DFB4"
+  ],
+  "jp": "今月：{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B00"
+ },
+ {
+  "id": "CMDMOD2_001B2C",
+  "ptr": [
+   "hDFC8+DFCC"
+  ],
+  "jp": "{c13:00}月{narrow}：{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B08"
+ },
+ {
+  "id": "CMDMOD2_001B34",
+  "ptr": [
+   "hE0A0+E0A8"
+  ],
+  "jp": "{br}大江山開門{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B10"
+ },
+ {
+  "id": "CMDMOD2_001B40",
+  "ptr": [],
+  "jp": "{br}大江山閉門{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B1C"
+ },
+ {
+  "id": "CMDMOD2_001B4C",
+  "ptr": [
+   "hE108+E110"
+  ],
+  "jp": "{br}春の討伐隊選考試合{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B28"
+ },
+ {
+  "id": "CMDMOD2_001B60",
+  "ptr": [],
+  "jp": "{br}夏の討伐隊選考試合{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B3C"
+ },
+ {
+  "id": "CMDMOD2_001B74",
+  "ptr": [
+   "hE144+E14C"
+  ],
+  "jp": "{br}特になし{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B50"
+ },
+ {
+  "id": "CMDMOD2_001B7C",
+  "ptr": [
+   "hE1B0+E1B8"
+  ],
+  "jp": "{br}市中の各店{narrow}、棚卸{wide}し{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B58"
+ },
+ {
+  "id": "CMDMOD2_001B90",
+  "ptr": [
+   "hE23C+E244"
+  ],
+  "jp": "訓練{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B6C"
+ },
+ {
+  "id": "CMDMOD2_001B98",
+  "ptr": [
+   "hE248+E250"
+  ],
+  "jp": "自習{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B74"
+ },
+ {
+  "id": "CMDMOD2_001BA0",
+  "ptr": [
+   "hE260+E268"
+  ],
+  "jp": "指導{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B7C"
+ },
+ {
+  "id": "CMDMOD2_001BA8",
+  "ptr": [
+   "hE26C+E270"
+  ],
+  "jp": "休養{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B84"
+ },
+ {
+  "id": "CMDMOD2_001BB0",
+  "ptr": [
+   "hE27C+E280"
+  ],
+  "jp": "{br}{c14}様{narrow}、{c14}中{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B8C"
+ },
+ {
+  "id": "CMDMOD2_001BBC",
+  "ptr": [
+   "hE2F4+E314"
+  ],
+  "jp": "{br}{c14}討伐強化月間{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001B98"
+ },
+ {
+  "id": "CMDMOD2_001BCC",
+  "ptr": [
+   "hE3B4+E3BC"
+  ],
+  "jp": "{br}{c14}様{narrow}、実戦部隊編入{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001BA8"
+ },
+ {
+  "id": "CMDMOD2_001BE0",
+  "ptr": [
+   "hE3C8+E3CC"
+  ],
+  "jp": "{br}{c14}様{narrow}、元服{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001BBC"
+ },
+ {
+  "id": "CMDMOD2_001BEC",
+  "ptr": [
+   "hE490+E498"
+  ],
+  "jp": "{br}{c14}様のお子{narrow}、来訪予定{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001BC8"
+ },
+ {
+  "id": "CMDMOD2_001C00",
+  "ptr": [
+   "hE4FC+E504"
+  ],
+  "jp": "{br}増築完了{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001BDC"
+ },
+ {
+  "id": "CMDMOD2_001C0C",
+  "ptr": [
+   "hE53C+E558"
+  ],
+  "jp": "{br}相場品”{c14}”精算{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "CMDMOD_001BE8"
+ }
+]

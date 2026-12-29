@@ -1,0 +1,2196 @@
+[
+ {
+  "id": "INFO_000004",
+  "ptr": [
+   "p3B74C"
+  ],
+  "jp": "　戦勝点自慢{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000010",
+  "ptr": [
+   "p3B728"
+  ],
+  "jp": "　子沢山自慢{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00001C",
+  "ptr": [
+   "p3B704"
+  ],
+  "jp": "　ご長寿自慢{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000028",
+  "ptr": [
+   "p3B6E0"
+  ],
+  "jp": " 　技力自慢{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000034",
+  "ptr": [
+   "p3B6BC"
+  ],
+  "jp": " 　素質自慢{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000040",
+  "ptr": [
+   "p3B698"
+  ],
+  "jp": "体自慢・土部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000050",
+  "ptr": [
+   "p3B674"
+  ],
+  "jp": "体自慢・風部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000060",
+  "ptr": [
+   "p3B650"
+  ],
+  "jp": "体自慢・水部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000070",
+  "ptr": [
+   "p3B62C"
+  ],
+  "jp": "体自慢・火部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000080",
+  "ptr": [
+   "p3B608"
+  ],
+  "jp": "技自慢・土部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000090",
+  "ptr": [
+   "p3B5E4"
+  ],
+  "jp": "技自慢・風部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0000A0",
+  "ptr": [
+   "p3B5C0"
+  ],
+  "jp": "技自慢・水部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0000B0",
+  "ptr": [
+   "p3B59C"
+  ],
+  "jp": "技自慢・火部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0000C0",
+  "ptr": [
+   "p3B578"
+  ],
+  "jp": "心自慢・土部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0000D0",
+  "ptr": [
+   "p3B554"
+  ],
+  "jp": "心自慢・風部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0000E0",
+  "ptr": [
+   "p3B530"
+  ],
+  "jp": "心自慢・水部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0000F0",
+  "ptr": [
+   "p3B50C"
+  ],
+  "jp": "心自慢・火部門{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000100",
+  "ptr": [
+   "h1AF8+1AFC"
+  ],
+  "jp": "{name:80}一族の記録{br} ～歴戦の足跡～{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00011C",
+  "ptr": [
+   "h1BC8+1BD0"
+  ],
+  "jp": "　{c06}心自慢{br}　{c06}技自慢{br}　{c06}体自慢{br}　{c06}他自慢{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000140",
+  "ptr": [
+   "h1CF4+1CFC"
+  ],
+  "jp": "　{c06}火部門{br}　{c06}水部門{br}　{c06}風部門{br}　{c06}土部門{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000164",
+  "ptr": [
+   "h1D64+1D6C"
+  ],
+  "jp": "　{c06}　素質自慢{br}　{c06}　技力自慢{br}　{c06} ご長寿自慢{br}　{c06} 子沢山自慢{br}　{c06} 戦勝点自慢{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0001A8",
+  "ptr": [
+   "h1DC8+1DCC"
+  ],
+  "jp": "「歴代勇姿録」を{br}　終了します{kata}ネ{br}{c14}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0001C4",
+  "ptr": [
+   "h2104+2108"
+  ],
+  "jp": "{lf}bg x %d{end}",
+  "max": 8,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0001D0",
+  "ptr": [],
+  "jp": "{lf}face %04x{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0001DC",
+  "ptr": [
+   "h21AC+21B0"
+  ],
+  "jp": "{x:16}{y:18}{c14}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0001E4",
+  "ptr": [
+   "p3B77C"
+  ],
+  "jp": "三位{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0001EC",
+  "ptr": [
+   "p3B778"
+  ],
+  "jp": "二位{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0001F4",
+  "ptr": [
+   "p3B774"
+  ],
+  "jp": "一位{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0001FC",
+  "ptr": [
+   "h21F0+2200"
+  ],
+  "jp": "{x:10}{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000200",
+  "ptr": [
+   "h21C8+21CC"
+  ],
+  "jp": "{x:2D}{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000204",
+  "ptr": [
+   "h2474+2478"
+  ],
+  "jp": "%6d点{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00020C",
+  "ptr": [
+   "h24C8+24CC"
+  ],
+  "jp": "%6d回{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000214",
+  "ptr": [
+   "h253C+2540"
+  ],
+  "jp": "%d才%2dヶ月{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000220",
+  "ptr": [
+   "h2590+2594"
+  ],
+  "jp": "%3d人{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000228",
+  "ptr": [
+   "p3B7F4"
+  ],
+  "jp": "３０の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000230",
+  "ptr": [
+   "p3B7F0"
+  ],
+  "jp": "２９の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000238",
+  "ptr": [
+   "p3B7EC"
+  ],
+  "jp": "２８の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000240",
+  "ptr": [
+   "p3B7E8"
+  ],
+  "jp": "２７の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000248",
+  "ptr": [
+   "p3B7E4"
+  ],
+  "jp": "２６の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000250",
+  "ptr": [
+   "p3B7E0"
+  ],
+  "jp": "２５の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000258",
+  "ptr": [
+   "p3B7DC"
+  ],
+  "jp": "２４の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000260",
+  "ptr": [
+   "p3B7D8"
+  ],
+  "jp": "２３の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000268",
+  "ptr": [
+   "p3B7D4"
+  ],
+  "jp": "２２の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000270",
+  "ptr": [
+   "p3B7D0"
+  ],
+  "jp": "２１の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000278",
+  "ptr": [
+   "p3B7CC"
+  ],
+  "jp": "２０の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000280",
+  "ptr": [
+   "p3B7C8"
+  ],
+  "jp": "１９の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000288",
+  "ptr": [
+   "p3B7C4"
+  ],
+  "jp": "１８の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000290",
+  "ptr": [
+   "p3B7C0"
+  ],
+  "jp": "１７の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000298",
+  "ptr": [
+   "p3B7BC"
+  ],
+  "jp": "１６の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002A0",
+  "ptr": [
+   "p3B7B8"
+  ],
+  "jp": "１５の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002A8",
+  "ptr": [
+   "p3B7B4"
+  ],
+  "jp": "１４の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002B0",
+  "ptr": [
+   "p3B7B0"
+  ],
+  "jp": "１３の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002B8",
+  "ptr": [
+   "p3B7AC"
+  ],
+  "jp": "１２の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002C0",
+  "ptr": [
+   "p3B7A8"
+  ],
+  "jp": "１１の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002C8",
+  "ptr": [
+   "p3B7A4"
+  ],
+  "jp": "１０の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002D0",
+  "ptr": [
+   "p3B7A0"
+  ],
+  "jp": "　９の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002D8",
+  "ptr": [
+   "p3B79C"
+  ],
+  "jp": "　８の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002E0",
+  "ptr": [
+   "p3B798"
+  ],
+  "jp": "　７の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002E8",
+  "ptr": [
+   "p3B794"
+  ],
+  "jp": "　６の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002F0",
+  "ptr": [
+   "p3B790"
+  ],
+  "jp": "　５の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0002F8",
+  "ptr": [
+   "p3B78C"
+  ],
+  "jp": "　４の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000300",
+  "ptr": [
+   "p3B788"
+  ],
+  "jp": "　３の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000308",
+  "ptr": [
+   "p3B784"
+  ],
+  "jp": "　２の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000310",
+  "ptr": [
+   "p3B780"
+  ],
+  "jp": "　１の箱{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000318",
+  "ptr": [
+   "p3B8E4"
+  ],
+  "jp": "究極の成り金{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000328",
+  "ptr": [
+   "p3B8C8"
+  ],
+  "jp": "ニッポン チャチャチャ{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000340",
+  "ptr": [
+   "p3B8AC"
+  ],
+  "jp": "野生の王国{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00034C",
+  "ptr": [
+   "p3B890"
+  ],
+  "jp": "{sj}ま{sj}い {sj}す{sj}い{sj}ー{sj}と {sj}は{sj}に{sj}ー{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000364",
+  "ptr": [
+   "p3B874"
+  ],
+  "jp": "紅白聖夜祭り{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000374",
+  "ptr": [
+   "p3B858"
+  ],
+  "jp": "納涼キモ試し{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000384",
+  "ptr": [
+   "p3B83C"
+  ],
+  "jp": "花見でワッショイ{end}",
+  "max": 16,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000398",
+  "ptr": [
+   "p3B820"
+  ],
+  "jp": "カワイイ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0003A4",
+  "ptr": [
+   "p3B804"
+  ],
+  "jp": "必要十分質素木製{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0003B8",
+  "ptr": [
+   "h2628+262C"
+  ],
+  "jp": "{name:80}一族の写真{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0003C4",
+  "ptr": [
+   "h2810+2814"
+  ],
+  "jp": "{br}　{c14}{c06}{c14}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0003CC",
+  "ptr": [
+   "h2B64+2B68"
+  ],
+  "jp": "{narrow}{c13:02}代目　{name:80}　{name:81}{br}{x:06}{narrow}{c13:04}年{narrow}{c13:02}月撮影{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0003EC",
+  "ptr": [
+   "h2BE0+2BE4"
+  ],
+  "jp": "「家族の写真」を{br}　終了します{kata}ネ{br}{c14}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000408",
+  "ptr": [
+   "h2FC8+2FCC"
+  ],
+  "jp": "　名前{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000418",
+  "ptr": [
+   "h3120+3124"
+  ],
+  "jp": "{color:0A}{narrow}{c13:02}代目当主{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000428",
+  "ptr": [
+   "h3184+318C"
+  ],
+  "jp": "{color:0A}{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00042C",
+  "ptr": [
+   "h31EC+31F0"
+  ],
+  "jp": "{color:0A}{x:2C}{y:D8}{narrow}{c13:00}年{c13:00}月撮影{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000440",
+  "ptr": [
+   "h3268+3270"
+  ],
+  "jp": "ＰＰＰ{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000444",
+  "ptr": [
+   "h32DC+32E4"
+  ],
+  "jp": "{clear}{pause:E0}今現在{narrow}、{name:80}家{wide}には{br}家族の写真が １点もありません{wait}{end}",
+  "max": 40,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000470",
+  "ptr": [
+   "p3BDD0"
+  ],
+  "jp": "雨の日が{kata}スキ{narrow}。{br}{hira}{wide}お客さんも{br}少ないし{sj}…{narrow}。{br}{wide}１日中{narrow}、雨粒{wide}を{br}数えていれば{br}それで俺は幸せ{narrow}。{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0004B4",
+  "ptr": [
+   "p3BDCC"
+  ],
+  "jp": "{narrow}はしべんけいだゆう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0004C0",
+  "ptr": [
+   "p3BDC8"
+  ],
+  "jp": "橋弁慶太夫{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0004CC",
+  "ptr": [
+   "p3BDC4"
+  ],
+  "jp": "んああ{kata}ッ{sj}…美人{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0004D8",
+  "ptr": [
+   "p3BDB8"
+  ],
+  "jp": "絵師をたらし{br}込んで{narrow}、自分{wide}の{br}姿絵だけ派手な{br}黄と桃の着物に{br}描かせた女狐が{br}いるらしいわよ{narrow}。{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00051C",
+  "ptr": [
+   "p3BDB4"
+  ],
+  "jp": "{narrow}きたかんのんだゆう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000528",
+  "ptr": [
+   "p3BDB0"
+  ],
+  "jp": "北観音太夫{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000534",
+  "ptr": [
+   "p3BDAC"
+  ],
+  "jp": "元祖！ 京美人{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000544",
+  "ptr": [
+   "p3BDA0"
+  ],
+  "jp": "商売柄{narrow}、半日{wide}は{br}鏡に向かう{narrow}。{br}近{wide}ごろ自分の{br}素顔が思い出せ{br}なくなった{sj}…{br}不便はない{kata}ヨ{narrow}。{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000588",
+  "ptr": [
+   "p3BD9C"
+  ],
+  "jp": "{narrow}うらでだゆう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000590",
+  "ptr": [
+   "p3BD98"
+  ],
+  "jp": "占出太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00059C",
+  "ptr": [
+   "p3BD94"
+  ],
+  "jp": "お化粧美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0005A8",
+  "ptr": [
+   "p3BD88"
+  ],
+  "jp": "二日酔いで{br}吐きそうでも{br}無理やり飲む！{br}そっから先が{br}酒は面白いの{narrow}。{br}人生{wide}と同じよ{narrow}。{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0005E8",
+  "ptr": [
+   "p3BD84"
+  ],
+  "jp": "{narrow}かんこくだゆう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0005F4",
+  "ptr": [
+   "p3BD80"
+  ],
+  "jp": "幽谷太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000600",
+  "ptr": [
+   "p3BD7C"
+  ],
+  "jp": "ほろ酔い美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00060C",
+  "ptr": [
+   "p3BD70"
+  ],
+  "jp": "振り向いた{br}この角度なら{br}女っぽく肩幅が{br}狭く見えるの{narrow}、{br}{wide}それに{kata}ノド仏{hira}も{br}目立たないし{narrow}。{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00064C",
+  "ptr": [
+   "p3BD6C"
+  ],
+  "jp": "{narrow}ふなだゆう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000654",
+  "ptr": [
+   "p3BD68"
+  ],
+  "jp": "船太夫{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00065C",
+  "ptr": [
+   "p3BD64"
+  ],
+  "jp": "振り向き美人{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000668",
+  "ptr": [
+   "p3BD58"
+  ],
+  "jp": "{kata}ネギ{hira}を刻む音で{br}目を覚ます{narrow}。{br}台所{wide}に{narrow}１２歳{wide}の{br}美少年の背中{sj}…{br}それが私の夢{narrow}。{br}（１３歳{wide}でも可！{narrow}）{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0006B4",
+  "ptr": [
+   "p3BD54"
+  ],
+  "jp": "{narrow}あしかりだゆう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0006C0",
+  "ptr": [
+   "p3BD50"
+  ],
+  "jp": "芦刈太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0006CC",
+  "ptr": [
+   "p3BD4C"
+  ],
+  "jp": "物憂げ美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0006D8",
+  "ptr": [
+   "p3BD40"
+  ],
+  "jp": "きのうお尻を{br}犬にかまれた{narrow}。{br}犬{wide}にお尻を{br}かまれたのは{br}初めてだった{narrow}、{br}{wide}それも{kata}タダ{hira}で{narrow}。{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000710",
+  "ptr": [
+   "p3BD3C"
+  ],
+  "jp": "{narrow}ほうげだゆう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000718",
+  "ptr": [
+   "p3BD38"
+  ],
+  "jp": "放下太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000724",
+  "ptr": [
+   "p3BD34"
+  ],
+  "jp": "誘惑美人{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000730",
+  "ptr": [
+   "p3BD28"
+  ],
+  "jp": "胸で箸を飛ばす{br}遊びをお座敷で{br}やってたら{kata}サ{narrow}、{br}客{hira}{wide}の額に{kata}ブスリ{narrow}。{br}{hira}{wide}あ{kata}ン{hira}ときは{br}{kata}チョイ焦{hira}ったね{narrow}。{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000778",
+  "ptr": [
+   "p3BD24"
+  ],
+  "jp": "{narrow}はちまんだゆう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000784",
+  "ptr": [
+   "p3BD20"
+  ],
+  "jp": "八幡太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000790",
+  "ptr": [
+   "p3BD1C"
+  ],
+  "jp": "大爆発∥ 美人{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0007A0",
+  "ptr": [
+   "p3BD10"
+  ],
+  "jp": "ごめん{kata}ネ！{br}今虫歯{hira}が痛くて{br}おまけに２週間{br}お通じなくて{kata}ェ{narrow}。{br}{hira}{wide}なわけなんで{narrow}、{br}笑顔{wide}は今度{kata}ネ！{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0007E4",
+  "ptr": [
+   "p3BD0C"
+  ],
+  "jp": "{narrow}あぶらてんじんだゆう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0007F0",
+  "ptr": [
+   "p3BD08"
+  ],
+  "jp": "油天神太夫{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0007FC",
+  "ptr": [
+   "p3BD04"
+  ],
+  "jp": "氷の美人{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000804",
+  "ptr": [
+   "p3BCF8"
+  ],
+  "jp": "京へ来るとき{br}道ですれ違った{br}だけのお侍様{narrow}。{br}{wide}それが初恋{sj}…{br}ああ{narrow}、私{wide}の{br}{name:80}{name:81}様。{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000840",
+  "ptr": [
+   "p3BCF4"
+  ],
+  "jp": "{narrow}いわとだゆう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000848",
+  "ptr": [
+   "p3BCF0"
+  ],
+  "jp": "岩戸太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000854",
+  "ptr": [
+   "p3BCEC"
+  ],
+  "jp": "福{kata}マン美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000860",
+  "ptr": [
+   "p3BCE0"
+  ],
+  "jp": "五条橋の下で{br}猫を拾いました{narrow}。{br}{wide}「{kata}ワン！」{hira}って{br}鳴くから名前は{br}「{kata}チュー太」{hira}と{br}つけました{narrow}。{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0008A0",
+  "ptr": [
+   "p3BCDC"
+  ],
+  "jp": "{narrow}こいだゆう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0008A8",
+  "ptr": [
+   "p3BCD8"
+  ],
+  "jp": "鯉太夫{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0008B0",
+  "ptr": [
+   "p3BCD4"
+  ],
+  "jp": "恥ずかし美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0008BC",
+  "ptr": [
+   "p3BCC8"
+  ],
+  "jp": "亭主と{kata}ガキ８人{br}{hira}あたしの稼ぎで{br}食わしてんだ{narrow}。{br}大変{wide}だけど愛が{br}あれば{narrow}、何{wide}とか{br}なる{kata}モン{hira}さね{kata}ェ{narrow}。{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000900",
+  "ptr": [
+   "p3BCC4"
+  ],
+  "jp": "{narrow}とくさだゆう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000908",
+  "ptr": [
+   "p3BCC0"
+  ],
+  "jp": "木賊太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000914",
+  "ptr": [
+   "p3BCBC"
+  ],
+  "jp": "肝っ玉美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000920",
+  "ptr": [
+   "p3BCB0"
+  ],
+  "jp": "私の趣味は{br}お人形作り{narrow}。{br}{kata}{wide}ワラ{hira}を束ねて{br}人型にして{kata}ェ{narrow}、{br}{wide}５寸釘{hira}を打てば{br}できあがり{kata}ィ！{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000964",
+  "ptr": [
+   "p3BCAC"
+  ],
+  "jp": "{narrow}しじょうかさだゆう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000970",
+  "ptr": [
+   "p3BCA8"
+  ],
+  "jp": "四条傘太夫{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_00097C",
+  "ptr": [
+   "p3BCA4"
+  ],
+  "jp": "{kata}ウッフン美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000988",
+  "ptr": [
+   "p3BC98"
+  ],
+  "jp": "満月の夜は{br}おなかが減る{narrow}。{br}手当{wide}たり次第に{br}食べて満月より{br}丸い顔になる{narrow}。{br}{wide}こんな私{kata}スキ？{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0009CC",
+  "ptr": [
+   "p3BC94"
+  ],
+  "jp": "{narrow}つきだゆう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0009D4",
+  "ptr": [
+   "p3BC90"
+  ],
+  "jp": "月太夫{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0009DC",
+  "ptr": [
+   "p3BC8C"
+  ],
+  "jp": "さわやか美人{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_0009E8",
+  "ptr": [
+   "p3BC80"
+  ],
+  "jp": "北観音太夫って{br}私の{kata}ニセモノ{narrow}。{br}{hira}{wide}いつもあぐらを{br}かいて{narrow}、鼻{wide}を{br}ほじって食べ{sj}…{br}噂ですけどね{narrow}。{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000A28",
+  "ptr": [
+   "p3BC7C"
+  ],
+  "jp": "{narrow}みなみかんのんだゆう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000A34",
+  "ptr": [
+   "p3BC78"
+  ],
+  "jp": "南観音太夫{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000A40",
+  "ptr": [
+   "p3BC74"
+  ],
+  "jp": "本家！ 京美人{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000A50",
+  "ptr": [
+   "p3BC68"
+  ],
+  "jp": "泣くたび増える{br}右の頬の泣き{br}{kata}ボクロ{hira}が嫌い{narrow}。{br}{wide}いつの間にか{br}右を向く癖が{br}ついちゃった{narrow}。{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000A8C",
+  "ptr": [
+   "p3BC64"
+  ],
+  "jp": "{narrow}はくがだゆう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000A94",
+  "ptr": [
+   "p3BC60"
+  ],
+  "jp": "伯牙太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000AA0",
+  "ptr": [
+   "p3BC5C"
+  ],
+  "jp": "横顔美人{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000AAC",
+  "ptr": [
+   "p3BC50"
+  ],
+  "jp": "私の十八番は{br}かなり捨て身！{br}{kata}ゲップ{hira}で歌を{br}うたっちゃう{narrow}。{br}通人{wide}と耳の遠い{br}方には大{kata}ウケ！{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000AEC",
+  "ptr": [
+   "p3BC4C"
+  ],
+  "jp": "{narrow}きくすいだゆう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000AF8",
+  "ptr": [
+   "p3BC48"
+  ],
+  "jp": "菊水太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000B04",
+  "ptr": [
+   "p3BC44"
+  ],
+  "jp": "{kata}モジモジ美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000B10",
+  "ptr": [
+   "p3BC38"
+  ],
+  "jp": "先斗町の角に{br}ある松の木に{br}昇るのが好き{narrow}。{br}北山{wide}の向こうに{br}故郷の村が{sj}…{sj}…{br}見えないんだ{kata}ナ{narrow}。{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000B54",
+  "ptr": [
+   "p3BC34"
+  ],
+  "jp": "{narrow}あやがさだゆう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000B60",
+  "ptr": [
+   "p3BC30"
+  ],
+  "jp": "綾傘太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000B6C",
+  "ptr": [
+   "p3BC2C"
+  ],
+  "jp": "いたいけ美人{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000B78",
+  "ptr": [
+   "p3BC20"
+  ],
+  "jp": "今でもときどき{br}{kata}オネショ{hira}する{narrow}。{br}{wide}でも「こんなに{br}濡れちゃった」{br}で{narrow}、客{wide}は喜ぶ{narrow}。{br}男{wide}って{kata}バカ{hira}だ{narrow}。{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000BB8",
+  "ptr": [
+   "p3BC1C"
+  ],
+  "jp": "{narrow}にしきてんじんだゆう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000BC4",
+  "ptr": [
+   "p3BC18"
+  ],
+  "jp": "錦天神太夫{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000BD0",
+  "ptr": [
+   "p3BC14"
+  ],
+  "jp": "お子ちゃま美人{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000BDC",
+  "ptr": [
+   "p3BC08"
+  ],
+  "jp": "すごく悪いこと{br}一杯してきた{sj}…{br}頭を丸めろって{br}言われたけど{narrow}、{br}{kata}{wide}ツル頭{hira}で～す！{br}で{narrow}、{wide}ごまかせた{narrow}。{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000C1C",
+  "ptr": [
+   "p3BC04"
+  ],
+  "jp": "{narrow}じょうみょうだゆう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000C28",
+  "ptr": [
+   "p3BC00"
+  ],
+  "jp": "浄妙太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000C34",
+  "ptr": [
+   "p3BBFC"
+  ],
+  "jp": "{kata}ツル頭美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000C40",
+  "ptr": [
+   "p3BBF0"
+  ],
+  "jp": "蟻{kata}ンコ{hira}の巣を{br}見つけたら水を{br}入れてあげる{narrow}。{br}慌{wide}てた蟻たちを{br}ぷち{kata}ッ{narrow}、{hira}{wide}ぷち{kata}ッ{narrow}。{br}堪{hira}{wide}んない{sj}…{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000C84",
+  "ptr": [
+   "p3BBEC"
+  ],
+  "jp": "{narrow}すずかだゆう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000C8C",
+  "ptr": [
+   "p3BBE8"
+  ],
+  "jp": "鈴鹿太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000C98",
+  "ptr": [
+   "p3BBE4"
+  ],
+  "jp": "うふふ{sj}…美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000CA4",
+  "ptr": [
+   "p3BBD8"
+  ],
+  "jp": "わたし子供の頃{br}婆ちゃんが鶏を{br}絞めてるとこ{br}見て以来{narrow}、声{wide}が{br}出ないんだ{sj}…{br}なんてね{narrow}、{kata}{wide}ウソ{narrow}。{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000CE8",
+  "ptr": [
+   "p3BBD4"
+  ],
+  "jp": "{narrow}にわとりだゆう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000CF4",
+  "ptr": [
+   "p3BBD0"
+  ],
+  "jp": "鶏太夫{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000CFC",
+  "ptr": [
+   "p3BBCC"
+  ],
+  "jp": "{kata}ビックリ美人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000D08",
+  "ptr": [
+   "p3BBC0"
+  ],
+  "jp": "黒潮{kata}ニ乗ッテ{br}{narrow}２３日、命懸{wide}ケデ{br}日本キマシタ{narrow}。{br}夢{wide}ニマデ見タ{br}ウタマロ{hira}さん{narrow}、{br}早{kata}{wide}ク会イタイネ{narrow}。{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000D50",
+  "ptr": [
+   "p3BBBC"
+  ],
+  "jp": "{narrow}くろぬしだゆう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000D5C",
+  "ptr": [
+   "p3BBB8"
+  ],
+  "jp": "黒主太夫{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000D68",
+  "ptr": [
+   "p3BBB4"
+  ],
+  "jp": "常夏の楽園美人{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000D78",
+  "ptr": [
+   "p3BBA8"
+  ],
+  "jp": "{kata}ワタシ日本ニ{br}{hira}きた{kata}リユウ{hira}は{br}おんりー１{kata}デス{narrow}。{br}{hira}{wide}ぐれーと浮世絵{br}Ｍｒ{narrow}．{kata}{wide}ウタマロ{br}{hira}ぷり～ず∥∥{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000DBC",
+  "ptr": [
+   "p3BBA4"
+  ],
+  "jp": "{narrow}はくらくてんだゆう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000DC8",
+  "ptr": [
+   "p3BBA0"
+  ],
+  "jp": "白楽天太夫{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000DD4",
+  "ptr": [
+   "p3BB9C"
+  ],
+  "jp": "お米美人{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000DDC",
+  "ptr": [
+   "h3648+364C"
+  ],
+  "jp": "ご堪能いただけましたか？{br}　　{c14}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000DF0",
+  "ptr": [
+   "h3700+3704"
+  ],
+  "jp": "{lf}fm_setup(%p,%d,%d){end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000E04",
+  "ptr": [
+   "h4044+4054"
+  ],
+  "jp": "{c14}{br}{c14}{br}{wide}{hira}{c14}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "INFO_000E0C",
+  "ptr": [
+   "h4250+4258"
+  ],
+  "jp": "{clear}{pause:E0}今現在{narrow}、{name:80}家{wide}は美人画を{br}１点も 所蔵しておりません{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

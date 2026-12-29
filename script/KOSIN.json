@@ -1,0 +1,1176 @@
+[
+ {
+  "id": "KOSIN_000004",
+  "ptr": [
+   "h10C4+10CC"
+  ],
+  "jp": "\\MIZU.STR;1{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000010",
+  "ptr": [
+   "h10D8+10DC"
+  ],
+  "jp": "\\TUCHI.STR;1{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000020",
+  "ptr": [
+   "h1374+1380"
+  ],
+  "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大所帯∥{br}これ以上 ご家族を増やされますと{br}お部屋の数が 足りなくなります{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000068",
+  "ptr": [
+   "h1384+138C"
+  ],
+  "jp": "{clear}{pause:E0}残念ですが 今回の交神の儀は{br}見送ってくださいませ{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000090",
+  "ptr": [
+   "h13CC+13D4"
+  ],
+  "jp": "{clear}{pause:E0}いい大工さんを 探しておきますから{narrow}、{br}{wide}お金を貯めて 来年あたり{br}{kata}バーン{hira}と{kata}ォ！ 増築{hira}しましょ{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0000D4",
+  "ptr": [
+   "h13DC+13E8"
+  ],
+  "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大家族∥{br}これ以上 人が増えると{br}{kata}バーン{hira}と{kata}ォ！ 床{hira}が抜けちゃうかも{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000118",
+  "ptr": [
+   "h13EC+13F4"
+  ],
+  "jp": "{clear}{pause:E0}そんなことになったら 大変です{br}てことで{kata}ェ{narrow}、今回{hira}{wide}の交神の儀は{br}ご容赦くださいませ{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000154",
+  "ptr": [],
+  "jp": "{clear}{pause:E0}今でも{name:80}家は {c13:00}名の大所帯∥{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000170",
+  "ptr": [
+   "h140C+1414"
+  ],
+  "jp": "{clear}{pause:E0}毎朝 お便所の前は大行列{narrow}、{br}{wide}お風呂は おひとり５分まで{narrow}、{br}空気{wide}の薄さも感じる 今日この頃{sj}…{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0001BC",
+  "ptr": [
+   "h1418+1420"
+  ],
+  "jp": "{clear}{pause:E0}といった事情が あります{kata}ン{hira}で{kata}ェ{narrow}、{br}{wide}イツ花{hira}は 今回の交神の儀には{br}「断固反た～い！」でございまーす{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000204",
+  "ptr": [
+   "h1438+1440"
+  ],
+  "jp": "{clear}{pause:E0}{name:81}様！ 来月あたり{br}新しいご家族が いらっしゃるのを{br}お忘れな{kata}ン{hira}じゃ ありませんか？{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000240",
+  "ptr": [
+   "h1444+144C"
+  ],
+  "jp": "{clear}{pause:E0}お部屋を空けて お迎えの用意を{br}しておかなければ なりません{wait}{end}",
+  "max": 40,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_00026C",
+  "ptr": [
+   "h1450+1458"
+  ],
+  "jp": "{clear}{pause:E0}今回の 交神の儀は{br}{kata}スッパリキッパリ{br}{hira}おあきらめ くださいませ{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000298",
+  "ptr": [
+   "h1460+146C"
+  ],
+  "jp": "{clear}{pause:E0}現在 {name:80}家は {c13:00}名の大所帯∥{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0002B8",
+  "ptr": [
+   "h1470+1478"
+  ],
+  "jp": "{clear}{pause:E0}来月あたり おいでになるはずの{br}お子様を 加えると{narrow}、{br}{wide}お部屋の数が 足りなくなります{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0002F4",
+  "ptr": [
+   "h147C+1480"
+  ],
+  "jp": "{clear}{pause:E0}とりあえず 今回の交神の儀は{br}{kata}バーン{hira}と{kata}ォ！ 先{hira}に延ばしたほうが{br}よろしいかと 存じます{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000330",
+  "ptr": [
+   "h14CC+14D4"
+  ],
+  "jp": "{color:0D}　{c06}　実行{br}　{c06}神様一覧{br}　{c06} 家系図{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000350",
+  "ptr": [
+   "h15E8+15F4"
+  ],
+  "jp": "{lf}ko_famline( chief id %d){end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_00036C",
+  "ptr": [
+   "h17F0+17F4"
+  ],
+  "jp": "{y:08}{x:08}{name:80}家{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000378",
+  "ptr": [
+   "h18E0+18E4"
+  ],
+  "jp": "源太{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000380",
+  "ptr": [
+   "h18F8+18FC"
+  ],
+  "jp": "お輪{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000388",
+  "ptr": [
+   "h1B48+1B4C"
+  ],
+  "jp": "{lf}fline_reg(%d,%08x,%s,%d){end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003A4",
+  "ptr": [
+   "h1C9C+1CA0"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003A8",
+  "ptr": [
+   "h2530+2534"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003AC",
+  "ptr": [
+   "h284C+2850"
+  ],
+  "jp": "{color:0D}　情報{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003B4",
+  "ptr": [
+   "h29F4+29F8"
+  ],
+  "jp": "{color:0D}　中心{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003BC",
+  "ptr": [
+   "h2BF4+2BF8"
+  ],
+  "jp": "{color:0D}　{c14}へ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003C4",
+  "ptr": [
+   "h2E24+2E30"
+  ],
+  "jp": "{lf}spcheck2(%d){end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003D4",
+  "ptr": [
+   "h3014+3020"
+  ],
+  "jp": "{clear}奉納点{narrow}{c13:07}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003E8",
+  "ptr": [
+   "h332C+3338"
+  ],
+  "jp": "{lf}order_num %d{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0003F8",
+  "ptr": [
+   "h3378+337C"
+  ],
+  "jp": "{name:80}一族{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000400",
+  "ptr": [
+   "h35A8+35AC"
+  ],
+  "jp": "{lf} %s %d{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000408",
+  "ptr": [
+   "h376C+3770"
+  ],
+  "jp": "{c14}様は まだ元服されていません{br}期待のほどは お察ししますが{narrow}、{br}次{wide}の{c13:00}月まで お待ちくださいませ{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000448",
+  "ptr": [
+   "h37C8+37CC"
+  ],
+  "jp": "{clear}{pause:E0}あ{kata}ッ〆 {c14}様{hira}ってば{narrow}、今月{wide}は{br}{c14}様の訓練に 専念される{br}ご予定じゃ ありませんでしたっけ？{wait}{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000488",
+  "ptr": [
+   "h37DC+37E0"
+  ],
+  "jp": "{clear}{pause:E0}でもま{kata}ァ{narrow}、私{hira}{wide}も着替えちゃいましたし{kata}ィ{br}訓練{hira}をやめて 交神の儀になさいます？{br}{c14}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0004C4",
+  "ptr": [
+   "h381C+3824"
+  ],
+  "jp": "{clear}{pause:E0}{sj}…ってことな{kata}ン{hira}で{kata}ェ{narrow}、{br}{c14}様{hira}{wide}は 自習に{br}{kata}バーン{hira}と{kata}ォ！ {hira}お励みください{kata}ネ{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0004FC",
+  "ptr": [
+   "h3828+382C"
+  ],
+  "jp": "{clear}{pause:E0}{sj}…ってことな{kata}ン{hira}で{kata}ェ{narrow}、{br}{c14}様{hira}{wide}は おひとりで{kata}シコシコ{br}自習{hira}に お励みくださいまし{kata}ネ！{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000538",
+  "ptr": [
+   "h388C+3890"
+  ],
+  "jp": "{color:0D}　詳細情報{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000544",
+  "ptr": [
+   "h3AC0+3AC4"
+  ],
+  "jp": "　神様名{x:1A}奉納点 属{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000558",
+  "ptr": [
+   "h3DE0+3DE4"
+  ],
+  "jp": "top %d ,end %d ,_top %d, _end %d{lf}{end}",
+  "max": 33,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_00057C",
+  "ptr": [
+   "h41B0+41B4"
+  ],
+  "jp": "{br}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000598",
+  "ptr": [
+   "h4300+4304"
+  ],
+  "jp": "{pause:E0}{c14}様は 今{narrow}、{br}天界{wide}に お姿がありません{wait}{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0005B8",
+  "ptr": [
+   "h4368+436C"
+  ],
+  "jp": "{pause:E0}{c14}様を 降ろすには{br}奉納点が {kata}チョッピリ足{hira}りません{wait}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0005E0",
+  "ptr": [
+   "h4428+442C"
+  ],
+  "jp": "{color:0D}　遺伝情報{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0005EC",
+  "ptr": [
+   "h46B4+46B8"
+  ],
+  "jp": "{name:80} {c14}{x:1C}{c14}{br}{narrow}{c13:02}才{c13:02}{kata}ヶ月{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000604",
+  "ptr": [
+   "h4724+4728"
+  ],
+  "jp": "{c14}{x:1C}{c14}{br}奉納点{narrow}{c13:06}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000614",
+  "ptr": [
+   "h4790+4794"
+  ],
+  "jp": "このおふた方です{kata}ネ？{br}{x:02}{c14}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000628",
+  "ptr": [
+   "h4814+481C"
+  ],
+  "jp": "{color:0D}　{c06}一族を 選び直す{br}　{c06}神様を 選び直す{br}　{c06}交神の儀を 中止{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_00065C",
+  "ptr": [
+   "h48E4+48EC"
+  ],
+  "jp": "ko_sure() ret{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_00066C",
+  "ptr": [
+   "h4BC8+4BE4"
+  ],
+  "jp": "StrWidth=%d,StrHeight=%d{lf}{end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000688",
+  "ptr": [
+   "h4CB8+4CE8"
+  ],
+  "jp": "time out in decoding !{lf}{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0006A0",
+  "ptr": [
+   "h4DAC+4DB0"
+  ],
+  "jp": "sim:{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0006A8",
+  "ptr": [
+   "h4DD8+4DDC"
+  ],
+  "jp": "\\FACE.STD;1{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0006B4",
+  "ptr": [
+   "h4DE0+4DE4"
+  ],
+  "jp": "str_play:%s{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0006C4",
+  "ptr": [
+   "h4E00+4E08"
+  ],
+  "jp": "file not found{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0006D4",
+  "ptr": [
+   "h4EA8+4EB8"
+  ],
+  "jp": "Ring_buff:$%08x{lf}vlcbuf0  :$%08x{lf}vlcbuf1  :$%08x{lf}imgbuf   :$%08x{lf}{end}",
+  "max": 64,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000758",
+  "ptr": [
+   "hBB78+BB80"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_00075C",
+  "ptr": [
+   "hBB30+BB34"
+  ],
+  "jp": "{c14}{c06}{c14}{x:10}{narrow}{c13:02}才{c13:02}{kata}ヶ月{wide}　{c14}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000774",
+  "ptr": [
+   "hBE2C+BE30"
+  ],
+  "jp": "{lf}sm_setup(%p,%p,%d){end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000788",
+  "ptr": [
+   "hC1C0+C1C8"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_00078C",
+  "ptr": [
+   "hC234+C238"
+  ],
+  "jp": "　{c14}{c06}{c14}{x:1C}{narrow}{c13:05}　{c14}{end}",
+  "max": 11,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000798",
+  "ptr": [
+   "p49870"
+  ],
+  "jp": "{clear}{pause:09}太照天昼子{pause:7A}{narrow}、{c1C:12}{pause:0A}実{wide}は{c1C:17}{pause:11}{kata}カマトト{hira}で{br}{c1C:1D}{pause:0C}大嘘つきかも{sj}… {c1C:30}{pause:10}それでも信じますか？{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0007DC",
+  "ptr": [
+   "p49864"
+  ],
+  "jp": "{clear}{pause:0C}昼子様を選んで {c1C:0D}{pause:0C}後悔してる方{pause:7A}{narrow}、{br}{c1C:1B}{pause:0A}既{wide}に１０７名{pause:7A}{narrow}、{c1C:2F}{pause:11}覚悟{wide}はよろしいですか{pause:7A}？{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000824",
+  "ptr": [
+   "p49858"
+  ],
+  "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:10}敬語もまともに使えないし{br}{c1C:20}{pause:0A}喋り方も{c1C:29}{pause:0E}変だとか{sj}… {c1C:39}{pause:0E}問題ないですか{pause:7A}？{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_00086C",
+  "ptr": [
+   "p4984C"
+  ],
+  "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:0D}女のくせに{c1C:14}{pause:11}とっても{c1C:19}{pause:0C}大雑把{pause:7A}！{br}{c1C:28}{pause:13}{kata}ホント{hira}に{pause:7A} {pause:13}そんな方で{c1C:33}{pause:12}よろしいですか{pause:7A}？{end}",
+  "max": 78,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0008BC",
+  "ptr": [
+   "p49840"
+  ],
+  "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:0F}ああ見えて意外と{br}{c1C:17}{pause:17}{kata}オッチョコチョイ{hira}との{c1C:20}{pause:05}噂{pause:7A}{narrow}、{c1C:29}{pause:0F}{wide}いいですか{pause:7A}？{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000900",
+  "ptr": [
+   "p49834"
+  ],
+  "jp": "{clear}{pause:0A}昼子様は {c1C:0C}{pause:13}風邪を引かないだけが{br}{c1C:18}{pause:11}取り柄らしいですよ{pause:7A}{narrow}、{c1C:2B}{pause:10}{wide}いい{kata}ン{hira}ですか{pause:7A}？{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000944",
+  "ptr": [
+   "p49828"
+  ],
+  "jp": "{clear}{pause:0B}{c14}様で{pause:7A} {c1C:09}{pause:10}よろしいです{kata}ネ{pause:7A}？{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000960",
+  "ptr": [
+   "p4981C"
+  ],
+  "jp": "{clear}{pause:0B}太照天昼子様を{c1C:0E}{pause:0A}選ぶと {c1C:18}{pause:10}{kata}イツ花{hira}の踊りは{br}{c1C:22}{pause:11}ご覧になれませんけど{pause:7A}{narrow}、{c1C:34}{pause:11}{wide}いいですか{pause:7A}？{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0009AC",
+  "ptr": [
+   "p49810"
+  ],
+  "jp": "{clear}{pause:0A}地に{c1C:08}{pause:0E}救い主を 遣わしたまえ{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0009C8",
+  "ptr": [
+   "p49804"
+  ],
+  "jp": "{clear}{pause:0E}この子に {c1C:0B}{pause:0C}朱点を討つ力を{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0009E4",
+  "ptr": [
+   "p497F8"
+  ],
+  "jp": "{clear}{pause:0C}よい子が {c1C:0A}{pause:11}生まれますように{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_0009FC",
+  "ptr": [
+   "p497EC"
+  ],
+  "jp": "{clear}{pause:0E}では{narrow}、{c1C:09}{pause:0E}参{wide}ります{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000A10",
+  "ptr": [
+   "p497E0"
+  ],
+  "jp": "{clear}{pause:11}そのときが来たら{pause:7A}{narrow}、{c1C:0D}{pause:05}私{pause:7A}　{c1C:12}{pause:1A}{wide}ちょこ{kata}ッ{hira}と{br}{c1C:17}{pause:0C}神様の{c1C:1C}{pause:12}{kata}トコ{hira}へ戻って{pause:7A} {c1C:24}{pause:15}お連れします{pause:7A}{narrow}、{br}{c1C:31}{pause:10}名前{wide}を{pause:7A} {c1C:36}{pause:13}考えておいてください{kata}ネ{wait}{end}",
+  "max": 110,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000A80",
+  "ptr": [
+   "p497D4"
+  ],
+  "jp": "{clear}{pause:09}神様も{c1C:08}{pause:30}「{kata}ホイ{hira}よ！」{c1C:0F}{pause:14}ってわけには{br}さすがにいかないようで{narrow}、{c1C:25}{pause:10}{wide}お子様に{br}会えるのは {c1C:33}{pause:0C}今から数{kata}ヶ月後{hira}です{wait}{end}",
+  "max": 84,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000AD8",
+  "ptr": [
+   "p497C8"
+  ],
+  "jp": "{clear}{pause:0B}神と人間でも {c1C:0D}{pause:0D}しょせんは男と女です{br}{c1C:24}{pause:12}だいたいは そんな感じで{br}{c1C:33}{pause:13}うまくいきますって{narrow}、{c1C:40}{pause:0E}{wide}はい{pause:5A}{narrow}、{c1C:44}{pause:0A}大丈夫{wide}！{wait}{end}",
+  "max": 87,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000B30",
+  "ptr": [
+   "p497BC"
+  ],
+  "jp": "{clear}{pause:0E}どの{c1C:03}{pause:0A}神様と{c1C:09}{pause:0E}交わるか {c1C:12}{pause:11}迷ったら{br}時間が 惜しいです{narrow}、{br}{c1C:29}{pause:0A}{wide}この際 {c1C:30}{pause:15}顔で決めちゃいましょ！{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000B80",
+  "ptr": [
+   "hCB40+CB48"
+  ],
+  "jp": " 母系遺伝子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000B8C",
+  "ptr": [
+   "hCB68+CB70"
+  ],
+  "jp": " 父系遺伝子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000B98",
+  "ptr": [
+   "hCDCC+CDD0"
+  ],
+  "jp": "{clear}{c14}{br}{narrow}{c14}{br}交神回数{narrow}{c13:04}{br}　　　奉納点{br}{narrow}{c13:05}／{c13:06}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000BBC",
+  "ptr": [
+   "hCF48+CF4C"
+  ],
+  "jp": "{c14}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000C0C",
+  "ptr": [
+   "hDACC+DAD8"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000C10",
+  "ptr": [
+   "hDEBC+DEC4"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000C14",
+  "ptr": [
+   "hE098+E0AC"
+  ],
+  "jp": "{sj}？{sj}？{sj}？{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000C1C",
+  "ptr": [
+   "hE13C+E140"
+  ],
+  "jp": "{clear}{c14}{x:10}{c14}{br}　{c14}{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000C28",
+  "ptr": [
+   "hE174+E188"
+  ],
+  "jp": "{br} 親{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000C30",
+  "ptr": [
+   "hE1A4+E1AC"
+  ],
+  "jp": "{br}　{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000C34",
+  "ptr": [
+   "hE2D4+E2D8"
+  ],
+  "jp": "{clear}　{br}③─{narrow}{c13:04}／{c13:03}　②─{narrow}{c13:04}／{c13:03}{br}│┌{narrow}{c13:08}　┬┤{narrow}{c14}{c13:08}{pop}{br}┐┘{narrow}{c13:08}　┴①{narrow}{c13:08}{br}└├{narrow}{c13:08}　┼━{narrow}{c13:08}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000C80",
+  "ptr": [
+   "hE3D4+E3D8"
+  ],
+  "jp": "{clear}　{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{end}",
+  "max": 30,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000CA0",
+  "ptr": [
+   "hE580+E584"
+  ],
+  "jp": "{clear}　　　　① 　　② 　　③{br}　　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}{br}{wide}　　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}{br}{wide}　　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}{br}{wide}　　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}{end}",
+  "max": 136,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000D2C",
+  "ptr": [
+   "hE6A8+E6AC"
+  ],
+  "jp": "{color:07}{wide}装備なし{pop}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000D38",
+  "ptr": [
+   "hE9DC+E9F8"
+  ],
+  "jp": "{lf}StrWidth=%d,StrHeight=%d{end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000D54",
+  "ptr": [
+   "hEAC8+EAF8"
+  ],
+  "jp": "{lf}time out in decoding !{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000D6C",
+  "ptr": [
+   "hEB9C+EBA0"
+  ],
+  "jp": "{lf}DsRead2(%2x,%2x,%2x,%2x){end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000D88",
+  "ptr": [
+   "hF060+F068"
+  ],
+  "jp": "MDEC_rest:bad option(%d){lf}{end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000DA4",
+  "ptr": [
+   "hF1E8+F1F0"
+  ],
+  "jp": "MDEC_in_sync{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000DB4",
+  "ptr": [
+   "hF27C+F284"
+  ],
+  "jp": "MDEC_out_sync{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "KOSIN_000DC4",
+  "ptr": [
+   "hF2E0+F2E4"
+  ],
+  "jp": "%s timeout:{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

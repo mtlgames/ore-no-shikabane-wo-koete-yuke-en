@@ -1,0 +1,11471 @@
+[
+ {
+  "id": "DMAP2_000004",
+  "ptr": [
+   "h3A20+3A24"
+  ],
+  "jp": "malloc BTL_CHAR %d byte{lf}{end}",
+  "max": 24,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000020",
+  "ptr": [
+   "h4034+403C"
+  ],
+  "jp": "先手を 取った！{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000020"
+ },
+ {
+  "id": "DMAP2_000030",
+  "ptr": [
+   "h4048+404C"
+  ],
+  "jp": "背後から 敵襲∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000030"
+ },
+ {
+  "id": "DMAP2_000040",
+  "ptr": [
+   "h41F0+41F4"
+  ],
+  "jp": "{lf}%sが行動した(%d){end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000040"
+ },
+ {
+  "id": "DMAP2_000054",
+  "ptr": [
+   "h4538+454C"
+  ],
+  "jp": "M %04x{lf}p {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000060",
+  "ptr": [],
+  "jp": "%04x:%2d {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00006C",
+  "ptr": [
+   "h45C4+45E0"
+  ],
+  "jp": "{clear}Ｅ　{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00006C"
+ },
+ {
+  "id": "DMAP2_000070",
+  "ptr": [
+   "h4618+4628"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000074",
+  "ptr": [
+   "h486C+4870"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000078",
+  "ptr": [
+   "p4F3A4"
+  ],
+  "jp": "{x:2A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00007C",
+  "ptr": [
+   "p4F3A0"
+  ],
+  "jp": "{x:1C}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000080",
+  "ptr": [
+   "p4F39C"
+  ],
+  "jp": "{x:0E}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000084",
+  "ptr": [
+   "p4F398"
+  ],
+  "jp": "{x:00}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000088",
+  "ptr": [
+   "h4B10+4B14"
+  ],
+  "jp": "{y:00}{c14}{c14}③ {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000088"
+ },
+ {
+  "id": "DMAP2_000094",
+  "ptr": [
+   "h4B2C+4B30"
+  ],
+  "jp": "{y:10}{c14}{c14}② {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000094"
+ },
+ {
+  "id": "DMAP2_0000A0",
+  "ptr": [],
+  "jp": "{y:20}{c14}{c14}{c06}{c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0000A8",
+  "ptr": [
+   "h4CA4+4CBC"
+  ],
+  "jp": "party num = %2d:(start %2d) (exp %5d):(kill %2d)(total DMG %4d)(行動 %2d回){lf}{end}",
+  "max": 76,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0000A8"
+ },
+ {
+  "id": "DMAP2_0000F8",
+  "ptr": [
+   "p4F3D4"
+  ],
+  "jp": "敵を一掃∥ 完全勝利∥{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0000F8"
+ },
+ {
+  "id": "DMAP2_000110",
+  "ptr": [
+   "p4F3D0"
+  ],
+  "jp": "敵の大将を 討ち取った∥{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000110"
+ },
+ {
+  "id": "DMAP2_000124",
+  "ptr": [
+   "p4F3CC"
+  ],
+  "jp": "敵を蹴散らした∥{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000124"
+ },
+ {
+  "id": "DMAP2_000134",
+  "ptr": [
+   "p4F3C8"
+  ],
+  "jp": "無事に逃げ出した{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000134"
+ },
+ {
+  "id": "DMAP2_000144",
+  "ptr": [
+   "p4F3C4"
+  ],
+  "jp": "何とか逃げ延びた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000144"
+ },
+ {
+  "id": "DMAP2_000150",
+  "ptr": [
+   "p4F3C0"
+  ],
+  "jp": "敵全員逃げた{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000150"
+ },
+ {
+  "id": "DMAP2_00015C",
+  "ptr": [
+   "p4F3BC"
+  ],
+  "jp": "謎{narrow}（継続中）{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00015C"
+ },
+ {
+  "id": "DMAP2_000168",
+  "ptr": [
+   "p4F3B4",
+   "p4F3B8"
+  ],
+  "jp": "哀れ{name:80}一族{narrow}、{br}京{wide}へと敗走{sj}…{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000168"
+ },
+ {
+  "id": "DMAP2_000180",
+  "ptr": [
+   "h5298+529C"
+  ],
+  "jp": "{c14}{wide}{hira}を{c14}討ち取った∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000180"
+ },
+ {
+  "id": "DMAP2_000190",
+  "ptr": [
+   "h52C0+52D8"
+  ],
+  "jp": "{c14}{wait}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000194",
+  "ptr": [
+   "p4F450"
+  ],
+  "jp": "阿朱羅{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000194"
+ },
+ {
+  "id": "DMAP2_00019C",
+  "ptr": [
+   "p4F44C"
+  ],
+  "jp": "八{kata}ツ髪・朱点童子{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00019C"
+ },
+ {
+  "id": "DMAP2_0001AC",
+  "ptr": [
+   "p4F448"
+  ],
+  "jp": "大八手{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001AC"
+ },
+ {
+  "id": "DMAP2_0001B4",
+  "ptr": [
+   "p4F444"
+  ],
+  "jp": "大百足{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001B4"
+ },
+ {
+  "id": "DMAP2_0001BC",
+  "ptr": [
+   "p4F440"
+  ],
+  "jp": "三途の渡し・脱衣婆{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001BC"
+ },
+ {
+  "id": "DMAP2_0001CC",
+  "ptr": [
+   "p4F43C"
+  ],
+  "jp": "七{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001CC"
+ },
+ {
+  "id": "DMAP2_0001D4",
+  "ptr": [
+   "p4F438"
+  ],
+  "jp": "崇良親王{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001D4"
+ },
+ {
+  "id": "DMAP2_0001E0",
+  "ptr": [
+   "p4F434"
+  ],
+  "jp": "{kata}アガラ封印像{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001E0"
+ },
+ {
+  "id": "DMAP2_0001EC",
+  "ptr": [
+   "p4F430"
+  ],
+  "jp": "土偶器４体{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001EC"
+ },
+ {
+  "id": "DMAP2_0001F8",
+  "ptr": [
+   "p4F42C"
+  ],
+  "jp": "一{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0001F8"
+ },
+ {
+  "id": "DMAP2_000200",
+  "ptr": [
+   "p4F428"
+  ],
+  "jp": "赤猫お夏{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000200"
+ },
+ {
+  "id": "DMAP2_000208",
+  "ptr": [
+   "p4F424"
+  ],
+  "jp": "鳴神小太郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000208"
+ },
+ {
+  "id": "DMAP2_000214",
+  "ptr": [
+   "p4F420"
+  ],
+  "jp": "四{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000214"
+ },
+ {
+  "id": "DMAP2_00021C",
+  "ptr": [
+   "p4F41C"
+  ],
+  "jp": "大江{kata}ノ捨丸{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00021C"
+ },
+ {
+  "id": "DMAP2_000228",
+  "ptr": [
+   "p4F418"
+  ],
+  "jp": "右{kata}カイナ・左カイナ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000228"
+ },
+ {
+  "id": "DMAP2_000238",
+  "ptr": [
+   "p4F414"
+  ],
+  "jp": "恨み足{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000238"
+ },
+ {
+  "id": "DMAP2_000240",
+  "ptr": [
+   "p4F410"
+  ],
+  "jp": "五{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000240"
+ },
+ {
+  "id": "DMAP2_000248",
+  "ptr": [
+   "p4F40C"
+  ],
+  "jp": "氷{kata}ノ皇子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000248"
+ },
+ {
+  "id": "DMAP2_000254",
+  "ptr": [
+   "p4F408"
+  ],
+  "jp": "敦賀{kata}ノ真名姫{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000254"
+ },
+ {
+  "id": "DMAP2_000264",
+  "ptr": [
+   "p4F404"
+  ],
+  "jp": "三{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000264"
+ },
+ {
+  "id": "DMAP2_00026C",
+  "ptr": [
+   "p4F400"
+  ],
+  "jp": "九尾吊りお紺{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00026C"
+ },
+ {
+  "id": "DMAP2_000278",
+  "ptr": [
+   "p4F3FC"
+  ],
+  "jp": "稲荷{kata}ノ狐次郎{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000278"
+ },
+ {
+  "id": "DMAP2_000288",
+  "ptr": [
+   "p4F3F8"
+  ],
+  "jp": "六{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000288"
+ },
+ {
+  "id": "DMAP2_000290",
+  "ptr": [
+   "p4F3F4"
+  ],
+  "jp": "太刀風五郎・雷電五郎{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000290"
+ },
+ {
+  "id": "DMAP2_0002A4",
+  "ptr": [
+   "p4F3F0"
+  ],
+  "jp": "七天斎八起{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002A4"
+ },
+ {
+  "id": "DMAP2_0002B0",
+  "ptr": [
+   "p4F3EC"
+  ],
+  "jp": "二{kata}ツ髪{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002B0"
+ },
+ {
+  "id": "DMAP2_0002B8",
+  "ptr": [
+   "p4F3E8"
+  ],
+  "jp": "片羽{kata}ノ{hira}お業{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002B8"
+ },
+ {
+  "id": "DMAP2_0002C4",
+  "ptr": [
+   "p4F3E4"
+  ],
+  "jp": "歓喜の舞４体{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002C4"
+ },
+ {
+  "id": "DMAP2_0002D0",
+  "ptr": [
+   "p4F3E0"
+  ],
+  "jp": "朱点童子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002D0"
+ },
+ {
+  "id": "DMAP2_0002DC",
+  "ptr": [
+   "p4F3DC"
+  ],
+  "jp": "石猿田衛門{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002DC"
+ },
+ {
+  "id": "DMAP2_0002E8",
+  "ptr": [
+   "p4F3D8"
+  ],
+  "jp": "痩せ仁王・太り仁王{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002E8"
+ },
+ {
+  "id": "DMAP2_0002F8",
+  "ptr": [
+   "h533C+5340"
+  ],
+  "jp": "{kata}ボス{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0002F8"
+ },
+ {
+  "id": "DMAP2_0002FC",
+  "ptr": [
+   "h5390+5398"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000300",
+  "ptr": [
+   "h539C+53A0"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00044C",
+  "ptr": [
+   "h6468+646C"
+  ],
+  "jp": "turn base %d{lf}{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00045C",
+  "ptr": [
+   "h6580+6584"
+  ],
+  "jp": "{lf}%dターン目{lf}{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00045C"
+ },
+ {
+  "id": "DMAP2_00046C",
+  "ptr": [
+   "h66D8+66E0"
+  ],
+  "jp": "turn_effect error{lf}{end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000480",
+  "ptr": [
+   "h6958+695C"
+  ],
+  "jp": "HUMAN %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00048C",
+  "ptr": [
+   "h6978+6980"
+  ],
+  "jp": "パーティリーダー発見{lf}{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00048C"
+ },
+ {
+  "id": "DMAP2_0004A4",
+  "ptr": [
+   "h6A5C+6A64",
+   "h6C04+6C0C"
+  ],
+  "jp": "先頭のキャラをリーダーにします。{lf}{end}",
+  "max": 33,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004A4"
+ },
+ {
+  "id": "DMAP2_0004C8",
+  "ptr": [
+   "p51568",
+   "p529BC"
+  ],
+  "jp": "封印{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004C8"
+ },
+ {
+  "id": "DMAP2_0004D0",
+  "ptr": [
+   "p5153C",
+   "p52990"
+  ],
+  "jp": "混乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004D0"
+ },
+ {
+  "id": "DMAP2_0004D8",
+  "ptr": [
+   "p51510",
+   "p52964"
+  ],
+  "jp": "眠り{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004D8"
+ },
+ {
+  "id": "DMAP2_0004E0",
+  "ptr": [
+   "p514E4",
+   "p52938"
+  ],
+  "jp": "毒{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004E0"
+ },
+ {
+  "id": "DMAP2_0004E4",
+  "ptr": [
+   "p514B8",
+   "p5290C"
+  ],
+  "jp": "試作２０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004E4"
+ },
+ {
+  "id": "DMAP2_0004EC",
+  "ptr": [
+   "p5148C",
+   "p528E0"
+  ],
+  "jp": "変身後{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004EC"
+ },
+ {
+  "id": "DMAP2_0004F4",
+  "ptr": [
+   "p51460",
+   "p528B4"
+  ],
+  "jp": "試作１８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004F4"
+ },
+ {
+  "id": "DMAP2_0004FC",
+  "ptr": [
+   "p51434",
+   "p52888"
+  ],
+  "jp": "試作１７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0004FC"
+ },
+ {
+  "id": "DMAP2_000504",
+  "ptr": [
+   "p51408",
+   "p5285C"
+  ],
+  "jp": "試作１６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000504"
+ },
+ {
+  "id": "DMAP2_00050C",
+  "ptr": [
+   "p513DC",
+   "p52830"
+  ],
+  "jp": "試作１５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00050C"
+ },
+ {
+  "id": "DMAP2_000514",
+  "ptr": [
+   "p513B0",
+   "p52804"
+  ],
+  "jp": "試作１４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000514"
+ },
+ {
+  "id": "DMAP2_00051C",
+  "ptr": [
+   "p51384",
+   "p527D8"
+  ],
+  "jp": "試作１３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00051C"
+ },
+ {
+  "id": "DMAP2_000524",
+  "ptr": [
+   "p51358",
+   "p527AC"
+  ],
+  "jp": "試作１２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000524"
+ },
+ {
+  "id": "DMAP2_00052C",
+  "ptr": [
+   "p5132C",
+   "p52780"
+  ],
+  "jp": "試作１１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00052C"
+ },
+ {
+  "id": "DMAP2_000534",
+  "ptr": [
+   "p51300",
+   "p52754"
+  ],
+  "jp": "試作１０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000534"
+ },
+ {
+  "id": "DMAP2_00053C",
+  "ptr": [
+   "p512D4",
+   "p52728"
+  ],
+  "jp": "試作０９{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00053C"
+ },
+ {
+  "id": "DMAP2_000544",
+  "ptr": [
+   "p512A8",
+   "p526FC"
+  ],
+  "jp": "試作０８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000544"
+ },
+ {
+  "id": "DMAP2_00054C",
+  "ptr": [
+   "p5127C",
+   "p526D0"
+  ],
+  "jp": "試作０７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00054C"
+ },
+ {
+  "id": "DMAP2_000554",
+  "ptr": [
+   "p51250",
+   "p526A4"
+  ],
+  "jp": "試作０６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000554"
+ },
+ {
+  "id": "DMAP2_00055C",
+  "ptr": [
+   "p51224",
+   "p52678"
+  ],
+  "jp": "試作０５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00055C"
+ },
+ {
+  "id": "DMAP2_000564",
+  "ptr": [
+   "p511F8",
+   "p5264C"
+  ],
+  "jp": "試作０４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000564"
+ },
+ {
+  "id": "DMAP2_00056C",
+  "ptr": [
+   "p511CC",
+   "p52620"
+  ],
+  "jp": "試作０３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00056C"
+ },
+ {
+  "id": "DMAP2_000574",
+  "ptr": [
+   "p511A0",
+   "p525F4"
+  ],
+  "jp": "試作０２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000574"
+ },
+ {
+  "id": "DMAP2_00057C",
+  "ptr": [
+   "p51174",
+   "p525C8"
+  ],
+  "jp": "試作０１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00057C"
+ },
+ {
+  "id": "DMAP2_000584",
+  "ptr": [
+   "p51148",
+   "p5259C"
+  ],
+  "jp": "分裂屋{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000584"
+ },
+ {
+  "id": "DMAP2_00058C",
+  "ptr": [
+   "p510F0",
+   "p52544"
+  ],
+  "jp": "土鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00058C"
+ },
+ {
+  "id": "DMAP2_000594",
+  "ptr": [
+   "p510C4",
+   "p5111C",
+   "p52518",
+   "p52570"
+  ],
+  "jp": "風鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000594"
+ },
+ {
+  "id": "DMAP2_00059C",
+  "ptr": [
+   "p51098",
+   "p524EC"
+  ],
+  "jp": "水鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00059C"
+ },
+ {
+  "id": "DMAP2_0005A4",
+  "ptr": [
+   "p5106C",
+   "p524C0"
+  ],
+  "jp": "火鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005A4"
+ },
+ {
+  "id": "DMAP2_0005AC",
+  "ptr": [
+   "p51040",
+   "p52494"
+  ],
+  "jp": "経験値{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005AC"
+ },
+ {
+  "id": "DMAP2_0005B4",
+  "ptr": [
+   "p51014",
+   "p52468"
+  ],
+  "jp": "かたいコウレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005B4"
+ },
+ {
+  "id": "DMAP2_0005C4",
+  "ptr": [
+   "p50FE8",
+   "p5243C"
+  ],
+  "jp": "かたいゼンレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005C4"
+ },
+ {
+  "id": "DMAP2_0005D4",
+  "ptr": [
+   "p50FBC",
+   "p52410"
+  ],
+  "jp": "かたいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005D4"
+ },
+ {
+  "id": "DMAP2_0005E0",
+  "ptr": [
+   "p50F94",
+   "p50FC0",
+   "p50FEC",
+   "p51018",
+   "p51044",
+   "p51070",
+   "p5109C",
+   "p510C8",
+   "p510F4",
+   "p51120",
+   "p5114C",
+   "p51178",
+   "p511A4",
+   "p511D0",
+   "p511FC",
+   "p51228",
+   "p51254",
+   "p51280",
+   "p512AC",
+   "p512D8",
+   "p51304",
+   "p51330",
+   "p5135C",
+   "p51388",
+   "p513B4",
+   "p513E0",
+   "p5140C",
+   "p51438",
+   "p51464",
+   "p51490",
+   "p514BC",
+   "p514E8",
+   "p51514",
+   "p51540",
+   "p5156C",
+   "p523E8",
+   "p52414",
+   "p52440",
+   "p5246C",
+   "p52498",
+   "p524C4",
+   "p524F0",
+   "p5251C",
+   "p52548",
+   "p52574",
+   "p525A0",
+   "p525CC",
+   "p525F8",
+   "p52624",
+   "p52650",
+   "p5267C",
+   "p526A8",
+   "p526D4",
+   "p52700",
+   "p5272C",
+   "p52758",
+   "p52784",
+   "p527B0",
+   "p527DC",
+   "p52808",
+   "p52834",
+   "p52860",
+   "p5288C",
+   "p528B8",
+   "p528E4",
+   "p52910",
+   "p5293C",
+   "p52968",
+   "p52994",
+   "p529C0"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0005E4",
+  "ptr": [
+   "p50F90",
+   "p523E4"
+  ],
+  "jp": "よわいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005E4"
+ },
+ {
+  "id": "DMAP2_0005F0",
+  "ptr": [
+   "p50F68",
+   "p523BC"
+  ],
+  "jp": "さんす゛のわたし{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005F0"
+ },
+ {
+  "id": "DMAP2_0005FC",
+  "ptr": [
+   "p50F64",
+   "p523B8"
+  ],
+  "jp": "三途の渡し{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0005FC"
+ },
+ {
+  "id": "DMAP2_000608",
+  "ptr": [
+   "p50F3C",
+   "p52390"
+  ],
+  "jp": "た゛つえは゛あ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000608"
+ },
+ {
+  "id": "DMAP2_000610",
+  "ptr": [
+   "p50F38",
+   "p5238C"
+  ],
+  "jp": "脱衣婆{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000610"
+ },
+ {
+  "id": "DMAP2_000618",
+  "ptr": [
+   "p50F10",
+   "p52364"
+  ],
+  "jp": "ふつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000618"
+ },
+ {
+  "id": "DMAP2_000620",
+  "ptr": [
+   "p50F0C",
+   "p52360"
+  ],
+  "jp": "二ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000620"
+ },
+ {
+  "id": "DMAP2_000628",
+  "ptr": [
+   "p50EE4",
+   "p52338"
+  ],
+  "jp": "みつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000628"
+ },
+ {
+  "id": "DMAP2_000630",
+  "ptr": [
+   "p50EE0",
+   "p52334"
+  ],
+  "jp": "三ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000630"
+ },
+ {
+  "id": "DMAP2_000638",
+  "ptr": [
+   "p50EB8",
+   "p5230C"
+  ],
+  "jp": "いつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000638"
+ },
+ {
+  "id": "DMAP2_000640",
+  "ptr": [
+   "p50EB4",
+   "p52308"
+  ],
+  "jp": "五ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000640"
+ },
+ {
+  "id": "DMAP2_000648",
+  "ptr": [
+   "p50E8C",
+   "p522E0"
+  ],
+  "jp": "むつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000648"
+ },
+ {
+  "id": "DMAP2_000650",
+  "ptr": [
+   "p50E88",
+   "p522DC"
+  ],
+  "jp": "六ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000650"
+ },
+ {
+  "id": "DMAP2_000658",
+  "ptr": [
+   "p50E60",
+   "p522B4"
+  ],
+  "jp": "ひつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000658"
+ },
+ {
+  "id": "DMAP2_000660",
+  "ptr": [
+   "p50E5C",
+   "p522B0"
+  ],
+  "jp": "一ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000660"
+ },
+ {
+  "id": "DMAP2_000668",
+  "ptr": [
+   "p50E34",
+   "p52288"
+  ],
+  "jp": "ななつか゛み{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000668"
+ },
+ {
+  "id": "DMAP2_000670",
+  "ptr": [
+   "p50E30",
+   "p52284"
+  ],
+  "jp": "七ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000670"
+ },
+ {
+  "id": "DMAP2_000678",
+  "ptr": [
+   "p50E08",
+   "p5225C"
+  ],
+  "jp": "よつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000678"
+ },
+ {
+  "id": "DMAP2_000680",
+  "ptr": [
+   "p50E04",
+   "p52258"
+  ],
+  "jp": "四ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000680"
+ },
+ {
+  "id": "DMAP2_000688",
+  "ptr": [
+   "p50DDC",
+   "p52230"
+  ],
+  "jp": "あしゅら{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000688"
+ },
+ {
+  "id": "DMAP2_000690",
+  "ptr": [
+   "p50DD8",
+   "p5222C"
+  ],
+  "jp": "阿朱羅{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000690"
+ },
+ {
+  "id": "DMAP2_000698",
+  "ptr": [
+   "p50DB0",
+   "p52204"
+  ],
+  "jp": "やつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000698"
+ },
+ {
+  "id": "DMAP2_0006A0",
+  "ptr": [
+   "p50DAC",
+   "p52200"
+  ],
+  "jp": "八ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006A0"
+ },
+ {
+  "id": "DMAP2_0006A8",
+  "ptr": [
+   "p50D58",
+   "p50D84",
+   "p521AC",
+   "p521D8"
+  ],
+  "jp": "しゅてんと゛うし゛{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006A8"
+ },
+ {
+  "id": "DMAP2_0006B4",
+  "ptr": [
+   "p50D54",
+   "p50D80",
+   "p521A8",
+   "p521D4"
+  ],
+  "jp": "朱点童子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006B4"
+ },
+ {
+  "id": "DMAP2_0006C0",
+  "ptr": [
+   "p50D2C",
+   "p52180"
+  ],
+  "jp": "らいて゛んこ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006C0"
+ },
+ {
+  "id": "DMAP2_0006CC",
+  "ptr": [
+   "p50D28",
+   "p5217C"
+  ],
+  "jp": "雷電五郎{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006CC"
+ },
+ {
+  "id": "DMAP2_0006D8",
+  "ptr": [
+   "p50D00",
+   "p52154"
+  ],
+  "jp": "たちかせ゛こ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006D8"
+ },
+ {
+  "id": "DMAP2_0006E4",
+  "ptr": [
+   "p50CFC",
+   "p52150"
+  ],
+  "jp": "太刀風五郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006E4"
+ },
+ {
+  "id": "DMAP2_0006F0",
+  "ptr": [
+   "p50CD4",
+   "p52128"
+  ],
+  "jp": "おおえのすてまるみき゛{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006F0"
+ },
+ {
+  "id": "DMAP2_0006FC",
+  "ptr": [
+   "p50CD0",
+   "p52124"
+  ],
+  "jp": "大江ノ捨丸右{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0006FC"
+ },
+ {
+  "id": "DMAP2_00070C",
+  "ptr": [
+   "p50CA8",
+   "p520FC"
+  ],
+  "jp": "おおえのすてまるひた゛り{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00070C"
+ },
+ {
+  "id": "DMAP2_00071C",
+  "ptr": [
+   "p50CA4",
+   "p520F8"
+  ],
+  "jp": "大江ノ捨丸左{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00071C"
+ },
+ {
+  "id": "DMAP2_00072C",
+  "ptr": [
+   "p50C7C",
+   "p520D0"
+  ],
+  "jp": "おおえのすてまるなか{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00072C"
+ },
+ {
+  "id": "DMAP2_000738",
+  "ptr": [
+   "p50C78",
+   "p520CC"
+  ],
+  "jp": "大江ノ捨丸中{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000738"
+ },
+ {
+  "id": "DMAP2_000748",
+  "ptr": [
+   "p50C50",
+   "p520A4"
+  ],
+  "jp": "あかねこおなつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000748"
+ },
+ {
+  "id": "DMAP2_000750",
+  "ptr": [
+   "p50C4C",
+   "p520A0"
+  ],
+  "jp": "赤猫お夏{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000750"
+ },
+ {
+  "id": "DMAP2_00075C",
+  "ptr": [
+   "p50C24",
+   "p52078"
+  ],
+  "jp": "あか゛らしんのう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00075C"
+ },
+ {
+  "id": "DMAP2_000768",
+  "ptr": [
+   "p50C20",
+   "p52074"
+  ],
+  "jp": "崇良親王{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000768"
+ },
+ {
+  "id": "DMAP2_000774",
+  "ptr": [
+   "p50BF8",
+   "p5204C"
+  ],
+  "jp": "こおりのおうし゛{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000774"
+ },
+ {
+  "id": "DMAP2_000780",
+  "ptr": [
+   "p50BF4",
+   "p52048"
+  ],
+  "jp": "氷ノ皇子{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000780"
+ },
+ {
+  "id": "DMAP2_00078C",
+  "ptr": [
+   "p50BA0",
+   "p50BCC",
+   "p51FF4",
+   "p52020"
+  ],
+  "jp": "かたはのおこ゛う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00078C"
+ },
+ {
+  "id": "DMAP2_000798",
+  "ptr": [
+   "p50B9C",
+   "p50BC8",
+   "p51FF0",
+   "p5201C"
+  ],
+  "jp": "片羽ノお業{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000798"
+ },
+ {
+  "id": "DMAP2_0007A4",
+  "ptr": [
+   "p50B74",
+   "p51FC8"
+  ],
+  "jp": "くひ゛つりおこん{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007A4"
+ },
+ {
+  "id": "DMAP2_0007B0",
+  "ptr": [
+   "p50B70",
+   "p51FC4"
+  ],
+  "jp": "九尾吊りお紺{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007B0"
+ },
+ {
+  "id": "DMAP2_0007C0",
+  "ptr": [
+   "p50B48",
+   "p51F9C"
+  ],
+  "jp": "おおた゛こ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007C0"
+ },
+ {
+  "id": "DMAP2_0007C8",
+  "ptr": [
+   "p50B44",
+   "p51F98"
+  ],
+  "jp": "大八手{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007C8"
+ },
+ {
+  "id": "DMAP2_0007D0",
+  "ptr": [
+   "p50B1C",
+   "p51F70"
+  ],
+  "jp": "おおむかて゛{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007D0"
+ },
+ {
+  "id": "DMAP2_0007D8",
+  "ptr": [
+   "p50B18",
+   "p51F6C"
+  ],
+  "jp": "大百足{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007D8"
+ },
+ {
+  "id": "DMAP2_0007E0",
+  "ptr": [
+   "p50AF0",
+   "p51F44"
+  ],
+  "jp": "あか゛らふういんそ゛う{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007E0"
+ },
+ {
+  "id": "DMAP2_0007EC",
+  "ptr": [
+   "p50AEC",
+   "p51F40"
+  ],
+  "jp": "アガラ封印像{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007EC"
+ },
+ {
+  "id": "DMAP2_0007FC",
+  "ptr": [
+   "p50AC4",
+   "p51F18"
+  ],
+  "jp": "さんしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0007FC"
+ },
+ {
+  "id": "DMAP2_000808",
+  "ptr": [
+   "p50AC0",
+   "p51F14"
+  ],
+  "jp": "参式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000808"
+ },
+ {
+  "id": "DMAP2_000814",
+  "ptr": [
+   "p50A98",
+   "p51EEC"
+  ],
+  "jp": "にしきと゛く゛うき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000814"
+ },
+ {
+  "id": "DMAP2_000820",
+  "ptr": [
+   "p50A94",
+   "p51EE8"
+  ],
+  "jp": "弐式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000820"
+ },
+ {
+  "id": "DMAP2_00082C",
+  "ptr": [
+   "p50A6C",
+   "p51EC0"
+  ],
+  "jp": "いちしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00082C"
+ },
+ {
+  "id": "DMAP2_000838",
+  "ptr": [
+   "p50A68",
+   "p51EBC"
+  ],
+  "jp": "壱式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000838"
+ },
+ {
+  "id": "DMAP2_000844",
+  "ptr": [
+   "p50A40",
+   "p51E94"
+  ],
+  "jp": "せ゛ろしきと゛く゛うき{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000844"
+ },
+ {
+  "id": "DMAP2_000850",
+  "ptr": [
+   "p50A3C",
+   "p51E90"
+  ],
+  "jp": "零式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000850"
+ },
+ {
+  "id": "DMAP2_00085C",
+  "ptr": [
+   "p50A14",
+   "p51E68"
+  ],
+  "jp": "なるか゛みこたろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00085C"
+ },
+ {
+  "id": "DMAP2_000868",
+  "ptr": [
+   "p50A10",
+   "p51E64"
+  ],
+  "jp": "鳴神小太郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000868"
+ },
+ {
+  "id": "DMAP2_000874",
+  "ptr": [
+   "p509BC",
+   "p509E8",
+   "p51E10",
+   "p51E3C"
+  ],
+  "jp": "ひた゛りかいな{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000874"
+ },
+ {
+  "id": "DMAP2_00087C",
+  "ptr": [
+   "p509B8",
+   "p509E4",
+   "p51E0C",
+   "p51E38"
+  ],
+  "jp": "左カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00087C"
+ },
+ {
+  "id": "DMAP2_000888",
+  "ptr": [
+   "p50964",
+   "p50990",
+   "p51DB8",
+   "p51DE4"
+  ],
+  "jp": "みき゛かいな{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000888"
+ },
+ {
+  "id": "DMAP2_000890",
+  "ptr": [
+   "p50960",
+   "p5098C",
+   "p51DB4",
+   "p51DE0"
+  ],
+  "jp": "右カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000890"
+ },
+ {
+  "id": "DMAP2_00089C",
+  "ptr": [
+   "p50938",
+   "p51D8C"
+  ],
+  "jp": "うらみあし{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00089C"
+ },
+ {
+  "id": "DMAP2_0008A4",
+  "ptr": [
+   "p50934",
+   "p51D88"
+  ],
+  "jp": "恨み足{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008A4"
+ },
+ {
+  "id": "DMAP2_0008AC",
+  "ptr": [
+   "p5090C",
+   "p51D60"
+  ],
+  "jp": "つるか゛のまなひめ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008AC"
+ },
+ {
+  "id": "DMAP2_0008B8",
+  "ptr": [
+   "p50908",
+   "p51D5C"
+  ],
+  "jp": "敦賀ノ真名姫{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008B8"
+ },
+ {
+  "id": "DMAP2_0008C8",
+  "ptr": [
+   "p508E0",
+   "p51D34"
+  ],
+  "jp": "いなりのこし゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008C8"
+ },
+ {
+  "id": "DMAP2_0008D4",
+  "ptr": [
+   "p508DC",
+   "p51D30"
+  ],
+  "jp": "稲荷ノ狐次郎{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008D4"
+ },
+ {
+  "id": "DMAP2_0008E4",
+  "ptr": [
+   "p508B4",
+   "p51D08"
+  ],
+  "jp": "しちてんさいはっき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008E4"
+ },
+ {
+  "id": "DMAP2_0008F0",
+  "ptr": [
+   "p508B0",
+   "p51D04"
+  ],
+  "jp": "七天斎八起{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008F0"
+ },
+ {
+  "id": "DMAP2_0008FC",
+  "ptr": [
+   "p50888",
+   "p51CDC"
+  ],
+  "jp": "かんきのまいＤ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0008FC"
+ },
+ {
+  "id": "DMAP2_000904",
+  "ptr": [
+   "p50884",
+   "p51CD8"
+  ],
+  "jp": "歓喜の舞D{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000904"
+ },
+ {
+  "id": "DMAP2_000910",
+  "ptr": [
+   "p5085C",
+   "p51CB0"
+  ],
+  "jp": "かんきのまいＣ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000910"
+ },
+ {
+  "id": "DMAP2_000918",
+  "ptr": [
+   "p50858",
+   "p51CAC"
+  ],
+  "jp": "歓喜の舞C{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000918"
+ },
+ {
+  "id": "DMAP2_000924",
+  "ptr": [
+   "p50830",
+   "p51C84"
+  ],
+  "jp": "かんきのまいＢ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000924"
+ },
+ {
+  "id": "DMAP2_00092C",
+  "ptr": [
+   "p5082C",
+   "p51C80"
+  ],
+  "jp": "歓喜の舞B{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00092C"
+ },
+ {
+  "id": "DMAP2_000938",
+  "ptr": [
+   "p50804",
+   "p51C58"
+  ],
+  "jp": "かんきのまいＡ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000938"
+ },
+ {
+  "id": "DMAP2_000940",
+  "ptr": [
+   "p50800",
+   "p51C54"
+  ],
+  "jp": "歓喜の舞A{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000940"
+ },
+ {
+  "id": "DMAP2_00094C",
+  "ptr": [
+   "p507D8",
+   "p51598",
+   "p51C2C",
+   "p529EC"
+  ],
+  "jp": "いしさ゛るて゛んえもん{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00094C"
+ },
+ {
+  "id": "DMAP2_000958",
+  "ptr": [
+   "p507D4",
+   "p51594",
+   "p51C28",
+   "p529E8"
+  ],
+  "jp": "石猿田衛門{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000958"
+ },
+ {
+  "id": "DMAP2_000964",
+  "ptr": [
+   "p507AC",
+   "p51C00"
+  ],
+  "jp": "ふとりにおう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000964"
+ },
+ {
+  "id": "DMAP2_00096C",
+  "ptr": [
+   "p507A8",
+   "p51BFC"
+  ],
+  "jp": "太り仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00096C"
+ },
+ {
+  "id": "DMAP2_000978",
+  "ptr": [
+   "p50780",
+   "p51BD4"
+  ],
+  "jp": "やせにおう{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000978"
+ },
+ {
+  "id": "DMAP2_000980",
+  "ptr": [
+   "p5077C",
+   "p51BD0"
+  ],
+  "jp": "痩せ仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000980"
+ },
+ {
+  "id": "DMAP2_00098C",
+  "ptr": [
+   "p50754",
+   "p51BA8"
+  ],
+  "jp": "なそ゛{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00098C"
+ },
+ {
+  "id": "DMAP2_000990",
+  "ptr": [
+   "p50750",
+   "p51BA4"
+  ],
+  "jp": "謎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000990"
+ },
+ {
+  "id": "DMAP2_000994",
+  "ptr": [
+   "h82A0+82A8"
+  ],
+  "jp": "BS%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00099C",
+  "ptr": [
+   "h8310+8314"
+  ],
+  "jp": "%c{end}",
+  "max": 2,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0009A0",
+  "ptr": [
+   "h82E0+82E4"
+  ],
+  "jp": "BM%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0009A8",
+  "ptr": [
+   "h86F8+86FC"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0009AC",
+  "ptr": [
+   "h8770+8784"
+  ],
+  "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0009AC"
+ },
+ {
+  "id": "DMAP2_0009D8",
+  "ptr": [
+   "h8788+8790",
+   "h87B0+87B8"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0009DC",
+  "ptr": [
+   "h8794+8798",
+   "h87C8+87CC"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0009F8",
+  "ptr": [
+   "h8DA4+8DA8"
+  ],
+  "jp": "{color:0D}{c06}道具{br}{c06}装備{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0009F8"
+ },
+ {
+  "id": "DMAP2_000A08",
+  "ptr": [
+   "h8FD8+8FE4"
+  ],
+  "jp": "{lf}cur win %p;choose %p{lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000A20",
+  "ptr": [
+   "h9254+9258"
+  ],
+  "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A20"
+ },
+ {
+  "id": "DMAP2_000A5C",
+  "ptr": [
+   "p52A28"
+  ],
+  "jp": "装飾品{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A5C"
+ },
+ {
+  "id": "DMAP2_000A64",
+  "ptr": [
+   "p52A24"
+  ],
+  "jp": "頭部防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A64"
+ },
+ {
+  "id": "DMAP2_000A70",
+  "ptr": [
+   "p52A20"
+  ],
+  "jp": "胴体防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A70"
+ },
+ {
+  "id": "DMAP2_000A7C",
+  "ptr": [
+   "p52A1C"
+  ],
+  "jp": "武器{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A7C"
+ },
+ {
+  "id": "DMAP2_000A84",
+  "ptr": [
+   "h92D0+92D4"
+  ],
+  "jp": "{c14}は {c14}を{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A84"
+ },
+ {
+  "id": "DMAP2_000A8C",
+  "ptr": [
+   "h92FC+9304"
+  ],
+  "jp": "解除した{wait}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A8C"
+ },
+ {
+  "id": "DMAP2_000A94",
+  "ptr": [
+   "h9318+931C"
+  ],
+  "jp": "『{c14}』に変更{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000A94"
+ },
+ {
+  "id": "DMAP2_000AA0",
+  "ptr": [
+   "h9374+93AC",
+   "h9428+942C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000AA4",
+  "ptr": [
+   "h93D8+93DC"
+  ],
+  "jp": " {c14} {x:18}{narrow}（{c14}）{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000AA4"
+ },
+ {
+  "id": "DMAP2_000AB0",
+  "ptr": [
+   "h93F4+93F8"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000AB4",
+  "ptr": [
+   "h9468+946C"
+  ],
+  "jp": "{x:08}{c06}  {c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000ABC",
+  "ptr": [
+   "h949C+94A0"
+  ],
+  "jp": "{x:28}{c06}  {c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000B14",
+  "ptr": [
+   "h9774+9778"
+  ],
+  "jp": "{c06}自動{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B14"
+ },
+ {
+  "id": "DMAP2_000B1C",
+  "ptr": [
+   "h9820+9824"
+  ],
+  "jp": "{c06}全体{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B1C"
+ },
+ {
+  "id": "DMAP2_000B24",
+  "ptr": [
+   "h98FC+9900"
+  ],
+  "jp": "{c06}敵全体{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B24"
+ },
+ {
+  "id": "DMAP2_000B2C",
+  "ptr": [
+   "h99D8+99DC"
+  ],
+  "jp": "{c06}敵前列{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B2C"
+ },
+ {
+  "id": "DMAP2_000B34",
+  "ptr": [
+   "h9B2C+9B34",
+   "h9EB4+9EBC",
+   "h9FF8+A000",
+   "hA144+A14C",
+   "hA298+A2A0",
+   "hA430+A434"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000B38",
+  "ptr": [
+   "h9B74+9B7C"
+  ],
+  "jp": "{c06}敵前列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B38"
+ },
+ {
+  "id": "DMAP2_000B44",
+  "ptr": [
+   "h9B80+9B88"
+  ],
+  "jp": "{c06}敵後列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B44"
+ },
+ {
+  "id": "DMAP2_000B50",
+  "ptr": [],
+  "jp": "{c06}謎{br}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B50"
+ },
+ {
+  "id": "DMAP2_000B58",
+  "ptr": [
+   "h9C94+9C98"
+  ],
+  "jp": "{c06}味方全体{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B58"
+ },
+ {
+  "id": "DMAP2_000B64",
+  "ptr": [
+   "h9D7C+9D98",
+   "h9ECC+9EE4",
+   "hA010+A028",
+   "hA15C+A174",
+   "hA2B0+A2C8",
+   "hA454+A46C"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000B88",
+  "ptr": [
+   "hABC0+ABC8"
+  ],
+  "jp": "{clear}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000B8C",
+  "ptr": [
+   "hAC08+AC18"
+  ],
+  "jp": "②{narrow}　{c13:03}／{c13:03}{color:0F}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B8C"
+ },
+ {
+  "id": "DMAP2_000B98",
+  "ptr": [
+   "hAC2C+AC34"
+  ],
+  "jp": "③{narrow}　{c14}{c13:03}／{c13:03}{color:0F}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000B98"
+ },
+ {
+  "id": "DMAP2_000BA8",
+  "ptr": [
+   "hAC68+AC70"
+  ],
+  "jp": "{color:05}毒{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BA8"
+ },
+ {
+  "id": "DMAP2_000BB0",
+  "ptr": [
+   "hAC80+AC88"
+  ],
+  "jp": "{color:0B}眠{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BB0"
+ },
+ {
+  "id": "DMAP2_000BB8",
+  "ptr": [
+   "hAC98+ACA0"
+  ],
+  "jp": "{color:07}乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BB8"
+ },
+ {
+  "id": "DMAP2_000BC0",
+  "ptr": [
+   "hACB0+ACB8"
+  ],
+  "jp": "{color:0F}封{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BC0"
+ },
+ {
+  "id": "DMAP2_000BC8",
+  "ptr": [
+   "hACC8+ACD0"
+  ],
+  "jp": "{color:0A}影{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BC8"
+ },
+ {
+  "id": "DMAP2_000BD0",
+  "ptr": [
+   "hAD0C+AD10"
+  ],
+  "jp": "{narrow}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000BD4",
+  "ptr": [
+   "hAD40+AD50"
+  ],
+  "jp": "{br}②{narrow}　{c13:05}／{c13:05}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BD4"
+ },
+ {
+  "id": "DMAP2_000BE0",
+  "ptr": [
+   "hAD64+AD68"
+  ],
+  "jp": "{br}③{narrow}　{c14}{c13:05}／{c13:05}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BE0"
+ },
+ {
+  "id": "DMAP2_000BEC",
+  "ptr": [
+   "hB7DC+B7E0"
+  ],
+  "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000BEC"
+ },
+ {
+  "id": "DMAP2_000C0C",
+  "ptr": [
+   "hB8C4+B8C8"
+  ],
+  "jp": "{clear}{color:0D}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C10",
+  "ptr": [
+   "hB914+B918"
+  ],
+  "jp": "{x:08}{c06}  {c14}{c14}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C18",
+  "ptr": [
+   "hB954+B958"
+  ],
+  "jp": "{x:28}{c06}  {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C24",
+  "ptr": [
+   "hB9F8+BA34"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C28",
+  "ptr": [
+   "hBA6C+BA70"
+  ],
+  "jp": "{c14}{narrow}（{c14}）{br}{wide}{hira}{c14}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C28"
+ },
+ {
+  "id": "DMAP2_000C34",
+  "ptr": [
+   "hBC60+BC64"
+  ],
+  "jp": "{c14}は術を修得していない{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C34"
+ },
+ {
+  "id": "DMAP2_000C44",
+  "ptr": [
+   "hBF2C+BF34"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C48",
+  "ptr": [
+   "hBF50+BF54"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C4C",
+  "ptr": [
+   "hBF78+BF80"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C50",
+  "ptr": [
+   "p52A5C"
+  ],
+  "jp": "{color:0B}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C54",
+  "ptr": [
+   "p52A58"
+  ],
+  "jp": "{color:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C58",
+  "ptr": [
+   "p52A54"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C5C",
+  "ptr": [
+   "p52A50"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C60",
+  "ptr": [
+   "hC0A4+C0A8"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C64",
+  "ptr": [
+   "hC0FC+C100"
+  ],
+  "jp": " {c14}{narrow}（{c14}）{x:30}②{narrow}{c13:03}／{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C64"
+ },
+ {
+  "id": "DMAP2_000C74",
+  "ptr": [
+   "hC11C+C124"
+  ],
+  "jp": "{x:30}②{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C74"
+ },
+ {
+  "id": "DMAP2_000C7C",
+  "ptr": [
+   "hC130+C13C"
+  ],
+  "jp": "{x:3C}{narrow}{c13:03}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C84",
+  "ptr": [
+   "hC160+C16C"
+  ],
+  "jp": "{br}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000C88",
+  "ptr": [
+   "hC258+C25C"
+  ],
+  "jp": "{color:0D}{c06}単独{br}{c06}併せ{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C88"
+ },
+ {
+  "id": "DMAP2_000C98",
+  "ptr": [
+   "hC380+C388"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態  {end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000C98"
+ },
+ {
+  "id": "DMAP2_000CA8",
+  "ptr": [
+   "hC38C+C390"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態{x:28}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000CA8"
+ },
+ {
+  "id": "DMAP2_000CB8",
+  "ptr": [
+   "hC3AC+C3B4",
+   "hC7BC+C7C4"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000CBC",
+  "ptr": [
+   "hC3B8+C3BC",
+   "hC7C8+C7CC"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000CC0",
+  "ptr": [
+   "hC3C0+C3C8"
+  ],
+  "jp": "{c14}{c15:02}陣形{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000CC0"
+ },
+ {
+  "id": "DMAP2_000CC8",
+  "ptr": [
+   "hC3DC+C3E4"
+  ],
+  "jp": "{y:10}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000CD0",
+  "ptr": [
+   "hC3FC+C404"
+  ],
+  "jp": "{y:10}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000CD8",
+  "ptr": [
+   "hC418+C420"
+  ],
+  "jp": "{y:20}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000CE0",
+  "ptr": [
+   "hC434+C43C"
+  ],
+  "jp": "{y:20}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000CE8",
+  "ptr": [
+   "hC47C+C484"
+  ],
+  "jp": "{y:00}{x:28}{c15:06}{c14}当主{kata}ノ指輪{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000CE8"
+ },
+ {
+  "id": "DMAP2_000D1C",
+  "ptr": [
+   "hC79C+C7B8"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000D20",
+  "ptr": [
+   "hC888+C88C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_000D24",
+  "ptr": [
+   "hC8C8+C8D0"
+  ],
+  "jp": "現在の状態を 詳しく確認{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000D24"
+ },
+ {
+  "id": "DMAP2_000D38",
+  "ptr": [
+   "hC8D4+C8DC"
+  ],
+  "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000D38"
+ },
+ {
+  "id": "DMAP2_000D54",
+  "ptr": [
+   "hC958+C964"
+  ],
+  "jp": "{c14}{br}{x:28}健康度{narrow}{c13:02}{wide}～{narrow}{c13:02}／{c13:03}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000D54"
+ },
+ {
+  "id": "DMAP2_000D6C",
+  "ptr": [
+   "hC9B4+C9B8"
+  ],
+  "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000D6C"
+ },
+ {
+  "id": "DMAP2_000DA4",
+  "ptr": [
+   "hCB4C+CB54"
+  ],
+  "jp": "{color:0D}{c06}後列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000DA4"
+ },
+ {
+  "id": "DMAP2_000DB4",
+  "ptr": [
+   "hCB58+CB5C"
+  ],
+  "jp": "{color:0D}{c06}前列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000DB4"
+ },
+ {
+  "id": "DMAP2_000DC4",
+  "ptr": [
+   "hCC14+CC1C"
+  ],
+  "jp": "{c06}勝ち{br}{c06}{narrow}ＨＰ１{br}{c06}負{wide}け{br}{c06}親神{br}{c06}復活{br}{c06}{kata}パス{br}{c06}逃{hira}げ{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000DC4"
+ },
+ {
+  "id": "DMAP2_000E40",
+  "ptr": [],
+  "jp": "{lf}ここでは処理出来ない{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000E40"
+ },
+ {
+  "id": "DMAP2_000E58",
+  "ptr": [
+   "h1047C+10490"
+  ],
+  "jp": "地形効果　（火　%d）（土　%d）（風　%d）（水　%d）{clear}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000E58"
+ },
+ {
+  "id": "DMAP2_000E80",
+  "ptr": [
+   "p53150"
+  ],
+  "jp": "{c14}の 攻撃力を増加{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000E80"
+ },
+ {
+  "id": "DMAP2_000E90",
+  "ptr": [
+   "p5314C"
+  ],
+  "jp": "{c14}を 行動不能に{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000E90"
+ },
+ {
+  "id": "DMAP2_000EA0",
+  "ptr": [
+   "p53148"
+  ],
+  "jp": "{c14}に 体力の半分を移譲{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EA0"
+ },
+ {
+  "id": "DMAP2_000EB4",
+  "ptr": [
+   "p53144"
+  ],
+  "jp": "{c14}に 強風{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EB4"
+ },
+ {
+  "id": "DMAP2_000EBC",
+  "ptr": [
+   "p53140"
+  ],
+  "jp": "{c14}に ３連発{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EBC"
+ },
+ {
+  "id": "DMAP2_000EC8",
+  "ptr": [
+   "p5313C"
+  ],
+  "jp": "{c14}に 必殺の蹴り{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EC8"
+ },
+ {
+  "id": "DMAP2_000ED4",
+  "ptr": [
+   "p53138"
+  ],
+  "jp": "{c14}に 捨て身の一撃{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000ED4"
+ },
+ {
+  "id": "DMAP2_000EE4",
+  "ptr": [
+   "p53134"
+  ],
+  "jp": "“気”を溜めて 攻守の力を増加{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EE4"
+ },
+ {
+  "id": "DMAP2_000EFC",
+  "ptr": [
+   "p53130"
+  ],
+  "jp": "自陣への攻撃を 無効に{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000EFC"
+ },
+ {
+  "id": "DMAP2_000F10",
+  "ptr": [
+   "p5312C"
+  ],
+  "jp": "{c14}に 特攻の一撃{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F10"
+ },
+ {
+  "id": "DMAP2_000F20",
+  "ptr": [
+   "p53128"
+  ],
+  "jp": "自分への攻撃を 無効に{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F20"
+ },
+ {
+  "id": "DMAP2_000F34",
+  "ptr": [
+   "p53124"
+  ],
+  "jp": "敵陣に走る 強烈な閃光{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F34"
+ },
+ {
+  "id": "DMAP2_000F48",
+  "ptr": [
+   "p53120"
+  ],
+  "jp": "{c14}に“気”を放つ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F48"
+ },
+ {
+  "id": "DMAP2_000F54",
+  "ptr": [
+   "p5311C"
+  ],
+  "jp": "{c14}に 続けて発砲{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F54"
+ },
+ {
+  "id": "DMAP2_000F60",
+  "ptr": [
+   "p53118"
+  ],
+  "jp": "{c14}に 水を噴射{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F60"
+ },
+ {
+  "id": "DMAP2_000F6C",
+  "ptr": [
+   "p53114"
+  ],
+  "jp": "{c14}に 火炎放射{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F6C"
+ },
+ {
+  "id": "DMAP2_000F78",
+  "ptr": [
+   "p53110"
+  ],
+  "jp": "{c14}に 混乱{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F78"
+ },
+ {
+  "id": "DMAP2_000F88",
+  "ptr": [
+   "p5310C"
+  ],
+  "jp": "{c14}に 気絶{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F88"
+ },
+ {
+  "id": "DMAP2_000F98",
+  "ptr": [
+   "p53108"
+  ],
+  "jp": "{c14}を 完全粉砕{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000F98"
+ },
+ {
+  "id": "DMAP2_000FA4",
+  "ptr": [
+   "p53104"
+  ],
+  "jp": "{c14}に 地震で大{kata}ダメージ{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FA4"
+ },
+ {
+  "id": "DMAP2_000FB4",
+  "ptr": [
+   "p53100"
+  ],
+  "jp": "{c14}に {kata}ダメージ反射{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FB4"
+ },
+ {
+  "id": "DMAP2_000FC4",
+  "ptr": [
+   "p530FC"
+  ],
+  "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FC4"
+ },
+ {
+  "id": "DMAP2_000FDC",
+  "ptr": [
+   "p530F8"
+  ],
+  "jp": "衝撃波が 敵陣を襲う{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FDC"
+ },
+ {
+  "id": "DMAP2_000FF0",
+  "ptr": [
+   "p530F4"
+  ],
+  "jp": "敵前列を 素早く２度なぎ払う{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_000FF0"
+ },
+ {
+  "id": "DMAP2_001008",
+  "ptr": [
+   "p530F0"
+  ],
+  "jp": "{c14}を 貫く一線の矢{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001008"
+ },
+ {
+  "id": "DMAP2_001018",
+  "ptr": [
+   "p530EC"
+  ],
+  "jp": "敵陣に 燃え拡がる炎{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001018"
+ },
+ {
+  "id": "DMAP2_001028",
+  "ptr": [
+   "p530E8"
+  ],
+  "jp": "{c14}に ３連の矢{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001028"
+ },
+ {
+  "id": "DMAP2_001034",
+  "ptr": [
+   "p530E4"
+  ],
+  "jp": "敵陣に降り注ぐ 無数の矢{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001034"
+ },
+ {
+  "id": "DMAP2_001048",
+  "ptr": [
+   "p530E0"
+  ],
+  "jp": "{c14}に {kata}ダメージ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001048"
+ },
+ {
+  "id": "DMAP2_001054",
+  "ptr": [
+   "p530DC"
+  ],
+  "jp": "{c14}を 切り裂く風{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001054"
+ },
+ {
+  "id": "DMAP2_001060",
+  "ptr": [
+   "p530D8"
+  ],
+  "jp": "{c14}に 大{kata}ダメージ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001060"
+ },
+ {
+  "id": "DMAP2_00106C",
+  "ptr": [
+   "p530D4"
+  ],
+  "jp": "{c14}に 即座に報復{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00106C"
+ },
+ {
+  "id": "DMAP2_00107C",
+  "ptr": [
+   "h1099C+109A0"
+  ],
+  "jp": "{clear}奥義「{c14}何もしない」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00107C"
+ },
+ {
+  "id": "DMAP2_00108C",
+  "ptr": [
+   "h10B68+10B6C"
+  ],
+  "jp": "{clear}{c14}の奥義「{c14}」{br}{c14}∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00108C"
+ },
+ {
+  "id": "DMAP2_00109C",
+  "ptr": [
+   "h10BE0+10BF0"
+  ],
+  "jp": "{clear}奥義「{c14}制作中」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00109C"
+ },
+ {
+  "id": "DMAP2_001110",
+  "ptr": [
+   "h11550+11554"
+  ],
+  "jp": "{clear}{c14}は、未定義処理をした{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001110"
+ },
+ {
+  "id": "DMAP2_0012F8",
+  "ptr": [
+   "h11694+1169C"
+  ],
+  "jp": "{clear}そして、{c14}に{br}貫通した{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0012F8"
+ },
+ {
+  "id": "DMAP2_001308",
+  "ptr": [
+   "h118A0+118A8"
+  ],
+  "jp": "は 骨片を吐いた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001308"
+ },
+ {
+  "id": "DMAP2_001314",
+  "ptr": [
+   "h118AC+118B4"
+  ],
+  "jp": "の {kata}カマイタチ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001314"
+ },
+ {
+  "id": "DMAP2_001320",
+  "ptr": [
+   "h118B8+118C0"
+  ],
+  "jp": "の 鋭い爪{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001320"
+ },
+ {
+  "id": "DMAP2_001328",
+  "ptr": [
+   "h118C4+118CC"
+  ],
+  "jp": "の 矛が一閃{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001328"
+ },
+ {
+  "id": "DMAP2_001334",
+  "ptr": [
+   "h11954+11958"
+  ],
+  "jp": "の 攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001334"
+ },
+ {
+  "id": "DMAP2_00133C",
+  "ptr": [
+   "h118D0+118D8"
+  ],
+  "jp": "の 連続攻撃{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00133C"
+ },
+ {
+  "id": "DMAP2_001348",
+  "ptr": [
+   "h118DC+118E4"
+  ],
+  "jp": "の 扇が舞う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001348"
+ },
+ {
+  "id": "DMAP2_001354",
+  "ptr": [
+   "h118E8+118F0"
+  ],
+  "jp": "の 引っ掻き{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001354"
+ },
+ {
+  "id": "DMAP2_001360",
+  "ptr": [
+   "h118F4+118FC"
+  ],
+  "jp": "の 剣がうなる{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001360"
+ },
+ {
+  "id": "DMAP2_00136C",
+  "ptr": [
+   "h11900+11908"
+  ],
+  "jp": "の 必殺の突き{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00136C"
+ },
+ {
+  "id": "DMAP2_001378",
+  "ptr": [
+   "h1190C+11914"
+  ],
+  "jp": "、地獄の投げ輪{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001378"
+ },
+ {
+  "id": "DMAP2_001384",
+  "ptr": [
+   "h11918+11920"
+  ],
+  "jp": "の げんこつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001384"
+ },
+ {
+  "id": "DMAP2_00138C",
+  "ptr": [
+   "h11924+1192C"
+  ],
+  "jp": "の 昇天蹴り{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00138C"
+ },
+ {
+  "id": "DMAP2_001398",
+  "ptr": [
+   "h11930+11938"
+  ],
+  "jp": "の 剣が踊る{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001398"
+ },
+ {
+  "id": "DMAP2_0013A4",
+  "ptr": [
+   "h1193C+11944"
+  ],
+  "jp": "の 爪が切り裂く{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0013A4"
+ },
+ {
+  "id": "DMAP2_0013B0",
+  "ptr": [
+   "h11948+11950"
+  ],
+  "jp": "の 狂った光{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0013B0"
+ },
+ {
+  "id": "DMAP2_0013BC",
+  "ptr": [
+   "h11964+11968"
+  ],
+  "jp": "{clear}{c14}{c14}∥{br}{c14}{hira}に {kata}ダメージ∥{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0013BC"
+ },
+ {
+  "id": "DMAP2_001484",
+  "ptr": [
+   "h119DC+119E4"
+  ],
+  "jp": "敵前列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001484"
+ },
+ {
+  "id": "DMAP2_00148C",
+  "ptr": [
+   "h119E8+119F0"
+  ],
+  "jp": "敵後列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00148C"
+ },
+ {
+  "id": "DMAP2_001494",
+  "ptr": [
+   "h119F4+119FC"
+  ],
+  "jp": "敵全員{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001494"
+ },
+ {
+  "id": "DMAP2_00149C",
+  "ptr": [
+   "h11A00+11A08"
+  ],
+  "jp": "仲間前列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00149C"
+ },
+ {
+  "id": "DMAP2_0014A8",
+  "ptr": [
+   "h11A0C+11A14"
+  ],
+  "jp": "仲間後列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0014A8"
+ },
+ {
+  "id": "DMAP2_0014B4",
+  "ptr": [
+   "h11A18+11A20"
+  ],
+  "jp": "仲間全員{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0014B4"
+ },
+ {
+  "id": "DMAP2_0014C0",
+  "ptr": [
+   "h11A34+11A3C"
+  ],
+  "jp": "おかしな{kata}ターゲット{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0014C0"
+ },
+ {
+  "id": "DMAP2_0014CC",
+  "ptr": [
+   "h11A60+11A68"
+  ],
+  "jp": "自分{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0014CC"
+ },
+ {
+  "id": "DMAP2_001510",
+  "ptr": [
+   "h12180+12188"
+  ],
+  "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001510"
+ },
+ {
+  "id": "DMAP2_001520",
+  "ptr": [
+   "h1218C+12190"
+  ],
+  "jp": "{clear}{c14}は 前列に進み出た{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001520"
+ },
+ {
+  "id": "DMAP2_001534",
+  "ptr": [
+   "p531EC"
+  ],
+  "jp": "影縫い{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001534"
+ },
+ {
+  "id": "DMAP2_00153C",
+  "ptr": [
+   "p531E4"
+  ],
+  "jp": "大逆転{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00153C"
+ },
+ {
+  "id": "DMAP2_001544",
+  "ptr": [
+   "p531DC"
+  ],
+  "jp": "力溜め{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001544"
+ },
+ {
+  "id": "DMAP2_00154C",
+  "ptr": [
+   "p531D4"
+  ],
+  "jp": "自爆{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00154C"
+ },
+ {
+  "id": "DMAP2_001554",
+  "ptr": [
+   "p531CC"
+  ],
+  "jp": "持逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001554"
+ },
+ {
+  "id": "DMAP2_00155C",
+  "ptr": [
+   "p531C4"
+  ],
+  "jp": "持逃中{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00155C"
+ },
+ {
+  "id": "DMAP2_001564",
+  "ptr": [
+   "p531BC"
+  ],
+  "jp": "持逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001564"
+ },
+ {
+  "id": "DMAP2_00156C",
+  "ptr": [
+   "p531B4"
+  ],
+  "jp": "盗逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00156C"
+ },
+ {
+  "id": "DMAP2_001574",
+  "ptr": [
+   "p531AC"
+  ],
+  "jp": "盗逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001574"
+ },
+ {
+  "id": "DMAP2_00157C",
+  "ptr": [
+   "p531A4"
+  ],
+  "jp": "背水の陣{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00157C"
+ },
+ {
+  "id": "DMAP2_001588",
+  "ptr": [
+   "p5319C"
+  ],
+  "jp": "撤退命令{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001588"
+ },
+ {
+  "id": "DMAP2_001594",
+  "ptr": [
+   "p53194"
+  ],
+  "jp": "集中攻撃指示{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001594"
+ },
+ {
+  "id": "DMAP2_0015A4",
+  "ptr": [
+   "p5318C"
+  ],
+  "jp": "合体{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015A4"
+ },
+ {
+  "id": "DMAP2_0015AC",
+  "ptr": [
+   "p53184"
+  ],
+  "jp": "分裂{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015AC"
+ },
+ {
+  "id": "DMAP2_0015B4",
+  "ptr": [
+   "p5317C"
+  ],
+  "jp": "援軍別{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015B4"
+ },
+ {
+  "id": "DMAP2_0015BC",
+  "ptr": [
+   "p53174"
+  ],
+  "jp": "援軍大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015BC"
+ },
+ {
+  "id": "DMAP2_0015C4",
+  "ptr": [
+   "p5316C"
+  ],
+  "jp": "援軍小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015C4"
+ },
+ {
+  "id": "DMAP2_0015CC",
+  "ptr": [
+   "p53164",
+   "p531F4"
+  ],
+  "jp": "変身{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015CC"
+ },
+ {
+  "id": "DMAP2_0015D8",
+  "ptr": [
+   "h125B0+125B4"
+  ],
+  "jp": "{clear}{c14}は、未定義怪物処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0015D8"
+ },
+ {
+  "id": "DMAP2_001640",
+  "ptr": [
+   "h125F8+12600"
+  ],
+  "jp": "{clear}{c14}は 笑っている{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001640"
+ },
+ {
+  "id": "DMAP2_00164C",
+  "ptr": [
+   "h12604+12608"
+  ],
+  "jp": "{clear}{c14}は 何もしない{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00164C"
+ },
+ {
+  "id": "DMAP2_001658",
+  "ptr": [
+   "h1263C+12640"
+  ],
+  "jp": "{c14}は 自爆∥{br}{c14}に {kata}ダメージ∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001658"
+ },
+ {
+  "id": "DMAP2_001670",
+  "ptr": [
+   "h12A8C+12A90"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を盗んで逃げた！{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001670"
+ },
+ {
+  "id": "DMAP2_001688",
+  "ptr": [
+   "h12D94+12D98"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を持ち逃げした！{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001688"
+ },
+ {
+  "id": "DMAP2_0016A0",
+  "ptr": [
+   "h12DB0+12DB8",
+   "h12E84+12E8C"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0016A4",
+  "ptr": [
+   "h12E6C+12E70"
+  ],
+  "jp": "{c14}は{narrow}、{br}敵{wide}の宝全部を 持ち逃げした！{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0016A4"
+ },
+ {
+  "id": "DMAP2_0016C0",
+  "ptr": [
+   "h12F78+12F7C"
+  ],
+  "jp": "{c14}は{br}集中攻撃作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0016C0"
+ },
+ {
+  "id": "DMAP2_0016DC",
+  "ptr": [
+   "h13044+13048"
+  ],
+  "jp": "{c14}は{br}撤退命令作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0016DC"
+ },
+ {
+  "id": "DMAP2_0016F8",
+  "ptr": [
+   "h130B0+130B4"
+  ],
+  "jp": "{c14}は{br}背水の陣作戦を 指示した{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0016F8"
+ },
+ {
+  "id": "DMAP2_001710",
+  "ptr": [
+   "h13190+13194"
+  ],
+  "jp": "{c14}は{br}{c14}の 力を吸収∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001710"
+ },
+ {
+  "id": "DMAP2_001724",
+  "ptr": [
+   "h133D0+133D4"
+  ],
+  "jp": "{c14}は{narrow}、{br}{wide}２体に分裂∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001724"
+ },
+ {
+  "id": "DMAP2_001738",
+  "ptr": [
+   "h134A0+134A4"
+  ],
+  "jp": "{c14}の『大逆転』∥{br}前後列が 入れ換えられた∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001738"
+ },
+ {
+  "id": "DMAP2_00175C",
+  "ptr": [
+   "h135EC+135F0"
+  ],
+  "jp": "{c14}の影縫い！{br}{c14}を 釘付けに∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00175C"
+ },
+ {
+  "id": "DMAP2_001774",
+  "ptr": [
+   "h1363C+13640"
+  ],
+  "jp": "{c14}は{br}力を 溜めはじめた∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001774"
+ },
+ {
+  "id": "DMAP2_001788",
+  "ptr": [
+   "h1379C+137A0",
+   "h13960+13964"
+  ],
+  "jp": "{c14}の『変身』∥{br}敵陣に {c14}が出現∥{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001788"
+ },
+ {
+  "id": "DMAP2_0017A8",
+  "ptr": [
+   "h13A6C+13A70",
+   "h13B0C+13B10"
+  ],
+  "jp": "{c14}は 援軍を呼んだ∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0017A8"
+ },
+ {
+  "id": "DMAP2_0017B8",
+  "ptr": [
+   "h1402C+14030"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}始{wide}め∥{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0017B8"
+ },
+ {
+  "id": "DMAP2_0017D0",
+  "ptr": [
+   "h14108+1410C"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0017D0"
+ },
+ {
+  "id": "DMAP2_0017EC",
+  "ptr": [
+   "h14320+14324"
+  ],
+  "jp": "{clear}{c14}の術 『{c14}』∥{br}{wide}{c13:00}人併せて 効果{c13:00}倍∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0017EC"
+ },
+ {
+  "id": "DMAP2_001810",
+  "ptr": [
+   "h14804+14810"
+  ],
+  "jp": "counter task(%p){lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001824",
+  "ptr": [
+   "h14AD8+14ADC"
+  ],
+  "jp": "{clear}%s反撃設定{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001824"
+ },
+ {
+  "id": "DMAP2_001830",
+  "ptr": [
+   "h1529C+152A0"
+  ],
+  "jp": "{clear}{c14}は 退却出来ない！{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001830"
+ },
+ {
+  "id": "DMAP2_001844",
+  "ptr": [
+   "h152E0+152E4"
+  ],
+  "jp": "{clear}{c14}は 退却した{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001844"
+ },
+ {
+  "id": "DMAP2_001850",
+  "ptr": [
+   "h15344+1534C"
+  ],
+  "jp": "逃げられない{wait}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001850"
+ },
+ {
+  "id": "DMAP2_00185C",
+  "ptr": [
+   "h15360+15364"
+  ],
+  "jp": "{c14}は 引波の御守を使った∥{br}仲間全員{narrow}、退却∥{wait}{end}",
+  "max": 37,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00185C"
+ },
+ {
+  "id": "DMAP2_001884",
+  "ptr": [
+   "h15444+15448"
+  ],
+  "jp": "{clear}{c14}は 退却準備{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001884"
+ },
+ {
+  "id": "DMAP2_001894",
+  "ptr": [
+   "h155B0+155B4"
+  ],
+  "jp": "{clear}{c14}は{c14}{c14}をかばった{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001894"
+ },
+ {
+  "id": "DMAP2_0018A0",
+  "ptr": [
+   "h155CC+155D4"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0018A4",
+  "ptr": [
+   "h155D8+155DC"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0018A8",
+  "ptr": [
+   "h158B4+158B8"
+  ],
+  "jp": "{clear}しかし{c14}は、{br} {c14}に守られている{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0018A8"
+ },
+ {
+  "id": "DMAP2_0018BC",
+  "ptr": [
+   "h1592C+15930"
+  ],
+  "jp": "{clear}{c14}は 守りに徹した{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0018BC"
+ },
+ {
+  "id": "DMAP2_0018EC",
+  "ptr": [
+   "h16474+16478"
+  ],
+  "jp": "{clear}{c14}の式神が、{c14}を襲う{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0018EC"
+ },
+ {
+  "id": "DMAP2_0018FC",
+  "ptr": [],
+  "jp": "{clear}{c14}は、未定義道具処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0018FC"
+ },
+ {
+  "id": "DMAP2_0019F4",
+  "ptr": [
+   "p53300"
+  ],
+  "jp": "母親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0019F4"
+ },
+ {
+  "id": "DMAP2_0019FC",
+  "ptr": [
+   "p532FC"
+  ],
+  "jp": "父親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0019FC"
+ },
+ {
+  "id": "DMAP2_001A04",
+  "ptr": [
+   "p532F8"
+  ],
+  "jp": "剣士４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A04"
+ },
+ {
+  "id": "DMAP2_001A0C",
+  "ptr": [
+   "p532F4"
+  ],
+  "jp": "剣士３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A0C"
+ },
+ {
+  "id": "DMAP2_001A14",
+  "ptr": [
+   "p532F0"
+  ],
+  "jp": "剣士２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A14"
+ },
+ {
+  "id": "DMAP2_001A1C",
+  "ptr": [
+   "p532EC"
+  ],
+  "jp": "阿倍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A1C"
+ },
+ {
+  "id": "DMAP2_001A24",
+  "ptr": [
+   "p532E8"
+  ],
+  "jp": "踊り屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A24"
+ },
+ {
+  "id": "DMAP2_001A2C",
+  "ptr": [
+   "p532E4"
+  ],
+  "jp": "拳法家{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A2C"
+ },
+ {
+  "id": "DMAP2_001A34",
+  "ptr": [
+   "p532E0"
+  ],
+  "jp": "槍使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A34"
+ },
+ {
+  "id": "DMAP2_001A3C",
+  "ptr": [
+   "p532DC"
+  ],
+  "jp": "大筒士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A3C"
+ },
+ {
+  "id": "DMAP2_001A44",
+  "ptr": [
+   "p532D8"
+  ],
+  "jp": "壊し屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A44"
+ },
+ {
+  "id": "DMAP2_001A4C",
+  "ptr": [
+   "p532D4"
+  ],
+  "jp": "薙刀士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A4C"
+ },
+ {
+  "id": "DMAP2_001A54",
+  "ptr": [
+   "p532D0"
+  ],
+  "jp": "弓使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A54"
+ },
+ {
+  "id": "DMAP2_001A5C",
+  "ptr": [
+   "p532CC"
+  ],
+  "jp": "剣士{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A5C"
+ },
+ {
+  "id": "DMAP2_001A64",
+  "ptr": [
+   "h169C4+169E8"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001A68",
+  "ptr": [
+   "h169F8+169FC"
+  ],
+  "jp": "{x:04}{c14} {c14} {x:20}{c14} {x:28}{wide}{c14}{br}{end}",
+  "max": 15,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001A78",
+  "ptr": [
+   "h16A18+16A20"
+  ],
+  "jp": "男{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A78"
+ },
+ {
+  "id": "DMAP2_001A7C",
+  "ptr": [
+   "h16A24+16A28"
+  ],
+  "jp": "女{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A7C"
+ },
+ {
+  "id": "DMAP2_001A80",
+  "ptr": [
+   "h16A4C+16A54"
+  ],
+  "jp": "{y:18}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001A84",
+  "ptr": [
+   "h16A5C+16A74"
+  ],
+  "jp": " ③─ {narrow}{c13:03}／{c13:03}　②─　{narrow}{c13:03}／{c13:03}{br}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001A84"
+ },
+ {
+  "id": "DMAP2_001AA0",
+  "ptr": [
+   "h16A94+16A98"
+  ],
+  "jp": " │┌ {narrow}{c13:07}　┬┤　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001AA0"
+ },
+ {
+  "id": "DMAP2_001AB4",
+  "ptr": [
+   "h16AE0+16AE4"
+  ],
+  "jp": " ┐┘ {narrow}{c13:07}　┴①　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001AB4"
+ },
+ {
+  "id": "DMAP2_001AC8",
+  "ptr": [
+   "h16B10+16B14"
+  ],
+  "jp": " └├ {narrow}{c13:07}　┼━　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001AC8"
+ },
+ {
+  "id": "DMAP2_001ADC",
+  "ptr": [
+   "h16B28+16B30"
+  ],
+  "jp": "{y:60}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001AE0",
+  "ptr": [
+   "h16B34+16B3C"
+  ],
+  "jp": "{x:0A}   {color:01}④{pop}   {color:07}⑤{pop}   {color:05}⑥{pop}   {color:03}⑦{pop}{br}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001AE0"
+ },
+ {
+  "id": "DMAP2_001B04",
+  "ptr": [
+   "h16B90+16B94"
+  ],
+  "jp": "{color:0F}{x:06}① {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001B04"
+ },
+ {
+  "id": "DMAP2_001B24",
+  "ptr": [
+   "h16BEC+16BF4"
+  ],
+  "jp": "{color:0F}{x:06}② {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001B24"
+ },
+ {
+  "id": "DMAP2_001B44",
+  "ptr": [
+   "h16C54+16C6C"
+  ],
+  "jp": "{color:0F}{x:06}③ {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001B44"
+ },
+ {
+  "id": "DMAP2_001B64",
+  "ptr": [
+   "h16C70+16C78"
+  ],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001B68",
+  "ptr": [
+   "h16C90+16C94"
+  ],
+  "jp": "{x:06}{c14}{x:1E}{c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001B70",
+  "ptr": [
+   "h16D30+16D3C"
+  ],
+  "jp": "%s %s{end}",
+  "max": 5,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001BA0",
+  "ptr": [
+   "h18040+18050"
+  ],
+  "jp": "mons HP = %d->%d{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001DF0",
+  "ptr": [
+   "h1B3B0+1B3B4"
+  ],
+  "jp": "データ番号未定義[%s]{end}",
+  "max": 20,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001DF0"
+ },
+ {
+  "id": "DMAP2_001E08",
+  "ptr": [
+   "h1B4A0+1B4C8"
+  ],
+  "jp": "dummy data free(%p){end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001E1C",
+  "ptr": [
+   "h1C2D0+1C2F0"
+  ],
+  "jp": "pos  =(%4x,%4x)projection=(%5x){lf}{end}",
+  "max": 32,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001E40",
+  "ptr": [
+   "h1C2F4+1C30C"
+  ],
+  "jp": "     =(%4x,%4x){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001E54",
+  "ptr": [
+   "h1C310+1C32C"
+  ],
+  "jp": "angle=(%4x,%4x,%4x){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001E6C",
+  "ptr": [
+   "h1C330+1C344"
+  ],
+  "jp": "scale=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001E7C",
+  "ptr": [
+   "h1C34C+1C360"
+  ],
+  "jp": "frame=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001F4C",
+  "ptr": [
+   "h1DE1C+1DE20"
+  ],
+  "jp": "{c14}に{c14}猛毒の{kata}ダメージ∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F4C"
+ },
+ {
+  "id": "DMAP2_001F60",
+  "ptr": [
+   "h1DE34+1DE3C"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001F64",
+  "ptr": [
+   "h1DE40+1DE44"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001F68",
+  "ptr": [
+   "h1E080+1E084"
+  ],
+  "jp": "{c14}は 行動不能{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F68"
+ },
+ {
+  "id": "DMAP2_001F78",
+  "ptr": [],
+  "jp": "{c14}は 行動再開！{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F78"
+ },
+ {
+  "id": "DMAP2_001F88",
+  "ptr": [
+   "h1E2AC+1E2B0"
+  ],
+  "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F88"
+ },
+ {
+  "id": "DMAP2_001F9C",
+  "ptr": [
+   "h1E468+1E46C",
+   "h1E500+1E504"
+  ],
+  "jp": "{c14}は、{br} 混乱している{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001F9C"
+ },
+ {
+  "id": "DMAP2_001FAC",
+  "ptr": [],
+  "jp": "{c14}は、{br} 混乱が解けた{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001FAC"
+ },
+ {
+  "id": "DMAP2_001FBC",
+  "ptr": [
+   "h1E938+1E93C"
+  ],
+  "jp": "{c14}は、{br} 能力転写が解けた{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001FBC"
+ },
+ {
+  "id": "DMAP2_001FD0",
+  "ptr": [
+   "h1E9D0+1E9D8"
+  ],
+  "jp": "%d copy level{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001FF8",
+  "ptr": [
+   "h1F69C+1F6A0"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_001FFC",
+  "ptr": [
+   "p2024"
+  ],
+  "jp": "{color:01}④{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_001FFC"
+ },
+ {
+  "id": "DMAP2_002004",
+  "ptr": [
+   "p2028"
+  ],
+  "jp": "{color:07}⑤{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002004"
+ },
+ {
+  "id": "DMAP2_00200C",
+  "ptr": [
+   "p202C"
+  ],
+  "jp": "{color:05}⑥{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00200C"
+ },
+ {
+  "id": "DMAP2_002014",
+  "ptr": [
+   "p2030"
+  ],
+  "jp": "{color:03}⑦{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002014"
+ },
+ {
+  "id": "DMAP2_00201C",
+  "ptr": [
+   "p2034"
+  ],
+  "jp": "{color:0F}○{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00201C"
+ },
+ {
+  "id": "DMAP2_002038",
+  "ptr": [
+   "h1F758+1F76C"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00203C",
+  "ptr": [
+   "h1F770+1F778"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002040",
+  "ptr": [
+   "p5356C"
+  ],
+  "jp": "前列で {end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002040"
+ },
+ {
+  "id": "DMAP2_002048",
+  "ptr": [
+   "p53570"
+  ],
+  "jp": "後列で {end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002048"
+ },
+ {
+  "id": "DMAP2_002050",
+  "ptr": [
+   "p53574"
+  ],
+  "jp": "{narrow}（前）{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002050"
+ },
+ {
+  "id": "DMAP2_002058",
+  "ptr": [
+   "p53578"
+  ],
+  "jp": "{narrow}（後）{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002058"
+ },
+ {
+  "id": "DMAP2_002060",
+  "ptr": [
+   "h1F868+1F870"
+  ],
+  "jp": "やる気無し{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002060"
+ },
+ {
+  "id": "DMAP2_00206C",
+  "ptr": [
+   "h1F874+1F87C"
+  ],
+  "jp": "{color:03}退却準備{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00206C"
+ },
+ {
+  "id": "DMAP2_002078",
+  "ptr": [
+   "h1F888+1F890"
+  ],
+  "jp": "{color:03}{c14}を 防御{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002078"
+ },
+ {
+  "id": "DMAP2_002084",
+  "ptr": [
+   "h1F894+1F89C"
+  ],
+  "jp": "{color:03}防御して様子を見る{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002084"
+ },
+ {
+  "id": "DMAP2_002098",
+  "ptr": [
+   "h1F8A8+1F8B0"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002098"
+ },
+ {
+  "id": "DMAP2_0020A4",
+  "ptr": [
+   "h1F8BC+1F8CC",
+   "h1F8D8+1F8DC"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{c14}{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020A4"
+ },
+ {
+  "id": "DMAP2_0020B0",
+  "ptr": [
+   "h1F920+1F924"
+  ],
+  "jp": "{color:01}{c14}の併せ {c13:00}人目{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020B0"
+ },
+ {
+  "id": "DMAP2_0020C0",
+  "ptr": [
+   "h1F958+1F960"
+  ],
+  "jp": "{color:03}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020C0"
+ },
+ {
+  "id": "DMAP2_0020C8",
+  "ptr": [
+   "h1F9AC+1F9C0",
+   "h1F9E0+1F9E4"
+  ],
+  "jp": "{color:03}{c14}に {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020C8"
+ },
+ {
+  "id": "DMAP2_0020D4",
+  "ptr": [
+   "h1FA20+1FA28"
+  ],
+  "jp": "{color:03}防御に専念する{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020D4"
+ },
+ {
+  "id": "DMAP2_0020E4",
+  "ptr": [
+   "h1FA34+1FA38"
+  ],
+  "jp": "{color:03}{c14}を かばう{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020E4"
+ },
+ {
+  "id": "DMAP2_0020F0",
+  "ptr": [
+   "h1FA4C+1FA50"
+  ],
+  "jp": "謎{br}{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0020F0"
+ },
+ {
+  "id": "DMAP2_0021D4",
+  "ptr": [
+   "h1FAB0+1FAB8"
+  ],
+  "jp": "{color:05}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0021D8",
+  "ptr": [
+   "h1FABC+1FAC0"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0021DC",
+  "ptr": [
+   "h1FAEC+1FAF0"
+  ],
+  "jp": "{c14}に {c14}{x:34}{color:0D}{narrow}{c13:02}／{c13:03}{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0021DC"
+ },
+ {
+  "id": "DMAP2_0021EC",
+  "ptr": [
+   "h1FB48+1FB4C"
+  ],
+  "jp": "{color:09}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0021EC"
+ },
+ {
+  "id": "DMAP2_002534",
+  "ptr": [
+   "h2706C+27070"
+  ],
+  "jp": "{clear}{color:0F} {c14}{br}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00253C",
+  "ptr": [
+   "h27084+27088"
+  ],
+  "jp": "{c15:09}★{c14}{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00253C"
+ },
+ {
+  "id": "DMAP2_002544",
+  "ptr": [
+   "h270E0+270E8"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002548",
+  "ptr": [
+   "h270FC+27104"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00254C",
+  "ptr": [
+   "h27118+27120"
+  ],
+  "jp": "{c15:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002550",
+  "ptr": [
+   "h27150+27158"
+  ],
+  "jp": "{color:0D}{c15:04}無し{x:12}{c15:04}逃げ{br}{c15:04}ＡＩ判断{x:12}{c15:04}自分攻撃{br}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002550"
+ },
+ {
+  "id": "DMAP2_002578",
+  "ptr": [
+   "h271B8+271C0"
+  ],
+  "jp": "{color:0D}{c15:08}{kata}リーダー持{hira}ち逃げ{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002578"
+ },
+ {
+  "id": "DMAP2_00258C",
+  "ptr": [
+   "h27330+27338"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002590",
+  "ptr": [
+   "h27348+27354"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002594",
+  "ptr": [
+   "h27440+27444",
+   "h274E4+274EC",
+   "h274F8+274FC"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002598",
+  "ptr": [
+   "h27490+2749C"
+  ],
+  "jp": "援軍{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002598"
+ },
+ {
+  "id": "DMAP2_0025A0",
+  "ptr": [
+   "h274AC+274B8"
+  ],
+  "jp": "変身{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025A0"
+ },
+ {
+  "id": "DMAP2_0025A8",
+  "ptr": [
+   "h274C8+274D4"
+  ],
+  "jp": "変身２{narrow}：{c14}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025A8"
+ },
+ {
+  "id": "DMAP2_0025B4",
+  "ptr": [],
+  "jp": "{c13:03}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0025B8",
+  "ptr": [
+   "h27514+27520"
+  ],
+  "jp": "{narrow}{x:1E}{c13:01}／８{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025B8"
+ },
+ {
+  "id": "DMAP2_0025C4",
+  "ptr": [
+   "h2755C+27564"
+  ],
+  "jp": "無し{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025C4"
+ },
+ {
+  "id": "DMAP2_0025C8",
+  "ptr": [
+   "h27568+27570"
+  ],
+  "jp": "攻撃{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025C8"
+ },
+ {
+  "id": "DMAP2_0025D0",
+  "ptr": [
+   "h27574+2757C"
+  ],
+  "jp": "通常１{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025D0"
+ },
+ {
+  "id": "DMAP2_0025D8",
+  "ptr": [
+   "h27580+27588"
+  ],
+  "jp": "通常２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025D8"
+ },
+ {
+  "id": "DMAP2_0025E0",
+  "ptr": [
+   "h2758C+27594"
+  ],
+  "jp": "通常３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025E0"
+ },
+ {
+  "id": "DMAP2_0025E8",
+  "ptr": [
+   "h27598+275A0"
+  ],
+  "jp": "通常４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025E8"
+ },
+ {
+  "id": "DMAP2_0025F0",
+  "ptr": [
+   "h275A4+275AC"
+  ],
+  "jp": "通常１止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025F0"
+ },
+ {
+  "id": "DMAP2_0025F8",
+  "ptr": [
+   "h275B0+275B8"
+  ],
+  "jp": "通常２止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0025F8"
+ },
+ {
+  "id": "DMAP2_002600",
+  "ptr": [
+   "h275BC+275C4"
+  ],
+  "jp": "通常３止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002600"
+ },
+ {
+  "id": "DMAP2_002608",
+  "ptr": [
+   "h275C8+275D0"
+  ],
+  "jp": "通常４止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002608"
+ },
+ {
+  "id": "DMAP2_002610",
+  "ptr": [
+   "h275D4+275DC"
+  ],
+  "jp": "骨吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002610"
+ },
+ {
+  "id": "DMAP2_002618",
+  "ptr": [
+   "h275E0+275E8"
+  ],
+  "jp": "真空波{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002618"
+ },
+ {
+  "id": "DMAP2_002620",
+  "ptr": [
+   "h275EC+275F4"
+  ],
+  "jp": "竜巻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002620"
+ },
+ {
+  "id": "DMAP2_002628",
+  "ptr": [
+   "h275F8+27600"
+  ],
+  "jp": "鋭い爪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002628"
+ },
+ {
+  "id": "DMAP2_002630",
+  "ptr": [
+   "h27604+2760C"
+  ],
+  "jp": "落雷{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002630"
+ },
+ {
+  "id": "DMAP2_002638",
+  "ptr": [
+   "h27610+27618"
+  ],
+  "jp": "矛一閃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002638"
+ },
+ {
+  "id": "DMAP2_002640",
+  "ptr": [
+   "h2761C+27624"
+  ],
+  "jp": "大地震{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002640"
+ },
+ {
+  "id": "DMAP2_002648",
+  "ptr": [
+   "h27628+27630"
+  ],
+  "jp": "指攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002648"
+ },
+ {
+  "id": "DMAP2_002650",
+  "ptr": [
+   "h27634+2763C"
+  ],
+  "jp": "連続攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002650"
+ },
+ {
+  "id": "DMAP2_002658",
+  "ptr": [
+   "h27640+27648"
+  ],
+  "jp": "冷凍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002658"
+ },
+ {
+  "id": "DMAP2_002660",
+  "ptr": [
+   "h2764C+27654"
+  ],
+  "jp": "扇攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002660"
+ },
+ {
+  "id": "DMAP2_002668",
+  "ptr": [
+   "h27658+27660"
+  ],
+  "jp": "お色気{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002668"
+ },
+ {
+  "id": "DMAP2_002670",
+  "ptr": [
+   "h27664+2766C"
+  ],
+  "jp": "黒猫攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002670"
+ },
+ {
+  "id": "DMAP2_002678",
+  "ptr": [
+   "h27670+27678"
+  ],
+  "jp": "手招き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002678"
+ },
+ {
+  "id": "DMAP2_002680",
+  "ptr": [
+   "h2767C+27684"
+  ],
+  "jp": "傷なめ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002680"
+ },
+ {
+  "id": "DMAP2_002688",
+  "ptr": [
+   "h27688+27690"
+  ],
+  "jp": "剣攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002688"
+ },
+ {
+  "id": "DMAP2_002690",
+  "ptr": [
+   "h27694+2769C"
+  ],
+  "jp": "槍攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002690"
+ },
+ {
+  "id": "DMAP2_002698",
+  "ptr": [
+   "h276A0+276A8"
+  ],
+  "jp": "投げ輪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002698"
+ },
+ {
+  "id": "DMAP2_0026A0",
+  "ptr": [
+   "h276AC+276B4"
+  ],
+  "jp": "殴る{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026A0"
+ },
+ {
+  "id": "DMAP2_0026A4",
+  "ptr": [
+   "h276B8+276C0"
+  ],
+  "jp": "{kata}ゲップ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026A4"
+ },
+ {
+  "id": "DMAP2_0026AC",
+  "ptr": [
+   "h276C4+276CC"
+  ],
+  "jp": "重い尻{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026AC"
+ },
+ {
+  "id": "DMAP2_0026B4",
+  "ptr": [
+   "h276D0+276D8"
+  ],
+  "jp": "爪攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026B4"
+ },
+ {
+  "id": "DMAP2_0026BC",
+  "ptr": [
+   "h276DC+276E4"
+  ],
+  "jp": "狂気光{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026BC"
+ },
+ {
+  "id": "DMAP2_0026C4",
+  "ptr": [
+   "h276E8+276F0"
+  ],
+  "jp": "{narrow}（無{wide}し{narrow}）{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026C4"
+ },
+ {
+  "id": "DMAP2_0026D0",
+  "ptr": [
+   "h276F4+276FC"
+  ],
+  "jp": "接吻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026D0"
+ },
+ {
+  "id": "DMAP2_0026D8",
+  "ptr": [
+   "h27700+27708"
+  ],
+  "jp": "大変身{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026D8"
+ },
+ {
+  "id": "DMAP2_0026E0",
+  "ptr": [
+   "h2770C+27714"
+  ],
+  "jp": "昇天蹴{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026E0"
+ },
+ {
+  "id": "DMAP2_0026E8",
+  "ptr": [
+   "h27718+27720"
+  ],
+  "jp": "霊剣薙ぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026E8"
+ },
+ {
+  "id": "DMAP2_0026F0",
+  "ptr": [
+   "h27724+2772C"
+  ],
+  "jp": "術封の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026F0"
+ },
+ {
+  "id": "DMAP2_0026FC",
+  "ptr": [
+   "h27730+27738"
+  ],
+  "jp": "混乱の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0026FC"
+ },
+ {
+  "id": "DMAP2_002708",
+  "ptr": [
+   "h2773C+27744"
+  ],
+  "jp": "火吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002708"
+ },
+ {
+  "id": "DMAP2_002710",
+  "ptr": [
+   "h27748+27750"
+  ],
+  "jp": "氷吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002710"
+ },
+ {
+  "id": "DMAP2_002718",
+  "ptr": [
+   "h27754+2775C"
+  ],
+  "jp": "煙吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002718"
+ },
+ {
+  "id": "DMAP2_002720",
+  "ptr": [
+   "h27760+27768"
+  ],
+  "jp": "岩吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002720"
+ },
+ {
+  "id": "DMAP2_002728",
+  "ptr": [
+   "h2776C+27774"
+  ],
+  "jp": "{narrow}？{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002728"
+ },
+ {
+  "id": "DMAP2_002900",
+  "ptr": [
+   "h278C0+278C4"
+  ],
+  "jp": "{lf}else id=%d{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002A54",
+  "ptr": [
+   "h2A508+2A50C"
+  ],
+  "jp": "{lf}サーチ%s{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002A54"
+ },
+ {
+  "id": "DMAP2_002DD8",
+  "ptr": [
+   "h2AC98+2ACA0"
+  ],
+  "jp": "{lf}%3d ->術 %3dに差し替え{end}",
+  "max": 23,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002DD8"
+ },
+ {
+  "id": "DMAP2_002EAC",
+  "ptr": [
+   "h2AEA8+2AEAC"
+  ],
+  "jp": "anmobj alloc error %08x byte{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002ECC",
+  "ptr": [
+   "h2D840+2D848"
+  ],
+  "jp": "slot error{lf}{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002ED8",
+  "ptr": [
+   "h2D8DC+2D8E4"
+  ],
+  "jp": "{color:0F}{kata}ハズレ{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002ED8"
+ },
+ {
+  "id": "DMAP2_002EE0",
+  "ptr": [
+   "h2D8F0+2D8F8"
+  ],
+  "jp": "{x:08}{color:01}★{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002EE0"
+ },
+ {
+  "id": "DMAP2_002EE8",
+  "ptr": [
+   "h2D90C+2D914"
+  ],
+  "jp": "{color:05}{c14}{br}{end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002EF0",
+  "ptr": [
+   "h2D920+2D924"
+  ],
+  "jp": "{c14}{br}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002EF4",
+  "ptr": [
+   "h2DC20+2DC2C"
+  ],
+  "jp": "{lf}戦利品スロット番号 (%d){end}",
+  "max": 24,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002EF4"
+ },
+ {
+  "id": "DMAP2_002F10",
+  "ptr": [
+   "h2DD0C+2DD14"
+  ],
+  "jp": "{clear}{wait}戦利品決定{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F10"
+ },
+ {
+  "id": "DMAP2_002F20",
+  "ptr": [
+   "h2DD48+2DD4C"
+  ],
+  "jp": "{lf}%d:%s{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002F28",
+  "ptr": [
+   "h2DD68+2DD70"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002F2C",
+  "ptr": [
+   "h2DF70+2DF74"
+  ],
+  "jp": "{lf}%d:{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002F34",
+  "ptr": [
+   "h2E18C+2E190"
+  ],
+  "jp": "{lf}スロット連続{lf}{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F34"
+ },
+ {
+  "id": "DMAP2_002F44",
+  "ptr": [
+   "h2E23C+2E240"
+  ],
+  "jp": "{lf}スロット連続2{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F44"
+ },
+ {
+  "id": "DMAP2_002F54",
+  "ptr": [
+   "h2E3C8+2E3CC"
+  ],
+  "jp": "%s は、{end}",
+  "max": 7,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F54"
+ },
+ {
+  "id": "DMAP2_002F5C",
+  "ptr": [
+   "h2E4A0+2E4A8"
+  ],
+  "jp": "入手済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F5C"
+ },
+ {
+  "id": "DMAP2_002F68",
+  "ptr": [],
+  "jp": "種別不明{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F68"
+ },
+ {
+  "id": "DMAP2_002F74",
+  "ptr": [
+   "h2E538+2E540"
+  ],
+  "jp": "{sj}Ｏ{sj}Ｋ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F74"
+ },
+ {
+  "id": "DMAP2_002F7C",
+  "ptr": [
+   "h2E7F4+2E7FC"
+  ],
+  "jp": "{color:01}★{color:0F}が３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F7C"
+ },
+ {
+  "id": "DMAP2_002F9C",
+  "ptr": [
+   "h2E804+2E808"
+  ],
+  "jp": "３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002F9C"
+ },
+ {
+  "id": "DMAP2_002FB4",
+  "ptr": [
+   "h2E81C+2E824",
+   "h2FAA4+2FAAC"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_002FB8",
+  "ptr": [
+   "h2EE7C+2EE80"
+  ],
+  "jp": "{clear}{c14}は{narrow}、死地{wide}を脱した！{br}現体力１{narrow}、現技力{wide}０{narrow}、健康度{wide}０{end}",
+  "max": 44,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_002FB8"
+ },
+ {
+  "id": "DMAP2_002FE8",
+  "ptr": [
+   "h2F058+2F05C"
+  ],
+  "jp": "{lf}(3*5*%2d)/(4*8*%2d)=%3d(exp %5d->{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00300C",
+  "ptr": [
+   "h2F098+2F09C"
+  ],
+  "jp": "%5d){end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003014",
+  "ptr": [
+   "h2F34C+2F374"
+  ],
+  "jp": "{lf}face(%08x) (%d,%d){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00302C",
+  "ptr": [
+   "h2F478+2F480"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003030",
+  "ptr": [
+   "h2F484+2F488"
+  ],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003034",
+  "ptr": [
+   "h2F510+2F514"
+  ],
+  "jp": "{clear}成長終了{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003034"
+ },
+ {
+  "id": "DMAP2_003050",
+  "ptr": [
+   "h2F598+2F59C"
+  ],
+  "jp": "{clear}次の成長まで{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003050"
+ },
+ {
+  "id": "DMAP2_003070",
+  "ptr": [
+   "h2F7D4+2F7D8"
+  ],
+  "jp": "①{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003070"
+ },
+ {
+  "id": "DMAP2_003074",
+  "ptr": [
+   "h2F7E4+2F7E8"
+  ],
+  "jp": "②{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003074"
+ },
+ {
+  "id": "DMAP2_003078",
+  "ptr": [
+   "h2F7F4+2F7F8"
+  ],
+  "jp": "③{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003078"
+ },
+ {
+  "id": "DMAP2_00307C",
+  "ptr": [
+   "h2FA04+2FA08"
+  ],
+  "jp": "{clear}{color:0F}{c14}は{narrow}、奥義{wide}を{br}編み出した！{br}ひと呼んで{sj}…{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00307C"
+ },
+ {
+  "id": "DMAP2_0030A0",
+  "ptr": [
+   "h2FA34+2FA3C"
+  ],
+  "jp": "{clear} {br}『{c14}』{br} {end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0030A0"
+ },
+ {
+  "id": "DMAP2_0030AC",
+  "ptr": [
+   "h2FA50+2FA54"
+  ],
+  "jp": "{clear}{color:0F}{c14}は ついに{br}幻の奥義を{br}自力で 修得∥{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0030AC"
+ },
+ {
+  "id": "DMAP2_0030D0",
+  "ptr": [
+   "h2FA80+2FA88"
+  ],
+  "jp": "{clear} {br}『{c14}』{br}　ここに復活∥{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0030D0"
+ },
+ {
+  "id": "DMAP2_0030E4",
+  "ptr": [
+   "h2FBA8+2FBBC"
+  ],
+  "jp": "{color:0F}{c14}{color:01}{narrow}{c13:03}　{color:07}{narrow}{c13:03}　{color:05}{narrow}{c13:03}　{color:03}{narrow}{c13:03}　{end}",
+  "max": 27,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003100",
+  "ptr": [
+   "h2FBE8+2FBEC"
+  ],
+  "jp": "{clear}戦勝点 奉納点獲得{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003100"
+ },
+ {
+  "id": "DMAP2_003114",
+  "ptr": [
+   "h2FC20+2FC2C"
+  ],
+  "jp": "          {narrow}{c13:07}{br}{end}",
+  "max": 14,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003124",
+  "ptr": [
+   "h2FC34+2FC40"
+  ],
+  "jp": "{y:20}戦勝点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003124"
+ },
+ {
+  "id": "DMAP2_003138",
+  "ptr": [
+   "h2FC50+2FC5C"
+  ],
+  "jp": "{y:38}奉納点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003138"
+ },
+ {
+  "id": "DMAP2_00314C",
+  "ptr": [
+   "h2FC60+2FC68"
+  ],
+  "jp": "{y:50}戦利品{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00314C"
+ },
+ {
+  "id": "DMAP2_003158",
+  "ptr": [
+   "h2FC88+2FC8C"
+  ],
+  "jp": "{x:0C}{c06}{c14}{br}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003160",
+  "ptr": [
+   "h2FCEC+2FCF0"
+  ],
+  "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003160"
+ },
+ {
+  "id": "DMAP2_003178",
+  "ptr": [
+   "h2FCFC+2FD14"
+  ],
+  "jp": "{y:B0}所持金  {narrow}{c13:07}両{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003178"
+ },
+ {
+  "id": "DMAP2_0031D8",
+  "ptr": [],
+  "jp": "ＥＬＥＭＥＮＴ　ＥＲＲＯＲ{clear}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0031D8"
+ },
+ {
+  "id": "DMAP2_0031E8",
+  "ptr": [
+   "h3BF04+3BF14"
+  ],
+  "jp": "{clear}{c14}は、未定義呪文処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0031E8"
+ },
+ {
+  "id": "DMAP2_003200",
+  "ptr": [
+   "h3BF44+3BF48"
+  ],
+  "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003200"
+ },
+ {
+  "id": "DMAP2_003214",
+  "ptr": [
+   "h3C0EC+3C0F0"
+  ],
+  "jp": "{clear}{c14}は、{c14}を使った{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003214"
+ },
+ {
+  "id": "DMAP2_003220",
+  "ptr": [
+   "h3C134+3C138"
+  ],
+  "jp": "{clear}{c14}の術「{c14}」∥{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003220"
+ },
+ {
+  "id": "DMAP2_00322C",
+  "ptr": [
+   "h3C218+3C220"
+  ],
+  "jp": "の {c14}を減少∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00322C"
+ },
+ {
+  "id": "DMAP2_003238",
+  "ptr": [
+   "h3C22C+3C230"
+  ],
+  "jp": "の {c14}を増加∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003238"
+ },
+ {
+  "id": "DMAP2_003244",
+  "ptr": [
+   "h3C1E0+3C1E8"
+  ],
+  "jp": "の ？？{wait}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003244"
+ },
+ {
+  "id": "DMAP2_00324C",
+  "ptr": [
+   "h3C2C4+3C2CC"
+  ],
+  "jp": "に {kata}ダメージ∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00324C"
+ },
+ {
+  "id": "DMAP2_003258",
+  "ptr": [
+   "h3C2D0+3C2D8"
+  ],
+  "jp": "の 体力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003258"
+ },
+ {
+  "id": "DMAP2_003268",
+  "ptr": [],
+  "jp": "の 技力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003268"
+ },
+ {
+  "id": "DMAP2_003278",
+  "ptr": [
+   "h3C2E4+3C2EC"
+  ],
+  "jp": "の 技力奪取∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003278"
+ },
+ {
+  "id": "DMAP2_003288",
+  "ptr": [
+   "h3C2F0+3C2F8"
+  ],
+  "jp": "に 技力譲渡∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003288"
+ },
+ {
+  "id": "DMAP2_003298",
+  "ptr": [
+   "h3C3CC+3C3D4"
+  ],
+  "jp": "攻撃力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003298"
+ },
+ {
+  "id": "DMAP2_0032A0",
+  "ptr": [],
+  "jp": "防御力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032A0"
+ },
+ {
+  "id": "DMAP2_0032A8",
+  "ptr": [],
+  "jp": "敏速性{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032A8"
+ },
+ {
+  "id": "DMAP2_0032B0",
+  "ptr": [
+   "h3C3E8+3C3F0"
+  ],
+  "jp": "命中率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032B0"
+ },
+ {
+  "id": "DMAP2_0032B8",
+  "ptr": [],
+  "jp": "回避率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032B8"
+ },
+ {
+  "id": "DMAP2_0032C0",
+  "ptr": [],
+  "jp": "技の火{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032C0"
+ },
+ {
+  "id": "DMAP2_0032C8",
+  "ptr": [
+   "h3C404+3C40C"
+  ],
+  "jp": "技の土{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032C8"
+ },
+ {
+  "id": "DMAP2_0032D0",
+  "ptr": [],
+  "jp": "技の風{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032D0"
+ },
+ {
+  "id": "DMAP2_0032D8",
+  "ptr": [],
+  "jp": "技の水{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032D8"
+ },
+ {
+  "id": "DMAP2_0032E0",
+  "ptr": [
+   "h3C420+3C428"
+  ],
+  "jp": "全部の技{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032E0"
+ },
+ {
+  "id": "DMAP2_0032E8",
+  "ptr": [],
+  "jp": "何？{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032E8"
+ },
+ {
+  "id": "DMAP2_0032EC",
+  "ptr": [
+   "h3C4D8+3C4E0"
+  ],
+  "jp": "に 猛毒∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032EC"
+ },
+ {
+  "id": "DMAP2_0032F8",
+  "ptr": [],
+  "jp": "に 強風∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0032F8"
+ },
+ {
+  "id": "DMAP2_003304",
+  "ptr": [],
+  "jp": "の 術を封印∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003304"
+ },
+ {
+  "id": "DMAP2_003314",
+  "ptr": [
+   "h3C4F4+3C4FC"
+  ],
+  "jp": "を 行動不能に∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003314"
+ },
+ {
+  "id": "DMAP2_003324",
+  "ptr": [],
+  "jp": "を 混乱に∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003324"
+ },
+ {
+  "id": "DMAP2_003330",
+  "ptr": [],
+  "jp": "を 釘付けに∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003330"
+ },
+ {
+  "id": "DMAP2_00333C",
+  "ptr": [],
+  "jp": "の 状態は正常に∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00333C"
+ },
+ {
+  "id": "DMAP2_00334C",
+  "ptr": [
+   "h3C518+3C520"
+  ],
+  "jp": "の 力を転写∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00334C"
+ },
+ {
+  "id": "DMAP2_00335C",
+  "ptr": [],
+  "jp": "{narrow}？？{wait}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00335C"
+ },
+ {
+  "id": "DMAP2_003364",
+  "ptr": [
+   "h3DB94+3DB98"
+  ],
+  "jp": "{clear}{c14}は 当主{kata}ノ指輪{hira}を{br}天に掲げた{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003364"
+ },
+ {
+  "id": "DMAP2_003380",
+  "ptr": [
+   "h3E524+3E528"
+  ],
+  "jp": "OYAJI STR = %d{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003390",
+  "ptr": [
+   "h3E664+3E668"
+  ],
+  "jp": "oyaji dmg(%d) (%d * %d / %d) = %d{lf}{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0033B4",
+  "ptr": [
+   "h3E7F8+3E7FC"
+  ],
+  "jp": "{c14}は『{c14}』を使った！{br}『{c14}』降臨∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0033B4"
+ },
+ {
+  "id": "DMAP2_0033D0",
+  "ptr": [
+   "h3F4E4+3F4E8"
+  ],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0033D0"
+ },
+ {
+  "id": "DMAP2_003404",
+  "ptr": [
+   "h404F8+40504"
+  ],
+  "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003404"
+ },
+ {
+  "id": "DMAP2_003478",
+  "ptr": [
+   "h42D24+42D28"
+  ],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003478"
+ },
+ {
+  "id": "DMAP2_00349C",
+  "ptr": [
+   "h43660+43670"
+  ],
+  "jp": "無敵設定{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00349C"
+ },
+ {
+  "id": "DMAP2_0034A8",
+  "ptr": [
+   "h43E14+43E34"
+  ],
+  "jp": "cover %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0034C4",
+  "ptr": [
+   "h44DC8+44DCC"
+  ],
+  "jp": "%d]{end}",
+  "max": 3,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0034C8",
+  "ptr": [
+   "h45FF0+45FF4"
+  ],
+  "jp": "{clear}{c14}の 竜巻攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0034C8"
+ },
+ {
+  "id": "DMAP2_0034D8",
+  "ptr": [
+   "h46430+46434"
+  ],
+  "jp": "{clear}{c14}の 落雷攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0034D8"
+ },
+ {
+  "id": "DMAP2_0034FC",
+  "ptr": [
+   "h46A88+46A8C"
+  ],
+  "jp": "{clear}{c14}の 大地震∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0034FC"
+ },
+ {
+  "id": "DMAP2_00350C",
+  "ptr": [
+   "h470A8+470AC"
+  ],
+  "jp": "{clear}{c14}の 冷凍攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00350C"
+ },
+ {
+  "id": "DMAP2_00351C",
+  "ptr": [
+   "h47350+47354"
+  ],
+  "jp": "{clear}{c14}の 色仕掛け∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00351C"
+ },
+ {
+  "id": "DMAP2_00352C",
+  "ptr": [
+   "h47678+4767C"
+  ],
+  "jp": "{clear}{c14}の 手招き！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00352C"
+ },
+ {
+  "id": "DMAP2_003538",
+  "ptr": [
+   "h47748+4774C"
+  ],
+  "jp": "{clear}{c14}は 傷をなめた{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003538"
+ },
+ {
+  "id": "DMAP2_003544",
+  "ptr": [
+   "h47864+47868"
+  ],
+  "jp": "{clear}{c14}の くさい息！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003544"
+ },
+ {
+  "id": "DMAP2_003550",
+  "ptr": [
+   "h47B74+47B78"
+  ],
+  "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003550"
+ },
+ {
+  "id": "DMAP2_003560",
+  "ptr": [
+   "h47C6C+47C80"
+  ],
+  "jp": "%3d:%3d:%3d:%3d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003574",
+  "ptr": [
+   "h4803C+48040"
+  ],
+  "jp": "{clear}{c14}の 呪い攻撃∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003574"
+ },
+ {
+  "id": "DMAP2_003584",
+  "ptr": [
+   "p564BC"
+  ],
+  "jp": "岩{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003584"
+ },
+ {
+  "id": "DMAP2_003588",
+  "ptr": [
+   "p564B8"
+  ],
+  "jp": "煙{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003588"
+ },
+ {
+  "id": "DMAP2_00358C",
+  "ptr": [
+   "p564B4"
+  ],
+  "jp": "氷{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00358C"
+ },
+ {
+  "id": "DMAP2_003590",
+  "ptr": [
+   "p564B0"
+  ],
+  "jp": "炎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003590"
+ },
+ {
+  "id": "DMAP2_003594",
+  "ptr": [
+   "h48300+48304"
+  ],
+  "jp": "{clear}{c14}は {c14}を吐いた∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003594"
+ },
+ {
+  "id": "DMAP2_0035A4",
+  "ptr": [
+   "h48D08+48D10"
+  ],
+  "jp": "{clear}お輪は 自らの命を託した！{br}全員の体力技力を 全回復∥{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0035A4"
+ },
+ {
+  "id": "DMAP2_0035D0",
+  "ptr": [
+   "h4968C+49690"
+  ],
+  "jp": "{clear}{c14}{narrow}、死{wide}の接吻！{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0035D0"
+ },
+ {
+  "id": "DMAP2_0035E0",
+  "ptr": [
+   "h498C4+498C8"
+  ],
+  "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0035E0"
+ },
+ {
+  "id": "DMAP2_0035F8",
+  "ptr": [
+   "h4AE90+4AE98"
+  ],
+  "jp": "error {lf}{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003600",
+  "ptr": [
+   "h4AEC4+4AED0",
+   "h4B2C4+4B2D0"
+  ],
+  "jp": "MoveImage( (%d,%d,%d,%d),%d,%d){end}",
+  "max": 31,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003620",
+  "ptr": [
+   "h4AF34+4AF3C",
+   "h4B2FC+4B304"
+  ],
+  "jp": "..end{lf}{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003628",
+  "ptr": [
+   "h4BD2C+4BD30"
+  ],
+  "jp": "{lf}mons_no (%d){end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003638",
+  "ptr": [],
+  "jp": "{lf}-----{lf}entry end{lf}-----{lf}{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003650",
+  "ptr": [
+   "h4BDE4+4BDEC"
+  ],
+  "jp": "取り敢えず敵リーダー決定{lf}{end}",
+  "max": 25,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003650"
+ },
+ {
+  "id": "DMAP2_00366C",
+  "ptr": [
+   "h4BF08+4BF18"
+  ],
+  "jp": "{lf}chk (%d,%d){end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00367C",
+  "ptr": [
+   "h4C088+4C094"
+  ],
+  "jp": "start entry dump{lf}party no=%d{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00369C",
+  "ptr": [
+   "h4C098+4C0A4"
+  ],
+  "jp": "%d type monster{{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0036B0",
+  "ptr": [
+   "h4C0C8+4C0DC"
+  ],
+  "jp": "pos(%02d) %2d/%2d: ratio(%2d){lf}{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0036D0",
+  "ptr": [
+   "h4C10C+4C114"
+  ],
+  "jp": "｝{clear}{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0036D0"
+ },
+ {
+  "id": "DMAP2_0036D4",
+  "ptr": [
+   "h4CA5C+4CA60"
+  ],
+  "jp": "{name:80}一族よ 棄権するのか？{br}{color:0D}{x:04}{c06}は　い{x:18}{c06}いいえ{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0036D4"
+ },
+ {
+  "id": "DMAP2_0036F8",
+  "ptr": [
+   "p65274"
+  ],
+  "jp": "おりん{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0036F8"
+ },
+ {
+  "id": "DMAP2_0036FC",
+  "ptr": [
+   "p65270"
+  ],
+  "jp": "お輪{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0036FC"
+ },
+ {
+  "id": "DMAP2_003704",
+  "ptr": [
+   "p65250"
+  ],
+  "jp": "け゛んそ゛う{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003704"
+ },
+ {
+  "id": "DMAP2_00370C",
+  "ptr": [
+   "p6524C"
+  ],
+  "jp": "源太{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00370C"
+ },
+ {
+  "id": "DMAP2_003714",
+  "ptr": [
+   "h4CE28+4CE2C"
+  ],
+  "jp": "{clear}%s　復活{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003714"
+ },
+ {
+  "id": "DMAP2_003720",
+  "ptr": [],
+  "jp": "{lf}神様復活はdmapで{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003720"
+ },
+ {
+  "id": "DMAP2_003734",
+  "ptr": [],
+  "jp": "復帰済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003734"
+ },
+ {
+  "id": "DMAP2_003740",
+  "ptr": [
+   "h4CF88+4CF8C"
+  ],
+  "jp": "{lf}%s:%d/16{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_00374C",
+  "ptr": [
+   "h4CFC4+4CFCC"
+  ],
+  "jp": "復活{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00374C"
+ },
+ {
+  "id": "DMAP2_003754",
+  "ptr": [
+   "h4CFE0+4CFE4"
+  ],
+  "jp": "%sは欠損神では無い{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003754"
+ },
+ {
+  "id": "DMAP2_003768",
+  "ptr": [
+   "h4D500+4D504"
+  ],
+  "jp": "技の火比較 %d,%d{lf}{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003768"
+ },
+ {
+  "id": "DMAP2_00377C",
+  "ptr": [
+   "h4E040+4E04C",
+   "h4E0B4+4E0C0"
+  ],
+  "jp": "{lf}id%3d->%3d{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003788",
+  "ptr": [
+   "h4E18C+4E198"
+  ],
+  "jp": "{lf}id=%3d{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003790",
+  "ptr": [
+   "h4E968+4E96C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_003794",
+  "ptr": [
+   "h4E99C+4E9A4"
+  ],
+  "jp": "呪{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003794"
+ },
+ {
+  "id": "DMAP2_003798",
+  "ptr": [
+   "h4E9B8+4E9BC"
+  ],
+  "jp": "%sは装備混乱{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003798"
+ },
+ {
+  "id": "DMAP2_003864",
+  "ptr": [
+   "h4ECC0+4ECC4"
+  ],
+  "jp": "%d両入手{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003864"
+ },
+ {
+  "id": "DMAP2_003870",
+  "ptr": [
+   "h4ECEC+4ECF4"
+  ],
+  "jp": "ガマに効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003870"
+ },
+ {
+  "id": "DMAP2_003880",
+  "ptr": [
+   "h4ED08+4ED10"
+  ],
+  "jp": "女性に効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003880"
+ },
+ {
+  "id": "DMAP2_003890",
+  "ptr": [
+   "h4ED20+4ED28"
+  ],
+  "jp": "ヲロチに効果的{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003890"
+ },
+ {
+  "id": "DMAP2_0038A0",
+  "ptr": [
+   "h4ED44+4ED48"
+  ],
+  "jp": "ヌエに効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038A0"
+ },
+ {
+  "id": "DMAP2_0038B0",
+  "ptr": [
+   "h4EE70+4EE78"
+  ],
+  "jp": "毒の追加効果{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038B0"
+ },
+ {
+  "id": "DMAP2_0038C0",
+  "ptr": [
+   "h4EE8C+4EE94"
+  ],
+  "jp": "混乱の追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038C0"
+ },
+ {
+  "id": "DMAP2_0038D0",
+  "ptr": [
+   "h4EEA8+4EEB0"
+  ],
+  "jp": "眠りの追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038D0"
+ },
+ {
+  "id": "DMAP2_0038E0",
+  "ptr": [
+   "h4EEC4+4EECC"
+  ],
+  "jp": "封印の追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0038E0"
+ },
+ {
+  "id": "DMAP2_00396C",
+  "ptr": [
+   "p65608"
+  ],
+  "jp": "きゅうとく{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00396C"
+ },
+ {
+  "id": "DMAP2_003974",
+  "ptr": [
+   "p65604"
+  ],
+  "jp": "九徳{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003974"
+ },
+ {
+  "id": "DMAP2_00397C",
+  "ptr": [
+   "p655DC"
+  ],
+  "jp": "いまわ{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_00397C"
+ },
+ {
+  "id": "DMAP2_003980",
+  "ptr": [
+   "p655D8"
+  ],
+  "jp": "イマワ{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003980"
+ },
+ {
+  "id": "DMAP2_003988",
+  "ptr": [
+   "p655B0"
+  ],
+  "jp": "わるいゆめ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003988"
+ },
+ {
+  "id": "DMAP2_003990",
+  "ptr": [
+   "p655AC"
+  ],
+  "jp": "悪い夢{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003990"
+ },
+ {
+  "id": "DMAP2_003998",
+  "ptr": [
+   "p65584"
+  ],
+  "jp": "たまてのおに{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_003998"
+ },
+ {
+  "id": "DMAP2_0039A0",
+  "ptr": [
+   "p65580"
+  ],
+  "jp": "玉手の鬼{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039A0"
+ },
+ {
+  "id": "DMAP2_0039AC",
+  "ptr": [
+   "p65738"
+  ],
+  "jp": "しにけ゛しょう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039AC"
+ },
+ {
+  "id": "DMAP2_0039B4",
+  "ptr": [
+   "p65734"
+  ],
+  "jp": "死に化粧{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039B4"
+ },
+ {
+  "id": "DMAP2_0039C0",
+  "ptr": [
+   "p6570C"
+  ],
+  "jp": "し゛ょうと゛のひ゛わ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039C0"
+ },
+ {
+  "id": "DMAP2_0039CC",
+  "ptr": [
+   "p65708"
+  ],
+  "jp": "浄土の琵琶{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039CC"
+ },
+ {
+  "id": "DMAP2_0039D8",
+  "ptr": [
+   "p656E0"
+  ],
+  "jp": "いぬし゛もの{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039D8"
+ },
+ {
+  "id": "DMAP2_0039E0",
+  "ptr": [
+   "p656DC"
+  ],
+  "jp": "犬じもの{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039E0"
+ },
+ {
+  "id": "DMAP2_0039EC",
+  "ptr": [
+   "p656B4"
+  ],
+  "jp": "めいと゛みやけ゛{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039EC"
+ },
+ {
+  "id": "DMAP2_0039F8",
+  "ptr": [
+   "p656B0"
+  ],
+  "jp": "冥土みやげ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0039F8"
+ },
+ {
+  "id": "DMAP2_066A90",
+  "ptr": [
+   "h680E4+680E8",
+   "h68F64+68F68",
+   "h68FA0+68FA4"
+  ],
+  "jp": "{clear}{color:0D}{c06}{narrow}ＰＲＯＪＥＣＴＩＯＮ{br}{c06}ＡＮＧＬＥ{br}{c06}てくすちゃ　　{c14}{br}{c06}ＰＡＴＨ　　　{c14}{br}{c06}ＩＮＦＯ　　　{c14}{br}{c06}ＢＡＴＴＬＥ　{c14}{br}{c06}ＡＴＴＲ　　　{c14}{br}{c06}ＳＭＡＰ　　　{c14}{br}{c06}＜ＭＥＮＵ２＞{end}",
+  "max": 91,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066A90"
+ },
+ {
+  "id": "DMAP2_066AEC",
+  "ptr": [
+   "h68234+68240"
+  ],
+  "jp": "{color:0D}{c06}{narrow}ＡＭＢＩＥＮＴ{br}{c06}ＬＩＧＨＴ１{br}{c06}ＬＩＧＨＴ２{br}{c06}ＬＩＧＨＴ３{br}{c06}ＦＲＡＭＥ　{c13:00}{br}{c06}ＲＥＳＥＴ{br}{c06}ＨＰ満たん{br}{c06}ＴＭＤＯＵＴ{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066AEC"
+ },
+ {
+  "id": "DMAP2_066B98",
+  "ptr": [
+   "h686D0+686F0"
+  ],
+  "jp": "angle=(%4x,%4x,%4x){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066BB0",
+  "ptr": [
+   "h686F4+68710"
+  ],
+  "jp": "light=(%4x,%4x,%4x){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066BC8",
+  "ptr": [
+   "h68714+68730"
+  ],
+  "jp": "scale=(%4x,%4x,%4x){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066BE0",
+  "ptr": [
+   "h68734+68750"
+  ],
+  "jp": "ambient=(%4x,%4x,%4x){lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066BF8",
+  "ptr": [
+   "h68754+68770"
+  ],
+  "jp": "light1 =(%4x,%4x,%4x){lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066C10",
+  "ptr": [
+   "h68774+68790"
+  ],
+  "jp": "light2 =(%4x,%4x,%4x){lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066C28",
+  "ptr": [
+   "h68794+687B0"
+  ],
+  "jp": "light3 =(%4x,%4x,%4x){lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066C40",
+  "ptr": [
+   "h687B4+687C8"
+  ],
+  "jp": "projection=(%5x){lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066C54",
+  "ptr": [
+   "h687D0+687D4"
+  ],
+  "jp": "{c10:00}{name:00}　{hira}Ｖ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066C54"
+ },
+ {
+  "id": "DMAP2_066C5C",
+  "ptr": [
+   "h687D8+687DC"
+  ],
+  "jp": "（（（{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066C5C"
+ },
+ {
+  "id": "DMAP2_066C60",
+  "ptr": [
+   "h69094+690A0"
+  ],
+  "jp": "entry error!{lf}{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066C70",
+  "ptr": [
+   "p7EF98"
+  ],
+  "jp": "DEVMOD.BIN{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066C7C",
+  "ptr": [
+   "p7EF94"
+  ],
+  "jp": "CMDMOD.BIN{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066C88",
+  "ptr": [
+   "p7EF90"
+  ],
+  "jp": "BTLMOD.BIN{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066C94",
+  "ptr": [
+   "h694DC+694EC"
+  ],
+  "jp": "mask_px=%d,shift_px=%d{lf}{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066CAC",
+  "ptr": [
+   "h694F0+69500"
+  ],
+  "jp": "mask_py=%d,shift_py=%d{lf}{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066CC4",
+  "ptr": [
+   "h696A4+696A8"
+  ],
+  "jp": "{name:82}は {c13:00}両を入手∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066CC4"
+ },
+ {
+  "id": "DMAP2_066CD8",
+  "ptr": [
+   "h6975C+69764"
+  ],
+  "jp": "{clear}{name:82}は『{c14}』を入手∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066CD8"
+ },
+ {
+  "id": "DMAP2_066CEC",
+  "ptr": [
+   "h69768+6976C"
+  ],
+  "jp": "{clear}『{c14}』を 奪取！{br}だが携帯袋は満杯{narrow}、何{wide}か捨てますか？{br}{c14}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066CEC"
+ },
+ {
+  "id": "DMAP2_066D18",
+  "ptr": [],
+  "jp": "{clear}『{c14}』を あきらめますか？{br}{c14}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066D18"
+ },
+ {
+  "id": "DMAP2_066D2C",
+  "ptr": [
+   "h697EC+697F0"
+  ],
+  "jp": "{clear}『{c14}』を 投げ捨てた！{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066D2C"
+ },
+ {
+  "id": "DMAP2_066D40",
+  "ptr": [
+   "h69910+69914"
+  ],
+  "jp": "VERMAX %x{lf}{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066D4C",
+  "ptr": [
+   "h69958+69964"
+  ],
+  "jp": "NORMAX %x{lf}{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066D58",
+  "ptr": [
+   "h69968+6996C"
+  ],
+  "jp": "BLKMAX %x{lf}{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066D64",
+  "ptr": [
+   "h69978+69984"
+  ],
+  "jp": "PRIMSIZ %x{lf}{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066D70",
+  "ptr": [
+   "h69A08+69A10"
+  ],
+  "jp": "tmdgen malloc error{lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066D88",
+  "ptr": [
+   "h69A5C+69A60"
+  ],
+  "jp": "Vernum %d , Nornum %d , blknum %d , prim size $%x{lf}{end}",
+  "max": 50,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066DBC",
+  "ptr": [
+   "h69B84+69B88"
+  ],
+  "jp": "{lf}vertex realloc!!{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066DD0",
+  "ptr": [
+   "h69BB0+69BBC"
+  ],
+  "jp": "tmd ver buf over!{lf}{end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066DE4",
+  "ptr": [
+   "h69CC0+69CC4"
+  ],
+  "jp": "{lf}normal realloc!!{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066DF8",
+  "ptr": [
+   "h69CEC+69CF8"
+  ],
+  "jp": "tmd nor buf over!{lf}{end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066E5C",
+  "ptr": [
+   "h69E9C+69EA4",
+   "h69FB0+69FBC"
+  ],
+  "jp": "tmd prim buf over!{lf}{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066E70",
+  "ptr": [
+   "h69F80+69F84"
+  ],
+  "jp": "{lf}tmd prim realloc!!{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066E84",
+  "ptr": [
+   "h6A6BC+6A6C8"
+  ],
+  "jp": "sim:%s.tmd{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066E90",
+  "ptr": [
+   "h6A6CC+6A6D0"
+  ],
+  "jp": "{lf}tmdout %s start{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066EA4",
+  "ptr": [
+   "h6A804+6A80C"
+  ],
+  "jp": "{lf}tmdout ok...{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066EB4",
+  "ptr": [
+   "h6AA94+6AA9C",
+   "h6AAA8+6AAB0",
+   "h6AACC+6AAD4",
+   "h6AAE0+6AAE8",
+   "h6AB14+6AB1C",
+   "h6AB28+6AB30",
+   "h6AB4C+6AB54",
+   "h6AB68+6AB6C"
+  ],
+  "jp": "%d:%04x{lf}{end}",
+  "max": 8,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066F38",
+  "ptr": [
+   "h6D398+6D39C"
+  ],
+  "jp": "ptex(x=%d,y=%d,d=%d,tex=%p){lf}{end}",
+  "max": 28,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066F58",
+  "ptr": [
+   "h6E028+6E03C"
+  ],
+  "jp": "{lf}lane_start(%d,%d,%d){lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066F70",
+  "ptr": [
+   "h6E1AC+6E1B8"
+  ],
+  "jp": "r{end}",
+  "max": 1,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066F74",
+  "ptr": [
+   "h6E1C8+6E1D4"
+  ],
+  "jp": "l{end}",
+  "max": 1,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066F78",
+  "ptr": [],
+  "jp": "－{end}",
+  "max": 1,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_066F78"
+ },
+ {
+  "id": "DMAP2_066F7C",
+  "ptr": [
+   "h6E760+6E768"
+  ],
+  "jp": "h{end}",
+  "max": 1,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066F80",
+  "ptr": [
+   "h6E774+6E784"
+  ],
+  "jp": "%c{end}",
+  "max": 2,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066F84",
+  "ptr": [
+   "h6E79C+6E7A4"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066FA8",
+  "ptr": [
+   "h6FB8C+6FB94"
+  ],
+  "jp": "not fast{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066FD8",
+  "ptr": [
+   "h6FE18+6FE1C"
+  ],
+  "jp": "{lf}player_posset(%p,%d){end}",
+  "max": 21,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_066FF0",
+  "ptr": [
+   "h6FE30+6FE44"
+  ],
+  "jp": "{lf}rect(%d,%d,%d,%d){lf}{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067004",
+  "ptr": [
+   "h70F54+70F70"
+  ],
+  "jp": "{lf}roomnow %p  roomnew %p entnow %d{end}",
+  "max": 33,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067028",
+  "ptr": [
+   "h71028+71034"
+  ],
+  "jp": "%s{lf}{end}",
+  "max": 3,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_06702C",
+  "ptr": [
+   "h71248+7124C"
+  ],
+  "jp": "{lf}room_change(%d,%d) roomnew %p{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_06704C",
+  "ptr": [
+   "h71A90+71A94"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067050",
+  "ptr": [
+   "h71AA8+71AAC"
+  ],
+  "jp": "爆発の罠∥{br}{name:82}に {narrow}{c13:00}{kata}{wide}ダメージ∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067050"
+ },
+ {
+  "id": "DMAP2_06706C",
+  "ptr": [
+   "h71ACC+71AD4"
+  ],
+  "jp": "毒霧の罠∥{br}{name:82}の体力は 徐々に減少{sj}…{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_06706C"
+ },
+ {
+  "id": "DMAP2_06708C",
+  "ptr": [
+   "h71AD8+71AE0"
+  ],
+  "jp": "遅鈍の罠∥{br}{name:82}の移動速度が しばらく半減{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_06708C"
+ },
+ {
+  "id": "DMAP2_0670B0",
+  "ptr": [
+   "h71AE4+71AEC"
+  ],
+  "jp": "眠りの罠∥{br}{name:82}は しばらく動けない{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0670B0"
+ },
+ {
+  "id": "DMAP2_0670C8",
+  "ptr": [
+   "h71AF0+71AF8"
+  ],
+  "jp": "混乱の罠∥{br}{name:82}は しばらく千鳥足{sj}…{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0670C8"
+ },
+ {
+  "id": "DMAP2_0670E4",
+  "ptr": [
+   "h71AFC+71B04"
+  ],
+  "jp": "暗闇の罠∥{br}敵の姿が しばらく見えにくい{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0670E4"
+ },
+ {
+  "id": "DMAP2_067104",
+  "ptr": [
+   "h71B08+71B10"
+  ],
+  "jp": "後退の罠∥{br}進入口へ 逆戻り{sj}…{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067104"
+ },
+ {
+  "id": "DMAP2_067120",
+  "ptr": [
+   "h71B14+71B1C"
+  ],
+  "jp": "転送の罠∥{br}見知らぬ場所へ 移動{sj}…{wait}{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067120"
+ },
+ {
+  "id": "DMAP2_067140",
+  "ptr": [
+   "h71B20+71B28"
+  ],
+  "jp": "召喚の罠∥{br}目前に 敵が出現∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067140"
+ },
+ {
+  "id": "DMAP2_06715C",
+  "ptr": [
+   "h71B2C+71B30"
+  ],
+  "jp": "奇襲攻撃∥{br}宝箱に敵が 潜んでいた∥{wait}{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_06715C"
+ },
+ {
+  "id": "DMAP2_0671D8",
+  "ptr": [
+   "h72C5C+72C6C",
+   "h72DB8+72DC8"
+  ],
+  "jp": "{lf}mpx %d,mpy %d{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0671E8",
+  "ptr": [
+   "h72EF8+72EFC"
+  ],
+  "jp": "{lf}firstatk : p %d , m %d , p->m %d{end}",
+  "max": 33,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_06720C",
+  "ptr": [
+   "p7F3B0"
+  ],
+  "jp": "{x:36}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067210",
+  "ptr": [
+   "p7F3AC"
+  ],
+  "jp": "{x:26}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067214",
+  "ptr": [
+   "p7F3A8"
+  ],
+  "jp": "{x:16}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067218",
+  "ptr": [
+   "p7F3A4"
+  ],
+  "jp": "{x:06}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_06721C",
+  "ptr": [
+   "h732A4+732AC"
+  ],
+  "jp": "{clear}{color:0F}　{br}③{br}②{br}┬{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_06721C"
+ },
+ {
+  "id": "DMAP2_06722C",
+  "ptr": [
+   "h73374+73378"
+  ],
+  "jp": "{y:00}{narrow}{c14}{c14}　{c06}{c14}{br}{c14}{c13:03}／{c13:03}{br}{c14}{c13:03}／{c13:03}{br}{c14}{c14}{c13:07}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_06722C"
+ },
+ {
+  "id": "DMAP2_067248",
+  "ptr": [
+   "h739F8+73A0C"
+  ],
+  "jp": "%3d {end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067250",
+  "ptr": [
+   "h73A28+73A30"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067254",
+  "ptr": [
+   "h73F54+73F58"
+  ],
+  "jp": "CXY=(%2d,%2d)  BMLK=%02x %02x{lf}{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067274",
+  "ptr": [
+   "h73F80+73F84"
+  ],
+  "jp": "MXY=(%2d,%2d)       %02x %02x{lf}{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067294",
+  "ptr": [
+   "h73FAC+73FC8"
+  ],
+  "jp": "MPX%5d,MPY%5d,MPZ%5d{lf}{end}",
+  "max": 21,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0672AC",
+  "ptr": [
+   "h73FD0+73FEC"
+  ],
+  "jp": "POS=(%d,%d,%d){lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0672BC",
+  "ptr": [
+   "h749E4+749E8"
+  ],
+  "jp": "{y:08}{c14}{color:03}「{c13:00}月終了{narrow}、{wide}ご指示を！」{pop}{br}{color:0D}{y:20}{x:05}{c06}討伐続行時の体調変化{br}{x:05}{c06}　　　京へ帰還{br}{x:05}{c06}　　 討伐を続行{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0672BC"
+ },
+ {
+  "id": "DMAP2_067310",
+  "ptr": [
+   "h749F4+749FC"
+  ],
+  "jp": "{x:02}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067314",
+  "ptr": [],
+  "jp": "{c14}の 健康度０{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067314"
+ },
+ {
+  "id": "DMAP2_067320",
+  "ptr": [
+   "h74CE8+74CF0"
+  ],
+  "jp": "討伐続行は 不可能{narrow}、{br}今{wide}すぐ帰還命令を！{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067320"
+ },
+ {
+  "id": "DMAP2_067344",
+  "ptr": [
+   "h74D60+74D68"
+  ],
+  "jp": "白骨城は 今月で消滅します{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067344"
+ },
+ {
+  "id": "DMAP2_06735C",
+  "ptr": [
+   "h74D90+74D94"
+  ],
+  "jp": "大江山は 今月で閉門します{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_06735C"
+ },
+ {
+  "id": "DMAP2_067374",
+  "ptr": [
+   "h74DB4+74DB8"
+  ],
+  "jp": "{c14}{br}討伐の続行は できません{br}「帰還」してください{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067374"
+ },
+ {
+  "id": "DMAP2_067398",
+  "ptr": [
+   "h74E9C+74EA4"
+  ],
+  "jp": "{lf}dmeter_time %d{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0673A8",
+  "ptr": [
+   "h752A8+752AC"
+  ],
+  "jp": "mch_setup(){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067558",
+  "ptr": [
+   "h75BF4+75C04"
+  ],
+  "jp": "{lf}monpos_rndset(%d,%d)err{lf}{end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067574",
+  "ptr": [
+   "h7625C+76260"
+  ],
+  "jp": "{lf}mon_touch(%p),toucher(%p){end}",
+  "max": 26,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067590",
+  "ptr": [
+   "h77278+7729C"
+  ],
+  "jp": "対象のSHADOWが見つかりません。{lf}{end}",
+  "max": 31,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067590"
+ },
+ {
+  "id": "DMAP2_0675B0",
+  "ptr": [
+   "h787E4+787FC",
+   "h7A28C+7A2A8",
+   "h7A5F8+7A610"
+  ],
+  "jp": " x, y=%3d,%3d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0675C0",
+  "ptr": [
+   "h78800+78818"
+  ],
+  "jp": "r1,r2=%3d,%3d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0675D0",
+  "ptr": [
+   "h7881C+78830"
+  ],
+  "jp": "    z=%3d    {lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0675E0",
+  "ptr": [
+   "h79798+7979C"
+  ],
+  "jp": "j=%d{lf}{end}",
+  "max": 5,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0675E8",
+  "ptr": [
+   "h79FC0+79FC8"
+  ],
+  "jp": "  {color:01}{c14}{color:0F}を 討ち取った！ {br} 　　髪は 残り{c13:00}本！ {end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0675E8"
+ },
+ {
+  "id": "DMAP2_06760C",
+  "ptr": [
+   "h79FEC+79FF0"
+  ],
+  "jp": "  {color:01}{c14}{color:0F}を 討ち取った！ {br}   残る髪は あと{c13:00}本！  {end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_06760C"
+ },
+ {
+  "id": "DMAP2_067634",
+  "ptr": [
+   "h7A030+7A038"
+  ],
+  "jp": "  {color:01}{c14}{color:0F}を 討ち取った！ {br}    残るは １本のみ∥   {end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_067634"
+ },
+ {
+  "id": "DMAP2_06765C",
+  "ptr": [
+   "h7A058+7A05C"
+  ],
+  "jp": "     {color:01}{c14}{color:0F}を 討ち取った！{br}  ついに ７本の髪が揃った∥{end}",
+  "max": 40,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_06765C"
+ },
+ {
+  "id": "DMAP2_067688",
+  "ptr": [
+   "h7A114+7A120"
+  ],
+  "jp": "time=%d{lf}{end}",
+  "max": 8,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067694",
+  "ptr": [
+   "h7A2AC+7A2C0"
+  ],
+  "jp": " zoom=%04x{lf}{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0676A0",
+  "ptr": [
+   "h7A58C+7A594"
+  ],
+  "jp": "－－－－－－－－－－－－－－－－－－－－－－－－{clear}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "DMAP1_0676A0"
+ },
+ {
+  "id": "DMAP2_0676BC",
+  "ptr": [
+   "h7A598+7A5A8"
+  ],
+  "jp": " x, y=%03d,%03d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0676D0",
+  "ptr": [
+   "h7A5AC+7A5BC"
+  ],
+  "jp": "w1,w2=%03d,%03d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0676E4",
+  "ptr": [
+   "h7A5C0+7A5D0"
+  ],
+  "jp": " a, r=%03d,%03d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0676F8",
+  "ptr": [
+   "h7A614+7A62C"
+  ],
+  "jp": "w1,w2=%3d,%3d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067708",
+  "ptr": [
+   "h7A630+7A648"
+  ],
+  "jp": " a, r=%3d,%3d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067718",
+  "ptr": [
+   "h7A64C+7A664"
+  ],
+  "jp": "x0,y0=%3d,%3d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067728",
+  "ptr": [
+   "h7A668+7A680"
+  ],
+  "jp": "x1,y1=%3d,%3d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067738",
+  "ptr": [
+   "h7A684+7A69C"
+  ],
+  "jp": "x2,y2=%3d,%3d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067748",
+  "ptr": [
+   "h7A6A0+7A6B8"
+  ],
+  "jp": "x3,y3=%3d,%3d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067758",
+  "ptr": [
+   "h7A820+7A828",
+   "h7A87C+7A884"
+  ],
+  "jp": "OBJ not found!{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067768",
+  "ptr": [
+   "h7AA18+7AA28"
+  ],
+  "jp": "MAPPOS=%3d,%3d{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_067778",
+  "ptr": [
+   "h7AA2C+7AA40"
+  ],
+  "jp": "MTXPOS=%3d,%3d,%3d{lf}{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_06778C",
+  "ptr": [
+   "h7BCA8+7BCB0"
+  ],
+  "jp": "PieceID(%d)NotFound{lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0677A4",
+  "ptr": [
+   "h7BD20+7BD28"
+  ],
+  "jp": "Illigal Piece ID!(number of %d){lf}{end}",
+  "max": 32,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0677D0",
+  "ptr": [
+   "h7D884+7D888"
+  ],
+  "jp": "PX,PY=%03d,%03d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0677E4",
+  "ptr": [
+   "h7DEE0+7DEF0"
+  ],
+  "jp": "TraceCount=%d{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_087D74",
+  "ptr": [
+   "h88A28+88A30"
+  ],
+  "jp": "{c06}島前半{br}{c06}休憩所{br}{c06}{narrow}ぼす１{br}{c06}院入口{br}{c06}奥{wide}の院{br}{c06}宝部屋{br}{c06}{narrow}ぼす２{br}{c06}おろち{br}{c06}右近亭{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088088",
+  "ptr": [
+   "h8BBF8+8BC04"
+  ],
+  "jp": "片翼の水鏡{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088124",
+  "ptr": [
+   "h8D664+8D670"
+  ],
+  "jp": "羽休め台{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088204",
+  "ptr": [
+   "h8FA74+8FA7C"
+  ],
+  "jp": "キサの庭{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088210",
+  "ptr": [
+   "h8FABC+8FAC4"
+  ],
+  "jp": "{x:06}{kata}キサ{hira}の庭{br}{color:01} 歓喜の舞４体{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088250",
+  "ptr": [
+   "h9008C+90098"
+  ],
+  "jp": "本堂{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088370",
+  "ptr": [
+   "h91658+91664"
+  ],
+  "jp": "左近亭{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088398",
+  "ptr": [
+   "h917EC+917F8"
+  ],
+  "jp": "羽切り台{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0883C4",
+  "ptr": [
+   "h91980+9198C"
+  ],
+  "jp": "右近亭{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0883EC",
+  "ptr": [
+   "h91BD8+91BE4"
+  ],
+  "jp": "奥の院入り口{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088418",
+  "ptr": [
+   "h91E24+91E30"
+  ],
+  "jp": "奥の院{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088420",
+  "ptr": [
+   "h91F4C+91F54"
+  ],
+  "jp": "この象は 出{kata}ベソ{hira}のようだ{br}へ{kata}ソ{hira}を 押してみますか？{br}　{color:0D}　{c06}は　い　{c06}いいえ{pop}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0884D8",
+  "ptr": [
+   "h92B08+92B10"
+  ],
+  "jp": "鬼子母の間{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0884E4",
+  "ptr": [
+   "h92B50+92B58"
+  ],
+  "jp": " 鬼子母の間{br}{color:01} 片羽{kata}ノ{hira}お業{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088548",
+  "ptr": [
+   "h9309C+930A4"
+  ],
+  "jp": "鬼子母の間{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0885F4",
+  "ptr": [
+   "h936E8+936F0"
+  ],
+  "jp": "不の印{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0885FC",
+  "ptr": [
+   "h93730+93738"
+  ],
+  "jp": " 　不の印{br}{color:01}　二 {kata}ツ 髪{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088614",
+  "ptr": [
+   "?p694D2",
+   "?p69992",
+   "?p699CA",
+   "?p6D3FE",
+   "?p7B462",
+   "h75438+7543C",
+   "h9386C+93874"
+  ],
+  "jp": "二ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088624",
+  "ptr": [
+   "p9FF7C",
+   "pA0514"
+  ],
+  "jp": "あくらたいしょう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088630",
+  "ptr": [
+   "p9FF78",
+   "pA0510"
+  ],
+  "jp": "悪羅大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_08863C",
+  "ptr": [
+   "p9FF50"
+  ],
+  "jp": "もえか゛みたいしょう{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088648",
+  "ptr": [
+   "p9FF4C"
+  ],
+  "jp": "燃え髪大将{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088654",
+  "ptr": [
+   "?p69E62",
+   "?p75336",
+   "?p7EA12",
+   "p9FF24",
+   "pA04BC"
+  ],
+  "jp": "と゛くろたいしょう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088660",
+  "ptr": [
+   "?p9605A",
+   "p9FF20",
+   "pA04B8"
+  ],
+  "jp": "ドクロ大将{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_08866C",
+  "ptr": [
+   "p9FEF8",
+   "pA0490"
+  ],
+  "jp": "うろこむすめ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088674",
+  "ptr": [
+   "p9FEF4",
+   "pA048C"
+  ],
+  "jp": "ウロコ娘{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088680",
+  "ptr": [
+   "p9FECC",
+   "pA03B4"
+  ],
+  "jp": "しりこた゛またいしょう{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_08868C",
+  "ptr": [
+   "p9FEC8",
+   "pA03B0"
+  ],
+  "jp": "尻子玉大将{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088698",
+  "ptr": [
+   "p9FEA0"
+  ],
+  "jp": "やまわら{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886A0",
+  "ptr": [
+   "p9FE9C"
+  ],
+  "jp": "山ワラ{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886A8",
+  "ptr": [
+   "p9FE74",
+   "pA035C"
+  ],
+  "jp": "さ゛しきわらし{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886B0",
+  "ptr": [
+   "?p6C1C2",
+   "?p6DB4E",
+   "?p6DC9E",
+   "?p6E91A",
+   "?p71242",
+   "?p72382",
+   "?p74152",
+   "?p7538E",
+   "?p894E2",
+   "p9FE70",
+   "pA0358"
+  ],
+  "jp": "座敷ワラシ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886BC",
+  "ptr": [
+   "p9FE48",
+   "pA0330"
+  ],
+  "jp": "かみなりおこし{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886C4",
+  "ptr": [
+   "p9FE44",
+   "pA032C"
+  ],
+  "jp": "雷オコシ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886D0",
+  "ptr": [
+   "?p6D4A6",
+   "?p6D9EE",
+   "?p7967E",
+   "?p7BCE6",
+   "p9FE1C"
+  ],
+  "jp": "と゛ろたほ゛う{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886D8",
+  "ptr": [
+   "p9FE18"
+  ],
+  "jp": "泥田坊{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886E0",
+  "ptr": [
+   "p9FDF0"
+  ],
+  "jp": "おにわら{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886E8",
+  "ptr": [
+   "p9FDEC"
+  ],
+  "jp": "鬼ワラ{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886F0",
+  "ptr": [
+   "?p6D9F6",
+   "?p7AEDE",
+   "?p89D3E",
+   "p9FDC4"
+  ],
+  "jp": "あまのし゛ゃく{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0886F8",
+  "ptr": [
+   "p9FDC0"
+  ],
+  "jp": "天邪鬼{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088700",
+  "ptr": [
+   "p9FD98",
+   "pA0304"
+  ],
+  "jp": "たいこもち{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088708",
+  "ptr": [
+   "p9FD94",
+   "pA0300"
+  ],
+  "jp": "太鼓持ち{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088714",
+  "ptr": [
+   "p9FD6C"
+  ],
+  "jp": "ねんふ゛つおと゛り{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088720",
+  "ptr": [
+   "p9FD68"
+  ],
+  "jp": "念仏踊り{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_08872C",
+  "ptr": [
+   "p9FD40"
+  ],
+  "jp": "ゆうき{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088730",
+  "ptr": [
+   "p9FD3C"
+  ],
+  "jp": "幽鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088738",
+  "ptr": [
+   "p9FD14",
+   "pA02AC"
+  ],
+  "jp": "いつまて゛{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088740",
+  "ptr": [
+   "p9FD10",
+   "pA02A8"
+  ],
+  "jp": "似津真天{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_08874C",
+  "ptr": [
+   "p9FCE8"
+  ],
+  "jp": "のへ゛おくり{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088754",
+  "ptr": [
+   "p9FCE4"
+  ],
+  "jp": "野辺送り{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088760",
+  "ptr": [
+   "p9FCBC",
+   "pA01D0"
+  ],
+  "jp": "やこ゛ろうと゛ん{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_08876C",
+  "ptr": [
+   "p9FCB8",
+   "pA01CC"
+  ],
+  "jp": "弥五郎どん{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088778",
+  "ptr": [
+   "pA04E8"
+  ],
+  "jp": "ひくうたいしょう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088784",
+  "ptr": [
+   "pA04E4"
+  ],
+  "jp": "飛空大将{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088790",
+  "ptr": [
+   "pA0464"
+  ],
+  "jp": "しちょうさし{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088798",
+  "ptr": [
+   "pA0460"
+  ],
+  "jp": "刺鳥刺し{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887A4",
+  "ptr": [
+   "pA0438"
+  ],
+  "jp": "しにけ゛しょう{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887AC",
+  "ptr": [
+   "pA0434"
+  ],
+  "jp": "死に化粧{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887B8",
+  "ptr": [
+   "pA040C"
+  ],
+  "jp": "しこめ{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887BC",
+  "ptr": [
+   "pA0408"
+  ],
+  "jp": "醜女{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887C4",
+  "ptr": [
+   "pA03E0"
+  ],
+  "jp": "ひ゛わほ゛くほ゛く{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887D0",
+  "ptr": [
+   "pA03DC"
+  ],
+  "jp": "琵琶牧牧{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887DC",
+  "ptr": [
+   "pA0388"
+  ],
+  "jp": "くさは゛のふえ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887E4",
+  "ptr": [
+   "pA0384"
+  ],
+  "jp": "草葉の笛{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887F0",
+  "ptr": [
+   "pA02D8"
+  ],
+  "jp": "ついなのおに{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0887F8",
+  "ptr": [
+   "pA02D4"
+  ],
+  "jp": "追難の鬼{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088804",
+  "ptr": [
+   "pA0280"
+  ],
+  "jp": "めら{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088808",
+  "ptr": [
+   "pA027C"
+  ],
+  "jp": "めら{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088810",
+  "ptr": [
+   "?p6F0BA",
+   "?p6F8CE",
+   "?p741A2",
+   "?p765CA",
+   "?p76F46",
+   "?p77D42",
+   "?p78902",
+   "?p78942",
+   "?p7EBFA",
+   "?p7EC9E",
+   "?p88EEE",
+   "?p88F3E",
+   "?p88F8E",
+   "?p88FEA",
+   "?p89046",
+   "pA0254"
+  ],
+  "jp": "めいと゛みやけ゛{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_08881C",
+  "ptr": [
+   "pA0250"
+  ],
+  "jp": "冥土みやげ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088828",
+  "ptr": [
+   "pA0228"
+  ],
+  "jp": "なつのはな{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088830",
+  "ptr": [
+   "?p2DF7E",
+   "?p7AF8E",
+   "?p94A1E",
+   "?p9754A",
+   "pA0224"
+  ],
+  "jp": "夏の華{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088838",
+  "ptr": [
+   "pA01FC"
+  ],
+  "jp": "とうろうおに{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_088840",
+  "ptr": [
+   "pA01F8"
+  ],
+  "jp": "灯ろう鬼{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_08888C",
+  "ptr": [
+   "h9754C+97550"
+  ],
+  "jp": "{lf}%dひき死んでる{lf}{end}",
+  "max": 16,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0888A0",
+  "ptr": [
+   "h97590+97598"
+  ],
+  "jp": "河童番号＝%d{clear}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DMAP2_0888B0",
+  "ptr": [
+   "h9759C+975A0"
+  ],
+  "jp": "でない河童番号=%d{lf}{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

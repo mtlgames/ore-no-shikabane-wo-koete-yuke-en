@@ -1,0 +1,6318 @@
+[
+ {
+  "id": "DEVMOD_000000",
+  "ptr": [
+   "hD5F4+D5F8"
+  ],
+  "jp": "{color:0D}{c06}　命{br}{c06} お宝{br}{c06}いやだ{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000014",
+  "ptr": [
+   "p2A75C"
+  ],
+  "jp": "{clear}{pause:0A}忘れてたよ{narrow}、{c1C:15}{pause:0C}{kata}{wide}ボク{hira}や君たちの前に{br}{c1C:26}{pause:10}もうひとり 朱点童子が{br}生まれてたっ{c1C:3E}{pause:0F}てことをね{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000058",
+  "ptr": [
+   "p2A750"
+  ],
+  "jp": "{clear}{pause:0A}そう{narrow}、{c1C:10}{pause:0F}{wide}いるわけがないの{kata}サ∥{br}{c1C:25}{pause:14}{hira}こんなえげつないこと{narrow}、思{wide}いつくのは{br}{c1C:41}{pause:11}あの女以外には{sj}…∥{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0000A0",
+  "ptr": [
+   "p2A744"
+  ],
+  "jp": "{clear}{pause:12}はずした目に {c1C:08}{pause:0F}続けて張る{br}{c1C:10}{pause:14}度胸のある{kata}ヤツ{hira}なんか{br}いるわけがない{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0000D4",
+  "ptr": [
+   "p2A738"
+  ],
+  "jp": "{clear}{pause:0F}天界の連中ときたら {c1C:10}{pause:0C}揃いも揃って{br}{c1C:1A}{pause:0B}時代遅れの {c1C:24}{pause:11}うぬぼれや{narrow}、{br}{c1C:30}{pause:11}{wide}おまけに {c1C:37}{pause:12}どうしようもない{c1C:41}{pause:09}臆病者だ{wait}{end}",
+  "max": 89,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000130",
+  "ptr": [
+   "p2A72C"
+  ],
+  "jp": "{clear}{pause:10}{kata}ボク{hira}ひとりでも 手に余る{narrow}、{br}{c1C:14}{pause:11}{wide}それをわざわざ もうひとり{br}{c1C:24}{pause:0D}自分から 増やそうってんだからね{kata}ェ{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000174",
+  "ptr": [
+   "p2A720"
+  ],
+  "jp": "{clear}{pause:10}{kata}ボク{hira}を倒すために {c1C:0E}{pause:0E}もうひとり{br}朱点童子を 造るなんて大{kata}バクチ{narrow}、{br}{c1C:31}{pause:0F}{hira}{wide}よくも打つ気になったと 思わない？{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0001C4",
+  "ptr": [
+   "p2A714"
+  ],
+  "jp": "{clear}{pause:0A}{kata}アハハハ{sj}… {c1C:15}{pause:0D}殺{hira}すまでは{c1C:1E}{pause:0A}考え{c1C:22}{pause:11}なかったよ{br}{c1C:2C}{pause:12}{kata}ボク{hira}はそこまで{pause:7A} {c1C:34}{pause:0E}残忍じゃないし{br}{c1C:4C}{pause:0C}楽しみが{c1C:54}{pause:0E}減るのは{pause:7A} {c1C:09}{pause:10}{kata}イヤ{hira}だからね{wait}{end}",
+  "max": 103,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00022C",
+  "ptr": [
+   "p2A708"
+  ],
+  "jp": "{clear}{pause:11}だから もうひとりの{kata}ボク{hira}が{br}育つ前に {c1C:17}{pause:0C}例の呪いをかけたんだ{br}{c1C:2C}{pause:07}先手必勝{c1C:3A}{pause:0D}ってわけ{kata}サ{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000270",
+  "ptr": [
+   "p2A6FC"
+  ],
+  "jp": "{clear}{pause:11}この計画が 耳に入ったときは{br}さすがに {kata}ボク{hira}も焦ったよ{narrow}、{br}{c1C:23}{pause:12}{wide}とうとう天界も 捨て身できたってね{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0002B4",
+  "ptr": [
+   "p2A6F0"
+  ],
+  "jp": "{clear}{pause:0B}朱点童子を {c1C:0C}{pause:0C}殺すためだけに{br}{c1C:19}{pause:0F}生まれた もうひとりの朱点童子{narrow}、{br}{c1C:3B}{pause:0E}{wide}それが 君たちの{c1C:48}{pause:0C}始祖の正体{kata}サ∥{wait}{end}",
+  "max": 85,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00030C",
+  "ptr": [
+   "p2A6E4"
+  ],
+  "jp": "{clear}{c1C:04}{pause:12}{kata}ズバリ言{hira}おう∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000320",
+  "ptr": [
+   "p2A6D8"
+  ],
+  "jp": "{clear}{pause:12}知らないほうが 幸せっ{c1C:0E}{pause:15}て{kata}コト{hira}も{br}世の中には たくさんある{narrow}、{br}{c1C:29}{pause:0C}{kata}{wide}アハハハ{sj}… {c1C:39}{pause:0D}{hira}だから話したいんだ{wait}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00036C",
+  "ptr": [
+   "p2A6CC"
+  ],
+  "jp": "{clear}{pause:10}そういえばこないだ 何か約束をしたね{br}{c1C:1D}{pause:30}あぁ{sj}… そうそう {c1C:28}{pause:0F}君たちの{br}出生の秘密について だったか{kata}ナ？{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0003B4",
+  "ptr": [
+   "p2A6C0"
+  ],
+  "jp": "{clear}{pause:0C}次の機会に {c1C:0F}{pause:0A}秘密を教えてあげるよ{br}{c1C:30}{pause:0D}時間は たっぷりある{br}{c1C:4A}{pause:0D}ゆっくりと答えを 考えるといい{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0003FC",
+  "ptr": [
+   "p2A6B4"
+  ],
+  "jp": "{clear}{pause:11}いいや{narrow}、{c1C:06}{pause:0C}違{wide}う{sj}…{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000410",
+  "ptr": [
+   "p2A6A8"
+  ],
+  "jp": "{clear}{pause:11}つまり {c1C:0C}{pause:10}君たちの始祖だけが{br}なぜ {c1C:1D}{pause:10}特別扱いされたのか{sj}…{br}{c1C:34}{pause:0D}神の気まぐれ{narrow}、{c1C:46}{pause:0C}{wide}それとも同情？{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00045C",
+  "ptr": [
+   "p2A69C"
+  ],
+  "jp": "{clear}{c1C:04}{pause:10}なのに{pause:7A} {c1C:09}{pause:10}力もないはずの{c1C:12}{pause:10}赤子に{br}{c1C:16}{pause:10}なぜ救いの手を{pause:7A} {c1C:20}{pause:0E}差し伸べたのか{pause:7A}{narrow}、{br}{c1C:34}{pause:11}不思議{wide}に{c1C:39}{pause:15}感じたことは{pause:7A} {c1C:40}{pause:11}ないかい{pause:7A}？{wait}{end}",
+  "max": 105,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0004C8",
+  "ptr": [
+   "p2A690"
+  ],
+  "jp": "{clear}{pause:0D}大江山で 鬼の朱点に{br}敗れた{c1C:15}{pause:10}屈強な武士の数は 知れず{sj}…{br}{c1C:2F}{pause:0E}彼らを 神は見放した{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000510",
+  "ptr": [
+   "p2A684"
+  ],
+  "jp": "{clear}{pause:12}なるべく早く 遊びに来てくれよ！{br}{c1C:1B}{pause:11}母さんと ふたり暮らしで{br}{c1C:2E}{pause:10}ちょっと寂しいんだ{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00054C",
+  "ptr": [
+   "p2A678"
+  ],
+  "jp": "{clear}{pause:0C}新しい{c1C:05}{pause:0A}家も{pause:7A} {c1C:0C}{pause:0E}庭の{c1C:10}{pause:10}片隅に{c1C:15}{pause:11}建てたんだ{br}{c1C:23}{pause:0C}そこが{c1C:29}{pause:08}目的地{pause:7A}{narrow}、{c1C:38}{pause:0E}君{wide}たちと{kata}ボク{hira}の{br}{c1C:42}{pause:0C}最後の{c1C:48}{pause:09}決戦場{c1C:50}{pause:0E}というわけ{kata}サ{wait}{end}",
+  "max": 112,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0005C0",
+  "ptr": [
+   "p2A66C"
+  ],
+  "jp": "{clear}{pause:10}{kata}ボク{hira}の庭は 小さくて粗野だけど{narrow}、{br}{c1C:18}{pause:0F}山{wide}や川もあって {c1C:24}{pause:0F}景色は折り紙付き{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000600",
+  "ptr": [
+   "p2A660"
+  ],
+  "jp": "{clear}{pause:0E}やっと{kata}カギ{hira}が そろったね！{br}{c1C:1C}{pause:0D}約束通り {kata}ボク{hira}の庭へ招待しよう{br}{c1C:38}{pause:15}入り口は もう見えてるはずだ{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000648",
+  "ptr": [
+   "p2A654"
+  ],
+  "jp": "{clear}{pause:10}{kata}ボク{hira}たち鬼と {c1C:0A}{pause:0C}君たち人の戦いには{br}{c1C:1D}{pause:13}{kata}ゼンゼン 似{hira}てないよね？{br}{c1C:32}{pause:11}そう思わないかい？{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00068C",
+  "ptr": [
+   "p2A648"
+  ],
+  "jp": "{clear}{c1C:04}{pause:09}{kata}クククククク{sj}…{br}{c1C:1C}{pause:07}退屈{c1C:22}{pause:10}{hira}しのぎとしては {c1C:2C}{pause:05}最{c1C:31}{pause:0A}高の{c1C:35}{pause:0A}見世物{kata}サ{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0006CC",
+  "ptr": [
+   "p2A63C"
+  ],
+  "jp": "{clear}{pause:11}それに {c1C:0B}{pause:11}飽きたとは言え{narrow}、{br}{c1C:19}{pause:0F}{wide}かつて愛した {kata}オモチャ同士{hira}の{br}殺し合いだ{narrow}、{c1C:36}{pause:0D}興奮{wide}しないわけがない{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000718",
+  "ptr": [
+   "p2A630"
+  ],
+  "jp": "{clear}{pause:0F}壊す手間が 省けるし{narrow}、{br}{c1C:11}{pause:13}自分{wide}でやるわけじゃないから{br}さほど 心も痛まない{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000750",
+  "ptr": [
+   "p2A624"
+  ],
+  "jp": "{clear}{pause:10}飽きた人形が ふたつそろったら{narrow}、{br}{c1C:1A}{pause:0E}捨{wide}てる前に 人形同士ぶつけて{br}{c1C:2E}{pause:0C}戦わせて遊ぶの{kata}サ{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000794",
+  "ptr": [
+   "p2A618"
+  ],
+  "jp": "{clear}{pause:0A}よーく{c1C:07}{pause:0A}考えて{c1C:0D}{pause:10}ごらん{br}{c1C:1F}{pause:0E}わかるだろ？{wait}{end}",
+  "max": 33,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0007B8",
+  "ptr": [
+   "p2A60C"
+  ],
+  "jp": "{clear}{pause:0A}{kata}アハハハ{sj}… {c1C:24}{pause:0A}{hira}ところで君たち！{br}{c1C:3A}{pause:0F}仮に{kata}ボク{hira}を 運よく倒せたとしたら{narrow}、{br}{c1C:59}{pause:0D}次{wide}に消されるのは {c1C:68}{pause:0B}どこの誰かな？{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00080C",
+  "ptr": [
+   "p2A600"
+  ],
+  "jp": "{clear}{pause:12}それしか 手がなかったんだよ{narrow}、{br}{c1C:16}{pause:13}要{wide}するに 神なんて{br}{c1C:20}{pause:10}その程度の 存在なの{kata}サ{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000848",
+  "ptr": [
+   "p2A5F4"
+  ],
+  "jp": "{clear}{pause:0F}天界の{kata}ヤツ{hira}らは それを承知で{br}{c1C:17}{pause:0F}{kata}ボク{hira}を消すために{br}{c1C:22}{pause:10}君たちを 利用したって{kata}ワケ{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000888",
+  "ptr": [
+   "p2A5E8"
+  ],
+  "jp": "{clear}{pause:09}そう{narrow}、{c1C:08}{pause:0C}{kata}{wide}ボク{hira}のようにだよ！{br}{c1C:20}{pause:0C}不思議だね{narrow}、{c1C:2D}{pause:0B}人{wide}と神が交わると{br}{c1C:3E}{pause:0C}その子の力は 神をもはるかに凌ぐ{wait}{end}",
+  "max": 80,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0008DC",
+  "ptr": [
+   "p2A5DC"
+  ],
+  "jp": "{clear}{pause:0F}薄々 気づいてるんだろ？{br}{c1C:18}{pause:0C}既に 君たちの力は{br}{c1C:29}{pause:0F}神を越えようと している{sj}…{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000918",
+  "ptr": [
+   "p2A5D0"
+  ],
+  "jp": "{clear}{pause:0C}感謝してるよ∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000928",
+  "ptr": [
+   "p2A5C4"
+  ],
+  "jp": "{clear}{pause:0E}あそこから出るのは 大変だった{br}{c1C:1E}{pause:11}君たちが 来てくれなければ{br}{c1C:33}{pause:10}まだ {kata}ボク{hira}はあいつの中だろうね{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00096C",
+  "ptr": [
+   "p2A5B8"
+  ],
+  "jp": "{clear}{pause:0E}天界もこれには 焦ったんだろうね{br}{c1C:1E}{pause:0E}強靭なだけがとりえの 鬼を選んで{br}{c1C:38}{pause:11}その体に 閉じ込めたの{kata}サ{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0009B4",
+  "ptr": [
+   "p2A5AC"
+  ],
+  "jp": "{clear}{c1C:02}{pause:0F}{kata}アハハハ{sj}… {c1C:14}{pause:0E}{hira}それにその子はね{pause:7A}{narrow}、{br}{c1C:27}{pause:09}{wide}なんと{c1C:2F}{pause:07}本物の{pause:7A} {c1C:38}{pause:13}神の子だったんだから{br}{c1C:44}{pause:11}{kata}チカラ{hira}は{pause:7A} {c1C:49}{pause:12}有り余ってた{pause:7A}∥{wait}{end}",
+  "max": 99,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000A18",
+  "ptr": [
+   "p2A5A0"
+  ],
+  "jp": "{clear}{pause:11}その子が{c1C:05}{pause:0C}最初に{pause:7A} {c1C:0A}{pause:10}覚えた{c1C:0F}{pause:0A}言葉が{br}{pause:7A}　　　{c1C:1B}{pause:7A}“{pause:06} 復 讐{pause:7A} ”{c1C:23}{pause:15}だ{br}{c1C:2F}{pause:12}どう育ったかは{pause:7A} {c1C:37}{pause:0A}想像{c1C:3B}{pause:11}できるだろ{pause:7A}？{wait}{end}",
+  "max": 103,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000A80",
+  "ptr": [
+   "p2A594"
+  ],
+  "jp": "{clear}{pause:0E}勝手に神の子に 奉り上げられたあげく{br}{c1C:1D}{pause:0E}人間の恨みまでかって {c1C:34}{pause:10}おまけに{br}目の前で {c1C:41}{pause:0A}親を殺された赤{kata}ン坊{sj}…{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000AD4",
+  "ptr": [
+   "p2A588"
+  ],
+  "jp": "{clear}{pause:0A}黙って{c1C:07}{pause:15}られないのが{pause:7A} {c1C:0D}{pause:0E}ときの帝{pause:7A}{narrow}、{br}{c1C:18}{pause:0F}子供相手{wide}に{c1C:1F}{pause:0F}送った兵隊{pause:7A}{narrow}、{c1C:26}{pause:10}{wide}なんと{c1C:2C}{pause:0C}１０万{pause:7A}！{br}{c1C:3F}{pause:7A}{sj}…{c1C:40}{pause:06}やっぱ{c1C:4B}{pause:0E}人間って{pause:7A} {c1C:52}{pause:15}どうかしてるよ{wait}{end}",
+  "max": 122,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000B50",
+  "ptr": [
+   "p2A57C"
+  ],
+  "jp": "{clear}{pause:0A}だ{c1C:02}{pause:15}け{c1C:05}{pause:15}ど{c1C:06}{pause:07}ね {c1C:12}{pause:0C}どうか{c1C:17}{pause:0F}してるのが{br}{c1C:1F}{pause:08}人間{c1C:24}{pause:0F}って{kata}モン{hira}さ{pause:7A}{narrow}、{c1C:34}{pause:0E}{wide}けっ{c1C:3A}{pause:10}こうな{c1C:3E}{pause:0A}人数が{br}{c1C:45}{pause:12}だまされてるとも知らず{pause:7A} {c1C:53}{pause:0E}集まった{wait}{end}",
+  "max": 113,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000BC4",
+  "ptr": [
+   "p2A570"
+  ],
+  "jp": "{clear}{pause:0C}まして{pause:7A} {c1C:05}{pause:0E}その{c1C:08}{pause:0A}王様{c1C:0C}{pause:1C}ってのが{br}{c1C:14}{pause:0E}年端もゆかない{pause:7A} {c1C:1E}{pause:0A}女の子と{br}{c1C:28}{pause:15}生まれて間もない{pause:7A} {c1C:30}{pause:10}赤{kata}ン坊{hira}のふたり{wait}{end}",
+  "max": 92,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000C24",
+  "ptr": [
+   "p2A564"
+  ],
+  "jp": "{clear}{pause:10}ある日{c1C:04}{pause:0A}突然{c1C:08}{pause:11}出てきた{pause:7A} {c1C:0D}{pause:10}こんなご神託に{br}{c1C:17}{pause:0C}本気で{c1C:1D}{pause:11}従う{kata}ヤツ{hira}が{pause:7A} {c1C:24}{pause:19}いたとしたら{br}{c1C:2E}{pause:11}そいつの頭のほうが{pause:7A} {c1C:3A}{pause:19}どうかしてる{wait}{end}",
+  "max": 104,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000C90",
+  "ptr": [
+   "p2A558"
+  ],
+  "jp": "{clear}{pause:7A}「{pause:0C}この者たちは{pause:7A} {c1C:0D}{pause:09}正真正銘の{c1C:18}{pause:09}神の遣い{pause:7A}{narrow}、{br}{wide}　{c1C:2A}{pause:07}本日{c1C:30}{pause:0E}只今から{pause:7A} {c1C:3A}{pause:05}人間の{c1C:43}{pause:08}王様で{c1C:4C}{pause:0C}あ～る{pause:7A}！{br}　{c1C:59}{pause:07}従う{c1C:5E}{pause:10}ように{pause:7A}！」{wait}{end}",
+  "max": 116,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000D08",
+  "ptr": [
+   "p2A54C"
+  ],
+  "jp": "{clear}{pause:0B}まったく {c1C:0C}{pause:0C}迷惑なこったよなあ{sj}…{br}{c1C:25}{pause:0E}{kata}バカ{hira}につける薬なしっ{c1C:35}{pause:0F}て やつ{kata}サ{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000D40",
+  "ptr": [
+   "p2A540"
+  ],
+  "jp": "{clear}{pause:0A}で{narrow}、{c1C:09}{pause:0E}最後{wide}にはそれも 面倒になって{br}{c1C:21}{pause:11}たまたまできた“自分たちの子”を{br}{c1C:34}{pause:0F}人間の指導者に 据えることを企てた{wait}{end}",
+  "max": 84,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000D98",
+  "ptr": [
+   "p2A534"
+  ],
+  "jp": "{clear}{pause:0D}勝手に地上の人間を {c1C:10}{pause:10}自分たちの{br}後継者と決めつけて{narrow}、{c1C:27}{pause:13}事{wide}あるごとに{br}いらぬおせっかいを 焼き始めた{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000DE8",
+  "ptr": [
+   "p2A528"
+  ],
+  "jp": "{clear}{pause:0A}ところが彼らは {c1C:0E}{pause:0E}根っからの大{kata}ウツケ！{br}{c1C:23}{pause:12}地上{hira}に未練もあったし{narrow}、{c1C:32}{pause:0E}自分{wide}たちが{br}偉大だと まーだ信じてたの{kata}サ{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000E3C",
+  "ptr": [
+   "p2A51C"
+  ],
+  "jp": "{clear}{pause:0E}彼らの見込み違いは さらに続いた{br}{c1C:1B}{pause:0A}肉体は {c1C:22}{pause:0F}永遠ではなかったんだ{br}{c1C:35}{pause:0F}絶望した彼らは 地上を去った{sj}…{wait}{end}",
+  "max": 79,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000E8C",
+  "ptr": [
+   "p2A510"
+  ],
+  "jp": "{clear}{pause:12}いつだったか{narrow}、{c1C:0D}{pause:0A}永遠{wide}の命を得た{br}{c1C:1B}{pause:0F}浅はかな一族の話を 聞かせたよね{br}{c1C:36}{pause:13}実は{kata}アレ{hira}には 続きがあるんだ{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000EDC",
+  "ptr": [
+   "p2A504"
+  ],
+  "jp": "{clear}{pause:09}{kata}ククク{sj}… {c1C:14}{pause:0E}{hira}そいつらに比べれば{narrow}、{br}{c1C:28}{pause:0D}君{wide}たちは ずっと幸せだよね？{br}{c1C:4A}{pause:0B}もっと{kata}ボク{hira}に 感謝してほしいなあ{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000F28",
+  "ptr": [
+   "p2A4F8"
+  ],
+  "jp": "{clear}{pause:11}そう！ {c1C:0B}{pause:0C}つまり愚かな彼らは{br}{c1C:1B}{pause:10}永遠の命を 得たつもりで{br}{c1C:2F}{pause:0A}実は永遠の死を 迎えていたの{kata}サ{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000F70",
+  "ptr": [
+   "p2A4EC"
+  ],
+  "jp": "{clear}{pause:0C}そして{c1C:0F}{pause:0D}すべてが {c1C:23}{pause:0E}止まったんだ{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000F8C",
+  "ptr": [
+   "p2A4E0"
+  ],
+  "jp": "{clear}{pause:11}不老不死となった 彼らには{br}{c1C:14}{pause:11}成長も子供も 意味がなくなった{sj}…{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_000FC0",
+  "ptr": [
+   "p2A4D4"
+  ],
+  "jp": "{clear}{pause:11}彼らは 気の遠くなるような{br}時間を費やし {c1C:19}{pause:15}とうとう{br}{c1C:25}{pause:0D}永遠の命を得ることに 成功した{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001004",
+  "ptr": [
+   "p2A4C8"
+  ],
+  "jp": "{clear}{pause:13}こんな伝説を 聞いたことがあるかい？{br}{c1C:1E}{pause:10}{kata}ボク{hira}たちが生まれる ずっと昔{narrow}、{br}{c1C:34}{pause:10}地上{wide}に最初の人間が 生まれた{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001054",
+  "ptr": [
+   "p2A4BC"
+  ],
+  "jp": "{clear}{pause:0D}まるで 神々がお作りくださった{br}人間の歴史{sj}…{narrow}、{c1C:32}{pause:0A}{wide}あるいは{br}{c1C:3B}{pause:0A}ご本人たちの歴史{narrow}、{c1C:52}{pause:0A}{wide}そのままにね{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0010A0",
+  "ptr": [
+   "p2A4B0"
+  ],
+  "jp": "{clear}{pause:10}君たち一族は 安らかに眠ることも{br}かなわず{narrow}、{c1C:21}{pause:0E}無限{wide}に続く悪夢の中を{br}延々と さまよい続けている{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0010E8",
+  "ptr": [
+   "p2A4A4"
+  ],
+  "jp": "{clear}{pause:0B}そのおかげで {c1C:0D}{pause:11}どーだ〆{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001100",
+  "ptr": [
+   "p2A498"
+  ],
+  "jp": "{clear}{pause:11}あいつらのことだ{narrow}、{c1C:10}{pause:11}{wide}その類い稀なる{br}血を絶やすのが 惜しいとでも{narrow}、{br}{c1C:2B}{pause:11}恩着{wide}せがましく やったのかい？{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001148",
+  "ptr": [
+   "p2A48C"
+  ],
+  "jp": "{clear}{pause:11}前から 聞きたかったんだけど{narrow}、{br}{c1C:19}{pause:09}神々{wide}は{c1C:20}{pause:10}どんな理由をつけて {c1C:2D}{pause:12}君たちに{br}力を貸すと 言ったのかな？{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001194",
+  "ptr": [
+   "p2A480"
+  ],
+  "jp": "{clear}{pause:10}行けば{pause:7A} {c1C:04}{pause:0B}すぐわかる{kata}サ{pause:7A}！{br}{c1C:19}{pause:0E}{hira}じゃ{pause:7A}{narrow}、{c1C:20}{pause:0A}来園{wide}を{c1C:27}{pause:11}楽しみにしてるよ{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0011D4",
+  "ptr": [
+   "p2A474"
+  ],
+  "jp": "{clear}{pause:0D}庭へ入るための {kata}カギ{hira}は{br}{c1C:15}{pause:0D}{kata}ボク{hira}の {color:01}７本の髪の毛{pop}だ{br}{c1C:31}{pause:0E}洞窟や迷宮の１番奥に 置いておいた{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001220",
+  "ptr": [
+   "p2A468"
+  ],
+  "jp": "{clear}{pause:10}近いうちに {c1C:08}{pause:0E}{kata}ボク{hira}が作った庭を{br}{c1C:14}{pause:14}ぜひ 見に来てもらいたいんだ！{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001254",
+  "ptr": [
+   "p2A45C"
+  ],
+  "jp": "{clear}{pause:0D}やあ{narrow}、久{wide}しぶり！{br}{c1C:14}{pause:11}ところで君たちに{br}{c1C:1E}{pause:11}折り入って お願いがある{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001288",
+  "ptr": [
+   "p2A450"
+  ],
+  "jp": "{clear}{pause:08}{kata}ククク{sj}… {c1C:13}{pause:0E}{hira}わかっただろ？{br}{c1C:26}{pause:12}これがあいつらの やり方{kata}サ{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0012B4",
+  "ptr": [
+   "p2A444"
+  ],
+  "jp": "{clear}{pause:11}{kata}ボク{hira}が 閉じ込められたときに{br}{c1C:14}{pause:0D}道連れにしてやった {kata}ヤツ{hira}ら{kata}サ{wait}{end}",
+  "max": 46,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0012E4",
+  "ptr": [
+   "p2A438"
+  ],
+  "jp": "{clear}{pause:0F}今度の 交神の儀のときにでも{br}{c1C:18}{pause:0C}神の面子を よーく見てごらん{br}{c1C:35}{pause:10}見慣れない顔が 増えてるはずだ{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00132C",
+  "ptr": [
+   "p2A42C"
+  ],
+  "jp": "{clear}{pause:0E}{kata}ボク{hira}が あの鬼の中に{c1C:0F}{pause:15}封じられてる{br}ことくらい {c1C:1D}{pause:0C}天界の連中は{br}{c1C:27}{pause:10}百も承知だったんだからね{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001374",
+  "ptr": [
+   "p2A420"
+  ],
+  "jp": "{clear}{pause:14}{kata}ボク{hira}をあの鬼から 出したこと{narrow}、{br}{c1C:14}{pause:15}{wide}まだ 悔やんでるとしたら{br}{c1C:21}{pause:0E}そりゃ お門違いだ{kata}ゼ{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0013B4",
+  "ptr": [
+   "p2A414"
+  ],
+  "jp": "{clear}{pause:0E}やあ！ {c1C:0A}{pause:0F}今日は君たちを{br}少し元気づけてやろうと 思ってね{narrow}、{br}{c1C:30}{pause:0C}{wide}まかり出でたってわけ{kata}サ{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0013F8",
+  "ptr": [
+   "p2A408"
+  ],
+  "jp": "{clear}{pause:15}おや？ {c1C:0D}{pause:11}地獄から天国に{br}行けるなんて {c1C:1E}{pause:0E}儲け{kata}モン{hira}かな？{br}{c1C:2D}{pause:0E}{kata}アハハハ{sj}…{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001434",
+  "ptr": [
+   "p2A3FC"
+  ],
+  "jp": "{clear}{pause:0C}あんな{c1C:05}{pause:10}柔らかい腕を{br}{c1C:0F}{pause:12}巻き付けられたら{pause:7A}{narrow}、{c1C:19}{pause:11}{wide}たいていの{c1C:20}{pause:0A}男は{br}{c1C:25}{pause:0E}我慢できずに{pause:7A} {c1C:2F}{pause:0A}一発で{c1C:36}{pause:0A}天国行き{kata}サ{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001494",
+  "ptr": [
+   "p2A3F0"
+  ],
+  "jp": "{clear}{pause:0C}橋の中ほどで {c1C:0F}{pause:10}色っぽいお姉さんが{br}{c1C:1B}{pause:10}熱烈な歓迎を してくれるはずだ{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0014CC",
+  "ptr": [
+   "p2A3E4"
+  ],
+  "jp": "{clear}{pause:0F}これから 君たちが渡る{br}{c1C:10}{pause:10}真っ赤な水たまりが {c1C:1E}{pause:0A}血の池{kata}サ{wait}{end}",
+  "max": 46,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0014FC",
+  "ptr": [
+   "p2A3D8"
+  ],
+  "jp": "{clear}{pause:0D}いやいや{narrow}、{c1C:0D}{pause:11}待{wide}ちくたびれて 首どころか{br}{c1C:1D}{pause:0E}体まで 長くなってるかもね？{br}{c1C:33}{pause:0A}{kata}ア{c1C:36}{pause:10}ハハハ{sj}…{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001540",
+  "ptr": [
+   "p2A3CC"
+  ],
+  "jp": "{clear}{pause:0E}頂上には{c1C:07}{pause:0A}接待係が{pause:7A} {c1C:10}{pause:11}君たちの{c1C:16}{pause:0C}到着を{br}{c1C:1C}{pause:0B}今か今かと{pause:7A} {c1C:26}{pause:0C}首を長くして{br}{c1C:30}{pause:11}待ってるよ{wait}{end}",
+  "max": 80,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001594",
+  "ptr": [
+   "p2A3C0"
+  ],
+  "jp": "{clear}{pause:0A}やあ{narrow}、{c1C:09}{pause:0B}{wide}ここが地獄の３丁目{narrow}、{br}{c1C:1D}{pause:08}有名{wide}な針の山{kata}サ{br}{c1C:33}{pause:11}手軽{hira}な散策には {c1C:3D}{pause:15}もってこい！{wait}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0015E0",
+  "ptr": [
+   "p2A3B4"
+  ],
+  "jp": "{clear}{pause:0F}兄弟に 裏切られるのは{br}{c1C:17}{pause:15}{kata}カクベツ {c1C:1D}{pause:10}堪{hira}えるものなの{kata}サ{sj}…{wait}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001610",
+  "ptr": [
+   "p2A3A8"
+  ],
+  "jp": "{clear}{pause:0F}とたんに 暴れだして{br}{c1C:10}{pause:15}{kata}ボク{hira}でも 手がつけられなくなる{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001638",
+  "ptr": [
+   "p2A39C"
+  ],
+  "jp": "{clear}{pause:15}ところが {c1C:05}{pause:10}君たちみたいに{br}{c1C:0F}{pause:16}仲良くじゃれあってる 家族を見ると{narrow}、{br}{c1C:24}{pause:11}{wide}なぜか虫酸が 走るらしくてね{sj}…{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001684",
+  "ptr": [
+   "p2A390"
+  ],
+  "jp": "{clear}{pause:0D}この奥で眠っている 男は{br}{c1C:16}{pause:11}日頃は 人のいい{br}{c1C:21}{pause:10}物静かな {kata}ヤツ{hira}なんだ{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0016BC",
+  "ptr": [
+   "p2A384"
+  ],
+  "jp": "{clear}{c1C:09}{pause:0D}{kata}アハハハハ{sj}…{br}{c1C:26}{pause:08}{hira}だから {c1C:36}{pause:0B}{kata}ボク{hira}が鬼にしてあげた！{br}{c1C:59}{pause:0C}さ{kata}ッ{narrow}、{c1C:64}{pause:0E}奥{hira}{wide}まで進みなよ！{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001704",
+  "ptr": [
+   "p2A378"
+  ],
+  "jp": "{clear}{pause:10}今さら立派な墓を 造られたって{br}{c1C:16}{pause:13}素直にお{kata}ネンネ{hira}なんか {c1C:23}{pause:12}できっこない！{br}{c1C:30}{pause:0E}恨むなっ{c1C:37}{pause:13}てほうが 無理がある{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001758",
+  "ptr": [
+   "p2A36C"
+  ],
+  "jp": "{clear}{pause:11}おまけに本人は {c1C:0A}{pause:16}なぜ自分が{br}そんなひどい目に 遇わなきゃ{br}ならないのか {c1C:24}{pause:12}わからずじまい{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001798",
+  "ptr": [
+   "p2A360"
+  ],
+  "jp": "{clear}{pause:0D}それにしても 人間って{kata}ヤツ{hira}は{br}{c1C:18}{pause:0D}無茶するよなあ{sj}…{br}{c1C:2B}{pause:0C}実の弟を 生き埋めだもんなあ∥{wait}{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0017D8",
+  "ptr": [
+   "p2A354"
+  ],
+  "jp": "{clear}{c1C:05}{pause:0C}{kata}アハハハ{sj}… {c1C:18}{pause:0C}{hira}もちろん見ての通り{br}{c1C:2C}{pause:0D}皆目{narrow}、効果{wide}はなかったけどね{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001810",
+  "ptr": [
+   "p2A348"
+  ],
+  "jp": "{clear}{pause:07}そりゃ{c1C:0A}{pause:15}もう{narrow}、{c1C:0F}{pause:09}物{wide}の見事に{c1C:1A}{pause:0E}たたったね{kata}ェ！{br}{c1C:30}{pause:15}{hira}で{narrow}、{c1C:37}{pause:10}大慌{wide}てで造ったのが {c1C:45}{pause:11}この馬鹿げた{br}大きさの 墓ってわけ{kata}サ{wait}{end}",
+  "max": 94,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001870",
+  "ptr": [
+   "p2A33C"
+  ],
+  "jp": "{clear}{pause:15}だから {c1C:05}{pause:0E}無実の罪で捕らえられ{narrow}、{br}{c1C:18}{pause:12}{wide}ここに 生き埋めにされたんだ{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0018A4",
+  "ptr": [
+   "p2A330"
+  ],
+  "jp": "{clear}{pause:0F}１００年ほど前{narrow}、{c1C:13}{pause:10}当時{wide}の帝には{br}よくできた {c1C:23}{pause:0C}弟がいたの{kata}サ{br}{c1C:34}{pause:10}弟{hira}は 民衆に人気があった{sj}…{wait}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0018F0",
+  "ptr": [
+   "p2A324"
+  ],
+  "jp": "{clear}{pause:11}たとえば {c1C:0E}{pause:09}人間と交わるとか{narrow}、{br}{c1C:2A}{pause:0D}{wide}あげくに自分の子を{br}{c1C:39}{pause:0E}見殺しにするとかね{sj}…{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001930",
+  "ptr": [
+   "p2A318"
+  ],
+  "jp": "{clear}{pause:11}退屈を 紛らわすためなら{br}{c1C:12}{pause:12}どんなひどいことも{br}連中は 平気でするの{kata}サ{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001964",
+  "ptr": [
+   "p2A30C"
+  ],
+  "jp": "{clear}{pause:13}この世で死ぬのは {c1C:0A}{pause:10}怖いし痛い{narrow}、{br}{c1C:13}{pause:12}{wide}それを９度も 繰り返す{sj}…{br}{c1C:26}{pause:11}神々って 思いのほか残酷だろ？{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0019B0",
+  "ptr": [
+   "p2A300"
+  ],
+  "jp": "{clear}{pause:0D}猫には無駄な命が {c1C:0E}{pause:0D}９つもある{br}{c1C:17}{pause:15}お夏は それを使い切るまで{br}{c1C:25}{pause:13}天界に 帰れないの{kata}サ{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0019F4",
+  "ptr": [
+   "p2A2F4"
+  ],
+  "jp": "{clear}{pause:0F}たかが火遊びの 罰なのに{br}{c1C:12}{pause:12}よりによって 変えられたのが{br}猫だもんな{narrow}、{c1C:2A}{pause:09}最悪{wide}だ{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001A30",
+  "ptr": [
+   "p2A2E8"
+  ],
+  "jp": "{clear}{c1C:05}{pause:13}ちょっと火遊びが 過ぎてね{narrow}、{br}{c1C:16}{pause:10}罰{wide}として 猫に変えられ{br}{c1C:25}{pause:11}下界に 突き落とされたんだと{kata}サ{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001A78",
+  "ptr": [
+   "p2A2DC"
+  ],
+  "jp": "{clear}{pause:15}かわいい{kata}メス{hira}の {c1C:08}{pause:0F}化け猫で{br}元を質せば {c1C:17}{pause:09}天界人{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001AA4",
+  "ptr": [
+   "p2A2D0"
+  ],
+  "jp": "{clear}{pause:13}答を知りたきゃ{narrow}、本人{wide}に聞いてごらん{br}{c1C:16}{pause:0E}この紅蓮の祠の {c1C:20}{pause:0C}総大将は{c1C:28}{pause:06}猫女{pause:5A}{narrow}、{br}{c1C:31}{pause:11}{wide}あだ名は {c1C:38}{pause:08}お夏{wait}{end}",
+  "max": 86,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001AFC",
+  "ptr": [
+   "p2A2C4"
+  ],
+  "jp": "{clear}{pause:10}この世を恨んで死ぬから {c1C:11}{pause:11}化け猫に{br}なるのか{narrow}、{c1C:1D}{pause:10}化{wide}け猫に生まれたから{br}{c1C:2A}{pause:13}この世を 恨むのか{sj}…？{wait}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001B48",
+  "ptr": [
+   "p2A2B8"
+  ],
+  "jp": "{clear}{pause:0A}{kata}アハハハ{sj}… {c1C:17}{pause:0A}作{hira}るのは簡単だったよ{br}{c1C:2F}{pause:0C}材料は 彼ら自身の骨だ{narrow}、{br}{c1C:4A}{pause:10}{wide}いくらでも ある！{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001B90",
+  "ptr": [
+   "p2A2AC"
+  ],
+  "jp": "{clear}{pause:0C}神に見放された者の {c1C:10}{pause:11}気持ちが{br}{c1C:16}{pause:0E}誰よりわかるのは {c1C:29}{pause:12}{kata}ボク{hira}だからね{wait}{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001BC8",
+  "ptr": [
+   "p2A2A0"
+  ],
+  "jp": "{clear}{pause:12}だから {kata}ボク{hira}が代わりに{br}安息の場所を {c1C:15}{pause:10}彼らに与えてやった{narrow}、{br}{c1C:29}{pause:11}{wide}それが この城というわけ{kata}サ{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001C10",
+  "ptr": [
+   "p2A294"
+  ],
+  "jp": "{clear}{pause:0E}勇気を振り絞り {c1C:0D}{pause:10}平和のために{br}命を落とした彼らに {c1C:26}{pause:10}天界の門は{br}今も 閉ざされたままだ{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001C58",
+  "ptr": [
+   "p2A288"
+  ],
+  "jp": "{clear}{pause:10}それにしても {c1C:0A}{pause:0C}神の仕打ちは{c1C:14}{pause:07}酷いよ{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001C7C",
+  "ptr": [
+   "p2A27C"
+  ],
+  "jp": "{clear}{pause:11}なにしろ{c1C:06}{pause:12}元が {kata}ボク{hira}を{c1C:0D}{pause:10}倒しに来て{br}大江山で果てた {c1C:1F}{pause:10}{kata}ツワモノ{hira}たちだ{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001CB8",
+  "ptr": [
+   "p2A270"
+  ],
+  "jp": "{clear}{pause:06}どう{pause:7A}{narrow}、{c1C:0A}{pause:0C}{wide}この城の鬼たちは？{br}{c1C:1F}{pause:0C}けっこう{c1C:27}{pause:10}“骨”があるだろ？{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001CEC",
+  "ptr": [
+   "p2A264"
+  ],
+  "jp": "{clear}{c1C:05}{pause:0D}天国の試験官の{c1C:10}{pause:12}心証{narrow}、悪{wide}くして{br}{c1C:1A}{pause:13}面接で落とされるのは ご免だからね{narrow}、{br}{c1C:30}{pause:0C}{kata}{wide}アハハ{sj}… {c1C:45}{pause:0C}君{hira}たちも{c1C:4D}{pause:0E}気をつけなよ{wait}{end}",
+  "max": 96,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001D50",
+  "ptr": [
+   "p2A258"
+  ],
+  "jp": "{clear}{pause:08}おっ{c1C:07}{pause:15}と{c1C:0B}{pause:35}と{narrow}、{c1C:0E}{pause:35}{wide}とっ{c1C:12}{pause:15}と{sj}…∥{br}{c1C:1B}{pause:12}こんな{kata}コト{hira}を {kata}ボク{hira}が言ってたなんて{br}{c1C:30}{pause:11}後生だから 告げ口しないでくれよ{wait}{end}",
+  "max": 86,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001DA8",
+  "ptr": [
+   "p2A24C"
+  ],
+  "jp": "{clear}{pause:1A}聞いたことないけど{narrow}、{c1C:0C}{pause:13}{wide}もしかして{br}天国にも {c1C:17}{pause:11}定員があるのかも{sj}…{br}{c1C:28}{pause:0F}一杯のときは 試験でもするのかな？{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001DF8",
+  "ptr": [
+   "p2A240"
+  ],
+  "jp": "{clear}{pause:15}ま{kata}ッ{pause:7A}{narrow}、{c1C:09}{pause:0C}大江山{hira}{wide}で{c1C:11}{pause:0A}毎年{c1C:15}{pause:10}何百と{br}{c1C:1A}{pause:15}死ぬわけだから{pause:7A}{narrow}、{c1C:22}{pause:11}神{wide}もいちいち{br}雑魚には{pause:7A} {c1C:2F}{pause:15}かまってらんないのかな{pause:7A}？{wait}{end}",
+  "max": 98,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001E5C",
+  "ptr": [
+   "p2A234"
+  ],
+  "jp": "{clear}{pause:10}ご先祖様が {c1C:08}{pause:11}とりあえず朱点童子の{br}寝所まで {c1C:1A}{pause:13}たどり着いたおかげで{br}{c1C:28}{pause:14}神のご加護が あったわけなんだろ？{wait}{end}",
+  "max": 79,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001EAC",
+  "ptr": [
+   "p2A228"
+  ],
+  "jp": "{clear}{pause:10}ここの連中に 比べれば{narrow}、{br}{c1C:10}{pause:10}君{wide}たちは 幸せなほうかもね？{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001ED8",
+  "ptr": [
+   "p2A21C"
+  ],
+  "jp": "{clear}{pause:10}そのへんのお侍じゃ{narrow}、逆立{wide}ちしても{br}{c1C:15}{pause:12}朱点童子に 勝てる道理がない{sj}…{br}{c1C:2C}{pause:11}それぐらい わかってるだろうに{kata}サ{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001F24",
+  "ptr": [
+   "p2A210"
+  ],
+  "jp": "{clear}{pause:10}つまらない意地や 薄っ{c1C:0F}{pause:13}ぺらな{br}正義のために {c1C:1B}{pause:13}平気で捨てられるほど{br}{c1C:2B}{pause:0A}人の命は {c1C:35}{pause:0C}軽い{kata}モノ{hira}なのかね{kata}ェ{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001F78",
+  "ptr": [
+   "p2A204"
+  ],
+  "jp": "{clear}{pause:15}し{kata}ッ{c1C:07}{pause:10}{hira}かし なんだよね{kata}ェ{narrow}、{br}{c1C:1C}{pause:0E}{wide}ボク{hira}には わからないんだ{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001FA4",
+  "ptr": [
+   "p2A1F8"
+  ],
+  "jp": "{clear}{pause:0C}噂じゃ{narrow}、{c1C:0B}{pause:0E}大江山{wide}に上ったまま{br}{c1C:19}{pause:0F}帰ってこない連中の魂が 行き場に{br}困っ{c1C:32}{pause:12}て さまよってるとか{sj}…{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_001FF0",
+  "ptr": [
+   "p2A1EC"
+  ],
+  "jp": "{clear}{pause:09}へぇ～{pause:7A}{narrow}、{c1C:08}{pause:0E}{wide}よく{c1C:0C}{pause:11}ここを見つけたね{pause:7A}！{br}{c1C:1C}{pause:11}この先にあるのは{pause:7A} {c1C:26}{pause:0B}夏の間だけ{br}{c1C:30}{pause:09}姿を現す{pause:7A} {c1C:39}{pause:0D}不思議な城{wait}{end}",
+  "max": 89,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00204C",
+  "ptr": [
+   "p2A1E0"
+  ],
+  "jp": "{clear}{pause:10}母さんが 眠っ{c1C:0B}{pause:15}ている{kata}ボク{hira}の{sj}…{br}{c1C:12}{pause:0D}首を絞めたときより{c1C:24}{pause:0D} 優しくね{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002084",
+  "ptr": [
+   "p2A1D4"
+  ],
+  "jp": "{clear}{pause:0D}ゆりかごを揺らすように 優しく{sj}…{br}{c1C:20}{pause:10}そう{narrow}、{c1C:28}{pause:11}{wide}たぶん{sj}…{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0020B0",
+  "ptr": [
+   "p2A1C8"
+  ],
+  "jp": "{clear}{pause:11}それだけ聞けば{narrow}、{c1C:0F}{pause:0E}君{wide}たちのことも{br}{c1C:19}{pause:0C}涙を流しながら{br}{c1C:26}{pause:11}優しく 抱きしめてくれるはずだ{sj}…{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0020F4",
+  "ptr": [
+   "p2A1BC"
+  ],
+  "jp": "{clear}{pause:7A}「{pause:0A}勝{c1C:04}{pause:0E}手に死ぬ{c1C:0B}{pause:07}母親{c1C:11}{pause:10}なんか{pause:7A} {c1C:16}{pause:11}いらない{pause:7A}{narrow}、{br}{c1C:23}{pause:11}{wide}あのときの{c1C:29}{pause:11}赤ん坊が{br}{c1C:2F}{pause:12}そう言ってた{pause:7A}」{c1C:37}{pause:15}ってね{wait}{end}",
+  "max": 92,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002154",
+  "ptr": [
+   "p2A1B0"
+  ],
+  "jp": "{clear}{pause:0D}この社のどこかで{br}{c1C:0F}{pause:11}大きな雌{kata}キツネ{hira}に 出くわしたら{narrow}、{br}{c1C:26}{pause:10}{wide}こう伝えてくれるかい？{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002190",
+  "ptr": [
+   "p2A1A4"
+  ],
+  "jp": "{clear}{pause:30}ま{kata}ッ{narrow}、{c1C:07}{pause:0D}{hira}{wide}これも世間にゃ５万とある話{narrow}、{br}{c1C:20}{pause:0D}信{wide}じるも信じぬも {c1C:31}{pause:10}あんたの勝手の{br}{c1C:3A}{pause:09}{kata}コーン{c1C:43}{pause:10}コーン{c1C:46}{pause:0E}チキ {sj}…{c1C:50}{pause:11}{hira}ってわけ{kata}サ{wait}{end}",
+  "max": 100,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0021F8",
+  "ptr": [
+   "p2A198"
+  ],
+  "jp": "{clear}{pause:10}で{narrow}、件{wide}の赤ん坊{sj}… {c1C:0D}{pause:12}こっちのほうは{br}{c1C:15}{pause:0E}誰に聞いても 行方や知れず{sj}…{wait}{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002230",
+  "ptr": [
+   "p2A18C"
+  ],
+  "jp": "{clear}{pause:11}それ以来 出るらしいよ{narrow}、{br}{c1C:14}{pause:0E}{kata}{wide}キツネ{hira}みたいな 女の{c1C:24}{pause:09}鬼がね{wait}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002260",
+  "ptr": [
+   "p2A180"
+  ],
+  "jp": "{clear}{pause:0C}縄をかけて {c1C:0A}{pause:12}首吊ったんだと{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00227C",
+  "ptr": [
+   "p2A174"
+  ],
+  "jp": "{clear}{pause:30}ま{kata}ッ{narrow}、{c1C:08}{pause:0D}世間{hira}{wide}にゃ５万とある話{narrow}、{br}{c1C:1E}{pause:0F}思{wide}い余った 女房は{sj}…{br}{c1C:2D}{pause:11}ほれ{narrow}、{wide}そこの大鳥居{sj}…{wait}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0022C8",
+  "ptr": [
+   "p2A168"
+  ],
+  "jp": "{clear}{pause:0A}借金{c1C:05}{pause:10}残して{pause:7A} {c1C:09}{pause:12}金だけ持って{br}{c1C:10}{pause:0A}若い女と{c1C:18}{pause:15}{kata}トンズラ{hira}と{pause:7A}{narrow}、{br}{c1C:20}{pause:15}{kata}{wide}トントン{c1C:26}{pause:15}拍子{hira}の{c1C:29}{pause:0A}３拍子{pause:7A}！{wait}{end}",
+  "max": 90,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002324",
+  "ptr": [
+   "p2A15C"
+  ],
+  "jp": "{clear}{pause:12}女房ってくらいだから{narrow}、{br}{c1C:0D}{pause:13}{wide}もちろん亭主が ひとりいた{br}{c1C:1E}{pause:12}こいつが どうしようもない男{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002360",
+  "ptr": [
+   "p2A150"
+  ],
+  "jp": "{clear}{pause:09}さ～て{c1C:09}{pause:0F}お立ち会い{pause:5A}！ {c1C:14}{pause:0A}今日の話は{br}{c1C:1E}{pause:11}ここで不思議な赤子を 拾って{narrow}、{br}{c1C:30}{pause:0D}{c1C:30}{pause:11}{wide}３０００両当てた {c1C:3A}{pause:0A}女房の{c1C:41}{pause:0C}顛末！{wait}{end}",
+  "max": 100,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0023C8",
+  "ptr": [
+   "p2A144"
+  ],
+  "jp": "{clear}{pause:1D}{sj}…ってことで{narrow}、{br}{c1C:0A}{pause:0E}{wide}この続きは また今度ね{wait}{end}",
+  "max": 33,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0023EC",
+  "ptr": [
+   "p2A138"
+  ],
+  "jp": "{clear}{c1C:04}{pause:11}でもそれが {kata}ケチ{hira}の付き始め{narrow}、{br}{c1C:15}{pause:15}{wide}あとは{c1C:18}{pause:0C}一気に{c1C:1E}{pause:10}転がる{pause:7A} {c1C:22}{pause:09}地獄坂{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002430",
+  "ptr": [
+   "p2A12C"
+  ],
+  "jp": "{clear}{c1C:04}{pause:11}お礼参りで たまたま買った富{kata}クジ{hira}で{br}{c1C:18}{pause:12}１等１０００両 当てたのさ！{br}{c1C:2C}{pause:11}なんとそれが続くこと{narrow}、{wide}３回！{wait}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00247C",
+  "ptr": [
+   "p2A120"
+  ],
+  "jp": "{clear}{c1C:03}{pause:12}それからというもの{narrow}、女房{wide}は{br}{c1C:12}{pause:13}{kata}ウソ{hira}のように つきにつく！{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0024A8",
+  "ptr": [
+   "p2A114"
+  ],
+  "jp": "{clear}{pause:0E}子供のできない女房が {c1C:10}{pause:12}お稲荷さんに{br}{c1C:17}{pause:11}願掛けて{narrow}、{c1C:1D}{pause:0E}{wide}１００と１日{narrow}、{br}{c1C:2A}{pause:0F}神社{wide}の前で {c1C:32}{pause:0C}赤ん坊を拾った{wait}{end}",
+  "max": 87,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002500",
+  "ptr": [
+   "p2A108"
+  ],
+  "jp": "{clear}{pause:10}そう{sj}…{br}{c1C:08}{pause:0F}あの忌まわしい事件が{br}起きるまではね{sj}…{wait}{end}",
+  "max": 37,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002528",
+  "ptr": [
+   "p2A0FC"
+  ],
+  "jp": "{clear}{pause:15}今じゃ 見る影もないけど{narrow}、{br}{c1C:0F}{pause:15}{wide}かつてここの神社は {c1C:1A}{pause:0D}民の信望も厚く{narrow}、{br}{c1C:29}{pause:11}境内{wide}は 参拝客であふれていた{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00257C",
+  "ptr": [
+   "p2A0F0"
+  ],
+  "jp": "{clear}{pause:15}やあ！ {c1C:0A}{pause:11}今日は“お稲荷御殿”と{br}呼ばれている {c1C:20}{pause:0D}このお山の{br}古い社にまつわる 話をしよう{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0025C0",
+  "ptr": [
+   "p2A0E4"
+  ],
+  "jp": "{clear}{pause:0C}いや{narrow}、{c1C:0B}{pause:0D}{wide}もしかして 今は好きかも？{br}{c1C:2A}{pause:10}{kata}ハハハ{sj}… {c1C:39}{pause:11}確{hira}かめに行ってみるかい？{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0025FC",
+  "ptr": [
+   "p2A0D8"
+  ],
+  "jp": "{clear}{pause:11}それにね{narrow}、{c1C:09}{pause:0E}彼{wide}は昔とは少し違う{sj}…{br}{c1C:1D}{pause:12}君たち人間が {c1C:26}{pause:0E}大嫌いになったの{kata}サ！{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00263C",
+  "ptr": [
+   "p2A0CC"
+  ],
+  "jp": "{clear}{pause:0D}とてもとても {c1C:0C}{pause:0F}君たちの{br}かなう相手じゃあない！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002660",
+  "ptr": [
+   "p2A0C0"
+  ],
+  "jp": "{clear}{pause:0D}その心は 常に熱く{narrow}、{br}{c1C:12}{pause:10}{wide}その力に至っては {c1C:23}{pause:0E}{kata}ハハハ{sj}…{br}{c1C:2F}{pause:0B}{hira}たぶん{kata}ボク{hira}の 半分近い{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0026A4",
+  "ptr": [
+   "p2A0B4"
+  ],
+  "jp": "{clear}{pause:12}この先に いらっしゃるのは{br}{c1C:10}{pause:0F}かつて天界一の 美丈夫とうたわれ{narrow}、{br}{c1C:2A}{pause:0B}最{wide}も人間を 慈しみ{c1C:3D}{pause:0A}愛したお方{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0026F4",
+  "ptr": [
+   "p2A0A8"
+  ],
+  "jp": "{clear}{pause:13}だから 友人として{c1C:0B}{pause:10}忠告してあげる{narrow}、{br}{c1C:15}{pause:14}{kata}{wide}ケガ{hira}したくなきゃ ここから{br}回れ右して お帰り{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002738",
+  "ptr": [
+   "p2A09C"
+  ],
+  "jp": "{clear}{pause:0A}やあ！{br}{c1C:0A}{pause:10}こんなところで会うなんて 奇遇だね！{br}{c1C:28}{pause:10}君たちとは 不思議な縁を感じるよ{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002778",
+  "ptr": [
+   "p2A090"
+  ],
+  "jp": "{clear}{c1C:01}{pause:0D}{kata}アハハハ{sj}… {c1C:10}{pause:11}{hira}でも とりあえず{br}試してみるのが {c1C:24}{pause:0E}君たち人間の{br}昔っからの 癖なんだろ？{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0027BC",
+  "ptr": [
+   "p2A084"
+  ],
+  "jp": "{clear}{pause:12}言い伝えじゃ{narrow}、{c1C:0A}{pause:0B}人魚{wide}の肉は万病に効く{narrow}、{br}{c1C:21}{pause:0F}生{wide}きたまんま食せば 不老長寿{sj}…{br}{c1C:3B}{pause:11}もちろん {c1C:42}{pause:10}ただの迷信だけどね{wait}{end}",
+  "max": 90,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002818",
+  "ptr": [
+   "p2A078"
+  ],
+  "jp": "{clear}{pause:14}そんな事情を つゆとも知らず{narrow}、{br}{c1C:13}{pause:0F}間{wide}の悪い人魚が {c1C:1E}{pause:10}敦賀の沖合で{br}漁師の網に かかっちまったの{kata}サ{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002864",
+  "ptr": [
+   "p2A06C"
+  ],
+  "jp": "{clear}{pause:0E}さる姫様が お歳を召されて{br}病に伏された折{narrow}、{c1C:23}{pause:0D}国中{wide}の珍なる薬を{br}集めるよう {c1C:3A}{pause:11}お触れが出された{wait}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0028B0",
+  "ptr": [
+   "p2A060"
+  ],
+  "jp": "{clear}{pause:11}だから君たちなら 大丈夫！{br}{c1C:13}{pause:10}{kata}イイ友{hira}だちになれるよ{narrow}、{c1C:21}{pause:10}{wide}きっと{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0028E4",
+  "ptr": [
+   "p2A054"
+  ],
+  "jp": "{clear}{c1C:05}{pause:11}恥ずかしがり屋で {c1C:0F}{pause:12}なかなか人前に{br}出てこないけど {c1C:21}{pause:0A}本当は{c1C:27}{pause:0D}寂しがり屋{narrow}、{br}{c1C:32}{pause:12}{wide}どこにでもいる {c1C:3A}{pause:0D}普通の女の子{kata}サ{wait}{end}",
+  "max": 92,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002944",
+  "ptr": [
+   "p2A048"
+  ],
+  "jp": "{clear}{pause:0D}この疎水の奥に{pause:7A} {c1C:0B}{pause:0E}人魚の娘がいるよ{br}{c1C:1A}{pause:11}そりゃあ{c1C:21}{pause:15}もう{pause:7A}{narrow}、{c1C:23}{pause:0F}{wide}この世の者{c1C:2A}{pause:12}とは{br}思えない{c1C:32}{pause:15}ほどの{pause:7A} {c1C:35}{pause:0D}見目麗しい{c1C:3E}{pause:09}お姿{kata}サ{wait}{end}",
+  "max": 106,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0029B0",
+  "ptr": [
+   "p2A03C"
+  ],
+  "jp": "{clear}{pause:50}ま{kata}ッ{narrow}、{c1C:06}{pause:0E}{hira}{wide}よくある{kata}オチ{hira}だよ{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0029CC",
+  "ptr": [
+   "p2A030"
+  ],
+  "jp": "{clear}{pause:11}でもね{narrow}、{c1C:0B}{pause:0F}後悔{wide}しなかったのは {c1C:1A}{pause:0D}火と風を{br}使って人が殺しあいを 始めるまでの{br}{c1C:3C}{pause:0D}たったの １年だけだったの{kata}サ{wait}{end}",
+  "max": 79,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002A1C",
+  "ptr": [
+   "p2A024"
+  ],
+  "jp": "{clear}{pause:15}ふ{kata}ッ{c1C:02}{pause:08}{sj}…{sj}…{sj}…{br}{c1C:0B}{pause:0D}{hira}ここまでは 美しい話だろ？{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002A44",
+  "ptr": [
+   "p2A018"
+  ],
+  "jp": "{clear}{pause:13}だからふたりの神は {c1C:0C}{pause:13}自分たちの{br}したことを {c1C:19}{pause:0D}後悔しなかった{sj}…{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002A78",
+  "ptr": [
+   "p2A00C"
+  ],
+  "jp": "{clear}{pause:0F}でも 寒さや飢えに苦しむ声の{br}替わりに {c1C:1B}{pause:0C}人の笑い声が{br}{c1C:26}{pause:14}この塔の中にも 聞こえてきたんだ！{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002ABC",
+  "ptr": [
+   "p2A000"
+  ],
+  "jp": "{clear}{pause:0D}火と風の使い方を{pause:7A} {c1C:0D}{pause:10}勝手な{c1C:11}{pause:0C}判断で{br}{c1C:17}{pause:10}地上に{c1C:1C}{pause:0F}伝えた罪で{pause:7A} {c1C:24}{pause:11}ふたりの{c1C:29}{pause:0E}神は{br}{c1C:2D}{pause:15}この{c1C:2F}{pause:0C}九重楼に{pause:7A} {c1C:37}{pause:12}閉じ込められた{wait}{end}",
+  "max": 110,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002B2C",
+  "ptr": [
+   "p29FF4"
+  ],
+  "jp": "{clear}{pause:0E}今日の話は {c1C:0B}{pause:10}火と風の使い方を{br}人間に授けてくれた {c1C:23}{pause:0C}ありがたーい{br}{c1C:2E}{pause:10}ふたりの神の 末路についてだ{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002B78",
+  "ptr": [
+   "p29FE8"
+  ],
+  "jp": "{clear}{pause:15}やあ！ {c1C:06}{pause:12}元気だった〆{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002B90",
+  "ptr": [
+   "p29FDC"
+  ],
+  "jp": "{clear}{pause:08}乞う{c1C:05}{pause:11}ご期待∥{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002BA4",
+  "ptr": [
+   "p29FD0"
+  ],
+  "jp": "{clear}{pause:09}おっと{narrow}、{c1C:0A}{pause:10}話{wide}が長くなり過ぎた！{br}{c1C:1C}{pause:10}じゃ{narrow}、{c1C:22}{pause:0D}{wide}この親切な神様のたどる{br}悲劇については {c1C:42}{pause:0D}また次の機会に！{wait}{end}",
+  "max": 82,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002BF8",
+  "ptr": [
+   "p29FC4"
+  ],
+  "jp": "{clear}{pause:0D}他の神々には 一切の相談なしで{narrow}、{br}{c1C:1A}{pause:0C}{wide}そっと内緒でね！{wait}{end}",
+  "max": 44,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002C28",
+  "ptr": [
+   "p29FB8"
+  ],
+  "jp": "{clear}{pause:11}寒さと飢えで 次々に人が死んでった{narrow}、{br}{c1C:19}{pause:10}{wide}だからふたりの神は 火の作り方と{br}{c1C:2E}{pause:10}風の御し方を 人間に教えたんだ{sj}…{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002C7C",
+  "ptr": [
+   "p29FAC"
+  ],
+  "jp": "{clear}{pause:0B}大昔のこと{kata}サ{narrow}、{c1C:11}{pause:10}{hira}{wide}ある雪の日に{br}ふたりの神が {c1C:22}{pause:0E}雲の上から{br}下の様子を 覗いていた{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002CC0",
+  "ptr": [
+   "p29FA0"
+  ],
+  "jp": "{clear}{pause:15}やあ！ {c1C:0B}{pause:0F}今日は人間の発展に{br}多大な貢献を してくださった{br}{c1C:2B}{pause:0D}偉大なる ２柱の神を紹介だ！{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002D08",
+  "ptr": [
+   "p29F94"
+  ],
+  "jp": "{clear}{c1C:02}{pause:0B}{kata}アハハハハハハ{sj}… {c1C:1A}{pause:0E}{hira}そうすりゃ{narrow}、{br}{c1C:26}{pause:0F}半狂乱{wide}になって {c1C:32}{pause:0D}君たちのお相手にも{br}ずーっ{c1C:46}{pause:0E}と 身が入るはずだ{pause:5A}！{wait}{end}",
+  "max": 84,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002D60",
+  "ptr": [
+   "p29F88"
+  ],
+  "jp": "{clear}{pause:0D}「あんたの{c1C:09}{pause:0E}子供は {c1C:0F}{pause:0B}元気だよ{narrow}、{br}{c1C:1F}{pause:15}{wide}　朱点が そう言ってた」{c1C:2F}{pause:15}ってね{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002D9C",
+  "ptr": [
+   "p29F7C"
+  ],
+  "jp": "{clear}{pause:0E}この宮のどこかで {c1C:0E}{pause:0C}天女に会って{br}{c1C:1B}{pause:10}万が一その時{narrow}、彼女{wide}のご機嫌が{br}いいようなら{narrow}、{c1C:39}{pause:0D}{wide}こう伝えてくれ{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002DEC",
+  "ptr": [
+   "p29F70"
+  ],
+  "jp": "{clear}{pause:11}子供なんて また作りゃあいいのに{br}{c1C:1D}{pause:11}{kata}イチイチ自分{hira}の命と 引き換えて{sj}…{br}{c1C:39}{pause:0D}みっともないよね{narrow}、{c1C:48}{pause:11}母親{wide}って{kata}ヤツ{hira}は！{wait}{end}",
+  "max": 84,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002E44",
+  "ptr": [
+   "p29F64"
+  ],
+  "jp": "{clear}{pause:08}実は{kata}サ{narrow}、{c1C:10}{pause:0C}今{hira}{wide}もその天女の怨念が{br}{c1C:25}{pause:11}この先の お宮のどっかに{br}{c1C:35}{pause:13}封じられてるそうなんだよ{sj}…{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002E8C",
+  "ptr": [
+   "p29F58"
+  ],
+  "jp": "{clear}{pause:10}わが子を 守るために{br}{c1C:0E}{pause:12}人間に なぶり殺しに{br}されちまっ{c1C:1F}{pause:12}たらしいんだ{sj}…{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002EC4",
+  "ptr": [
+   "p29F4C"
+  ],
+  "jp": "{clear}{pause:11}そうそう{narrow}、{c1C:0C}{pause:0C}{wide}この前の{br}{c1C:13}{pause:11}天界を追{kata}ン出{hira}された 天女の話の続き{narrow}、{br}{c1C:2C}{pause:10}{kata}{wide}コレ{hira}が{c1C:31}{pause:0D}聞くも涙{narrow}、{c1C:39}{pause:0C}語{wide}るも涙の物語！{wait}{end}",
+  "max": 94,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002F24",
+  "ptr": [
+   "p29F40"
+  ],
+  "jp": "{clear}{pause:0C}たかが色恋で一生{narrow}、棒{wide}に振るかね{kata}ェ{br}{c1C:27}{pause:08}女{hira}って{kata}サ{sj}…{br}{c1C:3D}{pause:12}{hira}しょうがないよ{sj}…{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002F60",
+  "ptr": [
+   "p29F34"
+  ],
+  "jp": "{clear}{pause:19}だけど それが{kata}バレ{hira}ちゃって{br}{c1C:11}{pause:11}天界に 戻れなくなっ{c1C:1E}{pause:15}たんだと{kata}サ{sj}…{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002F94",
+  "ptr": [
+   "p29F28"
+  ],
+  "jp": "{clear}{pause:0C}昔{sj}… {c1C:0A}{pause:15}天女のくせに {c1C:12}{pause:0F}地上の男に{br}恋した女がいた{sj}… {c1C:2A}{pause:14}よせばいいのに{br}そいつの 子供まで産んだんだ{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_002FE4",
+  "ptr": [
+   "p29F1C"
+  ],
+  "jp": "{clear}{pause:10}やあ！{br}{c1C:0C}{pause:13}今日は かわいそうな{c1C:17}{pause:13}天女の話を{br}仕入れてきたけど{narrow}、{c1C:27}{pause:15}聞{wide}くかい？{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003024",
+  "ptr": [
+   "p29F10"
+  ],
+  "jp": "{clear}{pause:15}あぁ{sj}… {c1C:0E}{pause:0B}楽しみだな{sj}…{br}{c1C:23}{pause:30}じゃ{narrow}、{c1C:2E}{pause:0F}約束{wide}したよ{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003050",
+  "ptr": [
+   "p29F04"
+  ],
+  "jp": "{clear}{pause:15}そう{narrow}、{c1C:0B}{pause:15}{wide}もちろん{sj}…{br}{c1C:11}{pause:12}君たちが 取り戻してくれた{br}{c1C:23}{pause:11}{kata}ボク自身{hira}の ２本の脚でだよ！{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003094",
+  "ptr": [
+   "p29EF8"
+  ],
+  "jp": "{clear}{pause:0D}小さな山や池があって{br}{c1C:11}{pause:12}散策には ちょうどいい庭なんだ{br}{c1C:25}{pause:12}{kata}ボク{hira}はその小路を 君たちと歩く{sj}…{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0030DC",
+  "ptr": [
+   "p29EEC"
+  ],
+  "jp": "{clear}{pause:11}もしも君たちが {c1C:0B}{pause:11}あの鬼から{br}{c1C:11}{pause:14}{kata}ボク{hira}の体を 解放してくれたら{narrow}、{br}{c1C:24}{pause:11}{wide}お礼に {kata}ステキ{hira}な所へ招待するよ{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00312C",
+  "ptr": [
+   "p29EE0"
+  ],
+  "jp": "{clear}{pause:10}あぁ{sj}…{br}{c1C:0E}{pause:0E}風や光が 自分の頬に当たる感じ{sj}…{br}{c1C:31}{pause:11}早く思い出したいよ{sj}…{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003168",
+  "ptr": [
+   "p29ED4"
+  ],
+  "jp": "{clear}{pause:0E}その時きっと {c1C:0C}{pause:10}{kata}ボク{hira}の呪いも解けて{br}{c1C:1E}{pause:17}景色が 透けて見えるような{br}{c1C:2A}{pause:15}こんな姿とも やっとおさらば！{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0031B4",
+  "ptr": [
+   "p29EC8"
+  ],
+  "jp": "{clear}{pause:10}前に会ったときより{br}{c1C:0C}{pause:13}君たちは また強くなった{narrow}、{br}{c1C:20}{pause:11}今度{wide}こそ あの鬼を倒せるよ！{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0031F4",
+  "ptr": [
+   "p29EBC"
+  ],
+  "jp": "{clear}{pause:13}もし呪いが解けたら{br}{c1C:0E}{pause:19}探してみようと 思うんだ{narrow}、{br}{c1C:1F}{pause:16}案外近{wide}くに いるかもしれないしね{sj}…{wait}{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003234",
+  "ptr": [
+   "p29EB0"
+  ],
+  "jp": "{clear}{pause:15}{kata}ボク{hira}には 姉さんがいたらしいんだ{sj}…{br}{c1C:18}{pause:12}子供のころに 生き別れたから{br}{c1C:2A}{pause:15}顔も覚えちゃ いないけどね{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00327C",
+  "ptr": [
+   "p29EA4"
+  ],
+  "jp": "{clear}{pause:13}不謹慎かも しれないけど{narrow}、{br}{c1C:14}{pause:13}{wide}ときどき 君たちのことが{br}{c1C:22}{pause:17}無性に うらやましくなる{sj}…{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0032BC",
+  "ptr": [
+   "p29E98"
+  ],
+  "jp": "{clear}{pause:15}{kata}ボク{hira}のほうは {c1C:08}{pause:11}この姿のまま{br}永久に 死ぬこともできず{narrow}、{br}{c1C:21}{pause:13}{wide}ずっと独りぼっち{sj}…{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0032F8",
+  "ptr": [
+   "p29E8C"
+  ],
+  "jp": "{clear}{pause:14}君たちが あの鬼に{br}かけられたのは {c1C:13}{pause:10}短命の呪い{narrow}、{br}{c1C:1E}{pause:0E}{wide}でも暖かい 家族がいる{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003334",
+  "ptr": [
+   "p29E80"
+  ],
+  "jp": "{clear}{pause:11}今の君たちなら {c1C:0B}{pause:18}きっと勝てる！{br}{c1C:18}{pause:15}それだけの苦労を してきたこと{narrow}、{br}{c1C:2D}{pause:18}{kata}{wide}ボク{hira}は知ってる{narrow}、{c1C:3B}{pause:12}信{wide}じてるからね！{wait}{end}",
+  "max": 82,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003388",
+  "ptr": [
+   "p29E74"
+  ],
+  "jp": "{clear}{pause:15}{kata}ボク{narrow}、{c1C:04}{pause:0F}{hira}{wide}こう見えて意外と強いんだよ{br}{c1C:18}{pause:10}{kata}アハハ{sj}… {c1C:20}{pause:12}{hira}いや{kata}ホント{narrow}、{br}{c1C:2B}{pause:0E}{wide}ホント{hira}だってば！ {c1C:3B}{pause:0B}{kata}アハハハハ{sj}…{wait}{end}",
+  "max": 85,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0033E0",
+  "ptr": [
+   "p29E68"
+  ],
+  "jp": "{clear}{pause:18}あ{kata}レレレ{sj}…〆 {c1C:0D}{pause:12}{hira}あの鬼を倒せば{narrow}、{br}{wide}もうこの戦も おしまいだっけ？{br}{c1C:31}{pause:15}う～ん{narrow}、{c1C:36}{pause:0B}{wide}そりゃ残念{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003428",
+  "ptr": [
+   "p29E5C"
+  ],
+  "jp": "{clear}{pause:18}たぶんだけど！ {c1C:0C}{pause:13}あいつを倒せば{br}{kata}ボク{hira}の体が この世に戻る！{br}{c1C:25}{pause:13}そうすれば 君たちと戦え{sj}…{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00346C",
+  "ptr": [
+   "p29E50"
+  ],
+  "jp": "{clear}{pause:10}{kata}ボク{hira}も 君たちと同じように{br}{c1C:13}{pause:12}あの鬼の呪いを 受けてるんだ{br}{c1C:2D}{pause:1C}たぶん{sj}…{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0034A4",
+  "ptr": [
+   "p29E44"
+  ],
+  "jp": "{clear}{pause:10}今日は{c1C:05}{pause:13}ちょいと {kata}マジ{hira}な話なんだ{br}{c1C:17}{pause:11}君たちの{c1C:1C}{pause:15}重荷になると 思って{br}{c1C:27}{pause:13}今まで 隠してたけど{pause:5A}{sj}…{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0034F4",
+  "ptr": [
+   "p29E38"
+  ],
+  "jp": "{clear}{pause:13}来るといいんだけどね{sj}…{br}{c1C:1C}{pause:11}あ～あ{narrow}、{c1C:2C}{pause:0F}{wide}やっぱ無理か{kata}ナ{sj}…{br}{c1C:47}{pause:1C}ン{hira}じゃ{narrow}、{c1C:52}{pause:15}{wide}また{sj}…{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003538",
+  "ptr": [
+   "p29E2C"
+  ],
+  "jp": "{clear}{pause:0E}でも{c1C:04}{pause:1A}あのさ{sj}… {c1C:10}{pause:15}いつかきっと{sj}…{narrow}、{br}{c1C:23}{pause:15}{wide}いつか{c1C:28}{pause:12}きっと 体を取り戻して{br}{c1C:3E}{pause:12}君たちと戦える日が 来ると{sj}…{sj}…{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00358C",
+  "ptr": [
+   "p29E20"
+  ],
+  "jp": "{clear}{pause:0F}男のくせに 役立たず野郎で{br}{c1C:16}{pause:1C}{kata}ホント {hira}ごめん！{wait}{end}",
+  "max": 37,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0035B4",
+  "ptr": [
+   "p29E14"
+  ],
+  "jp": "{clear}{pause:15}見てのとおり {c1C:0E}{pause:10}今の{kata}ボク{hira}には{br}{c1C:17}{pause:13}実体がないんだよ{sj}… {c1C:2D}{pause:10}だから{c1C:39}{pause:12}君たちと{br}一緒に戦うことが できない{sj}…{wait}{end}",
+  "max": 78,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003604",
+  "ptr": [
+   "p29E08"
+  ],
+  "jp": "{clear}{pause:15}つかいっぱしりの {kata}ボク{hira}なんかに{br}{c1C:12}{pause:18}たぶん {kata}ゼンゼン期待{hira}してないとは{br}思うけど{sj}… {c1C:2C}{pause:39}ま{kata}ッ{narrow}、一応{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00364C",
+  "ptr": [
+   "p29DFC"
+  ],
+  "jp": "{clear}{pause:15}こ{narrow}、{c1C:04}{pause:35}{wide}ん{narrow}、{c1C:08}{pause:15}{wide}ち{narrow}、{c1C:0D}{pause:35}{wide}わ！{br}{c1C:19}{pause:1A}あのさ{sj}…{narrow}、{c1C:22}{pause:0E}今{wide}さらだけど{br}{c1C:2F}{pause:14}ちょっと言い訳しとこうと 思って{kata}サ{wait}{end}",
+  "max": 80,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0036A0",
+  "ptr": [
+   "p29DF0"
+  ],
+  "jp": "{clear}{pause:15}あ{kata}ッ{narrow}、{c1C:05}{pause:0C}{hira}{wide}ごめん{br}{c1C:14}{pause:13}そういうつもりじゃ なかったんだ{sj}…{br}{c1C:32}{pause:30}じゃ{narrow}、{c1C:35}{pause:10}{wide}またね{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0036DC",
+  "ptr": [
+   "p29DE4"
+  ],
+  "jp": "{clear}{pause:12}鬼退治のほうは {c1C:09}{pause:0E}どう？{br}{c1C:11}{pause:13}ま{kata}ッ{narrow}、気長{hira}{wide}にいこうよ！{br}{c1C:20}{pause:10}人生は 長い{sj}…{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00371C",
+  "ptr": [
+   "p29DD8"
+  ],
+  "jp": "{clear}{pause:30}よ{kata}ッ{narrow}、{c1C:06}{pause:1A}久{hira}{wide}しぶり！{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003734",
+  "ptr": [
+   "p29DCC"
+  ],
+  "jp": "{clear}{pause:30}ま{kata}ッ{narrow}、{c1C:07}{pause:10}何度{hira}{wide}も 戦勝点が稼げるから{br}{c1C:1A}{pause:13}こっちが 強くなれば{br}{c1C:27}{pause:0E}いいお客さん{c1C:31}{pause:11}ってわけ{kata}サ{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003780",
+  "ptr": [
+   "p29DC0"
+  ],
+  "jp": "{clear}{pause:12}そいつらは {c1C:08}{pause:0D}倒しても倒しても{br}{c1C:1A}{pause:0E}年明けには復活する{narrow}、{c1C:31}{pause:10}{wide}なにせ連中は{br}この世の者じゃ ないからね{wait}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0037CC",
+  "ptr": [
+   "p29DB4"
+  ],
+  "jp": "{clear}{pause:17}ここからが 大事だ！{br}{c1C:0D}{pause:12}耳の穴かっぽじって よーく{c1C:1C}{pause:0E}聞きなよ{wait}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0037FC",
+  "ptr": [
+   "p29DA8"
+  ],
+  "jp": "{clear}{pause:15}ここにもいるけど{narrow}、{c1C:0C}{pause:0F}洞窟{wide}や迷宮の{br}深くまで潜れば{narrow}、{br}{c1C:21}{pause:0D}必{wide}ず大将の 鬼がいる{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00383C",
+  "ptr": [
+   "p29D9C"
+  ],
+  "jp": "{clear}{pause:1C}やあ！ {c1C:09}{pause:13}鬼退治ご苦労さん！{br}{c1C:19}{pause:10}さて{narrow}、{c1C:1D}{pause:18}{wide}これから言うことは{br}{c1C:27}{pause:13}できれば 忘れないでくれ{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003884",
+  "ptr": [
+   "p29D90"
+  ],
+  "jp": "{clear}{pause:0C}それが{c1C:05}{pause:08}己を{c1C:0B}{pause:08}守る術{pause:5A}{narrow}、{br}{c1C:18}{pause:10}{wide}さぼれば 犬死にするだけ{kata}サ{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0038B8",
+  "ptr": [
+   "p29D84"
+  ],
+  "jp": "{clear}{pause:12}後は何もしなくていい{narrow}、{c1C:14}{pause:12}{wide}ある程度の{br}技力に達した者なら {c1C:28}{pause:10}盗んででも{br}巻物を読んで {c1C:39}{pause:0E}勝手に覚えるもの{kata}サ{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00390C",
+  "ptr": [
+   "p29D78"
+  ],
+  "jp": "{clear}{pause:12}{sj}…と言っても{c1C:07}{pause:09}簡単！{br}{c1C:15}{pause:11}うちへ 持ち帰るだけだもんな{narrow}、{br}{c1C:2E}{pause:0C}{wide}それに{c1C:35}{pause:0C}１種１本あれば {c1C:44}{pause:0F}用は足りる{wait}{end}",
+  "max": 78,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00395C",
+  "ptr": [
+   "p29D6C"
+  ],
+  "jp": "{clear}{pause:0A}さーて{narrow}、{c1C:0C}{pause:0D}{wide}その戦利品の中に{br}{c1C:1C}{pause:12}たまに巻物が 混ざってるだろ？{br}{c1C:32}{pause:15}こいつの使い方を 教えよう{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0039A4",
+  "ptr": [
+   "p29D60"
+  ],
+  "jp": "{clear}{pause:12}遠慮なんか いらない{kata}ゼ！{br}{c1C:12}{pause:0F}{hira}なにせ元はと言やあ{narrow}、{wide}そのお宝は{br}{c1C:29}{pause:13}鬼が人から 奪っていったんだ{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0039E8",
+  "ptr": [
+   "p29D54"
+  ],
+  "jp": "{clear}{pause:0E}鬼を倒すと {c1C:0A}{pause:12}戦利品や金が{br}手に入ることは もう知ってるよね？{br}{c1C:2A}{pause:1F}どんどん ちょうだいしてるかい？{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003A30",
+  "ptr": [
+   "p29D48"
+  ],
+  "jp": "{clear}{pause:12}当然 敵も{kata}バカ{hira}じゃないから{br}{c1C:11}{pause:19}いざとなれば それをねらってくる{narrow}、{br}{c1C:22}{pause:0D}十分注意{wide}してくれよ{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003A74",
+  "ptr": [
+   "p29D3C"
+  ],
+  "jp": "{clear}{pause:15}それと一応 {kata}クギ{hira}を刺しておくけど{narrow}、{br}{c1C:18}{pause:10}{wide}こっちも隊長が やられりゃ{br}{c1C:2C}{pause:0F}他がいくら元気でも {c1C:3C}{pause:08}一巻の{c1C:45}{pause:0E}終わり！{wait}{end}",
+  "max": 84,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003ACC",
+  "ptr": [
+   "p29D30"
+  ],
+  "jp": "{clear}{pause:11}とりあえずはそれで こっちの勝ち！{br}{c1C:19}{pause:0C}ただし{c1C:21}{pause:0C}戦勝点は その分下がる{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003B00",
+  "ptr": [
+   "p29D24"
+  ],
+  "jp": "{clear}{pause:15}そんなときは さっさと逃げるのも{br}いいけど{narrow}、{c1C:18}{pause:0F}敵{wide}の部隊の親分を{br}探して {c1C:2A}{pause:0C}集中攻撃で倒すのも手だよ{wait}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003B4C",
+  "ptr": [
+   "p29D18"
+  ],
+  "jp": "{clear}{pause:11}戦闘中に やばいと感じたら{br}{c1C:11}{pause:1A}君たちは どうしてる？{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003B74",
+  "ptr": [
+   "p29D0C"
+  ],
+  "jp": "{clear}{pause:15}やあ！{br}{c1C:0A}{pause:0D}今日は第２回{narrow}、{br}{c1C:19}{pause:10}黄川人{wide}くんの 戦闘初級講座だ！{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003BAC",
+  "ptr": [
+   "p29D00"
+  ],
+  "jp": "{clear}{pause:10}“退却”や“休養”も {c1C:0F}{pause:0D}立派な作戦だ！{br}{c1C:28}{pause:10}いやいや全く{narrow}、{c1C:32}{pause:10}{wide}お互い歳だけは{br}取りたくないもんだね{sj}…{wait}{end}",
+  "max": 78,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003BFC",
+  "ptr": [
+   "p29CF4"
+  ],
+  "jp": "{clear}{pause:10}疲れを残したまま 体に{kata}ムチ打{hira}って{br}出陣しても {c1C:1E}{pause:15}ろくなことはない{narrow}、{br}{c1C:2D}{pause:10}{wide}いつもの力が出ないんだ{kata}ナ{narrow}、{hira}{wide}これが{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003C4C",
+  "ptr": [
+   "p29CE8"
+  ],
+  "jp": "{clear}{pause:0F}若いうちは ちょっと休めば元に戻る{narrow}、{br}{c1C:1C}{pause:0B}{wide}だけど歳を取るとね{kata}ェ{narrow}、{c1C:35}{pause:0B}若{hira}{wide}いときの{br}２倍も３倍も {c1C:4B}{pause:0C}回復に時間がかかる{wait}{end}",
+  "max": 87,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003CA4",
+  "ptr": [
+   "p29CDC"
+  ],
+  "jp": "{clear}{pause:0F}冒険に出て洞窟を 歩いたり{br}{c1C:13}{pause:0F}敵と戦うたびに {c1C:21}{pause:0C}身体は疲労し{br}{c1C:2D}{pause:11}少しずつ健康度は 落ちている{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003CF4",
+  "ptr": [
+   "p29CD0"
+  ],
+  "jp": "{clear}{pause:18}{sj}…というわけで {c1C:08}{pause:0E}今回のお題は{br}{c1C:15}{pause:10}「健康度と {c1C:1E}{pause:0F}体力の関係について」{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003D30",
+  "ptr": [
+   "p29CC4"
+  ],
+  "jp": "{clear}{pause:0C}やあ！{br}{c1C:0E}{pause:0F}そろそろ 連戦の疲れが{br}{c1C:1D}{pause:16}溜まってる頃じゃ ないかな？{wait}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003D60",
+  "ptr": [
+   "p29CB8"
+  ],
+  "jp": "{clear}{pause:11}{kata}アハハハ{sj}…{br}{c1C:09}{pause:12}「忘{hira}れてました」{c1C:14}{pause:1C}じゃ{narrow}、済{wide}まないよ{wait}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003D8C",
+  "ptr": [
+   "p29CAC"
+  ],
+  "jp": "{clear}{pause:0C}それと{c1C:08}{pause:11}仲間の健康度にも {c1C:14}{pause:12}気を配れよ{narrow}、{br}{c1C:21}{pause:0E}疲{wide}れって{kata}ヤツ{hira}は {c1C:31}{pause:0E}月が変わると{br}{kata}ドッ{c1C:3E}{pause:15}{hira}と 出るもんだからね{wait}{end}",
+  "max": 87,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003DE4",
+  "ptr": [
+   "p29CA0"
+  ],
+  "jp": "{clear}{pause:0D}来月の予定に {c1C:0F}{pause:0A}交神の儀や{br}{c1C:1D}{pause:0B}大江山討伐隊の{c1C:2A}{pause:10}選考会が なかったか{narrow}、{br}{c1C:3B}{pause:11}{wide}よーく 思い出してくれ{kata}ッ{wait}{end}",
+  "max": 85,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003E3C",
+  "ptr": [
+   "p29C94"
+  ],
+  "jp": "{clear}{pause:12}とくに 注意が必要なのは{br}{c1C:10}{pause:11}冒険の途中で １{kata}ヶ月{hira}たったときだ{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003E70",
+  "ptr": [
+   "p29C88"
+  ],
+  "jp": "{clear}{pause:16}もう知ってるかもしれないが{narrow}、{br}{c1C:11}{pause:12}{wide}どこへ行っても 何をしても{br}{c1C:22}{pause:12}とにかく ひと月が過ぎる{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003EB0",
+  "ptr": [
+   "p29C7C"
+  ],
+  "jp": "{clear}{pause:15}ところで {c1C:07}{pause:11}今日は時間の経過について{br}{c1C:18}{pause:11}軽く説明しておくよ{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003EE4",
+  "ptr": [
+   "p29C70"
+  ],
+  "jp": "{clear}{pause:10}やあ！ {c1C:09}{pause:10}今月はここの探索かい？{br}{c1C:1B}{pause:0F}さすが 目の付け所がいいね{pause:5A}！{wait}{end}",
+  "max": 51,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003F18",
+  "ptr": [
+   "p29C64"
+  ],
+  "jp": "{clear}{pause:30}ま{kata}ッ{narrow}、{c1C:05}{pause:0D}逆{hira}{wide}に言えば{br}{c1C:10}{pause:12}{kata}タダ{hira}で協力してくれるほど{br}{c1C:1F}{pause:11}あっちの世界も 甘かないわけだね{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003F5C",
+  "ptr": [
+   "p29C58"
+  ],
+  "jp": "{clear}{pause:09}奉納点は{narrow}、{c1C:0E}{pause:10}言{wide}わば{c1C:12}{pause:0B}神様の偉さ{pause:5A}！{br}{c1C:23}{pause:0E}これが大きい神ほど {c1C:33}{pause:0F}素質の高い{br}子供を 授けてくださる{c1C:4B}{pause:0F}って寸法{kata}サ{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_003FBC",
+  "ptr": [
+   "p29C4C"
+  ],
+  "jp": "{clear}{pause:10}それとこの戦勝点は {c1C:10}{pause:0D}交神の儀で{br}神に差し出す{c1C:21}{pause:0D}“奉納点”にも{br}{c1C:2D}{pause:12}同じだけ 同時に加えられる{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00400C",
+  "ptr": [
+   "p29C40"
+  ],
+  "jp": "{clear}{pause:11}要するに {c1C:07}{pause:12}どんなへ{kata}ボ{hira}でも{br}{c1C:11}{pause:10}経験を積めば それなりに{br}{c1C:21}{pause:11}格好はついてくる{narrow}、{c1C:2E}{pause:15}{wide}ってこと{kata}サ{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004054",
+  "ptr": [
+   "p29C34"
+  ],
+  "jp": "{clear}{pause:10}この点数が ある程度貯まると{br}{c1C:14}{pause:13}そいつの戦力は 自然と上がってくる{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004088",
+  "ptr": [
+   "p29C28"
+  ],
+  "jp": "{clear}{pause:10}鬼を倒すと 戦利品やお金の他に{br}{c1C:14}{pause:10}手に入るのが{c1C:1E}{pause:0D}“戦勝点”{narrow}、{c1C:2C}{pause:0F}仲間{wide}の数で{br}頭割りして {c1C:3C}{pause:11}個人の経験になる{wait}{end}",
+  "max": 92,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0040E8",
+  "ptr": [
+   "p29C1C"
+  ],
+  "jp": "{clear}{pause:15}やあ！{br}{c1C:0D}{pause:10}今日は{c1C:11}{pause:11}黄川人くんの 戦闘初級講座{narrow}、{br}{c1C:28}{pause:0D}{wide}「よくわかる戦勝点と{c1C:39}{pause:10}奉納点」だ！{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004138",
+  "ptr": [
+   "p29C10"
+  ],
+  "jp": "{clear}{pause:35}{kata}ン{hira}じゃ{narrow}、{c1C:05}{pause:1D}{wide}そういうことで{br}{c1C:0F}{pause:12}また近いうち！{wait}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004160",
+  "ptr": [
+   "p29C04"
+  ],
+  "jp": "{clear}{pause:30}ま{kata}ッ{narrow}、{c1C:07}{pause:13}一所懸命、{hira}{wide}いろんな情報を{br}集めてきて {c1C:1D}{pause:18}ちょっとくらいは{br}役に立つよう {c1C:2A}{pause:15}頑張るから{kata}サ！{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0041B0",
+  "ptr": [
+   "p29BF8"
+  ],
+  "jp": "{clear}{pause:15}{kata}ヘヘ{sj}… {c1C:08}{pause:0C}早{hira}い話が{c1C:0F}{pause:17}ただの{br}つかいっぱしり！ {c1C:1D}{pause:1C}{sj}…って{kata}ヤツ{hira}かも？{br}{c1C:2A}{pause:10}{kata}アハハハ{sj}… {c1C:33}{pause:1C}{hira}ひとつよろしく！{wait}{end}",
+  "max": 79,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004200",
+  "ptr": [
+   "p29BEC"
+  ],
+  "jp": "{clear}{pause:11}君たち一族を 助けるように{br}{c1C:11}{pause:15}神様から 言われてね{br}{c1C:1F}{pause:0E}で{narrow}、{c1C:24}{pause:19}{kata}{wide}ボク{hira}は やって来たってわけ{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004248",
+  "ptr": [
+   "p29BE0"
+  ],
+  "jp": "{clear}{pause:15}こんちわ{narrow}、{br}{c1C:0A}{pause:32}{wide}は{narrow}、{wide}じ{narrow}、{wide}め{narrow}、{wide}ま{narrow}、{wide}し{narrow}、{wide}て{kata}ッ{c1C:13}{pause:15}{hira}と！{br}{c1C:1A}{pause:11}{kata}ボク{hira}の名は{c1C:22}{pause:31}“黄川人”{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004294",
+  "ptr": [
+   "p2A84C"
+  ],
+  "jp": "{clear}{c1C:01}{pause:0B}燃え尽きよ！{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0042A4",
+  "ptr": [
+   "p2A840"
+  ],
+  "jp": "{clear}{pause:12}でもあんなとこ{narrow}、{c1C:0C}{pause:0E}{wide}また火{kata}ィ{hira}つけて{br}{c1C:18}{pause:0F}今度は残らず 灰にしてやるつもり{kata}サ{br}{c1C:33}{pause:0A}アハハハハ{sj}…{c1C:50}{pause:15}ニャアア～{pause:9A}∥∥{wait}{end}",
+  "max": 82,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0042F8",
+  "ptr": [
+   "p2A834"
+  ],
+  "jp": "{clear}{pause:0D}あぁ{narrow}、{kata}{wide}ヤ{hira}だ{kata}ヤ{hira}だ！{br}{c1C:10}{pause:11}あんたたちのせいで{br}{c1C:1C}{pause:0D}退屈な天界に 逆戻り{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004330",
+  "ptr": [
+   "p2A828"
+  ],
+  "jp": "{clear}{pause:13}どうせあたしゃ　死なないんだ{br}{c1C:13}{pause:15}{kata}ア{c1C:16}{pause:0D}ハハハハ{sj}…{wait}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004358",
+  "ptr": [
+   "p2A81C"
+  ],
+  "jp": "{clear}{pause:70}{pause:07}{kata}ウフフフフ{sj}…{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004368",
+  "ptr": [
+   "p2A810"
+  ],
+  "jp": "{clear}{pause:70}{pause:0C}{kata}ニャー{pause:5A}！{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004378",
+  "ptr": [
+   "p2A804"
+  ],
+  "jp": "{clear}{pause:10}あたしを 甘く見てると{br}{c1C:10}{pause:0C}やけどするよ！{wait}{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004398",
+  "ptr": [
+   "p2A7F8"
+  ],
+  "jp": "{clear}{pause:11}あたしが {c1C:06}{pause:11}つけてあげようか{narrow}、{br}{c1C:15}{pause:0F}身{wide}を焦がす {c1C:1D}{pause:0C}大輪の{c1C:23}{pause:09}恋の炎を{kata}サ{pause:5A}！{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0043D8",
+  "ptr": [
+   "p2A7EC"
+  ],
+  "jp": "{clear}{pause:0E}さあ{narrow}、{wide}おいで！{br}{c1C:0E}{pause:0F}あたしが火遊びの{pause:7A} {c1C:19}{pause:0F}相手をしてやるよ{wait}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004408",
+  "ptr": [
+   "p2A7E0"
+  ],
+  "jp": "{clear}{pause:0A}さあ{narrow}、{c1C:08}{pause:12}{wide}どっからでもかかってきな！{br}{c1C:1B}{pause:10}骨まで 焼き尽くしてやるよ{wait}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004438",
+  "ptr": [
+   "p2A7D4"
+  ],
+  "jp": "{clear}{pause:11}あたしの撒いた 火種はね{kata}ェ{narrow}、{br}{c1C:14}{pause:0E}地上{hira}{wide}から天界に 燃え広がる{kata}サ{br}{c1C:2F}{pause:0F}{hira}み～んなみ～んな{narrow}、{c1C:3B}{pause:10}焼{wide}けちまえ{kata}ッ{pause:7A}∥{wait}{end}",
+  "max": 84,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004490",
+  "ptr": [
+   "p2A7C8"
+  ],
+  "jp": "{clear}{pause:12}だから 朱点の{kata}アバズレ母{hira}ちゃんを{br}{c1C:12}{pause:15}焚きつけて {c1C:1C}{pause:10}あいつの計画を{br}{c1C:26}{pause:11}お釈迦にしてやった∥{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0044D8",
+  "ptr": [
+   "p2A7BC"
+  ],
+  "jp": "{clear}{pause:15}あたしゃ{pause:7A} {c1C:04}{pause:11}あの手の{kata}カマトト女{hira}は{br}{c1C:12}{pause:10}首を絞めたくなるんだよ{pause:7A}∥{br}{c1C:2A}{pause:0D}みんなあの姿に{pause:7A} {c1C:35}{pause:12}だまされてんの{kata}サ{wait}{end}",
+  "max": 80,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00452C",
+  "ptr": [
+   "p2A7B0"
+  ],
+  "jp": "{clear}{pause:10}天界に知らない顔が 現れたと{br}思ったら{narrow}、{c1C:1A}{pause:12}{wide}あっという間に{c1C:23}{pause:0D}力をつけて{br}{c1C:2E}{pause:10}今じゃ {c1C:33}{pause:10}女王さま気取り{sj}…{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004580",
+  "ptr": [
+   "p2A7A4"
+  ],
+  "jp": "{clear}{pause:11}あたしを{c1C:05}{pause:10}下界に{pause:7A} {c1C:0A}{pause:15}落としたのは{br}{c1C:16}{pause:7A}“{pause:0A}太照天{pause:7A} {c1C:1C}{pause:0E}昼子{pause:7A}”{c1C:20}{pause:0C}って性悪女{kata}サ{wait}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0045CC",
+  "ptr": [
+   "p2A798"
+  ],
+  "jp": "{clear}{pause:11}この世で {c1C:06}{pause:11}たたりまくってやるほうが{br}{c1C:16}{pause:0D}ずっと楽しいし{br}{c1C:28}{pause:10}あたしの性分に 合ってるよ！{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00460C",
+  "ptr": [
+   "p2A78C"
+  ],
+  "jp": "{clear}{pause:11}この先何度も あんな痛い目に{br}遭うくらいなら{narrow}、{c1C:1F}{pause:12}{wide}おもしろくもない{br}天界なんか {c1C:2E}{pause:11}戻れなくたっていい{kata}サ{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004658",
+  "ptr": [
+   "p2A780"
+  ],
+  "jp": "{clear}{pause:15}あたしゃ{pause:7A} {c1C:04}{pause:15}もう{c1C:07}{pause:0E}御免だね{pause:7A}！{wait}{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004678",
+  "ptr": [
+   "p2A774"
+  ],
+  "jp": "{clear}{pause:0E}２回目は {c1C:06}{pause:0C}魚屋に捕まって{br}{c1C:15}{pause:0E}油をかけられ {c1C:21}{pause:13}火だるまにされたっけ{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0046B0",
+  "ptr": [
+   "p2A768"
+  ],
+  "jp": "{clear}{pause:0C}１回目は {c1C:07}{pause:0F}子供に川へ投げ込まれ{br}{c1C:1A}{pause:11}石つぶての的にされて 死んだんだ{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0046E8",
+  "ptr": [
+   "p2A888"
+  ],
+  "jp": "{clear}{pause:70}{pause:08}だれか{c1C:0C}{pause:08}俺を{c1C:12}{pause:0B}止めてくれい{sj}…{wait}{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004708",
+  "ptr": [
+   "p2A87C"
+  ],
+  "jp": "{clear}{pause:70}{pause:05}うおおおおお∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004718",
+  "ptr": [
+   "p2A870"
+  ],
+  "jp": "{clear}{c1C:05}{pause:09}{kata}ククク{sj}… {c1C:18}{pause:07}家族{hira}の{c1C:22}{pause:03}絆か{sj}…{br}{c1C:37}{pause:06}{kata}アハハハハハ{sj}… {c1C:53}{pause:07}{hira}それが主らの力か{sj}… {br}{c1C:72}{pause:07}悪くない{narrow}、{c1C:87}{pause:07}悪{wide}くないなあ！{wait}{end}",
+  "max": 90,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004774",
+  "ptr": [
+   "p2A864"
+  ],
+  "jp": "{clear}{pause:0C}そんな{kata}モン{hira}で こられちゃ{br}{c1C:1B}{pause:0D}俺なんかが 勝てる{c1C:29}{pause:09}道理がないな{wait}{end}",
+  "max": 46,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0047A4",
+  "ptr": [
+   "p2A858"
+  ],
+  "jp": "{clear}{pause:08}{kata}ククク{sj}… {c1C:10}{pause:05}強{hira}いな{narrow}、{br}{c1C:27}{pause:0C}{wide}これが{c1C:2D}{pause:08}家族の 絆{c1C:3A}{pause:0D}って{kata}ヤツ{hira}なのか？{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0047E0",
+  "ptr": [
+   "p2A954"
+  ],
+  "jp": "{clear}{pause:0C}黄川人{sj}…{br}{c1C:12}{pause:11}母ちゃんを {c1C:19}{pause:0F}許しとくれ{sj}…{wait}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004808",
+  "ptr": [
+   "p2A948"
+  ],
+  "jp": "{clear}{pause:07}誰か{c1C:0C}{pause:0E}あたしを {c1C:13}{pause:08}成仏{c1C:18}{pause:10}させとくれよ{kata}ォ{pause:5A}！{wait}{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004830",
+  "ptr": [
+   "p2A93C"
+  ],
+  "jp": "{clear}{pause:07}{kata}コー{pause:7A}ン！ {c1C:09}{pause:06}コーー{pause:7A}ン！{br}{c1C:1B}{pause:08}オホホホ{sj}…{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004854",
+  "ptr": [
+   "p2A930"
+  ],
+  "jp": "{clear}{pause:07}{kata}コー{pause:7A}ン！ {c1C:09}{pause:04}コーー{pause:7A}ン！{br}{c1C:1F}{pause:0A}オー{c1C:25}{pause:0A}ホホ{pause:7A}{sj}…{narrow}、{c1C:33}{pause:08}{wide}オー{c1C:38}{pause:0A}ホホホホホホ{sj}…{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004894",
+  "ptr": [
+   "p2A90C"
+  ],
+  "jp": "{clear}{pause:07}{kata}コー{pause:7A}ン！ {c1C:09}{pause:05}コーー{pause:7A}ン！{br}{c1C:1F}{pause:11}{hira}どうして{pause:7A} {c1C:23}{pause:10}あたしだけよ{pause:7A}〆{br}{c1C:34}{pause:10}みんな{pause:7A} {c1C:38}{pause:10}不幸に{c1C:3C}{pause:18}なればいいんだよ{kata}ォ{pause:7A}∥{wait}{end}",
+  "max": 88,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0048F0",
+  "ptr": [
+   "p2A900"
+  ],
+  "jp": "{clear}{pause:17}あたしのことだって {c1C:09}{pause:10}少しは{br}{c1C:0E}{pause:1B}かまってくれると {c1C:16}{pause:12}思ってた{kata}ン{hira}だ{pause:5A}！{br}{c1C:26}{pause:10}なのにひとつも {c1C:2F}{pause:15}だめ{kata}ッ{pause:5A}！{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004940",
+  "ptr": [
+   "p2A8F4"
+  ],
+  "jp": "{clear}{pause:10}お金さえあれば {c1C:0C}{pause:0E}すべてが元通り{br}{c1C:1C}{pause:15}うまくいくと {c1C:22}{pause:11}思ってた{wait}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004970",
+  "ptr": [
+   "p2A8E8"
+  ],
+  "jp": "{clear}{pause:11}子供さえできれば {c1C:12}{pause:10}亭主も{br}{c1C:16}{pause:15}家に戻ってくると {c1C:20}{pause:11}思ってたよ{pause:5A}{sj}…{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0049A8",
+  "ptr": [
+   "p2A8DC",
+   "p2A924"
+  ],
+  "jp": "{clear}{pause:07}{kata}コー{pause:7A}ン！ {c1C:09}{pause:04}コーー{pause:7A}ン！{br}{c1C:21}{pause:10}{hira}なんで{pause:7A} {c1C:26}{pause:15}あたしだけ{br}{c1C:2B}{pause:10}いつも{c1C:2F}{pause:10}こうなんだよ{kata}ォ{pause:7A}∥{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0049F0",
+  "ptr": [
+   "p2A8D0"
+  ],
+  "jp": "{clear}{pause:0A}人様と{c1C:06}{pause:10}同じに{br}{c1C:0A}{pause:1C}泣いたり{pause:7A} {c1C:0E}{pause:12}笑ったりしてさ{pause:7A}{sj}…{br}{c1C:1E}{pause:10}普通で{c1C:22}{pause:10}よかったのに{pause:7A}{sj}…{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004A38",
+  "ptr": [
+   "p2A8C4"
+  ],
+  "jp": "{clear}{pause:0F}亭主がいて{pause:5A}{narrow}、{c1C:0D}{pause:0D}子供{wide}がいて{pause:5A}{narrow}、{br}{c1C:1F}{pause:10}{wide}あたしがいて{sj}…{br}{c1C:30}{pause:10}みんなで ご飯食べて{sj}…{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004A7C",
+  "ptr": [
+   "p2A8B8",
+   "p2A918"
+  ],
+  "jp": "{clear}{pause:08}{kata}コー{pause:7A}ン！ {c1C:08}{pause:04}コーー{pause:7A}ン！{br}{c1C:23}{pause:09}弱虫{hira}の{c1C:2A}{pause:15}あたしが {c1C:2F}{pause:15}{kata}イッチ番{c1C:34}{pause:11}嫌{hira}いだあ{pause:5A}！{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004AC0",
+  "ptr": [
+   "p2A8AC"
+  ],
+  "jp": "{clear}{pause:10}亭主が{c1C:05}{pause:10}嫌いだ{pause:5A}！ {c1C:10}{pause:0E}あの女が{c1C:16}{pause:10}嫌いだ{pause:5A}！{br}{c1C:20}{pause:11}世{kata}ン中{hira}が{c1C:26}{pause:10}嫌いだ{pause:5A}！ {c1C:2E}{pause:0C}人間が{c1C:34}{pause:0C}嫌いだ{pause:5A}！{wait}{end}",
+  "max": 86,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004B18",
+  "ptr": [
+   "p2A8A0"
+  ],
+  "jp": "{clear}{pause:12}目立たぬように {c1C:0D}{pause:10}恨まれぬように{br}{c1C:1F}{pause:15}あたしなりに {c1C:27}{pause:11}一所懸命{c1C:2C}{pause:15}やってきたよ{pause:5A}{narrow}、{br}{c1C:40}{pause:0C}{wide}なのに{sj}… {c1C:4D}{pause:15}やんなっちゃうよ{pause:5A}！{wait}{end}",
+  "max": 91,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004B74",
+  "ptr": [
+   "p2A894"
+  ],
+  "jp": "{clear}{pause:15}どうして {c1C:04}{pause:11}あたしの{c1C:09}{pause:0E}人生って{br}{c1C:0F}{pause:15}いつも {c1C:13}{pause:19}こうなんだろ{pause:5A}？{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004BA8",
+  "ptr": [
+   "p2AAD4"
+  ],
+  "jp": "{clear}{pause:0A}ふ{kata}ォ{c1C:06}{pause:15}{hira}ふ{kata}ォ{c1C:08}{pause:15}{hira}ふ{kata}ォ{c1C:0B}{pause:15}{hira}ふ{kata}ォ～{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004BCC",
+  "ptr": [
+   "p2AAC8"
+  ],
+  "jp": "{clear}{pause:04}こ{c1C:05}{pause:15}りゃ{c1C:07}{pause:10}参った{pause:5A}！　{c1C:13}{pause:0A}降参{pause:5A}！　{c1C:18}{pause:0A}降参{pause:5A}！{wait}{end}",
+  "max": 46,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004BFC",
+  "ptr": [
+   "p2AABC"
+  ],
+  "jp": "{clear}{c1C:01}{pause:0A}ほ{kata}ォ{pause:5A}{narrow}、{c1C:0C}{pause:0E}{hira}{wide}なかなか{c1C:13}{pause:0F}筋がいいぞ{wait}{end}",
+  "max": 33,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004C20",
+  "ptr": [
+   "p2AAB0"
+  ],
+  "jp": "{clear}{pause:09}{kata}ガハハハハハハ{sj}…{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004C30",
+  "ptr": [
+   "p2AAA4"
+  ],
+  "jp": "{clear}{pause:11}寝る前には {c1C:07}{pause:0C}歯{kata}ァ磨{hira}け{pause:5A}！{br}{c1C:16}{pause:1C}ほ{kata}ン{hira}じゃ{pause:5A}{narrow}、{c1C:1E}{pause:0E}達者{wide}でな{pause:5A}！{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004C6C",
+  "ptr": [
+   "p2AA98"
+  ],
+  "jp": "{clear}{pause:0A}それと{pause:5A}{sj}…{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004C78",
+  "ptr": [
+   "p2AA8C"
+  ],
+  "jp": "{clear}{pause:09}あばよ{pause:5A}{narrow}、{c1C:0C}{pause:06}人間{pause:5A}{wide}！{br}{c1C:1C}{pause:10}あまり{c1C:20}{pause:0D}仲間うちで {c1C:28}{pause:12}{kata}ケンカ{hira}すると{br}{c1C:37}{pause:10}上から {c1C:3C}{pause:0F}{kata}カミナリ落{hira}とす{kata}ゼ{pause:5A}！{wait}{end}",
+  "max": 84,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004CD0",
+  "ptr": [
+   "p2AA80"
+  ],
+  "jp": "{clear}{pause:0C}じゃあ{c1C:06}{pause:15}な{pause:5A}{narrow}、{c1C:0C}{pause:07}人間{pause:5A}{wide}！{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004CF0",
+  "ptr": [
+   "p2AA74"
+  ],
+  "jp": "{clear}{pause:0C}どうせ {c1C:05}{pause:12}もう教えることはね{kata}ェ{hira}し{br}{c1C:19}{pause:11}わしらはここらで {c1C:25}{pause:0B}お役御免だな{pause:5A}{narrow}、{br}{c1C:3A}{pause:11}{wide}あとはてめ{kata}ェ{hira}で 何とかしな{wait}{end}",
+  "max": 79,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004D40",
+  "ptr": [
+   "p2AA68"
+  ],
+  "jp": "{clear}{pause:0E}け{kata}ッ{pause:5A}{narrow}、{c1C:0C}{pause:15}{hira}{wide}あっ{c1C:11}{pause:15}と言う間に{br}{c1C:16}{pause:15}わしらを 越えて行きゃがった{pause:5A}！{br}{c1C:2C}{pause:0C}これが {c1C:32}{pause:0A}人間の{c1C:38}{pause:15}血{c1C:3B}{pause:0F}って{kata}ヤツ{hira}か{pause:5A}{sj}…{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004DA0",
+  "ptr": [
+   "p2AA5C"
+  ],
+  "jp": "{clear}{pause:04}ほー{c1C:09}{pause:0A}れ{pause:5A}{narrow}、{c1C:10}{pause:11}{wide}かかって{c1C:16}{pause:0E}こんかあ{pause:5A}！{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004DC4",
+  "ptr": [
+   "p2AA50"
+  ],
+  "jp": "{clear}{pause:07}さー{pause:0E}てと{pause:5A}{narrow}、{c1C:0F}{pause:11}{wide}おけいこ{pause:5A}{narrow}、{c1C:17}{pause:0E}{wide}おけいこ{pause:5A}！{wait}{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004DEC",
+  "ptr": [
+   "p2AA44"
+  ],
+  "jp": "{clear}{c1C:01}{pause:0F}どんどん強くなる {c1C:0D}{pause:15}おまえたちを{br}{c1C:14}{pause:15}見るのは {c1C:1A}{pause:15}けっこう{c1C:1F}{pause:0A}楽しい{kata}ゼ{pause:5A}！{br}{c1C:2F}{pause:0E}{hira}さ{kata}ッ{pause:5A}{narrow}、{c1C:37}{pause:0C}今日{hira}{wide}も{c1C:3D}{pause:11}おけいこだ{pause:7A}∥{wait}{end}",
+  "max": 95,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004E4C",
+  "ptr": [
+   "p2AA38"
+  ],
+  "jp": "{clear}{c1C:01}{pause:11}どうだい{pause:5A}{narrow}、{c1C:0D}{pause:0E}朱点{wide}には{c1C:14}{pause:10}勝てそうかい{pause:5A}？{br}{c1C:26}{pause:15}ま{kata}ッ{pause:5A}{narrow}、{c1C:2C}{pause:0F}{hira}{wide}わしらにゃ {c1C:35}{pause:0A}関係{c1C:39}{pause:0F}ね{kata}ェ{hira}けどよ{wait}{end}",
+  "max": 82,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004EA0",
+  "ptr": [
+   "p2AA2C"
+  ],
+  "jp": "{clear}{pause:09}さてと{pause:5A}{narrow}、{c1C:11}{pause:11}{wide}しょうがね{kata}ェ{hira}から{br}{c1C:1B}{pause:0A}戦の{c1C:20}{pause:11}けいこだ{pause:7A}∥ {c1C:2B}{pause:0E}かかってきな∥{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004EDC",
+  "ptr": [
+   "p2AA20"
+  ],
+  "jp": "{clear}{pause:0C}加減とか{c1C:08}{pause:10}余裕が {c1C:0D}{pause:10}もう少し身につけば{br}{c1C:1C}{pause:0F}わしらも 安心なんだがなあ{sj}…{br}{c1C:3D}{pause:0E}ま{kata}ッ{pause:5A}{narrow}、{c1C:46}{pause:11}今{hira}{wide}さら{kata}グチ{hira}っても {c1C:51}{pause:0D}遅いけどよ{pause:5A}！{wait}{end}",
+  "max": 100,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004F44",
+  "ptr": [
+   "p2AA14"
+  ],
+  "jp": "{clear}{pause:0E}わしらが {c1C:07}{pause:0B}勝手に人間に{c1C:15}{pause:09}火や風の{br}{c1C:1E}{pause:0E}使い方を教えたのを {c1C:30}{pause:0E}みんなが{br}{c1C:37}{pause:0E}責めたわけが {c1C:40}{pause:07}よー{c1C:47}{pause:0A}く{c1C:4A}{pause:0F}わかった{kata}ゼ{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004FA4",
+  "ptr": [
+   "p2AA08"
+  ],
+  "jp": "{clear}{pause:07}しかし {c1C:0A}{pause:0E}おめ{kata}ェ{hira}ら{pause:5A}{sj}…{br}{c1C:18}{pause:11}{kata}アレ{hira}の効き目とはいえ{br}{c1C:25}{pause:15}むやみに {c1C:2A}{pause:11}強くなりやが{kata}ン{hira}なあ{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_004FE8",
+  "ptr": [
+   "p2A9FC"
+  ],
+  "jp": "{clear}{pause:09}さーてと{pause:5A}{narrow}、{c1C:10}{pause:0E}無駄口{wide}は{c1C:18}{pause:11}ここまでだ{br}{c1C:25}{pause:15}おまえら{pause:5A}{narrow}、{c1C:2A}{pause:10}鍛{wide}えてやるから{br}{c1C:37}{pause:12}かかってきな{pause:5A}！{wait}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005034",
+  "ptr": [
+   "p2A9F0"
+  ],
+  "jp": "{clear}{pause:0C}これが {c1C:07}{pause:09}人間の{c1C:0E}{pause:05}業{c1C:13}{pause:12}って{kata}ヤツ{hira}かい{br}{c1C:22}{pause:11}それとも{c1C:27}{pause:09}新しい{c1C:31}{pause:0E}血の {c1C:36}{pause:0B}為せる技かい{pause:5A}{narrow}、{br}{c1C:47}{pause:15}{wide}おっ{c1C:49}{pause:0A}そろしい{c1C:52}{pause:0E}ね{kata}ェ{wait}{end}",
+  "max": 99,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005098",
+  "ptr": [
+   "p2A9E4"
+  ],
+  "jp": "{clear}{pause:0B}{sj}…にしても {c1C:10}{pause:0E}あの子も{c1C:18}{pause:0B}懲りね{kata}ェ{hira}な{pause:7A}{narrow}、{br}{c1C:2A}{pause:12}{wide}ついこないだ{c1C:31}{pause:08}弟に{pause:7A} {c1C:36}{pause:15}噛みつかれた{br}{c1C:3E}{pause:0E}傷も{pause:7A} {c1C:42}{pause:10}治って{c1C:48}{pause:10}ね{kata}ェ{hira}だろうによ{wait}{end}",
+  "max": 101,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005100",
+  "ptr": [
+   "p2A9D8"
+  ],
+  "jp": "{clear}{pause:12}どうなっても {c1C:07}{pause:0F}知らね{kata}ェ{hira}ぞ{pause:5A}！{br}{c1C:18}{pause:11}おまえら{pause:5A}{narrow}、{c1C:21}{pause:0A}覚悟{c1C:25}{pause:0E}{wide}しとけよ{pause:7A}∥{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005140",
+  "ptr": [
+   "p2A9CC"
+  ],
+  "jp": "{clear}{pause:12}どうなっても {c1C:07}{pause:11}知らね{kata}ェ{hira}ぞ{pause:5A}！{br}{c1C:16}{pause:15}おまえら{pause:5A}{narrow}、{c1C:20}{pause:0E}覚悟{wide}しとけよ{pause:7A}∥{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00517C",
+  "ptr": [
+   "p2A9C0"
+  ],
+  "jp": "{clear}{pause:10}だから {c1C:05}{pause:0A}神々は{c1C:0C}{pause:0D}進歩がね{kata}ェ{pause:5A}{narrow}、{br}{c1C:18}{pause:12}{hira}{wide}とどのつまりが {c1C:20}{pause:0C}他力本願{c1C:27}{pause:15}だって{pause:5A}{narrow}、{c1C:30}{pause:0A}{wide}また{br}{c1C:34}{pause:0C}人間に{c1C:39}{pause:0A}陰口{c1C:3D}{pause:18}たたかれるのは {c1C:45}{pause:0C}御免だ{kata}ゼ{wait}{end}",
+  "max": 119,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0051F4",
+  "ptr": [
+   "p2A9B4"
+  ],
+  "jp": "{clear}{pause:0C}{kata}ホント{hira}に{c1C:08}{pause:11}おめらに {c1C:0E}{pause:12}任せちまって{br}{c1C:16}{pause:10}大丈夫{c1C:1A}{pause:19}なんだろう{kata}ナ{pause:5A}{narrow}、{c1C:21}{pause:0E}{hira}{wide}おい{pause:7A}〆{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00523C",
+  "ptr": [
+   "p2A9A8"
+  ],
+  "jp": "{clear}{pause:12}どうなっても {c1C:07}{pause:11}知らね{kata}ェ{hira}ぞ{pause:5A}！{br}{c1C:15}{pause:15}おまえら{pause:5A}{narrow}、{c1C:1A}{pause:0C}覚悟{wide}しとけよ{pause:7A}∥{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005278",
+  "ptr": [
+   "p2A99C"
+  ],
+  "jp": "{clear}{pause:09}{kata}ククク{sj}… {c1C:12}{pause:06}甘{hira}く{c1C:19}{pause:0D}見られた{kata}モン{hira}よなあ{br}{c1C:33}{pause:0E}ま{kata}ッ{pause:5A}{narrow}、{c1C:3C}{pause:11}{hira}{wide}それが わしらに{c1C:46}{pause:11}科せられた{br}{c1C:4D}{pause:0E}罰なら {c1C:57}{pause:0A}お安い御用{c1C:61}{pause:0F}だけどもよ{wait}{end}",
+  "max": 102,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0052E0",
+  "ptr": [
+   "p2A990"
+  ],
+  "jp": "{clear}{pause:0C}お気に入りの{c1C:0B}{pause:0C}仔犬を {c1C:11}{pause:0B}育てるために{br}{c1C:23}{pause:10}今度は {c1C:29}{pause:0E}わしらに{br}{c1C:2F}{pause:0D}噛ませ犬に {c1C:38}{pause:10}なれっ{c1C:3D}{pause:0C}てわけか{pause:5A}？{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005334",
+  "ptr": [
+   "p2A984"
+  ],
+  "jp": "{clear}{pause:05}ひ{c1C:06}{pause:0E}で{kata}ェ{pause:5A}！ {c1C:10}{pause:0D}{hira}めちゃくちゃだ{kata}ゼ{pause:5A}{sj}…{br}{c1C:25}{pause:15}{hira}どうなっても {c1C:2C}{pause:0F}知らね{kata}ェ{hira}ぞ{pause:5A}！{br}{c1C:3B}{pause:15}おまえら{pause:5A}{narrow}、{c1C:44}{pause:0A}覚悟{c1C:49}{pause:15}{wide}しとけよ{pause:7A}∥{wait}{end}",
+  "max": 96,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005398",
+  "ptr": [
+   "p2A978"
+  ],
+  "jp": "{clear}{pause:08}おい{pause:5A}{sj}… {c1C:0C}{pause:1B}ちょっと待て{narrow}、{wide}こら{pause:5A}！{br}{c1C:1D}{pause:0A}まさか{c1C:27}{pause:12}浸けるつもりで {c1C:2F}{pause:15}おまえらを{pause:5A}{sj}…{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0053DC",
+  "ptr": [
+   "p2A96C"
+  ],
+  "jp": "{clear}{pause:0A}また {c1C:05}{pause:18}{kata}チョッカイ出{hira}して{br}{c1C:11}{pause:15}せっかく閉まっ{c1C:18}{pause:15}てる {c1C:1B}{pause:15}肥溜めの{c1C:1F}{pause:30}{kata}フタ{hira}が{br}{c1C:22}{pause:1A}飛{kata}ン{hira}じまっ{c1C:27}{pause:15}たら {c1C:29}{pause:11}どーすんだ{pause:5A}？{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00543C",
+  "ptr": [
+   "p2A960"
+  ],
+  "jp": "{clear}{pause:0C}いくら{c1C:06}{pause:0D}わしら神が {c1C:0E}{pause:10}よかれと思って{br}{c1C:17}{pause:12}やったとしても {c1C:23}{pause:0D}ろくなことがない{pause:5A}{narrow}、{br}{c1C:3A}{pause:0A}人間{wide}は {c1C:42}{pause:10}ほっておくに{c1C:4C}{pause:0C}限るのよ{wait}{end}",
+  "max": 90,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005498",
+  "ptr": [
+   "p2AC00"
+  ],
+  "jp": "{clear}{c1C:03}{pause:08}{kata}ケケケケケケッ{sj}…{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0054AC",
+  "ptr": [
+   "p2ABF4"
+  ],
+  "jp": "{clear}{pause:0A}{kata}ケケケッ{sj}…{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0054B8",
+  "ptr": [
+   "p2ABE8"
+  ],
+  "jp": "{clear}{pause:09}くわばら{pause:5A}{narrow}、{c1C:0A}{pause:0A}{wide}くわばら{sj}…{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0054D0",
+  "ptr": [
+   "p2ABDC"
+  ],
+  "jp": "{clear}{c1C:05}{pause:0A}{kata}ケケケ{hira}っ{sj}… {c1C:1F}{pause:0C}あんなかわいい顔して{br}{c1C:37}{pause:0C}鬼の俺たちを {c1C:43}{pause:0B}手玉に取るかね{kata}ェ{sj}…{br}{c1C:65}{pause:09}{hira}あの女神は {c1C:74}{pause:09}朱点よか恐ろしい{kata}ゼ{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005530",
+  "ptr": [
+   "p2ABD0"
+  ],
+  "jp": "{clear}{pause:0D}{kata}ハナ{hira}から俺たちは {c1C:11}{pause:12}おまえたちの{br}{c1C:19}{pause:12}肥やし代わり だったのよ{wait}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005560",
+  "ptr": [
+   "p2ABC4"
+  ],
+  "jp": "{clear}{pause:0E}おまえたちとの 戦いも{br}{c1C:14}{pause:0F}これで最後{sj}… なんだとよ{kata}ォ{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005588",
+  "ptr": [
+   "p2ABB8"
+  ],
+  "jp": "{clear}{pause:06}女心は{pause:7A} {c1C:0B}{pause:0C}わからねぇもんだ{kata}ナ{br}{c1C:1F}{pause:0C}ケケケ{pause:7A}{hira}っ{sj}… {c1C:2D}{pause:0C}悩みながら死にな{kata}ッ{pause:7A}∥{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0055C8",
+  "ptr": [
+   "p2ABAC"
+  ],
+  "jp": "{clear}{pause:15}ま{kata}ッ{pause:5A}{narrow}、{c1C:09}{pause:0C}自分{hira}{wide}の子供を{c1C:14}{pause:0D}１０人も産んだ{br}女房でも{pause:5A}{narrow}、{c1C:29}{pause:0E}心{wide}の底のよどみの色までは{br}{c1C:3D}{pause:10}亭主にゃ 見せね{kata}ェ{hira}だろうけどよ{wait}{end}",
+  "max": 96,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00562C",
+  "ptr": [
+   "p2ABA0"
+  ],
+  "jp": "{clear}{pause:0C}てっきりあの方は{pause:7A} {c1C:13}{pause:0E}おまえたちの{br}後押しだと{pause:7A} {c1C:23}{pause:0A}思ってた{kata}ゼ{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005660",
+  "ptr": [
+   "p2AB94"
+  ],
+  "jp": "{clear}{pause:07}その{c1C:06}{pause:06}条件{c1C:0D}{pause:10}てのが{pause:7A} {c1C:13}{pause:0D}奮ってらあ{pause:7A}{narrow}、{br}{c1C:26}{pause:7A}{wide}「{pause:0D}おまえたち{c1C:2D}{pause:09}一族と{pause:7A} {c1C:36}{pause:07}戦う{c1C:3D}{pause:0A}こと{pause:7A}！」{br}{c1C:44}{pause:7A}と{narrow}、{c1C:46}{pause:0D}{wide}きなすった{wait}{end}",
+  "max": 99,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0056C4",
+  "ptr": [
+   "p2AB88"
+  ],
+  "jp": "{clear}{pause:0E}どういう風の吹き回しか 知らね{kata}ェ{hira}が{pause:5A}{narrow}、{br}{c1C:1E}{pause:11}俺{wide}たちにも あの世の門を{br}{c1C:2E}{pause:10}開いてくださるらしいんだ{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00570C",
+  "ptr": [
+   "p2AB7C"
+  ],
+  "jp": "{clear}{pause:08}{kata}ケケケ{hira}っ{sj}… {c1C:15}{pause:0F}それが 俺たちの{br}{c1C:21}{pause:0D}運の尽きだったとはよ{kata}ォ{pause:7A}∥{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005740",
+  "ptr": [
+   "p2AB70"
+  ],
+  "jp": "{clear}{pause:0A}その隙に{c1C:09}{pause:0F}子供が 逃げちまったけど{pause:5A}{narrow}、{br}{c1C:1F}{pause:0F}{wide}そのときは {c1C:27}{pause:0F}どうでもいいと{br}思ってた{sj}… {c1C:43}{pause:0A}そのときはな{sj}…{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005790",
+  "ptr": [
+   "p2AB64"
+  ],
+  "jp": "{clear}{pause:06}帝が{c1C:07}{pause:0C}ご所望の {c1C:10}{pause:0B}天女でよ{kata}ォ{pause:5A}{narrow}、{br}{c1C:20}{pause:0F}飛{hira}{wide}び回って 逃げやがるんで{br}{c1C:36}{pause:0E}弓矢と網で やっ{c1C:44}{pause:0B}と引っ捕まえた{wait}{end}",
+  "max": 86,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0057E8",
+  "ptr": [
+   "p2AB58"
+  ],
+  "jp": "{clear}{c1C:05}{pause:0C}{kata}ケケケ{hira}っ{pause:5A}{narrow}、{c1C:18}{pause:04}昔{pause:5A}、{c1C:1F}{pause:0A}大江山{wide}で{c1C:27}{pause:0F}天女を{br}生け捕りに{c1C:32}{pause:11}したことが ある{kata}ゼ{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005830",
+  "ptr": [
+   "p2AB4C"
+  ],
+  "jp": "{clear}{pause:0B}無抵抗の{kata}ヤツ{hira}を {c1C:0E}{pause:09}ただ斬るだけ{br}{c1C:24}{pause:0A}負ける気が {c1C:2F}{pause:0C}毛の先ほども{c1C:39}{pause:09}しなかった{br}{c1C:4D}{pause:0E}{kata}ケケケ{hira}っ{pause:5A}{narrow}、{c1C:5D}{pause:09}今{wide}と同じようになあ{pause:5A}！{wait}{end}",
+  "max": 96,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005894",
+  "ptr": [
+   "p2AB40"
+  ],
+  "jp": "{clear}{pause:0C}こんな{c1C:06}{pause:0A}単純な{c1C:0D}{pause:0A}奇襲作戦が {c1C:19}{pause:05}大成功{pause:7A}！{br}{c1C:32}{pause:0E}俺たちを疑う{kata}ヤツ{hira}は いなかった{br}{c1C:50}{pause:0C}まさに{c1C:56}{pause:10}神懸かりとは {c1C:5F}{pause:0B}この{kata}コト{hira}さ{wait}{end}",
+  "max": 99,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0058F8",
+  "ptr": [
+   "p2AB34"
+  ],
+  "jp": "{clear}{pause:0A}俺たちは女に化け{br}{c1C:17}{pause:10}妙{kata}チクリン{hira}な {c1C:20}{pause:0D}酒を持たされて{br}{c1C:2C}{pause:0A}奥の御殿に {c1C:37}{pause:08}侵入した{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00593C",
+  "ptr": [
+   "p2AB28"
+  ],
+  "jp": "{clear}{pause:0C}神の子を名乗る {c1C:0C}{pause:0B}妖怪の征伐だとか{br}{c1C:1D}{pause:11}聞かされてたけど{pause:5A}{narrow}、{c1C:2E}{pause:0C}金{wide}をもらえりゃ{br}{c1C:3C}{pause:0D}理由なんて {c1C:45}{pause:0F}どうでもよかった{wait}{end}",
+  "max": 88,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005998",
+  "ptr": [
+   "p2AB1C"
+  ],
+  "jp": "{clear}{pause:0C}まだ朱点が いなかった頃{br}{c1C:1C}{pause:08}帝の命で {c1C:27}{pause:0B}初めて大江山に上った{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0059CC",
+  "ptr": [
+   "p2AB10"
+  ],
+  "jp": "{clear}{pause:0E}おまえたちだけ {c1C:0B}{pause:11}えこひいきされる{br}{c1C:16}{pause:0C}理由は何だよ{kata}ォ{pause:7A}〆{br}{c1C:2C}{pause:0D}ケケケ{hira}っ{sj}… {c1C:39}{pause:07}体に{c1C:41}{pause:0C}聞いてやらあ{pause:7A}∥{wait}{end}",
+  "max": 79,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005A1C",
+  "ptr": [
+   "p2AB04"
+  ],
+  "jp": "{clear}{pause:10}なんで おまえたちには{br}{c1C:0F}{pause:10}神のご加護が あって{br}{c1C:21}{pause:0F}俺たちには {c1C:29}{pause:10}ね{kata}ェ{hira}んだよ{kata}ッ{pause:7A}〆{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005A5C",
+  "ptr": [
+   "p2AAF8"
+  ],
+  "jp": "{clear}{pause:0D}忘れちまったんだ{br}{c1C:17}{pause:0B}生きてる頃の感じを{sj}…{br}{c1C:35}{pause:0D}俺たちにも {c1C:44}{pause:0C}思い出させてくれよ{kata}ォ{pause:5A}！{wait}{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005AA0",
+  "ptr": [
+   "p2AAEC"
+  ],
+  "jp": "{clear}{pause:0C}これから俺たちの分まで {c1C:17}{pause:0C}たっぷり{br}{c1C:1E}{pause:0D}味合わせてやるから {c1C:32}{pause:08}痛い{pause:5A}{narrow}、{c1C:39}{pause:0C}痛{wide}いって{br}{c1C:41}{pause:0E}のたうちまわって {c1C:4D}{pause:0B}見せてくれ{wait}{end}",
+  "max": 88,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005AFC",
+  "ptr": [
+   "p2AAE0"
+  ],
+  "jp": "{clear}{pause:0E}おまえたちは{pause:7A} {c1C:09}{pause:0B}まだ痛みを{br}{c1C:13}{pause:0B}感じるんだろ{pause:7A}？{br}{c1C:2A}{pause:0C}{kata}ケケケ{pause:7A}{hira}っ{sj}… {c1C:3D}{pause:09}うらやましいな{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005B40",
+  "ptr": [
+   "p2AEA0"
+  ],
+  "jp": "{clear}{pause:04}{kata}ア{c1C:05}{pause:0A}ハハハハハハ{sj}…{sj}…{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005B58",
+  "ptr": [
+   "p2AE94"
+  ],
+  "jp": "{clear}{pause:03}{kata}ア{c1C:07}{pause:0A}ハハハ{sj}… {c1C:1C}{pause:0C}ハハハ{sj}…{br}{c1C:31}{pause:0A}愉快{c1C:36}{pause:0E}千万{hira}じゃ{pause:5A}！ {c1C:44}{pause:0A}２百年{c1C:4B}{pause:15}ぶりに{br}{c1C:4E}{pause:0D}腹の底から {c1C:57}{pause:0F}笑ろうたわ{pause:5A}！{wait}{end}",
+  "max": 91,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005BB4",
+  "ptr": [
+   "p2AE88"
+  ],
+  "jp": "{clear}{c1C:09}{pause:0B}{kata}アハハハ{sj}…{br}{c1C:1F}{pause:11}{hira}これでは {c1C:25}{pause:0E}どちらが親か{br}{c1C:2F}{pause:13}わからぬではないか{pause:5A}！{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005BEC",
+  "ptr": [
+   "p2AE7C"
+  ],
+  "jp": "{clear}{pause:0A}自らが{c1C:06}{pause:0C}与えた {c1C:10}{pause:0A}熱い{c1C:15}{pause:0A}血潮が{br}{c1C:22}{pause:15}こんな{kata}カタチ{hira}で {c1C:29}{pause:0B}再び自身に{br}{c1C:33}{pause:10}戻り来るとはな{sj}…{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005C3C",
+  "ptr": [
+   "p2AE70"
+  ],
+  "jp": "{clear}{pause:08}熱いな{sj}… {c1C:14}{pause:0C}おまえたちの心は{sj}…{br}{c1C:2C}{pause:0C}それこそが私の血{pause:5A}{narrow}、{c1C:45}{pause:07}私{wide}の命{sj}…{br}{c1C:5D}{pause:04}昔{c1C:6B}{pause:0B}私が人間に {c1C:75}{pause:13}くれてやったものよ{wait}{end}",
+  "max": 90,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005C98",
+  "ptr": [
+   "p2AE64"
+  ],
+  "jp": "{clear}{c1C:07}{pause:0A}{kata}フフフフ{sj}…{br}{c1C:19}{pause:10}{hira}また来るがいい{br}{c1C:2A}{pause:0A}私は {c1C:30}{pause:12}いつもここにおる{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005CCC",
+  "ptr": [
+   "p2AE58"
+  ],
+  "jp": "{clear}{pause:0B}生きたい者が{br}{c1C:13}{pause:0C}死にたい者に{br}{c1C:1E}{pause:10}負ける{c1C:23}{pause:0C}道理が{c1C:29}{pause:0C}ないか{sj}…{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005D04",
+  "ptr": [
+   "p2AE4C"
+  ],
+  "jp": "{clear}{pause:0A}もっと{c1C:07}{pause:0C}強うなれ{pause:5A}！{br}{c1C:18}{pause:0D}そうすれば {c1C:28}{pause:11}おのずと{br}{c1C:2E}{pause:0A}糸口は{c1C:35}{pause:12}見えてくるわ{pause:5A}！{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005D44",
+  "ptr": [
+   "p2AE40"
+  ],
+  "jp": "{clear}{pause:15}では{pause:5A}{narrow}、{c1C:0A}{pause:0C}参{wide}る{kata}ゾ{pause:5A}！{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005D5C",
+  "ptr": [
+   "p2AE34"
+  ],
+  "jp": "{clear}{pause:0E}では {c1C:0B}{pause:0A}望み通りに{pause:7A}∥{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005D74",
+  "ptr": [
+   "p2AE28"
+  ],
+  "jp": "{clear}{pause:35}ふ{kata}ッ{sj}…{br}{c1C:11}{pause:0A}流{hira}れ出す{c1C:1A}{pause:10}血が あるだけ{br}{c1C:2C}{pause:07}私より {c1C:36}{pause:0C}{kata}マシ{hira}かな{sj}…{sj}…{sj}…{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005DB0",
+  "ptr": [
+   "p2AE1C"
+  ],
+  "jp": "{clear}{pause:15}おまえたちも あの{c1C:0A}{pause:0E}姉弟と同じに{br}{c1C:14}{pause:0D}血を流すことでしか {c1C:24}{pause:0C}互いの{c1C:29}{pause:0A}存在を{br}{c1C:30}{pause:0D}認め合えぬらしいな{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005E00",
+  "ptr": [
+   "p2AE10"
+  ],
+  "jp": "{clear}{pause:0A}ほ～お{pause:5A}{narrow}、{c1C:0E}{pause:0C}{wide}やはり{c1C:14}{pause:0F}また来たか{wait}{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005E20",
+  "ptr": [
+   "p2AE04"
+  ],
+  "jp": "{clear}{pause:07}朱点{sj}…{sj}…{pause:5A}{narrow}、{br}{c1C:15}{pause:07}私{wide}の{c1C:1C}{pause:0E}かわいい {c1C:23}{pause:11}息子よ{kata}ッ{pause:5A}！{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005E54",
+  "ptr": [
+   "p2ADF8"
+  ],
+  "jp": "{clear}{pause:08}私の{c1C:06}{pause:08}体が {c1C:14}{pause:0A}氷より{c1C:1A}{pause:0E}冷たくなったとき{pause:5A}{narrow}、{br}{c1C:34}{pause:0E}{wide}あの子は {c1C:42}{pause:0B}自分の脚で{c1C:4C}{pause:11}立ち上がり{pause:5A}{narrow}、{br}{c1C:61}{pause:11}{wide}ここから{c1C:68}{pause:0D}出て行った{sj}…{wait}{end}",
+  "max": 102,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005EBC",
+  "ptr": [
+   "p2ADEC"
+  ],
+  "jp": "{clear}{pause:0A}まだ私に {c1C:09}{pause:10}わずかに残っていた{br}{c1C:15}{pause:0A}熱い{c1C:1A}{pause:0C}血潮の {c1C:21}{pause:0B}最後の１滴まで{br}{c1C:2E}{pause:0E}吸い尽くしおったわ{pause:5A}！{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005F08",
+  "ptr": [
+   "p2ADE0"
+  ],
+  "jp": "{clear}{pause:0A}赤子とは {c1C:11}{pause:10}生きることに関して{br}{c1C:1D}{pause:0C}容赦の{c1C:23}{pause:0E}ないものよな{wait}{end}",
+  "max": 46,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005F38",
+  "ptr": [
+   "p2ADD4"
+  ],
+  "jp": "{clear}{pause:10}泣きじゃくる赤子を {c1C:0C}{pause:0E}目の前にしても{br}{c1C:1F}{pause:08}乳の{c1C:24}{pause:09}ひと雫も {c1C:2F}{pause:0D}出るはずはなし{pause:5A}{narrow}、{br}{c1C:4C}{pause:10}{wide}だから{c1C:51}{pause:0A}試しに {c1C:57}{pause:0E}血を与えてみたのよ{wait}{end}",
+  "max": 97,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005F9C",
+  "ptr": [
+   "p2ADC8"
+  ],
+  "jp": "{clear}{pause:0A}しかし{c1C:11}{pause:0E}困ったことに {c1C:1C}{pause:05}私は男{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_005FBC",
+  "ptr": [
+   "p2ADBC"
+  ],
+  "jp": "{clear}{pause:5A}昔{narrow}、{c1C:13}{pause:11}乳飲{wide}み子を{c1C:1A}{pause:0C}ある所で{c1C:21}{pause:09}拾った{pause:5A}{narrow}、{br}{c1C:36}{pause:0A}私{wide}は {c1C:3B}{pause:11}ほんの気まぐれで{br}{c1C:46}{pause:0F}育ててみることにした{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006010",
+  "ptr": [
+   "p2ADB0"
+  ],
+  "jp": "{clear}{pause:0F}おまえたち{pause:5A}！ {c1C:0F}{pause:0C}恨みはないが{br}{c1C:20}{pause:0E}訳あって {c1C:27}{pause:12}邪魔だていたす{pause:5A}！{br}{c1C:3A}{pause:10}ゆく{pause:5A}ぞ{narrow}、{c1C:45}{pause:0E}覚悟{wide}せい{pause:7A}∥{wait}{end}",
+  "max": 78,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006060",
+  "ptr": [
+   "p2ADA4"
+  ],
+  "jp": "{clear}{pause:0A}まあ{pause:5A}{narrow}、{c1C:0D}{pause:12}{wide}あのふたりの {c1C:14}{pause:0F}せっかくの{c1C:1C}{pause:08}趣向{pause:5A}{narrow}、{br}{c1C:2D}{pause:0C}{wide}この私が {c1C:35}{pause:0D}むげに断るのも{br}{c1C:42}{pause:0D}無粋というものか{sj}…{wait}{end}",
+  "max": 84,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0060B8",
+  "ptr": [
+   "p2AD98"
+  ],
+  "jp": "{clear}{pause:0A}昼子は {c1C:07}{pause:0D}こわい女よなあ{sj}…{br}{c1C:23}{pause:0E}つくづく{c1C:29}{pause:0A}不憫な {c1C:31}{pause:0B}姉弟よなあ{sj}…{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0060F4",
+  "ptr": [
+   "p2AD8C"
+  ],
+  "jp": "{clear}{pause:0E}あやつが {c1C:07}{pause:0F}そこまで念を入れるとは{br}{c1C:25}{pause:09}まさか{c1C:34}{pause:12}おまえたちも {c1C:3C}{pause:0B}同じなのか{wait}{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00612C",
+  "ptr": [
+   "p2AD80"
+  ],
+  "jp": "{clear}{pause:07}ほぉ{pause:5A}{narrow}、{c1C:0D}{pause:0B}見{wide}たところ{br}{c1C:20}{pause:12}おまえたちに{c1C:29}{pause:11}かけられた {c1C:2F}{pause:0A}呪い{pause:5A}{narrow}、{br}{c1C:3B}{pause:0A}朱点{wide}の{c1C:42}{pause:15}手による {c1C:48}{pause:12}もののようじゃな{wait}{end}",
+  "max": 86,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006184",
+  "ptr": [
+   "p2AD74"
+  ],
+  "jp": "{clear}{pause:0C}それでも {c1C:08}{pause:0D}まだ奪えるものが{br}{c1C:15}{pause:10}あると言うなら{sj}… {c1C:28}{pause:08}望む{c1C:2E}{pause:1A}ところじゃ{pause:5A}！{br}{c1C:3E}{pause:0A}力ずくで {c1C:47}{pause:15}持って行くがいいわ{pause:5A}！{wait}{end}",
+  "max": 86,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0061DC",
+  "ptr": [
+   "p2AD68"
+  ],
+  "jp": "{clear}{pause:09}こんな愚か者に {c1C:18}{pause:0A}今さら{c1C:1E}{pause:0C}何用じゃ{pause:5A}？{br}{c1C:3A}{pause:12}おまえたちに {c1C:42}{pause:0C}与えてやれるものは{br}{c1C:57}{pause:0A}もう{c1C:5C}{pause:0C}何ひとつ {c1C:64}{pause:0A}残って{c1C:6B}{pause:0D}おらぬはず{sj}…{wait}{end}",
+  "max": 97,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006240",
+  "ptr": [
+   "p2AD5C"
+  ],
+  "jp": "{clear}{pause:0E}ふと気づくと {c1C:16}{pause:0E}我が{c1C:1B}{pause:0C}心身は{br}{c1C:20}{pause:08}氷に{c1C:27}{pause:0D}変じていた{sj}…{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006274",
+  "ptr": [
+   "p2AD50"
+  ],
+  "jp": "{clear}{pause:0B}絶望した{c1C:0B}{pause:0C}人間を{pause:7A} {c1C:11}{pause:0E}見つけるたび{pause:5A}{narrow}、{br}{c1C:26}{pause:0A}熱{wide}い{c1C:2B}{pause:07}心や{c1C:33}{pause:0A}血や{c1C:37}{pause:08}肉を{pause:7A} {c1C:3D}{pause:09}与え続けた{sj}…{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0062C8",
+  "ptr": [
+   "p2AD44"
+  ],
+  "jp": "{clear}{pause:10}やっぱ{pause:5A}{narrow}、{c1C:04}{pause:10}{wide}あの子のほうが{br}{c1C:12}{pause:10}優しい分だけ {c1C:1C}{pause:0D}強いかもね{sj}…{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0062FC",
+  "ptr": [
+   "p2AD38"
+  ],
+  "jp": "{clear}{pause:15}だいたいそんな感じで {c1C:0A}{pause:11}伝えといて！{br}{c1C:1F}{pause:15}じゃ{pause:5A}{narrow}、{c1C:2E}{pause:15}{wide}また会いましょ{wait}{end}",
+  "max": 51,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006330",
+  "ptr": [
+   "p2AD2C"
+  ],
+  "jp": "{clear}　{pause:11}あんたが {c1C:05}{pause:0E}私に{c1C:08}{pause:15}してくれたように{br}　{c1C:15}{pause:0A}体中の{c1C:1B}{pause:0D}傷をなめて {c1C:04}{pause:0D}膿を吸って{br}　{c1C:37}{pause:15}一緒に{c1C:3B}{pause:0D}大声上げて {c1C:44}{pause:11}泣いたげる{pause:7A}」{wait}{end}",
+  "max": 99,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006394",
+  "ptr": [
+   "p2AD20"
+  ],
+  "jp": "{clear}　{pause:0F}そのかわり {c1C:0D}{pause:12}あんたが負けて{br}　{c1C:16}{pause:15}{kata}ボロボロ{hira}になったら{sj}…{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0063C0",
+  "ptr": [
+   "p2AD14"
+  ],
+  "jp": "{clear}{pause:15}「あんたの{c1C:05}{pause:10}不器用なとこ{br}　{c1C:01}{pause:15}けっこう好きだけど{narrow}、{br}{wide}　{c1C:1D}{pause:07}私{pause:5A}{narrow}、{c1C:20}{pause:11}裏切{wide}るから{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006404",
+  "ptr": [
+   "p2AD08"
+  ],
+  "jp": "{clear}{pause:11}こんど朱点に会ったら{br}{c1C:12}{pause:15}真名が {c1C:16}{pause:15}こう言ってたと{br}{c1C:1D}{pause:12}伝えといてくれる{pause:5A}？{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006440",
+  "ptr": [
+   "p2ACFC"
+  ],
+  "jp": "{clear}{pause:0A}いいわ{sj}…{br}{c1C:0E}{pause:0C}私に勝ったら{pause:7A}{narrow}、{c1C:1D}{pause:0D}私{wide}くらいは{br}{c1C:25}{pause:0C}本物の味方に{pause:7A} {c1C:2F}{pause:15}なってあげる{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006484",
+  "ptr": [
+   "p2ACF0"
+  ],
+  "jp": "{clear}{pause:10}あなたたちって {c1C:12}{pause:0D}あの姉弟のこと{pause:5A}{narrow}、{br}{c1C:20}{pause:10}何{wide}も知らないで {c1C:29}{pause:12}戦ってるんでしょ？{br}{c1C:3E}{pause:1C}ちょっと {c1C:43}{pause:11}かわいそうかもね{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0064D8",
+  "ptr": [
+   "p2ACE4"
+  ],
+  "jp": "{clear}{pause:09}{kata}ウフフ{sj}…{br}{c1C:24}{pause:0A}{hira}やっと私にも {c1C:33}{pause:0E}事情が飲み込めたわ{wait}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006504",
+  "ptr": [
+   "p2ACD8"
+  ],
+  "jp": "{clear}{pause:0D}人間なんて{pause:5A}{narrow}、{c1C:0E}{pause:13}{wide}みんなあの子たちに{br}{c1C:19}{pause:13}殺されちゃえば いいのよ{pause:5A}！{wait}{end}",
+  "max": 51,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006538",
+  "ptr": [
+   "p2ACCC"
+  ],
+  "jp": "{clear}{c1C:01}{pause:12}あなたたちは {c1C:08}{pause:12}死ねるんでしょ{pause:5A}？{br}{c1C:21}{pause:0E}うらやましいわね{sj}…{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006564",
+  "ptr": [
+   "p2ACC0"
+  ],
+  "jp": "{clear}{pause:0E}あなたたちって {c1C:12}{pause:08}私と{c1C:17}{pause:0F}どこか{br}似てるわね{pause:5A}{narrow}、{c1C:31}{pause:09}{kata}{wide}ウフフフ{sj}…{br}{c1C:4C}{pause:10}{hira}だから {c1C:50}{pause:10}殺してやりたくなるのよ{pause:5A}！{wait}{end}",
+  "max": 78,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0065B4",
+  "ptr": [
+   "p2ACB4"
+  ],
+  "jp": "{clear}{pause:15}で{pause:7A}{narrow}、{c1C:08}{pause:0C}天界{wide}は{c1C:0E}{pause:0A}今{pause:7A}{narrow}、{c1C:10}{pause:11}{wide}どっちの味方なの{pause:7A}？{br}{c1C:24}{pause:7A}{sj}…{pause:19}って言っても{pause:7A} {c1C:29}{pause:11}わかんないわよね{br}{c1C:40}{pause:0E}ま{kata}ッ{pause:7A}{narrow}、{c1C:48}{pause:0B}力{hira}{wide}を見れば{pause:7A} {c1C:53}{pause:09}一目瞭然{c1C:5C}{pause:10}かしら{pause:7A}！{wait}{end}",
+  "max": 128,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006638",
+  "ptr": [
+   "p2ACA8"
+  ],
+  "jp": "{clear}{pause:0D}私たちみたいな {c1C:0C}{pause:09}古の神には{br}{c1C:1E}{pause:12}しくじったのと {c1C:27}{pause:0E}まったく同じやり方を{br}{c1C:38}{pause:0E}２度も試す勇気は {c1C:45}{pause:11}ありゃしないもの{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00668C",
+  "ptr": [
+   "p2AC9C"
+  ],
+  "jp": "{clear}{pause:0F}そのへんが {c1C:08}{pause:0A}人間の血{c1C:10}{pause:12}って{kata}ヤツ{hira}かしら{br}{c1C:2B}{pause:15}やっぱ {c1C:2F}{pause:10}昼子ちゃんも{br}{c1C:3C}{pause:12}あなたたちと {c1C:43}{pause:13}似てるんでしょうね{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0066E0",
+  "ptr": [
+   "p2AC90"
+  ],
+  "jp": "{clear}{pause:0A}あら{pause:5A}{narrow}、{c1C:08}{pause:0B}{wide}また来たの{pause:5A}？{br}{c1C:1D}{pause:11}けっこう しつこい性格なんだ{pause:5A}？{br}{c1C:3C}{pause:0C}さすが{c1C:42}{pause:0E}腐っても {c1C:4E}{pause:0C}朱点用の{c1C:55}{pause:0A}秘密兵器ね{wait}{end}",
+  "max": 90,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00673C",
+  "ptr": [
+   "p2AC84"
+  ],
+  "jp": "{clear}{pause:09}{kata}ウフフ{sj}…{br}{c1C:1D}{pause:0E}{hira}せっかくだから{pause:7A} {c1C:2C}{pause:11}どれぐらい痛いか{pause:7A}{narrow}、{br}{c1C:39}{pause:11}{wide}あなたにも{pause:7A} {c1C:3F}{pause:10}教えてあげるわ{pause:7A}！{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006788",
+  "ptr": [
+   "p2AC78"
+  ],
+  "jp": "{clear}{pause:15}でも{c1C:03}{pause:0E}人魚って{pause:7A} {c1C:0F}{pause:13}それくらいのことじゃ{br}{c1C:1A}{pause:0E}死なないのね{pause:7A}{narrow}、{c1C:2D}{pause:11}{wide}これでも{c1C:33}{pause:0A}神だしね{pause:7A}{sj}…{br}{c1C:4A}{pause:10}だから{c1C:4E}{pause:0E}ここへ来るまで{pause:7A} {c1C:5F}{pause:09}毎日が{c1C:67}{pause:08}地獄{wait}{end}",
+  "max": 111,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0067F8",
+  "ptr": [
+   "p2AC6C"
+  ],
+  "jp": "{clear}{pause:0F}生きたまま{pause:5A}{narrow}、{c1C:08}{pause:0F}肉{wide}を食いちぎられた{br}ことなんて {c1C:1B}{pause:11}ないでしょ？{br}{c1C:2C}{pause:15}{kata}メッ{c1C:2F}{pause:1A}チャクチャ {c1C:35}{pause:0E}痛{hira}いのよ{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006844",
+  "ptr": [
+   "p2AC60"
+  ],
+  "jp": "{clear}{pause:0E}みんな最初は {c1C:0A}{pause:10}そう言うのよ{br}{c1C:1C}{pause:0E}でも{c1C:1F}{pause:0D}人間なんて {c1C:2F}{pause:0A}結局同じなの{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006880",
+  "ptr": [
+   "p2AC54"
+  ],
+  "jp": "{clear}{pause:0A}さあ{pause:5A}{narrow}、{c1C:09}{pause:08}{wide}この私の体{pause:5A}！{br}{c1C:19}{pause:18}むしゃぶりついて {c1C:21}{pause:12}ごらんなさいよ{pause:7A}∥{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0068B8",
+  "ptr": [
+   "p2AC48"
+  ],
+  "jp": "{clear}{pause:0A}{kata}ウフフ{sj}… {c1C:23}{pause:0E}{hira}こんな私でよけりゃ{sj}…{br}{c1C:37}{pause:0E}いいわよ{pause:5A}{narrow}、{c1C:45}{pause:10}{wide}どこからでも{pause:10}食べて{sj}…{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0068F8",
+  "ptr": [
+   "p2AC3C"
+  ],
+  "jp": "{clear}{pause:0E}最後の{kata}ヤツ{hira}なんて {c1C:12}{pause:11}だまされたと知って{br}{c1C:21}{pause:08}私を {c1C:27}{pause:11}犬の群れに{br}{c1C:2E}{pause:13}ほうり込んでくれた{pause:5A}{sj}…{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006940",
+  "ptr": [
+   "p2AC30"
+  ],
+  "jp": "{clear}{pause:15}でも{c1C:03}{pause:10}効果がないと わかると{narrow}、{br}{c1C:19}{pause:0E}{wide}それを黙って {c1C:23}{pause:0A}私を{c1C:28}{pause:0D}他の人に売るの{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006980",
+  "ptr": [
+   "p2AC24"
+  ],
+  "jp": "{clear}{pause:15}おおぜいの{c1C:06}{pause:0A}人間が {c1C:12}{pause:0C}永遠の{c1C:18}{pause:0A}命を{c1C:1C}{pause:0C}求めて{br}{c1C:26}{pause:0A}私の{c1C:2B}{pause:10}体を {c1C:2F}{pause:12}むさぼったわ{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0069C8",
+  "ptr": [
+   "p2AC18"
+  ],
+  "jp": "{clear}{pause:09}{kata}ウフフ{sj}… {c1C:18}{pause:0E}{hira}どうせあなたも{br}{c1C:27}{pause:0A}私の肉が{pause:7A} {c1C:30}{pause:18}お目当てなんでしょ{pause:7A}？{br}　{color:0D}{c06}は　い　{c06}いいえ{color:0F}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006A10",
+  "ptr": [
+   "p2AC0C"
+  ],
+  "jp": "{clear}{pause:0E}あら{pause:7A}{narrow}、{c1C:07}{pause:11}{wide}こんにちは{br}{c1C:19}{pause:0A}私に{pause:7A} {c1C:1E}{pause:0A}何か{c1C:22}{pause:0A}ご用{pause:7A}？{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006A44",
+  "ptr": [
+   "p2AFB4"
+  ],
+  "jp": "{clear}{pause:0F}それだけは {c1C:08}{pause:11}信じてちょうだい{br}{c1C:25}{pause:11}あの子たちのこと {c1C:3D}{pause:0C}頼むわね{pause:5A}！{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006A78",
+  "ptr": [
+   "p2AFA8"
+  ],
+  "jp": "{clear}{pause:11}あの人を {c1C:06}{pause:0F}愛したこと{pause:5A}{narrow}、{br}{c1C:1B}{pause:12}{wide}あの子たちを {c1C:23}{pause:11}産んだこと{pause:5A}{narrow}、{br}{c1C:35}{pause:15}私{pause:5A}、{c1C:44}{pause:11}{wide}１度だって {c1C:4B}{pause:18}悔やんだことないわ{wait}{end}",
+  "max": 88,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006AD4",
+  "ptr": [
+   "p2AF9C"
+  ],
+  "jp": "{clear}{pause:10}天界に {c1C:05}{pause:12}戻れなくなっ{c1C:0D}{pause:15}て{br}{c1C:18}{pause:15}いろいろ {c1C:1C}{pause:11}辛い目に{c1C:22}{pause:15}遭ったけど{pause:5A}{sj}…{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006B14",
+  "ptr": [
+   "p2AF90"
+  ],
+  "jp": "{clear}{pause:0E}ありがと{pause:5A}{sj}…{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006B24",
+  "ptr": [
+   "p2AF84"
+  ],
+  "jp": "{clear}{pause:10}いつか{pause:5A}{sj}… {c1C:06}{pause:0C}きつと{pause:5A}{sj}…{br}{c1C:14}{pause:0A}願いは{pause:0F}かなうのよ{wait}{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006B4C",
+  "ptr": [
+   "p2AF78"
+  ],
+  "jp": "{clear}{pause:09}{kata}アハハハ{sj}…{br}{c1C:1A}{pause:12}{hira}そんなんじゃ{pause:5A}{narrow}、{c1C:22}{pause:15}黄川人{wide}にだって{br}{c1C:29}{pause:12}勝てやしないわ{wait}{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006B84",
+  "ptr": [
+   "p2AF6C"
+  ],
+  "jp": "{clear}{pause:0E}{kata}ウフフフ{sj}…{br}{c1C:0D}{pause:15}{hira}さ{kata}ッ{pause:5A}{narrow}、{c1C:15}{pause:11}行{hira}{wide}くわよ{pause:5A}！{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006BAC",
+  "ptr": [
+   "p2AF60"
+  ],
+  "jp": "{clear}{pause:10}だから{c1C:0E}{pause:12}あなたたちの{c1C:15}{pause:10}呪いは {c1C:19}{pause:0F}私のせいよ{br}{c1C:2F}{pause:11}恨むには {c1C:35}{pause:12}十分な理由でしょ{pause:7A}〆{br}{c1C:4A}{pause:10}それを {c1C:4E}{pause:08}力に{c1C:53}{pause:11}変えなさい{pause:5A}！{wait}{end}",
+  "max": 96,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006C10",
+  "ptr": [
+   "p2AF54"
+  ],
+  "jp": "{clear}{pause:10}だって{c1C:10}{pause:15}黄川人{narrow}、{wide}ひ{c1C:15}{pause:15}とりぼっちで{br}{c1C:1C}{pause:12}不憫だったから{pause:5A}{sj}…{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006C44",
+  "ptr": [
+   "p2AF48"
+  ],
+  "jp": "{clear}{pause:0B}朱点童子を{c1C:0A}{pause:11}産んだのは{pause:7A} {c1C:11}{pause:05}私{pause:7A}{narrow}、{br}{c1C:20}{pause:11}{wide}あの子や{c1C:2B}{pause:15}姉さんの 気持ちも知らず{br}{c1C:40}{pause:0C}３人目の{c1C:48}{pause:13}秘密を ばらしたのも{c1C:53}{pause:15}私{pause:5A}{sj}…{wait}{end}",
+  "max": 104,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006CB0",
+  "ptr": [
+   "p2AF3C"
+  ],
+  "jp": "{clear}{pause:30}じゃあ{c1C:07}{pause:0A}次は {c1C:0C}{pause:0A}私の番ね{pause:5A}{narrow}、{br}{c1C:28}{pause:10}{wide}あなたたちに {c1C:30}{pause:15}黄川人を{c1C:35}{pause:0C}正気に{c1C:3A}{pause:15}戻す{br}{c1C:3D}{pause:08}力が{c1C:42}{pause:12}あるかどうか {c1C:53}{pause:10}試してあげる{pause:5A}！{wait}{end}",
+  "max": 102,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006D18",
+  "ptr": [
+   "p2AF30"
+  ],
+  "jp": "{clear}{pause:07}{kata}ウ{c1C:04}{pause:0C}フフフ{pause:7A}{sj}… {c1C:1A}{pause:08}姉{hira}さんね{pause:5A}{narrow}、{br}{c1C:2E}{pause:0E}私{wide}たちに {c1C:35}{pause:11}もう１度{br}{c1C:39}{pause:11}やり直す{c1C:3F}{pause:10}機会を {c1C:44}{pause:15}くれたのは{pause:5A}？{wait}{end}",
+  "max": 85,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006D70",
+  "ptr": [
+   "p2AF24"
+  ],
+  "jp": "{clear}{pause:12}誰かあの子を{c1C:09}{pause:0F}助けてやっ{c1C:12}{pause:15}て{pause:7A}∥{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006D90",
+  "ptr": [
+   "p2AF18"
+  ],
+  "jp": "{clear}{pause:08}私の{c1C:06}{pause:10}子供を{c1C:0B}{pause:0B}返してよ{kata}ォ{pause:7A}∥{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006DB0",
+  "ptr": [
+   "p2AF0C"
+  ],
+  "jp": "{clear}{pause:15}どんな{kata}コト{hira}だって {c1C:09}{pause:12}してあげるわよ{pause:5A}{sj}…{br}{c1C:1F}{pause:0D}だから子供を返して{pause:5A}！ {c1C:36}{pause:0C}返してよ{pause:5A}！{br}{c1C:43}{pause:0A}返してよ{pause:5A}！ {c1C:4E}{pause:0A}返してよ{kata}ォ{pause:7A}∥{wait}{end}",
+  "max": 92,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006E10",
+  "ptr": [
+   "p2AF00"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006E14",
+  "ptr": [
+   "p2AEF4"
+  ],
+  "jp": "{clear}{pause:07}私は{c1C:0A}{pause:15}どんな責め苦も {c1C:12}{pause:0D}覚悟してる{pause:15}{sj}…{br}{c1C:27}{pause:10}だから{c1C:30}{pause:0E}子供を返して{pause:5A}！ {c1C:41}{pause:0C}返してよ{pause:5A}！{br}{c1C:4F}{pause:0A}返してよ{pause:5A}！ {c1C:5A}{pause:09}返してよ{kata}ォ{pause:7A}∥{wait}{end}",
+  "max": 102,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006E7C",
+  "ptr": [
+   "p2AEE8"
+  ],
+  "jp": "{clear}{pause:15}だっ{c1C:04}{pause:15}て {c1C:09}{pause:0F}好きになっ{c1C:11}{pause:1A}たんだもの{br}{c1C:16}{pause:13}しょうがないじゃない{pause:7A}〆{br}{c1C:30}{pause:12}あの子たちに{pause:7A} {c1C:37}{pause:10}罪はないでしょ{pause:7A}∥{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006ED0",
+  "ptr": [
+   "p2AEDC"
+  ],
+  "jp": "{clear}{pause:10}だから {c1C:05}{pause:0F}子供たちを{c1C:0D}{pause:09}返して{pause:5A}！{br}{c1C:1C}{pause:0A}私の{c1C:21}{pause:10}子供を {c1C:25}{pause:0C}返して{pause:5A}！{br}{c1C:31}{pause:0C}返してよ{pause:5A}！ {c1C:3E}{pause:09}返して{c1C:46}{pause:10}よ{kata}ォォ{pause:7A}∥{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006F30",
+  "ptr": [
+   "p2AED0"
+  ],
+  "jp": "{clear}{c1C:01}{pause:10}だから{pause:5A}！{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006F40",
+  "ptr": [
+   "p2AEC4"
+  ],
+  "jp": "{clear}{pause:0E}もう {c1C:03}{pause:11}逃げたりしないわ{br}{c1C:17}{pause:10}だから{sj}…{wait}{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006F60",
+  "ptr": [
+   "p2AEB8"
+  ],
+  "jp": "{clear}{pause:08}私の{c1C:05}{pause:10}首に また縄を{c1C:0F}{pause:18}つけたいんでしょ？{br}{c1C:21}{pause:15}いいわよ{pause:5A}{narrow}、{c1C:31}{pause:10}見世物小屋{wide}の{c1C:38}{pause:15}天井を{br}{c1C:3C}{pause:15}何度だって {c1C:41}{pause:18}飛んでみせてあげる{sj}…{wait}{end}",
+  "max": 100,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006FC8",
+  "ptr": [
+   "p2AEAC"
+  ],
+  "jp": "{clear}{pause:08}{kata}パォ{c1C:05}{pause:05}～～ン！{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_006FD8",
+  "ptr": [
+   "p2B0E0"
+  ],
+  "jp": "{clear}{pause:07}{kata}ク{c1C:0A}{pause:0A}ククク{sj}…{br}{c1C:2C}{pause:05}{hira}とうとう{c1C:3D}{pause:02}鏡{c1C:48}{pause:04}を{sj}…{br}{c1C:58}{pause:0A}割っ{c1C:5E}{pause:07}ちまいやがっ{c1C:71}{pause:07}た{sj}…{c1C:2B}{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00701C",
+  "ptr": [
+   "p2B0D4"
+  ],
+  "jp": "{clear}{pause:09}だまされやがっ{c1C:12}{pause:0E}て{sj}…{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007030",
+  "ptr": [
+   "p2B0C8"
+  ],
+  "jp": "{clear}{pause:09}じゃあ {c1C:0B}{pause:07}また来年！{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007044",
+  "ptr": [
+   "p2B0BC"
+  ],
+  "jp": "{clear}{c1C:01}{pause:0C}だからお願い{pause:7A}∥{br}{c1C:13}{pause:11}そろそろ 本気出して{br}{c1C:21}{pause:0B}俺を楽にしてくれよ{narrow}、{c1C:37}{pause:0A}{kata}{wide}グヒヒヒ{pause:7A}∥{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007088",
+  "ptr": [
+   "p2B0B0"
+  ],
+  "jp": "{clear}{pause:06}俺は {c1C:0D}{pause:10}おまえたちの{c1C:16}{pause:12}母さんを{br}だましたうえに{narrow}、{c1C:28}{pause:0A}{wide}ひどい呪いをかけた{sj}…{br}{c1C:41}{pause:0C}憎む気持ちは よ～くわかる∥{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0070D8",
+  "ptr": [
+   "p2B0A4"
+  ],
+  "jp": "{clear}{c1C:06}{pause:07}{kata}クククク{sj}… {c1C:19}{pause:06}実{hira}は俺も {c1C:2B}{pause:08}別の神様の{br}命令で{c1C:42}{pause:0B}おめ{kata}ェ{hira}らと戦ってんだよ{br}{c1C:59}{pause:07}{kata}クククク{sj}… {c1C:6B}{pause:0C}知{hira}らなかったのかい？{wait}{end}",
+  "max": 91,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007134",
+  "ptr": [
+   "p2B098"
+  ],
+  "jp": "{clear}{pause:0F}どうして 神様のご意向背負ってる{br}おめ{kata}ェ{hira}らが{c1C:21}{pause:0C}何度も何度も{br}俺なんかに負けるか{narrow}、{c1C:40}{pause:0A}不思議{wide}だろ？{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007184",
+  "ptr": [
+   "p2B08C"
+  ],
+  "jp": "{clear}{c1C:05}{pause:05}{kata}クククク{sj}… {c1C:22}{pause:0A}{hira}なるべく{c1C:2B}{pause:0F}長持ちして{br}{c1C:33}{pause:0C}たっぷり {c1C:3A}{pause:0D}楽しませてくれよ{br}{c1C:4C}{pause:0A}た{pause:7A}{narrow}、{c1C:4F}{pause:0A}{wide}の{pause:7A}{narrow}、{c1C:51}{pause:0A}{wide}む{pause:7A}{narrow}、{c1C:54}{pause:0A}{kata}{wide}ゼ{pause:7A}∥{wait}{end}",
+  "max": 98,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0071E8",
+  "ptr": [
+   "p2B080"
+  ],
+  "jp": "{clear}{pause:0C}待ちかねた{kata}ゼ{narrow}、{c1C:0D}{pause:0C}兄弟{wide}ェ∥{br}{c1C:1C}{pause:15}{sj}…{hira}で{narrow}、{c1C:24}{pause:0B}今回{wide}はどんな作戦だ？{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007224",
+  "ptr": [
+   "p2B074"
+  ],
+  "jp": "{clear}{pause:0D}なんならそろそろ {c1C:11}{pause:0A}負けてやろうか？{br}{c1C:23}{pause:06}{kata}ククククク{sj}…{wait}{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00724C",
+  "ptr": [
+   "p2B068"
+  ],
+  "jp": "{clear}{pause:09}なんか{sj}… {c1C:0B}{pause:0B}同情しちまうなあ{sj}…{br}{c1C:23}{pause:08}何も知らずに {c1C:37}{pause:0C}自分の首を絞めてる{br}おめ{kata}ェ{hira}らを{c1C:50}{pause:0A}見てるとよ{kata}ォ{sj}…{wait}{end}",
+  "max": 79,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00729C",
+  "ptr": [
+   "p2B05C"
+  ],
+  "jp": "{clear}{pause:0D}まーた{narrow}、{wide}おめ{kata}ェ{hira}らか？{br}{c1C:19}{pause:09}{kata}ククク{sj}… {c1C:27}{pause:0D}毎度毎度{narrow}、{br}遠路{hira}{wide}はるばる {c1C:3A}{pause:0A}ご苦労さん！{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0072E4",
+  "ptr": [
+   "p2B050"
+  ],
+  "jp": "{clear}{c1C:06}{pause:07}{kata}ククク{sj}…{c1C:19}{pause:0E}{hira}でもそう簡単には 俺も{br}負けてやれね{kata}ェ{hira}けどな∥{br}{c1C:42}{pause:0D}行けるとこまで {c1C:51}{pause:0E}生き抜いてやらあ∥{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007334",
+  "ptr": [
+   "p2B044"
+  ],
+  "jp": "{clear}{pause:0D}で{narrow}、少{wide}しは強くなったかい？{br}{c1C:19}{pause:10}そろそろ {kata}カッコイイ{hira}とこ見せねぇと{kata}ナ{br}{c1C:35}{pause:0B}{hira}おめ{kata}ェ{hira}らも 直にお払い箱だ{kata}ゼ{wait}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007380",
+  "ptr": [
+   "p2B038"
+  ],
+  "jp": "{clear}{pause:06}嬉しいね{kata}ェ{sj}… {c1C:1B}{pause:0B}{hira}いつも忘れず{br}俺なんかのこと{narrow}、{c1C:35}{pause:0B}気{wide}にかけて{br}会いに来てくれてよ{kata}ォ{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0073C0",
+  "ptr": [
+   "p2B02C"
+  ],
+  "jp": "{clear}{pause:0A}さあ{narrow}、{c1C:0B}{pause:0E}{wide}やってみな{kata}ッ∥{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0073D8",
+  "ptr": [
+   "p2B020"
+  ],
+  "jp": "{clear}{c1C:05}{pause:08}{kata}ククク{sj}… {c1C:11}{pause:0D}アハハハハハ{sj}…{br}{c1C:22}{pause:0E}{hira}どうせみんな{narrow}、{c1C:30}{pause:0C}狂{wide}ってらあ！{br}{c1C:41}{pause:0F}だから 面白れ{kata}ェ{hira}んだよなあ∥{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007424",
+  "ptr": [
+   "p2B014"
+  ],
+  "jp": "{clear}{c1C:04}{pause:11}そいつは 正気の沙汰じゃね{kata}ェゼ！{br}{c1C:1F}{pause:12}俺{hira}くらいの 木っ端な悪党で{br}手{kata}ェ打{hira}っとくほうが {c1C:3C}{pause:09}利口って{kata}モン{hira}さ{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007478",
+  "ptr": [
+   "p2B008"
+  ],
+  "jp": "{clear}{pause:0D}おめ{kata}ェ{hira}らも しつこいなあ{sj}…{br}{c1C:19}{pause:0E}まさか本気で 俺の体を{br}切るつもりじゃ ね{kata}ェ{hira}んだろ？{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0074B4",
+  "ptr": [
+   "p2AFFC"
+  ],
+  "jp": "{clear}{pause:0F}たとえ 鬼でもなあ∥{br}{c1C:12}{pause:12}１度生まれりゃ{narrow}、命{wide}はてめ{kata}ェ{hira}のもんだ{br}{c1C:2B}{pause:0E}そっちの勝手な都合で {c1C:3E}{pause:0C}死ねるかよ！{wait}{end}",
+  "max": 76,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007504",
+  "ptr": [
+   "p2AFF0"
+  ],
+  "jp": "{clear}{pause:12}またあいつら{narrow}、{wide}こっちの世界に{br}{kata}チョッカイ出{hira}したのかい〆{br}{c1C:22}{pause:09}{kata}ククク{sj}… {c1C:33}{pause:0B}懲{hira}りねぇなあ{sj}…{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007548",
+  "ptr": [
+   "p2AFE4"
+  ],
+  "jp": "{clear}{pause:1C}お{kata}ン{hira}や{kata}ッ{sj}…{sj}…{sj}…〆 {c1C:0F}{pause:0C}{hira}その額の光は〆{br}{c1C:21}{pause:08}まさか {c1C:2E}{pause:10}あの時の{kata}ガキ{sj}…{sj}…？{br}{c1C:46}{pause:06}ククク{sj}… {c1C:5B}{pause:0D}{hira}そういうことか∥{wait}{end}",
+  "max": 86,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0075A0",
+  "ptr": [
+   "p2AFD8"
+  ],
+  "jp": "{clear}{pause:0B}ずいぶん前に 男と女が来て以来{narrow}、{br}{c1C:20}{pause:0E}誰{wide}も俺を 訪ねてくれね{kata}ェ{hira}から{br}{c1C:38}{pause:0D}ちょっと 寂しかった{kata}ゼ{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0075E8",
+  "ptr": [
+   "p2AFCC"
+  ],
+  "jp": "{clear}{pause:15}{kata}ウッ{br}{c1C:03}{pause:0B}キィィィー！{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0075FC",
+  "ptr": [
+   "p2AFC0"
+  ],
+  "jp": "{clear}{pause:08}通さぬぞ{c1C:0B}{pause:18}{sj}…{sj}…{sj}… {c1C:12}{pause:04}通{c1C:17}{pause:0E}さぬぞ！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007620",
+  "ptr": [
+   "p2B4A0"
+  ],
+  "jp": "{clear}{pause:0E}ま{kata}ッ{pause:5A}{narrow}、{c1C:09}{pause:10}{hira}{wide}お互いここまで来たら{br}{c1C:1B}{pause:11}今さら{c1C:20}{pause:0E}後戻りなんて{pause:5A} {c1C:29}{pause:0E}できやしない{pause:5A}{narrow}、{br}{c1C:3C}{pause:09}{wide}そうだろ{pause:5A}？{c1C:4E}{pause:0C} {kata}アハハハハ{sj}…{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007680",
+  "ptr": [
+   "p2B494"
+  ],
+  "jp": "{clear}{pause:10}ただし{pause:5A} {c1C:0D}{pause:10}そこを過ぎれば{pause:5A}{narrow}、{br}{c1C:17}{pause:0A}{wide}もう{c1C:1C}{pause:0B}帰り道はない{wait}{end}",
+  "max": 46,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0076B0",
+  "ptr": [
+   "p2B488"
+  ],
+  "jp": "{clear}{pause:05}ご{c1C:05}{pause:0A}苦労{c1C:0B}{pause:15}さん{pause:7A}！ {c1C:17}{pause:15}あと{c1C:1A}{pause:0C}一息で{c1C:20}{pause:0A}頂上だ{br}{c1C:2F}{pause:0E}さあ{pause:5A}{narrow}、{c1C:3B}{pause:11}{wide}あとは 後ろにある{c1C:47}{pause:08}柱の間を{br}{c1C:53}{pause:0A}真{kata}ッ{c1C:58}{pause:10}{hira}すぐに{pause:5A} {c1C:5D}{pause:09}進むだけ{wait}{end}",
+  "max": 112,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007724",
+  "ptr": [
+   "p2B47C"
+  ],
+  "jp": "{clear}{pause:07}{kata}ヒヒヒ{sj}… {c1C:11}{pause:04}{hira}さあ{pause:5A}{narrow}、{c1C:1B}{pause:09}{wide}お乗り{br}{c1C:2E}{pause:0C}ただし{c1C:34}{pause:08}この渡しに {c1C:47}{pause:07}戻り船は{c1C:53}{pause:09}ないよ{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007768",
+  "ptr": [
+   "p2B470"
+  ],
+  "jp": "{clear}{pause:09}お宝は{pause:5A} {c1C:07}{pause:11}なしかい{pause:5A}？{br}{c1C:16}{pause:0B}この{kata}ババ{hira}を{pause:5A} {c1C:21}{pause:10}からかうとは{br}{c1C:30}{pause:08}{kata}エエ{c1C:36}{pause:08}根性{hira}よなぁ{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0077AC",
+  "ptr": [
+   "p2B464"
+  ],
+  "jp": "{clear}{pause:06}{kata}ヒヒヒ{sj}…{br}{c1C:10}{pause:0A}{hira}ま{kata}ッ{pause:5A}{narrow}、{c1C:14}{pause:0C}今日{hira}{wide}のところは{pause:5A} {c1C:27}{pause:0F}{c14}で{br}{c1C:2F}{pause:0C}がまんしといて{c1C:3B}{pause:09}やるよ{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0077F0",
+  "ptr": [
+   "p2B458"
+  ],
+  "jp": "{clear}{pause:07}{kata}ヒヒヒ{sj}…{br}{c1C:13}{pause:0A}{hira}じゃ{pause:5A}{narrow}、{c1C:18}{pause:0D}{c14}{wide}を{br}{c1C:21}{pause:0D}ちょうだい{c1C:2B}{pause:09}しとくかの{kata}ォ{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007824",
+  "ptr": [
+   "p2B44C"
+  ],
+  "jp": "{clear}{pause:09}それを選んで{pause:5A} {c1C:13}{pause:05}皆{pause:5A}{narrow}、{c1C:19}{pause:07}後悔{wide}するのよ{br}{c1C:32}{pause:05}{kata}ヒヒヒ{sj}…{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007858",
+  "ptr": [
+   "p2B440"
+  ],
+  "jp": "{clear}{pause:0A}じゃ{pause:5A}{narrow}、{c1C:07}{pause:17}{wide}この{kata}ババ{hira}と{c1C:0F}{pause:0A}遊んどくれ{br}{c1C:20}{pause:08}{kata}ヒヒヒ{sj}…{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007884",
+  "ptr": [
+   "p2B434"
+  ],
+  "jp": "{clear}{pause:08}{kata}ヒヒヒ{sj}…{br}{c1C:0F}{pause:08}{hira}そう{c1C:16}{pause:10}くると{pause:5A} {c1C:1B}{pause:0A}思っておったよ{wait}{end}",
+  "max": 40,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0078B0",
+  "ptr": [
+   "p2B428"
+  ],
+  "jp": "{clear}{pause:08}さすが{pause:5A} {c1C:09}{pause:10}生きたまんま{br}{c1C:12}{pause:0E}こんなところへ{pause:5A} {c1C:1E}{pause:0D}来るだけあって{br}{c1C:2F}{pause:07}欲の皮の{pause:5A} {c1C:3C}{pause:15}突っ{c1C:40}{pause:10}張った{c1C:46}{pause:0A}{kata}ヤツ{hira}じゃ{wait}{end}",
+  "max": 87,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007908",
+  "ptr": [
+   "p2B41C"
+  ],
+  "jp": "{clear}{pause:03}三{c1C:07}{pause:0A}途の{c1C:0A}{pause:07}川を {c1C:11}{pause:08}渡りたきゃ{narrow}、{br}{c1C:23}{pause:03}命{c1C:2A}{pause:15}{wide}か{c1C:2C}{pause:08}お宝を{pause:5A} {c1C:36}{pause:09}置いてきな{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00794C",
+  "ptr": [
+   "p2B410"
+  ],
+  "jp": "{clear}{pause:0C}{kata}ヤ{hira}だよ{sj}…{br}{c1C:13}{pause:10}{kata}ボク{hira}をひとりにしないで！{br}{c1C:34}{pause:05}母さ～ん{kata}ッ！{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007978",
+  "ptr": [
+   "p2B404"
+  ],
+  "jp": "{clear}{pause:06}{kata}アハハハ{sj}…{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007984",
+  "ptr": [
+   "p2B3F8"
+  ],
+  "jp": "{clear}{pause:09}さあ{narrow}、{c1C:0E}{pause:0E}一緒{wide}に地獄に堕ちよう{kata}ゼ∥{br}{c1C:27}{pause:04}アハハハハ{sj}…{wait}{end}",
+  "max": 44,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0079B4",
+  "ptr": [
+   "p2B3EC"
+  ],
+  "jp": "{clear}{pause:0F}だけど 君たちだけは{br}{c1C:0E}{pause:0A}真実を知っている{br}{c1C:28}{pause:04}{kata}アハハハ{sj}…{pause:7A} {c1C:4E}{pause:09}ボク{hira}はそれで十分さ{pause:7A}∥{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0079F8",
+  "ptr": [
+   "p2B3E0"
+  ],
+  "jp": "{clear}{pause:0C}いや{narrow}、{c1C:0E}{pause:10}{wide}よくやったと{br}{c1C:17}{pause:15}誉めてくれるだろう！{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007A1C",
+  "ptr": [
+   "p2B3D4"
+  ],
+  "jp": "{clear}{pause:0D}{kata}ボク{hira}を倒すために{c1C:0E}{pause:0F} この人が死んでも{br}{c1C:19}{pause:11}仕方がなかったと{narrow}、{br}{c1C:31}{pause:0E}誰{wide}もが 慰めてくれるはずだ{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007A64",
+  "ptr": [
+   "p2B3C8"
+  ],
+  "jp": "{clear}{c1C:04}{pause:05}{kata}アハハハハ{sj}… {c1C:24}{pause:0E}今{hira}さら{br}そんな{kata}キレイ言{narrow}、似合{hira}{wide}わないよ{br}{c1C:43}{pause:09}それこそ{c1C:53}{pause:0B} 人間の特権だろうに！{wait}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007AB0",
+  "ptr": [
+   "p2B3BC"
+  ],
+  "jp": "{clear}{pause:0C}それとも {c1C:08}{pause:0C}何かな？{br}{c1C:1E}{pause:08}親殺しは {c1C:2A}{pause:0E}{kata}イヤ{hira}だとでも？{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007ADC",
+  "ptr": [
+   "p2B3B0"
+  ],
+  "jp": "{clear}{pause:10}今の君たちの {kata}チカラ{hira}なら{br}{c1C:13}{pause:0E}{kata}ボク{hira}を倒すのは {c1C:1E}{pause:0C}難しくないはずだ{br}{c1C:33}{pause:0E}彼女も それを望んでいるよ{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007B24",
+  "ptr": [
+   "p2B3A4"
+  ],
+  "jp": "{clear}{pause:0E}迷うことはないだろ？{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007B34",
+  "ptr": [
+   "p2B398"
+  ],
+  "jp": "{clear}{pause:11}いつだってそうさ{narrow}、{c1C:15}{pause:13}{wide}あいつらは{br}決して 自分の手を汚さない！{br}{c1C:31}{pause:30}け{kata}ッ{narrow}、{c1C:3C}{pause:10}{wide}ヘド{hira}が出る{kata}ゼ！{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007B7C",
+  "ptr": [
+   "p2B38C"
+  ],
+  "jp": "{clear}{pause:1C}え{kata}ッ{sj}…？{br}{c1C:0D}{pause:0B}相変{hira}わらず 交神の儀だけ{kata}ェ〆{br}{c1C:30}{pause:07}アハハハハ{narrow}、{wide}ハハハ{sj}…{wait}{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007BB4",
+  "ptr": [
+   "p2B380"
+  ],
+  "jp": "{clear}{pause:0A}神様から{c1C:09}{pause:0C} 何かすごい武器でも{br}{c1C:18}{pause:0E}授かってきたかい？{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007BE0",
+  "ptr": [
+   "p2B374"
+  ],
+  "jp": "{clear}{pause:00}こっちだよ{kata}ォ∥！{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007BF0",
+  "ptr": [
+   "p2B368"
+  ],
+  "jp": "{clear}{pause:00}こっちだよ{kata}ォ∥{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007C00",
+  "ptr": [
+   "p2B35C"
+  ],
+  "jp": "{clear}{pause:00}こっちだよ{kata}ォ！{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007C0C",
+  "ptr": [
+   "p2B350"
+  ],
+  "jp": "{clear}{pause:07}さーてと{narrow}、{c1C:17}{pause:0B}役者{wide}も揃ったところで{sj}…{br}{c1C:34}{pause:07}第２幕の始まり{narrow}、{c1C:4C}{pause:0A}始{wide}まり{kata}ィ！{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007C48",
+  "ptr": [
+   "p2B344"
+  ],
+  "jp": "{clear}{pause:11}ちょっと くさかったけど{narrow}、{br}{c1C:16}{pause:0D}幕間{wide}の寸劇としては 悪くなかったよ{wait}{end}",
+  "max": 46,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007C78",
+  "ptr": [
+   "p2B338"
+  ],
+  "jp": "{clear}{pause:08}いいね{kata}ェ{narrow}、{c1C:14}{pause:0A}生{hira}{wide}き別れた母親と{br}その子孫の{c1C:31}{pause:07} 感動のご対面！{br}{c1C:4B}{pause:0A}あぁ{sj}…{c1C:53}{pause:08} 泣かせるね{kata}ェ{wait}{end}",
+  "max": 75,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007CC4",
+  "ptr": [
+   "p2B314",
+   "p2B320",
+   "p2B32C"
+  ],
+  "jp": "{clear}{pause:70}{kata}アハハハハハハハ{sj}…{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007CD4",
+  "ptr": [
+   "p2B308"
+  ],
+  "jp": "{clear}{pause:0D}本当にありがと{sj}…{br}{c1C:22}{pause:0C}今日まで {c1C:32}{pause:0D}よく頑張ったね{wait}{end}",
+  "max": 40,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007D00",
+  "ptr": [
+   "p2B2FC"
+  ],
+  "jp": "{clear}{pause:08}いつか {c1C:13}{pause:12}うちの{kata}ヒト{hira}や{name:81}に{br}あの世で 会ったとき{narrow}、{br}{c1C:36}{pause:11}胸{wide}を張って 報告できる！{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007D40",
+  "ptr": [
+   "p2B2F0"
+  ],
+  "jp": "{clear}{pause:0D}自分の血を分けた 子孫の{br}{c1C:1E}{pause:10}こんなに 立派な姿を{br}見ることができた！{wait}{end}",
+  "max": 51,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007D74",
+  "ptr": [
+   "p2B2E4"
+  ],
+  "jp": "{clear}{pause:13}そうだよね{sj}…{sj}…{sj}…{sj}…{br}{c1C:1E}{pause:15}でもおかげで{sj}…{sj}…{sj}…{sj}…{wait}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007D9C",
+  "ptr": [
+   "p2B2D8"
+  ],
+  "jp": "{clear}{pause:0D}そっか{sj}…{sj}…{c1C:10}{pause:0E} そうだよね{narrow}、{br}{c1C:27}{pause:11}{wide}だから代わりに おまえたちが{br}ここに いるんだもんね{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007DD8",
+  "ptr": [
+   "p2B2CC"
+  ],
+  "jp": "{clear}{pause:10}あたしったら {kata}バカ{hira}だね{narrow}、{br}{c1C:1D}{pause:11}頭{wide}では わかってたつもりなのに{sj}…{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007E04",
+  "ptr": [
+   "p2B2C0"
+  ],
+  "jp": "{clear}{pause:13}あたしの {name:81}は{br}もう {c1C:0E}{pause:12}この世にはいないんだね{sj}…{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007E28",
+  "ptr": [
+   "p2B2B4"
+  ],
+  "jp": "{clear}{pause:55}あ{kata}ッ{sj}…{sj}…{sj}…{sj}…{sj}…{sj}…{br}{c1C:1B}{pause:0C}{hira}そっか{sj}…{sj}…{narrow}、{c1C:2C}{pause:0E}{wide}そうだよね{sj}…{sj}…{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007E5C",
+  "ptr": [
+   "p2B2A8"
+  ],
+  "jp": "{clear}{c1C:09}{pause:11}ああ{sj}… {c1C:10}{pause:0A}信じてよかった！{br}{c1C:31}{pause:11}よーく 顔を見せとくれ！{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007E88",
+  "ptr": [
+   "p2B29C"
+  ],
+  "jp": "{clear}{pause:0E}でもあたしたちは 死ねないから{sj}…{br}{c1C:2A}{pause:0A}それに{c1C:3E}{pause:10}いつか こんな日が来るって{br}{c1C:56}{pause:0F}心のどこかで 期待してた{sj}…{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007ED0",
+  "ptr": [
+   "p2B290"
+  ],
+  "jp": "{clear}{pause:0A}朱点を{c1C:07}{pause:10}倒すために {name:81}を生んだこと{br}{c1C:24}{pause:0C}何度後悔したか{narrow}、{c1C:40}{pause:13}{wide}できるなら{br}代わってやりたかったよ{sj}…{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007F1C",
+  "ptr": [
+   "p2B284"
+  ],
+  "jp": "{clear}{pause:0E}朱点から ふたつの呪いの話を{br}{c1C:15}{pause:11}聞かされてからは{br}{c1C:2A}{pause:0C}毎日が地獄だった{sj}…{wait}{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007F54",
+  "ptr": [
+   "p2B278"
+  ],
+  "jp": "{clear}{pause:0E}ありがとう{sj}…{br}{c1C:1A}{pause:12}やっと 終わったんだね{sj}…{wait}{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007F74",
+  "ptr": [
+   "p2B26C"
+  ],
+  "jp": "{clear}{pause:08}{kata}アハハ{c1C:0B}{pause:10}ハハ{narrow}、{c1C:13}{pause:07}{wide}ハハ{c1C:1C}{pause:0A}ハ{sj}…{br}{c1C:22}{pause:08}楽{hira}しみだなあ{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007FA0",
+  "ptr": [
+   "p2B260"
+  ],
+  "jp": "{clear}{pause:0C}やあ{narrow}、{c1C:08}{pause:0E}今回{wide}の趣向は何だい？{br}{c1C:1F}{pause:0C}神様から{c1C:27}{pause:0F} 必殺技でも習ったかい？{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_007FDC",
+  "ptr": [
+   "p2B254"
+  ],
+  "jp": "{clear}{pause:10}じゃ{narrow}、{c1C:08}{pause:0E}{wide}さっそく始めよう{br}{c1C:1B}{pause:0F}なるべく 頑張ってくれよ！{br}{c1C:37}{pause:12}母さん{narrow}、{wide}これだけが楽しみなんだから{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008024",
+  "ptr": [
+   "p2B248"
+  ],
+  "jp": "{clear}{pause:0A}ああ{narrow}、{c1C:09}{pause:0F}{wide}いい時に来てくれたね∥{br}{c1C:23}{pause:10}母さん{narrow}、近{wide}ごろ泣いてばかりで{narrow}、{br}{c1C:3C}{pause:10}手頃{wide}な余興を 探してたとこなんだ！{wait}{end}",
+  "max": 81,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008078",
+  "ptr": [
+   "p2B23C"
+  ],
+  "jp": "{clear}{pause:08}でも{c1C:0B}{pause:0E}根性だけじゃ{narrow}、{c1C:16}{pause:12}越{wide}えられない{c1C:1D}{pause:0E}壁も{br}あるってこと{c1C:31}{pause:11} まだわからない？{br}{c1C:48}{pause:0D}しょうがないな{narrow}、{c1C:5E}{pause:0E}教{wide}えてやるよぉ∥{wait}{end}",
+  "max": 88,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0080D4",
+  "ptr": [
+   "p2B230"
+  ],
+  "jp": "{clear}{pause:0C}おや{kata}ッ{narrow}、{c1C:0C}{pause:09}{hira}{wide}また君たちか？{br}{c1C:21}{pause:0B}根性だけは {c1C:2D}{pause:10}見上げたものだ{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008108",
+  "ptr": [
+   "p2B224"
+  ],
+  "jp": "{clear}{pause:0C}どうせ{c1C:06}{pause:0C} {kata}ボク{hira}が鬼だろ？{br}{c1C:14}{pause:19}{kata}アハハハハ{narrow}、{c1C:1B}{pause:10}{wide}ハハハ{c1C:21}{pause:05}ハハハ{sj}…{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008140",
+  "ptr": [
+   "p2B218"
+  ],
+  "jp": "{clear}{pause:09}さ～て{narrow}、{c1C:0D}{pause:0B}今日{wide}は何し{c1C:16}{pause:0A}て遊ぼう{c1C:1F}{pause:15}か？{br}{c1C:28}{pause:10}かくれんぼは {kata}イヤ{hira}だなあ{sj}…{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00817C",
+  "ptr": [
+   "p2B20C"
+  ],
+  "jp": "{clear}{pause:15}さ{kata}ッ{narrow}、{c1C:0E}{pause:0D}{hira}{wide}お祈りは終わりだ！{br}{c1C:25}{pause:15}かかってきな∥{wait}{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0081A4",
+  "ptr": [
+   "p2B200"
+  ],
+  "jp": "{clear}{pause:0D}その代わり{c1C:0F}{pause:0D} {kata}ボク{hira}のこの命を{br}{c1C:1B}{pause:0C}差し上げま{kata}チュ{hira}う{br}{c1C:2E}{pause:06}{kata}アハハハハ{narrow}、{wide}ハハハ{sj}…{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0081E4",
+  "ptr": [
+   "p2B1F4"
+  ],
+  "jp": "{clear}{pause:0C}ああ{narrow}、{c1C:06}{pause:08}神様{sj}…{br}{c1C:16}{pause:0D}哀{wide}れな 我が兄弟に{br}{c1C:25}{pause:0D}{kata}チカラ{hira}を お与えください{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008220",
+  "ptr": [
+   "p2B1E8"
+  ],
+  "jp": "{clear}{pause:08}{kata}アハハハハ{narrow}、{c1C:11}{pause:15}{wide}ハハハ{sj}…{br}{c1C:23}{pause:0E}ボク{hira}は信じてるよ{pause:7A}{narrow}、{br}{c1C:39}{pause:0A}{wide}だから{pause:7A} {c1C:4C}{pause:08}今回も{c1C:56}{pause:0B}{kata}ボク{hira}の勝ちさ{pause:7A}∥{wait}{end}",
+  "max": 79,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008270",
+  "ptr": [
+   "p2B1DC"
+  ],
+  "jp": "{clear}{pause:09}正義は{c1C:08}{pause:11}勝つって{narrow}、{br}{c1C:15}{pause:10}{wide}まーだ 信じてるのか{c1C:23}{pause:0A}なあ？{wait}{end}",
+  "max": 44,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0082A0",
+  "ptr": [
+   "p2B1D0"
+  ],
+  "jp": "{clear}{pause:0D}どうせあいつらにも {c1C:0F}{pause:10}{kata}ボク{hira}たちにも{br}{c1C:18}{pause:0C}朝なんか 永久に来ない{br}{c1C:37}{pause:0F}時間は いくらでもあるんだ∥{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0082E8",
+  "ptr": [
+   "p2B1C4"
+  ],
+  "jp": "{clear}{pause:08}さあ{pause:7A}{narrow}、{c1C:0F}{pause:0A}人間{wide}の存亡でも{pause:7A} {c1C:1D}{pause:0E}地上の平和でも{br}{c1C:28}{pause:0E}何でも好きな{kata}モノ{hira}を{pause:7A} {c1C:37}{pause:10}勝手に賭けて{br}{c1C:41}{pause:0E}踊り明かそう{kata}ゼ{pause:7A}！{wait}{end}",
+  "max": 96,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00834C",
+  "ptr": [
+   "p2B1B8"
+  ],
+  "jp": "{clear}{pause:0B}神々に踊らされる {c1C:10}{pause:0D}{kata}ボク{hira}と君たち{narrow}、{br}{c1C:20}{pause:0E}{wide}まるで 双子のようだね{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008380",
+  "ptr": [
+   "p2B1AC"
+  ],
+  "jp": "{clear}{pause:0D}いつでも相手になる{kata}ゼ{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008394",
+  "ptr": [
+   "p2B1A0"
+  ],
+  "jp": "{clear}{pause:0C}そろそろ{c1C:08}{pause:0C}本気{narrow}、出{wide}しなよ{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0083B0",
+  "ptr": [
+   "p2B194"
+  ],
+  "jp": "{clear}{pause:10}もっと {c1C:05}{pause:10}楽しませてくれよ{sj}…{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0083C8",
+  "ptr": [
+   "p2B188"
+  ],
+  "jp": "{clear}{pause:15}ち{kata}ッ{narrow}、{c1C:0A}{pause:0F}弱{hira}{wide}すぎる！{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0083E0",
+  "ptr": [
+   "p2B17C"
+  ],
+  "jp": "{clear}{pause:08}さーてと{narrow}、{c1C:14}{pause:0D}母{wide}さんの前だ{narrow}、{br}{c1C:26}{pause:0E}今日{wide}は {kata}イイ{hira}とこ見せないとな！{br}{c1C:4D}{pause:07}い～{c1C:53}{pause:12}く～ぜえ{kata}ッ∥{wait}{end}",
+  "max": 70,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008428",
+  "ptr": [
+   "p2B170"
+  ],
+  "jp": "{clear}{pause:0B}{kata}ボク{hira}の母さんが {c1C:12}{pause:0C}君たちの{br}知り合いの誰かに 似{c1C:29}{pause:09}てたかな？{br}{c1C:3A}{pause:06}{kata}アハハハハハ{narrow}、{wide}ハハハ{sj}…{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008470",
+  "ptr": [
+   "p2B164"
+  ],
+  "jp": "{clear}{pause:0A}おやぁ{sj}…？{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_00847C",
+  "ptr": [
+   "p2B158"
+  ],
+  "jp": "{clear}{pause:15}う{kata}ッ{sj}…{sj}…{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008488",
+  "ptr": [
+   "p2B14C"
+  ],
+  "jp": "{clear}{pause:09}我らが {c1C:08}{pause:09}母さんだ∥{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0084A0",
+  "ptr": [
+   "p2B140"
+  ],
+  "jp": "{clear}{pause:0C}京を滅ぼす {kata}ボク{hira}の夢のために{br}{c1C:1F}{pause:0D}いろんな鬼や 魔物を{br}いっ{c1C:35}{pause:0F}ぱい 産んでくれた{sj}…{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0084E0",
+  "ptr": [
+   "p2B134"
+  ],
+  "jp": "{clear}{pause:0C}偶然だと 思うかい〆{br}{c1C:14}{pause:07}{kata}クククク{sj}… {c1C:31}{pause:0A}{hira}さあ紹介しよう！{br}{c1C:4C}{pause:08}その強さの源だ∥{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008520",
+  "ptr": [
+   "p2B128"
+  ],
+  "jp": "{clear}{pause:0D}君たちが今まで 倒してきた{c1C:18}{pause:0C}鬼や{br}魔物たち{narrow}、{c1C:2D}{pause:10}{wide}なかなか手ごわかったろ？{br}{c1C:47}{pause:0D}同じ術を 使う奴までいた{sj}…{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008570",
+  "ptr": [
+   "p2B11C"
+  ],
+  "jp": "{clear}{pause:0A}その地道な努力に {c1C:11}{pause:0B}敬意を表し{narrow}、{br}{c1C:25}{pause:0B}今日{wide}は特別に {c1C:35}{pause:0E}{kata}ボク{hira}たちの秘密を{br}{c1C:43}{pause:0F}ひとつ教えてあげるよ{wait}{end}",
+  "max": 80,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_0085C4",
+  "ptr": [
+   "p2B110"
+  ],
+  "jp": "{clear}{pause:0B}長き{kata}イバラ{hira}の道を{pause:7A} {c1C:10}{pause:08}自ら選び{br}{c1C:1A}{pause:10}ここまでやって来た{pause:7A} {c1C:28}{pause:0A}君たちの意気地{pause:7A}{narrow}、{br}{c1C:38}{pause:0A}{wide}いやあ{pause:7A} {c1C:42}{pause:09}実にすばらしい{pause:7A}！{wait}{end}",
+  "max": 93,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008624",
+  "ptr": [
+   "p2B104"
+  ],
+  "jp": "{clear}{pause:0C}やあ{narrow}、{c1C:06}{pause:0D}久{wide}しぶり！{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008638",
+  "ptr": [
+   "p2B0F8"
+  ],
+  "jp": "{clear}{c1C:03}{pause:0C}{kata}アハハハ{pause:7A}{narrow}、{c1C:1D}{pause:0A}{wide}ハハハハハハハ{sj}…{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DEVMOD_008658",
+  "ptr": [
+   "p2B0EC"
+  ],
+  "jp": "{clear}{pause:15}あ{kata}ッ{sj}…{br}{c1C:18}{pause:15}{hira}おまえたちは{sj}… {c1C:3C}{pause:0E}まさか{sj}…{wait}{end}",
+  "max": 33,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

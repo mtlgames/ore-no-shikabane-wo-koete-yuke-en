@@ -1,0 +1,11708 @@
+[
+ {
+  "id": "DUEL_000004",
+  "ptr": [
+   "h35A0+35A4"
+  ],
+  "jp": "%d byte{lf}{end}",
+  "max": 8,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000010",
+  "ptr": [
+   "h3A60+3A68"
+  ],
+  "jp": "先手を 取った！{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000020",
+  "ptr": [
+   "h3A74+3A78"
+  ],
+  "jp": "背後から 敵襲∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000030",
+  "ptr": [
+   "h3BD4+3BDC"
+  ],
+  "jp": "{lf}%sが行動した(%d){end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000044",
+  "ptr": [
+   "h3F48+3F5C"
+  ],
+  "jp": "M %04x{lf}p {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000050",
+  "ptr": [],
+  "jp": "%04x:%2d {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00005C",
+  "ptr": [
+   "h3FD4+3FF0"
+  ],
+  "jp": "{clear}Ｅ　{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000060",
+  "ptr": [
+   "h4028+4038"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000064",
+  "ptr": [
+   "h427C+4280"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000068",
+  "ptr": [
+   "p4B3B4"
+  ],
+  "jp": "{x:2A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00006C",
+  "ptr": [
+   "p4B3B0"
+  ],
+  "jp": "{x:1C}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000070",
+  "ptr": [
+   "p4B3AC"
+  ],
+  "jp": "{x:0E}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000074",
+  "ptr": [
+   "p4B3A8"
+  ],
+  "jp": "{x:00}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000078",
+  "ptr": [
+   "h456C+4584"
+  ],
+  "jp": "{y:00}{c14}{c14}③ {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000084",
+  "ptr": [
+   "h4588+459C"
+  ],
+  "jp": "{y:10}{c14}{c14}② {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000090",
+  "ptr": [
+   "h45B0+45B4",
+   "h45D4+45D8"
+  ],
+  "jp": "{y:20}{c14}{c14}{c06}{c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000098",
+  "ptr": [
+   "h469C+46B4"
+  ],
+  "jp": "party num = %2d:(start %2d) (exp %5d):(kill %2d)(total DMG %4d)(行動 %2d回){lf}{end}",
+  "max": 76,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0000E8",
+  "ptr": [
+   "p4B3E4"
+  ],
+  "jp": "敵を一掃∥ 完全勝利∥{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000100",
+  "ptr": [
+   "p4B3E0"
+  ],
+  "jp": "敵の大将を 討ち取った∥{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000114",
+  "ptr": [
+   "p4B3DC"
+  ],
+  "jp": "敵を蹴散らした∥{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000124",
+  "ptr": [
+   "p4B3D8"
+  ],
+  "jp": "無事に逃げ出した{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000134",
+  "ptr": [
+   "p4B3D4"
+  ],
+  "jp": "何とか逃げ延びた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000140",
+  "ptr": [
+   "p4B3D0"
+  ],
+  "jp": "敵全員逃げた{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00014C",
+  "ptr": [
+   "p4B3CC"
+  ],
+  "jp": "謎{narrow}（継続中）{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000158",
+  "ptr": [
+   "p4B3C4",
+   "p4B3C8"
+  ],
+  "jp": "哀れ{name:80}一族{narrow}、{br}京{wide}へと敗走{sj}…{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000170",
+  "ptr": [
+   "h4BF4+4C18"
+  ],
+  "jp": "{c14}{wait}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0001C0",
+  "ptr": [
+   "h56BC+56C0"
+  ],
+  "jp": "turn base %d{lf}{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0001D0",
+  "ptr": [
+   "h57D4+57D8"
+  ],
+  "jp": "{lf}%dターン目{lf}{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0001E0",
+  "ptr": [
+   "h58C4+58CC"
+  ],
+  "jp": "turn_effect error{lf}{end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0001F4",
+  "ptr": [
+   "h5AB8+5ABC"
+  ],
+  "jp": "HUMAN %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000200",
+  "ptr": [
+   "h5AD8+5AE0"
+  ],
+  "jp": "パーティリーダー発見{lf}{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000218",
+  "ptr": [
+   "h5BC8+5BD0",
+   "h5D20+5D28"
+  ],
+  "jp": "先頭のキャラをリーダーにします。{lf}{end}",
+  "max": 33,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00023C",
+  "ptr": [
+   "p4D44C",
+   "p4E844"
+  ],
+  "jp": "封印{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000244",
+  "ptr": [
+   "p4D420",
+   "p4E818"
+  ],
+  "jp": "混乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00024C",
+  "ptr": [
+   "p4D3F4",
+   "p4E7EC"
+  ],
+  "jp": "眠り{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000254",
+  "ptr": [
+   "p4D3C8",
+   "p4E7C0"
+  ],
+  "jp": "毒{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000258",
+  "ptr": [
+   "p4D39C",
+   "p4E794"
+  ],
+  "jp": "試作２０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000260",
+  "ptr": [
+   "p4D370",
+   "p4E768"
+  ],
+  "jp": "試作１８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000268",
+  "ptr": [
+   "p4D344",
+   "p4E73C"
+  ],
+  "jp": "試作１７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000270",
+  "ptr": [
+   "p4D318",
+   "p4E710"
+  ],
+  "jp": "試作１６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000278",
+  "ptr": [
+   "p4D2EC",
+   "p4E6E4"
+  ],
+  "jp": "試作１５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000280",
+  "ptr": [
+   "p4D2C0",
+   "p4E6B8"
+  ],
+  "jp": "試作１４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000288",
+  "ptr": [
+   "p4D294",
+   "p4E68C"
+  ],
+  "jp": "試作１３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000290",
+  "ptr": [
+   "p4D268",
+   "p4E660"
+  ],
+  "jp": "試作１２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000298",
+  "ptr": [
+   "p4D23C",
+   "p4E634"
+  ],
+  "jp": "試作１１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002A0",
+  "ptr": [
+   "p4D210",
+   "p4E608"
+  ],
+  "jp": "試作１０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002A8",
+  "ptr": [
+   "p4D1E4",
+   "p4E5DC"
+  ],
+  "jp": "試作０９{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002B0",
+  "ptr": [
+   "p4D1B8",
+   "p4E5B0"
+  ],
+  "jp": "試作０８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002B8",
+  "ptr": [
+   "p4D18C",
+   "p4E584"
+  ],
+  "jp": "試作０７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002C0",
+  "ptr": [
+   "p4D160",
+   "p4E558"
+  ],
+  "jp": "試作０６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002C8",
+  "ptr": [
+   "p4D134",
+   "p4E52C"
+  ],
+  "jp": "試作０５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002D0",
+  "ptr": [
+   "p4D108",
+   "p4E500"
+  ],
+  "jp": "試作０４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002D8",
+  "ptr": [
+   "p4D0DC",
+   "p4E4D4"
+  ],
+  "jp": "試作０３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002E0",
+  "ptr": [
+   "p4D0B0",
+   "p4E4A8"
+  ],
+  "jp": "試作０２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002E8",
+  "ptr": [
+   "p4D084",
+   "p4E47C"
+  ],
+  "jp": "試作０１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002F0",
+  "ptr": [
+   "p4D058",
+   "p4E450"
+  ],
+  "jp": "分裂屋{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0002F8",
+  "ptr": [
+   "p4D000",
+   "p4E3F8"
+  ],
+  "jp": "土鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000300",
+  "ptr": [
+   "p4CFD4",
+   "p4D02C",
+   "p4E3CC",
+   "p4E424"
+  ],
+  "jp": "風鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000308",
+  "ptr": [
+   "p4CFA8",
+   "p4E3A0"
+  ],
+  "jp": "水鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000310",
+  "ptr": [
+   "p4CF7C",
+   "p4E374"
+  ],
+  "jp": "火鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000318",
+  "ptr": [
+   "p4CF50",
+   "p4E348"
+  ],
+  "jp": "経験値{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000320",
+  "ptr": [
+   "p4CF24",
+   "p4E31C"
+  ],
+  "jp": "かたいコウレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000330",
+  "ptr": [
+   "p4CEF8",
+   "p4E2F0"
+  ],
+  "jp": "かたいゼンレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000340",
+  "ptr": [
+   "p4CECC",
+   "p4E2C4"
+  ],
+  "jp": "かたいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00034C",
+  "ptr": [
+   "p4CEA4",
+   "p4CED0",
+   "p4CEFC",
+   "p4CF28",
+   "p4CF54",
+   "p4CF80",
+   "p4CFAC",
+   "p4CFD8",
+   "p4D004",
+   "p4D030",
+   "p4D05C",
+   "p4D088",
+   "p4D0B4",
+   "p4D0E0",
+   "p4D10C",
+   "p4D138",
+   "p4D164",
+   "p4D190",
+   "p4D1BC",
+   "p4D1E8",
+   "p4D214",
+   "p4D240",
+   "p4D26C",
+   "p4D298",
+   "p4D2C4",
+   "p4D2F0",
+   "p4D31C",
+   "p4D348",
+   "p4D374",
+   "p4D3A0",
+   "p4D3CC",
+   "p4D3F8",
+   "p4D424",
+   "p4D450",
+   "p4E29C",
+   "p4E2C8",
+   "p4E2F4",
+   "p4E320",
+   "p4E34C",
+   "p4E378",
+   "p4E3A4",
+   "p4E3D0",
+   "p4E3FC",
+   "p4E428",
+   "p4E454",
+   "p4E480",
+   "p4E4AC",
+   "p4E4D8",
+   "p4E504",
+   "p4E530",
+   "p4E55C",
+   "p4E588",
+   "p4E5B4",
+   "p4E5E0",
+   "p4E60C",
+   "p4E638",
+   "p4E664",
+   "p4E690",
+   "p4E6BC",
+   "p4E6E8",
+   "p4E714",
+   "p4E740",
+   "p4E76C",
+   "p4E798",
+   "p4E7C4",
+   "p4E7F0",
+   "p4E81C",
+   "p4E848"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000350",
+  "ptr": [
+   "p4CEA0",
+   "p4E298"
+  ],
+  "jp": "よわいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00035C",
+  "ptr": [
+   "p4CE78",
+   "p4E270"
+  ],
+  "jp": "さんす゛のわたし{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000368",
+  "ptr": [
+   "p4CE74",
+   "p4E26C"
+  ],
+  "jp": "三途の渡し{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000374",
+  "ptr": [
+   "p4CE4C",
+   "p4E244"
+  ],
+  "jp": "た゛つえは゛あ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00037C",
+  "ptr": [
+   "p4CE48",
+   "p4E240"
+  ],
+  "jp": "脱衣婆{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000384",
+  "ptr": [
+   "p4CE20",
+   "p4E218"
+  ],
+  "jp": "ふのをろち{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00038C",
+  "ptr": [
+   "p4CE1C",
+   "p4E214"
+  ],
+  "jp": "不のヲロチ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000398",
+  "ptr": [
+   "p4CDF4",
+   "p4E1EC"
+  ],
+  "jp": "みのをろち{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003A0",
+  "ptr": [
+   "p4CDF0",
+   "p4E1E8"
+  ],
+  "jp": "未のヲロチ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003AC",
+  "ptr": [
+   "p4CDC8",
+   "p4E1C0"
+  ],
+  "jp": "いつのをろち{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003B4",
+  "ptr": [
+   "p4CDC4",
+   "p4E1BC"
+  ],
+  "jp": "逸のヲロチ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003C0",
+  "ptr": [
+   "p4CD9C",
+   "p4E194"
+  ],
+  "jp": "むのをろち{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003C8",
+  "ptr": [
+   "p4CD98",
+   "p4E190"
+  ],
+  "jp": "無のヲロチ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003D4",
+  "ptr": [
+   "p4CD70",
+   "p4E168"
+  ],
+  "jp": "ひのをろち{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003DC",
+  "ptr": [
+   "p4CD6C",
+   "p4E164"
+  ],
+  "jp": "非のヲロチ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003E8",
+  "ptr": [
+   "p4CD44",
+   "p4E13C"
+  ],
+  "jp": "なのをろち{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003F0",
+  "ptr": [
+   "p4CD40",
+   "p4E138"
+  ],
+  "jp": "奈のヲロチ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0003FC",
+  "ptr": [
+   "p4CD18",
+   "p4E110"
+  ],
+  "jp": "よのをろち{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000404",
+  "ptr": [
+   "p4CD14",
+   "p4E10C"
+  ],
+  "jp": "夜のヲロチ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000410",
+  "ptr": [
+   "p4CCEC",
+   "p4E0E4"
+  ],
+  "jp": "あしゅら{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000418",
+  "ptr": [
+   "p4CCE8",
+   "p4E0E0"
+  ],
+  "jp": "阿朱羅{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000420",
+  "ptr": [
+   "p4CCC0",
+   "p4E0B8"
+  ],
+  "jp": "やのをろち{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000428",
+  "ptr": [
+   "p4CCBC",
+   "p4E0B4"
+  ],
+  "jp": "八のヲロチ{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000434",
+  "ptr": [
+   "p4CC68",
+   "p4CC94",
+   "p4E060",
+   "p4E08C"
+  ],
+  "jp": "しゅてんと゛うし゛{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000440",
+  "ptr": [
+   "p4CC64",
+   "p4CC90",
+   "p4E05C",
+   "p4E088"
+  ],
+  "jp": "朱点童子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00044C",
+  "ptr": [
+   "p4CC3C",
+   "p4E034"
+  ],
+  "jp": "らいて゛んこ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000458",
+  "ptr": [
+   "p4CC38",
+   "p4E030"
+  ],
+  "jp": "雷電五郎{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000464",
+  "ptr": [
+   "p4CC10",
+   "p4E008"
+  ],
+  "jp": "たちかせ゛こ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000470",
+  "ptr": [
+   "p4CC0C",
+   "p4E004"
+  ],
+  "jp": "太刀風五郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00047C",
+  "ptr": [
+   "p4CBE4",
+   "p4DFDC"
+  ],
+  "jp": "おおえのすてまるみき゛{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000488",
+  "ptr": [
+   "p4CBE0",
+   "p4DFD8"
+  ],
+  "jp": "大江ノ捨丸右{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000498",
+  "ptr": [
+   "p4CBB8",
+   "p4DFB0"
+  ],
+  "jp": "おおえのすてまるひた゛り{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0004A8",
+  "ptr": [
+   "p4CBB4",
+   "p4DFAC"
+  ],
+  "jp": "大江ノ捨丸左{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0004B8",
+  "ptr": [
+   "p4CB8C",
+   "p4DF84"
+  ],
+  "jp": "おおえのすてまるなか{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0004C4",
+  "ptr": [
+   "p4CB88",
+   "p4DF80"
+  ],
+  "jp": "大江ノ捨丸中{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0004D4",
+  "ptr": [
+   "p4CB60",
+   "p4DF58"
+  ],
+  "jp": "あかねこおなつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0004DC",
+  "ptr": [
+   "p4CB5C",
+   "p4DF54"
+  ],
+  "jp": "赤猫お夏{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0004E8",
+  "ptr": [
+   "p4CB34",
+   "p4DF2C"
+  ],
+  "jp": "あか゛らしんのう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0004F4",
+  "ptr": [
+   "p4CB30",
+   "p4DF28"
+  ],
+  "jp": "崇良親王{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000500",
+  "ptr": [
+   "p4CB08",
+   "p4DF00"
+  ],
+  "jp": "こおりのおうし゛{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00050C",
+  "ptr": [
+   "p4CB04",
+   "p4DEFC"
+  ],
+  "jp": "氷ノ皇子{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000518",
+  "ptr": [
+   "p4CAB0",
+   "p4CADC",
+   "p4DEA8",
+   "p4DED4"
+  ],
+  "jp": "かたはのおこ゛う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000524",
+  "ptr": [
+   "p4CAAC",
+   "p4CAD8",
+   "p4DEA4",
+   "p4DED0"
+  ],
+  "jp": "片羽ノお業{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000530",
+  "ptr": [
+   "p4CA84",
+   "p4DE7C"
+  ],
+  "jp": "くひ゛つりおこん{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00053C",
+  "ptr": [
+   "p4CA80",
+   "p4DE78"
+  ],
+  "jp": "九尾吊りお紺{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00054C",
+  "ptr": [
+   "p4CA58",
+   "p4DE50"
+  ],
+  "jp": "おおた゛こ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000554",
+  "ptr": [
+   "p4CA54",
+   "p4DE4C"
+  ],
+  "jp": "大八手{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00055C",
+  "ptr": [
+   "p4CA2C",
+   "p4DE24"
+  ],
+  "jp": "おおむかて゛{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000564",
+  "ptr": [
+   "p4CA28",
+   "p4DE20"
+  ],
+  "jp": "大百足{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00056C",
+  "ptr": [
+   "p4CA00",
+   "p4DDF8"
+  ],
+  "jp": "あか゛らふういんそ゛う{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000578",
+  "ptr": [
+   "p4C9FC",
+   "p4DDF4"
+  ],
+  "jp": "アガラ封印像{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000588",
+  "ptr": [
+   "p4C9D4",
+   "p4DDCC"
+  ],
+  "jp": "さんしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000594",
+  "ptr": [
+   "p4C9D0",
+   "p4DDC8"
+  ],
+  "jp": "参式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0005A0",
+  "ptr": [
+   "p4C9A8",
+   "p4DDA0"
+  ],
+  "jp": "にしきと゛く゛うき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0005AC",
+  "ptr": [
+   "p4C9A4",
+   "p4DD9C"
+  ],
+  "jp": "弐式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0005B8",
+  "ptr": [
+   "p4C97C",
+   "p4DD74"
+  ],
+  "jp": "いちしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0005C4",
+  "ptr": [
+   "p4C978",
+   "p4DD70"
+  ],
+  "jp": "壱式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0005D0",
+  "ptr": [
+   "p4C950",
+   "p4DD48"
+  ],
+  "jp": "せ゛ろしきと゛く゛うき{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0005DC",
+  "ptr": [
+   "p4C94C",
+   "p4DD44"
+  ],
+  "jp": "零式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0005E8",
+  "ptr": [
+   "p4C924",
+   "p4DD1C"
+  ],
+  "jp": "なるか゛みこたろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0005F4",
+  "ptr": [
+   "p4C920",
+   "p4DD18"
+  ],
+  "jp": "鳴神小太郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000600",
+  "ptr": [
+   "p4C8F8",
+   "p4DCF0"
+  ],
+  "jp": "ひた゛りかいな{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000608",
+  "ptr": [
+   "p4C8F4",
+   "p4DCEC"
+  ],
+  "jp": "左カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000614",
+  "ptr": [
+   "p4C8CC",
+   "p4DCC4"
+  ],
+  "jp": "みき゛かいな{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00061C",
+  "ptr": [
+   "p4C8C8",
+   "p4DCC0"
+  ],
+  "jp": "右カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000628",
+  "ptr": [
+   "p4C8A0",
+   "p4DC98"
+  ],
+  "jp": "うらみあし{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000630",
+  "ptr": [
+   "p4C89C",
+   "p4DC94"
+  ],
+  "jp": "恨み足{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000638",
+  "ptr": [
+   "p4C874",
+   "p4DC6C"
+  ],
+  "jp": "つるか゛のまなひめ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000644",
+  "ptr": [
+   "p4C870",
+   "p4DC68"
+  ],
+  "jp": "敦賀ノ真魚姫{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000654",
+  "ptr": [
+   "p4C848",
+   "p4DC40"
+  ],
+  "jp": "いなりのこし゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000660",
+  "ptr": [
+   "p4C844",
+   "p4DC3C"
+  ],
+  "jp": "稲荷ノ狐次郎{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000670",
+  "ptr": [
+   "p4C81C",
+   "p4DC14"
+  ],
+  "jp": "しちてんさいはっき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00067C",
+  "ptr": [
+   "p4C818",
+   "p4DC10"
+  ],
+  "jp": "七天斎八起{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000688",
+  "ptr": [
+   "p4C7F0",
+   "p4DBE8"
+  ],
+  "jp": "かんきのまいＤ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000690",
+  "ptr": [
+   "p4C7EC",
+   "p4DBE4"
+  ],
+  "jp": "歓喜の舞D{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00069C",
+  "ptr": [
+   "p4C7C4",
+   "p4DBBC"
+  ],
+  "jp": "かんきのまいＣ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006A4",
+  "ptr": [
+   "p4C7C0",
+   "p4DBB8"
+  ],
+  "jp": "歓喜の舞C{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006B0",
+  "ptr": [
+   "p4C798",
+   "p4DB90"
+  ],
+  "jp": "かんきのまいＢ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006B8",
+  "ptr": [
+   "p4C794",
+   "p4DB8C"
+  ],
+  "jp": "歓喜の舞B{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006C4",
+  "ptr": [
+   "p4C76C",
+   "p4DB64"
+  ],
+  "jp": "かんきのまいＡ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006CC",
+  "ptr": [
+   "p4C768",
+   "p4DB60"
+  ],
+  "jp": "歓喜の舞A{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006D8",
+  "ptr": [
+   "p4C740",
+   "p4D47C",
+   "p4DB38",
+   "p4E874"
+  ],
+  "jp": "いしさ゛るて゛んえもん{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006E4",
+  "ptr": [
+   "p4C73C",
+   "p4D478",
+   "p4DB34",
+   "p4E870"
+  ],
+  "jp": "石猿田衛門{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006F0",
+  "ptr": [
+   "p4C714",
+   "p4DB0C"
+  ],
+  "jp": "ふとりにおう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0006F8",
+  "ptr": [
+   "p4C710",
+   "p4DB08"
+  ],
+  "jp": "太り仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000704",
+  "ptr": [
+   "p4C6E8",
+   "p4DAE0"
+  ],
+  "jp": "やせにおう{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00070C",
+  "ptr": [
+   "p4C6E4",
+   "p4DADC"
+  ],
+  "jp": "痩せ仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000718",
+  "ptr": [
+   "p4C6BC",
+   "p4DAB4"
+  ],
+  "jp": "なそ゛{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00071C",
+  "ptr": [
+   "p4C6B8",
+   "p4DAB0"
+  ],
+  "jp": "謎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000720",
+  "ptr": [
+   "h7014+701C"
+  ],
+  "jp": "{lf}敵リーダー発見{lf}{end}",
+  "max": 16,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000734",
+  "ptr": [
+   "h709C+70A4"
+  ],
+  "jp": "{lf}優先 敵リーダー発見{lf}{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00074C",
+  "ptr": [
+   "h71A0+71A8"
+  ],
+  "jp": "name_suf_chk_error{lf}{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000760",
+  "ptr": [
+   "h7380+7388"
+  ],
+  "jp": "{lf}not find{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00076C",
+  "ptr": [
+   "h73E0+73E8"
+  ],
+  "jp": "BS%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000774",
+  "ptr": [
+   "h7450+7454"
+  ],
+  "jp": "%c{end}",
+  "max": 2,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000778",
+  "ptr": [
+   "h7420+7424"
+  ],
+  "jp": "BM%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000780",
+  "ptr": [
+   "h74C4+74DC"
+  ],
+  "jp": "{lf}find font %04x{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000790",
+  "ptr": [
+   "h74F4+74F8"
+  ],
+  "jp": "not find font %04x{lf}{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0007A4",
+  "ptr": [
+   "h7570+7574"
+  ],
+  "jp": "not find size %04x{lf}{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0007B8",
+  "ptr": [],
+  "jp": "{lf}mons_data(%04x:%04x){end}",
+  "max": 21,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0007D0",
+  "ptr": [
+   "h7734+7738"
+  ],
+  "jp": "%04x:%04x:%04x{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0007E0",
+  "ptr": [
+   "h78A8+78AC"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0007E4",
+  "ptr": [
+   "h7944+7958"
+  ],
+  "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000810",
+  "ptr": [
+   "h795C+7964",
+   "h7984+798C"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000814",
+  "ptr": [
+   "h7968+796C",
+   "h799C+79A0"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000830",
+  "ptr": [
+   "h7F14+7F18"
+  ],
+  "jp": "{color:0D}{c06}道具{br}{c06}装備{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000840",
+  "ptr": [
+   "h83A8+83AC"
+  ],
+  "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00087C",
+  "ptr": [
+   "p4E8B0"
+  ],
+  "jp": "装飾品{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000884",
+  "ptr": [
+   "p4E8AC"
+  ],
+  "jp": "頭部防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000890",
+  "ptr": [
+   "p4E8A8"
+  ],
+  "jp": "胴体防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00089C",
+  "ptr": [
+   "p4E8A4"
+  ],
+  "jp": "武器{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0008A4",
+  "ptr": [
+   "h8410+8414"
+  ],
+  "jp": "{c14}は {c14}を{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0008AC",
+  "ptr": [
+   "h843C+8444"
+  ],
+  "jp": "解除した{wait}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0008B4",
+  "ptr": [
+   "h8458+845C"
+  ],
+  "jp": "『{c14}』に変更{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0008C0",
+  "ptr": [
+   "h84B4+84EC",
+   "h8568+856C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0008C4",
+  "ptr": [
+   "h8518+851C"
+  ],
+  "jp": " {c14} {x:18}{narrow}（{c14}）{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0008D0",
+  "ptr": [
+   "h8534+8538"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0008D4",
+  "ptr": [
+   "h85A8+85AC"
+  ],
+  "jp": "{x:08}{c06}  {c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0008DC",
+  "ptr": [
+   "h85DC+85E0"
+  ],
+  "jp": "{x:28}{c06}  {c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000934",
+  "ptr": [
+   "h8878+887C"
+  ],
+  "jp": "{c06}自動{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00093C",
+  "ptr": [
+   "h8924+8928"
+  ],
+  "jp": "{c06}全体{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000944",
+  "ptr": [
+   "h8A00+8A04"
+  ],
+  "jp": "{c06}敵全体{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00094C",
+  "ptr": [
+   "h8ADC+8AE0"
+  ],
+  "jp": "{c06}敵前列{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000954",
+  "ptr": [
+   "h8C30+8C38",
+   "h8FB4+8FBC",
+   "h90F8+9100",
+   "h9244+924C",
+   "h9398+93A0",
+   "h9524+9528"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000958",
+  "ptr": [
+   "h8C78+8C80"
+  ],
+  "jp": "{c06}敵前列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000964",
+  "ptr": [
+   "h8C84+8C8C"
+  ],
+  "jp": "{c06}敵後列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000970",
+  "ptr": [],
+  "jp": "{c06}謎{br}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000978",
+  "ptr": [
+   "h8D94+8D98"
+  ],
+  "jp": "{c06}味方全体{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000984",
+  "ptr": [
+   "h8E7C+8E98",
+   "h8FCC+8FE4",
+   "h9110+9128",
+   "h925C+9274",
+   "h93B0+93C8",
+   "h9548+9560"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009A8",
+  "ptr": [
+   "h9CF0+9CFC"
+  ],
+  "jp": "{clear}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009AC",
+  "ptr": [
+   "h9D28+9D38"
+  ],
+  "jp": "③{narrow}　{c13:03}／{c13:03}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009B8",
+  "ptr": [
+   "h9D6C+9D74"
+  ],
+  "jp": "{color:05}毒{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009C0",
+  "ptr": [
+   "h9D84+9D8C"
+  ],
+  "jp": "{color:0B}眠{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009C8",
+  "ptr": [
+   "h9D9C+9DA4"
+  ],
+  "jp": "{color:07}乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009D0",
+  "ptr": [
+   "h9DB4+9DBC"
+  ],
+  "jp": "{color:0F}封{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009D8",
+  "ptr": [
+   "h9DCC+9DD4"
+  ],
+  "jp": "{color:0A}影{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009E0",
+  "ptr": [
+   "h9E10+9E14"
+  ],
+  "jp": "{narrow}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009E4",
+  "ptr": [
+   "h9E34+9E40"
+  ],
+  "jp": "{br}{narrow}{c13:05}／{c13:05}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0009EC",
+  "ptr": [
+   "hA7D8+A7DC"
+  ],
+  "jp": "{c14}は 「{c14}」を{br}使うことができない{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A00",
+  "ptr": [
+   "hA960+A964"
+  ],
+  "jp": "{clear}{color:0D}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A04",
+  "ptr": [
+   "hA9B0+A9B4"
+  ],
+  "jp": "{x:08}{c06}  {c14}{c14}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A0C",
+  "ptr": [
+   "hA9F0+A9F4"
+  ],
+  "jp": "{x:28}{c06}  {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A18",
+  "ptr": [
+   "hAA4C+AA88"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A1C",
+  "ptr": [
+   "hAAC0+AAC4"
+  ],
+  "jp": "{c14}{narrow}（{c14}）{br}{wide}{hira}{c14}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A28",
+  "ptr": [
+   "hAC9C+ACA0"
+  ],
+  "jp": "{c14}は術を修得していない{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A38",
+  "ptr": [
+   "hAF60+AF68"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A3C",
+  "ptr": [
+   "hAF84+AF88"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A40",
+  "ptr": [
+   "hAFAC+AFB4"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A44",
+  "ptr": [
+   "p4E8E8"
+  ],
+  "jp": "{color:0B}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A48",
+  "ptr": [
+   "p4E8E4"
+  ],
+  "jp": "{color:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A4C",
+  "ptr": [
+   "p4E8E0"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A50",
+  "ptr": [
+   "p4E8DC"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A54",
+  "ptr": [
+   "hB0D8+B0DC"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A58",
+  "ptr": [
+   "hB130+B134"
+  ],
+  "jp": " {c14}{narrow}（{c14}）{x:30}②{narrow}{c13:03}／{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A68",
+  "ptr": [
+   "hB150+B158"
+  ],
+  "jp": "{x:30}②{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A70",
+  "ptr": [
+   "hB164+B170"
+  ],
+  "jp": "{x:3C}{narrow}{c13:03}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A78",
+  "ptr": [
+   "hB194+B1A0"
+  ],
+  "jp": "{br}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A7C",
+  "ptr": [
+   "hB28C+B290"
+  ],
+  "jp": "{color:0D}{c06}単独{br}{c06}併せ{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000A8C",
+  "ptr": [
+   "hB3C4+B3CC"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態  {c15:02}陣形{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000AA0",
+  "ptr": [
+   "hB3D0+B3D4"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態{x:28}{c15:02}陣形{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000AB4",
+  "ptr": [
+   "hB3F0+B3F8"
+  ],
+  "jp": "{y:10}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000ABC",
+  "ptr": [
+   "hB40C+B414"
+  ],
+  "jp": "{y:10}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000AC4",
+  "ptr": [
+   "hB424+B42C"
+  ],
+  "jp": "{y:20}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000ACC",
+  "ptr": [
+   "hB43C+B444"
+  ],
+  "jp": "{y:20}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000AD4",
+  "ptr": [
+   "hB480+B488"
+  ],
+  "jp": "{y:00}{x:28}{c15:06}{c14}当主{kata}ノ指輪{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B08",
+  "ptr": [
+   "hB6A8+B6B0"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B0C",
+  "ptr": [],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B10",
+  "ptr": [
+   "hB6B8+B6BC"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B14",
+  "ptr": [
+   "hB76C+B770"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B18",
+  "ptr": [
+   "hB7A4+B7AC"
+  ],
+  "jp": "現在の状態を 詳しく確認{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B2C",
+  "ptr": [
+   "hB7B0+B7B8"
+  ],
+  "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B48",
+  "ptr": [
+   "hB800+B804"
+  ],
+  "jp": "{c14}{br}{x:28}健康度{narrow}{c13:02}{wide}～{narrow}{c13:02}／{c13:03}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B60",
+  "ptr": [
+   "hB858+B85C"
+  ],
+  "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000B98",
+  "ptr": [
+   "hB9DC+B9E4"
+  ],
+  "jp": "{color:0D}{c06}後列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000BA8",
+  "ptr": [
+   "hB9E8+B9EC"
+  ],
+  "jp": "{color:0D}{c06}前列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000BB8",
+  "ptr": [
+   "hBAA4+BAAC"
+  ],
+  "jp": "{c06}勝ち{br}{c06}{narrow}ＨＰ１{br}{c06}負{wide}け{br}{c06}親神{br}{c06}復活{br}{c06}逃げ{end}",
+  "max": 33,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000BF8",
+  "ptr": [
+   "hCF94+CF9C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000BFC",
+  "ptr": [
+   "hCFAC+CFB4"
+  ],
+  "jp": "火{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000C00",
+  "ptr": [
+   "hCFE0+CFE8"
+  ],
+  "jp": "水{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000C04",
+  "ptr": [
+   "hD014+D01C"
+  ],
+  "jp": "風{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000C08",
+  "ptr": [
+   "hD044+D04C"
+  ],
+  "jp": "土{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000C0C",
+  "ptr": [
+   "hD080+D084"
+  ],
+  "jp": " dmg ratio %d /%d = %d{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000C24",
+  "ptr": [
+   "hD0B0+D0B8"
+  ],
+  "jp": "->%d{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000C68",
+  "ptr": [
+   "hE4BC+E4C0"
+  ],
+  "jp": "%d * %d * %d / %d /%d = %d{lf}{end}",
+  "max": 27,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000C84",
+  "ptr": [
+   "hE4FC+E504"
+  ],
+  "jp": "limit target MP %d{lf}{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000C98",
+  "ptr": [
+   "hE5E4+E5E8"
+  ],
+  "jp": "trans MP %d{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000CA8",
+  "ptr": [
+   "hE614+E618"
+  ],
+  "jp": "MP damage type %d{lf}{end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000CBC",
+  "ptr": [
+   "hE7F8+E7FC"
+  ],
+  "jp": "heal MP %d(type %d){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000CD4",
+  "ptr": [],
+  "jp": "{lf}ここでは処理出来ない{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000CEC",
+  "ptr": [
+   "hF324+F338"
+  ],
+  "jp": "地形効果　（火　%d）（土　%d）（風　%d）（水　%d）{clear}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D14",
+  "ptr": [
+   "p4EFDC"
+  ],
+  "jp": "{c14}の 攻撃力を増加{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D24",
+  "ptr": [
+   "p4EFD8"
+  ],
+  "jp": "{c14}を 行動不能に{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D34",
+  "ptr": [
+   "p4EFD4"
+  ],
+  "jp": "{c14}に 体力の半分を移譲{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D48",
+  "ptr": [
+   "p4EFD0"
+  ],
+  "jp": "{c14}に 強風{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D50",
+  "ptr": [
+   "p4EFCC"
+  ],
+  "jp": "{c14}に ３連発{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D5C",
+  "ptr": [
+   "p4EFC8"
+  ],
+  "jp": "{c14}に 必殺の蹴り{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D68",
+  "ptr": [
+   "p4EFC4"
+  ],
+  "jp": "{c14}に 捨て身の一撃{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D78",
+  "ptr": [
+   "p4EFC0"
+  ],
+  "jp": "“気”を溜めて 攻守の力を増加{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000D90",
+  "ptr": [
+   "p4EFBC"
+  ],
+  "jp": "自陣への攻撃に 迎撃の構え{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000DA8",
+  "ptr": [
+   "p4EFB8"
+  ],
+  "jp": "{c14}に 特攻の一撃{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000DB8",
+  "ptr": [
+   "p4EFB4"
+  ],
+  "jp": "自分への攻撃に 迎撃の構え{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000DD0",
+  "ptr": [
+   "p4EFB0"
+  ],
+  "jp": "敵陣に走る 強烈な閃光{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000DE4",
+  "ptr": [
+   "p4EFAC"
+  ],
+  "jp": "{c14}に“気”を放つ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000DF0",
+  "ptr": [
+   "p4EFA8"
+  ],
+  "jp": "{c14}に 続けて発砲{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000DFC",
+  "ptr": [
+   "p4EFA4"
+  ],
+  "jp": "{c14}に 水を噴射{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E08",
+  "ptr": [
+   "p4EFA0"
+  ],
+  "jp": "{c14}に 火炎放射{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E14",
+  "ptr": [
+   "p4EF9C"
+  ],
+  "jp": "{c14}に 混乱{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E24",
+  "ptr": [
+   "p4EF98"
+  ],
+  "jp": "{c14}に 気絶{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E34",
+  "ptr": [
+   "p4EF94"
+  ],
+  "jp": "{c14}を 完全粉砕{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E40",
+  "ptr": [
+   "p4EF90"
+  ],
+  "jp": "{c14}に 地震で大{kata}ダメージ{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E50",
+  "ptr": [
+   "p4EF8C"
+  ],
+  "jp": "{c14}に {kata}ダメージ反射{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E60",
+  "ptr": [
+   "p4EF88"
+  ],
+  "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E78",
+  "ptr": [
+   "p4EF84"
+  ],
+  "jp": "衝撃波が 敵陣を襲う{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000E8C",
+  "ptr": [
+   "p4EF80"
+  ],
+  "jp": "{c14}を 素早く２度なぎ払う{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000EA0",
+  "ptr": [
+   "p4EF7C"
+  ],
+  "jp": "{c14}を 貫く一線の矢{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000EB0",
+  "ptr": [
+   "p4EF78"
+  ],
+  "jp": "敵陣に 燃え拡がる炎{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000EC0",
+  "ptr": [
+   "p4EF74"
+  ],
+  "jp": "{c14}に ３連の矢{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000ECC",
+  "ptr": [
+   "p4EF70"
+  ],
+  "jp": "敵陣に降り注ぐ 無数の矢{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000EE0",
+  "ptr": [
+   "p4EF6C"
+  ],
+  "jp": "{c14}に {kata}ダメージ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000EEC",
+  "ptr": [
+   "p4EF68"
+  ],
+  "jp": "{c14}を 切り裂く風{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000EF8",
+  "ptr": [
+   "p4EF64"
+  ],
+  "jp": "{c14}に 大{kata}ダメージ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000F04",
+  "ptr": [
+   "p4EF60"
+  ],
+  "jp": "{c14}に 即座に報復{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000F14",
+  "ptr": [
+   "hF818+F81C"
+  ],
+  "jp": "{clear}奥義「{c14}何もしない」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000F24",
+  "ptr": [
+   "hF9A0+F9A4"
+  ],
+  "jp": "{clear}{c14}の奥義「{c14}」{br}{c14}∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000F34",
+  "ptr": [
+   "hFA18+FA28"
+  ],
+  "jp": "{clear}奥義「{c14}制作中」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000F64",
+  "ptr": [
+   "hFED8+FEDC"
+  ],
+  "jp": "{lf}奥義健康度 type%d (%3d){end}",
+  "max": 24,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000FC4",
+  "ptr": [
+   "hFFA4+FFAC"
+  ],
+  "jp": "{clear}{c14}は、何もしない{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_000FD0",
+  "ptr": [
+   "h103A4+103A8"
+  ],
+  "jp": "{clear}{c14}は、未定義処理をした{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0011B4",
+  "ptr": [
+   "h104E8+104F0"
+  ],
+  "jp": "{clear}そして、{c14}に{br}貫通した{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0011C4",
+  "ptr": [
+   "h106EC+106F4"
+  ],
+  "jp": "は 骨片を吐いた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0011D0",
+  "ptr": [
+   "h106F8+10700"
+  ],
+  "jp": "の {kata}カマイタチ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0011DC",
+  "ptr": [
+   "h10704+1070C"
+  ],
+  "jp": "の 鋭い爪{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0011E4",
+  "ptr": [
+   "h10710+10718"
+  ],
+  "jp": "の 矛が一閃{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0011F0",
+  "ptr": [
+   "h107A0+107A4"
+  ],
+  "jp": "の 攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0011F8",
+  "ptr": [
+   "h1071C+10724"
+  ],
+  "jp": "の 連続攻撃{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001204",
+  "ptr": [
+   "h10728+10730"
+  ],
+  "jp": "の 扇が舞う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001210",
+  "ptr": [
+   "h10734+1073C"
+  ],
+  "jp": "の 引っ掻き{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00121C",
+  "ptr": [
+   "h10740+10748"
+  ],
+  "jp": "の 剣がうなる{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001228",
+  "ptr": [
+   "h1074C+10754"
+  ],
+  "jp": "の 必殺の突き{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001234",
+  "ptr": [
+   "h10758+10760"
+  ],
+  "jp": "、地獄の投げ輪{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001240",
+  "ptr": [
+   "h10764+1076C"
+  ],
+  "jp": "の げんこつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001248",
+  "ptr": [
+   "h10770+10778"
+  ],
+  "jp": "の 昇天蹴り{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001254",
+  "ptr": [
+   "h1077C+10784"
+  ],
+  "jp": "の 剣が踊る{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001260",
+  "ptr": [
+   "h10788+10790"
+  ],
+  "jp": "の 爪が切り裂く{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00126C",
+  "ptr": [
+   "h10794+1079C"
+  ],
+  "jp": "の 狂った光{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001278",
+  "ptr": [
+   "h107B0+107B4"
+  ],
+  "jp": "{clear}{c14}{c14}∥{br}{c14}{hira}に {kata}ダメージ∥{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001340",
+  "ptr": [
+   "h10828+10830"
+  ],
+  "jp": "敵前列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001348",
+  "ptr": [
+   "h10834+1083C"
+  ],
+  "jp": "敵後列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001350",
+  "ptr": [
+   "h10840+10848"
+  ],
+  "jp": "敵全員{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001358",
+  "ptr": [
+   "h1084C+10854"
+  ],
+  "jp": "仲間前列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001364",
+  "ptr": [
+   "h10858+10860"
+  ],
+  "jp": "仲間後列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001370",
+  "ptr": [
+   "h10864+1086C"
+  ],
+  "jp": "仲間全員{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00137C",
+  "ptr": [
+   "h10880+10888"
+  ],
+  "jp": "おかしな{kata}ターゲット{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001388",
+  "ptr": [
+   "h108AC+108B4"
+  ],
+  "jp": "自分{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0013B8",
+  "ptr": [
+   "h10FE8+10FF0"
+  ],
+  "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0013C8",
+  "ptr": [
+   "h10FF4+10FF8"
+  ],
+  "jp": "{clear}{c14}は 前列に進み出た{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0013DC",
+  "ptr": [
+   "p4F098"
+  ],
+  "jp": "影縫い{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0013E4",
+  "ptr": [
+   "p4F090"
+  ],
+  "jp": "大逆転{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0013EC",
+  "ptr": [
+   "p4F088"
+  ],
+  "jp": "力溜め{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0013F4",
+  "ptr": [
+   "p4F080"
+  ],
+  "jp": "自爆{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0013FC",
+  "ptr": [
+   "p4F078"
+  ],
+  "jp": "持逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001404",
+  "ptr": [
+   "p4F070"
+  ],
+  "jp": "持逃中{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00140C",
+  "ptr": [
+   "p4F068"
+  ],
+  "jp": "持逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001414",
+  "ptr": [
+   "p4F060"
+  ],
+  "jp": "盗逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00141C",
+  "ptr": [
+   "p4F058"
+  ],
+  "jp": "盗逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001424",
+  "ptr": [
+   "p4F050"
+  ],
+  "jp": "背水の陣{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001430",
+  "ptr": [
+   "p4F048"
+  ],
+  "jp": "撤退命令{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00143C",
+  "ptr": [
+   "p4F040"
+  ],
+  "jp": "集中攻撃指示{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00144C",
+  "ptr": [
+   "p4F038"
+  ],
+  "jp": "合体{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001454",
+  "ptr": [
+   "p4F030"
+  ],
+  "jp": "分裂{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00145C",
+  "ptr": [
+   "p4F028"
+  ],
+  "jp": "援軍別{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001464",
+  "ptr": [
+   "p4F020"
+  ],
+  "jp": "援軍大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00146C",
+  "ptr": [
+   "p4F018"
+  ],
+  "jp": "援軍小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001474",
+  "ptr": [
+   "p4F010"
+  ],
+  "jp": "変身{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001480",
+  "ptr": [
+   "h11408+1140C"
+  ],
+  "jp": "{clear}{c14}は、未定義怪物処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0014E4",
+  "ptr": [
+   "h11440+11444"
+  ],
+  "jp": "{c14}は 自爆∥{br}{c14}に {kata}ダメージ∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0014FC",
+  "ptr": [
+   "h11888+1188C"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を盗んで逃げた！{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001514",
+  "ptr": [
+   "h11B80+11B84"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を持ち逃げした！{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00152C",
+  "ptr": [
+   "h11C38+11C3C"
+  ],
+  "jp": "{c14}は{narrow}、{br}敵{wide}の宝全部を 持ち逃げした！{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001548",
+  "ptr": [
+   "h11D50+11D54"
+  ],
+  "jp": "{c14}は{br}集中攻撃作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001564",
+  "ptr": [
+   "h11E14+11E18"
+  ],
+  "jp": "{c14}は{br}撤退命令作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001580",
+  "ptr": [
+   "h11E78+11E7C"
+  ],
+  "jp": "{c14}は{br}背水の陣作戦を 指示した{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001598",
+  "ptr": [
+   "h11F50+11F54"
+  ],
+  "jp": "{c14}は{br}{c14}の 力を吸収∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0015AC",
+  "ptr": [
+   "h12158+1215C"
+  ],
+  "jp": "{c14}は{narrow}、{br}{wide}２体に分裂∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0015C0",
+  "ptr": [
+   "h12220+12224"
+  ],
+  "jp": "{c14}の『大逆転』∥{br}前後列が 入れ換えられた∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0015E4",
+  "ptr": [
+   "h12364+12368"
+  ],
+  "jp": "{c14}の影縫い！{br}{c14}を 釘付けに∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0015FC",
+  "ptr": [
+   "h123B4+123B8"
+  ],
+  "jp": "{c14}は{br}力を 溜めはじめた∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001610",
+  "ptr": [
+   "h124E0+124E4"
+  ],
+  "jp": "{c14}の『変身』∥{br}敵陣に {c14}が出現∥{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001630",
+  "ptr": [
+   "h125E4+125E8",
+   "h1267C+12680"
+  ],
+  "jp": "{c14}は 援軍を呼んだ∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001640",
+  "ptr": [
+   "h12B44+12B48"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}始{wide}め∥{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001658",
+  "ptr": [
+   "h12BDC+12BE0"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001674",
+  "ptr": [
+   "h12D34+12D38"
+  ],
+  "jp": "{clear}{c14}の術 『{c14}』∥{br}{wide}{c13:00}人併せて 効果{c13:00}倍∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0016B8",
+  "ptr": [
+   "h13218+13224"
+  ],
+  "jp": "counter task(%p){lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0016CC",
+  "ptr": [
+   "h1345C+13460"
+  ],
+  "jp": "{clear}%s反撃設定{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0016D8",
+  "ptr": [
+   "h13B80+13B84"
+  ],
+  "jp": "{clear}{c14}は 退却出来ない！{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0016EC",
+  "ptr": [
+   "h13BC4+13BC8"
+  ],
+  "jp": "{clear}{c14}は 退却した{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0016F8",
+  "ptr": [
+   "h13C20+13C28"
+  ],
+  "jp": "逃げられない{wait}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001704",
+  "ptr": [
+   "h13C3C+13C40"
+  ],
+  "jp": "{c14}は 引波の御守を使った∥{br}仲間全員{narrow}、退却∥{wait}{end}",
+  "max": 37,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00172C",
+  "ptr": [
+   "h13D18+13D1C"
+  ],
+  "jp": "{clear}{c14}は 退却準備{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00173C",
+  "ptr": [
+   "h13E7C+13E80"
+  ],
+  "jp": "{clear}{c14}は{c14}{c14}をかばった{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001748",
+  "ptr": [
+   "h13E98+13EA0"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00174C",
+  "ptr": [
+   "h13EA4+13EA8"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001750",
+  "ptr": [
+   "h14180+14184"
+  ],
+  "jp": "{clear}しかし{c14}は、{br} {c14}に守られている{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001764",
+  "ptr": [
+   "h141F8+141FC"
+  ],
+  "jp": "{clear}{c14}は 守りに徹した{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001794",
+  "ptr": [
+   "h14C4C+14C50"
+  ],
+  "jp": "{clear}{c14}の式神が、{c14}を襲う{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0017A4",
+  "ptr": [],
+  "jp": "{clear}{c14}は、未定義道具処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001830",
+  "ptr": [
+   "p4F184"
+  ],
+  "jp": "母親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001838",
+  "ptr": [
+   "p4F180"
+  ],
+  "jp": "父親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001840",
+  "ptr": [
+   "p4F17C"
+  ],
+  "jp": "剣士４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001848",
+  "ptr": [
+   "p4F178"
+  ],
+  "jp": "剣士３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001850",
+  "ptr": [
+   "p4F174"
+  ],
+  "jp": "剣士２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001858",
+  "ptr": [
+   "p4F170"
+  ],
+  "jp": "阿倍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001860",
+  "ptr": [
+   "p4F16C"
+  ],
+  "jp": "踊り屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001868",
+  "ptr": [
+   "p4F168"
+  ],
+  "jp": "拳法家{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001870",
+  "ptr": [
+   "p4F164"
+  ],
+  "jp": "槍使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001878",
+  "ptr": [
+   "p4F160"
+  ],
+  "jp": "大筒士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001880",
+  "ptr": [
+   "p4F15C"
+  ],
+  "jp": "壊し屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001888",
+  "ptr": [
+   "p4F158"
+  ],
+  "jp": "薙刀士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001890",
+  "ptr": [
+   "p4F154"
+  ],
+  "jp": "弓使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001898",
+  "ptr": [
+   "p4F150"
+  ],
+  "jp": "剣士{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018A0",
+  "ptr": [
+   "h1518C+15190"
+  ],
+  "jp": "{x:0A}{c14} {c14} {x:2E}{c14}{br}{end}",
+  "max": 10,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018AC",
+  "ptr": [
+   "h151CC+151D4"
+  ],
+  "jp": "男{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018B0",
+  "ptr": [
+   "h151D8+151DC"
+  ],
+  "jp": "女{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018B4",
+  "ptr": [
+   "h151E8+151EC"
+  ],
+  "jp": "{x:10}{wide}{c14} {x:2A}{c14}列{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018C0",
+  "ptr": [
+   "h1520C+15214"
+  ],
+  "jp": "前{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018C4",
+  "ptr": [
+   "h15218+1521C"
+  ],
+  "jp": "後{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018C8",
+  "ptr": [
+   "h1522C+1523C"
+  ],
+  "jp": "{x:06}{c13:02}段 戦勝{narrow}{c13:06}{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018D8",
+  "ptr": [
+   "h15254+15258"
+  ],
+  "jp": " 健康度 {narrow}{c13:03}／{c13:03}　　　忠誠　{narrow}{c13:03}{br}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0018F4",
+  "ptr": [
+   "h15284+1529C"
+  ],
+  "jp": " ③─ {narrow}{c13:03}／{c13:03}　　②─　{narrow}{c13:03}／{c13:03}{br}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001910",
+  "ptr": [
+   "h152C0+152C4"
+  ],
+  "jp": " │┌{narrow}{c13:04}　┐┘{narrow}{c13:04}　└├{narrow}{c13:04}{br}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00192C",
+  "ptr": [
+   "h152D8+152E0"
+  ],
+  "jp": "      {color:01}④{pop}   {color:07}⑤{pop}   {color:05}⑥{pop}   {color:03}⑦{pop}{br}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001954",
+  "ptr": [
+   "h152E4+152E8"
+  ],
+  "jp": "{color:0F} ① {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001974",
+  "ptr": [
+   "h15354+15358"
+  ],
+  "jp": "{color:0F} ② {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001994",
+  "ptr": [
+   "h15370+15374"
+  ],
+  "jp": "{color:0F} ③ {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0019B4",
+  "ptr": [
+   "h153A0+153A8"
+  ],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0019B8",
+  "ptr": [
+   "h153C0+153C4"
+  ],
+  "jp": "{x:04}{c14}{x:1C}{c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0019C0",
+  "ptr": [
+   "h15458+15464"
+  ],
+  "jp": "%s %s{end}",
+  "max": 5,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0019F0",
+  "ptr": [
+   "h16710+16720"
+  ],
+  "jp": "mons HP = %d->%d{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001C40",
+  "ptr": [
+   "h19664+19668"
+  ],
+  "jp": "データ番号未定義[%s]{end}",
+  "max": 20,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001C58",
+  "ptr": [
+   "h19754+1977C"
+  ],
+  "jp": "dummy data free(%p){end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001C6C",
+  "ptr": [
+   "h1A578+1A598"
+  ],
+  "jp": "pos  =(%4x,%4x)projection=(%5x){lf}{end}",
+  "max": 32,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001C90",
+  "ptr": [
+   "h1A59C+1A5B4"
+  ],
+  "jp": "     =(%4x,%4x){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001CA4",
+  "ptr": [
+   "h1A5B8+1A5D4"
+  ],
+  "jp": "angle=(%4x,%4x,%4x){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001CBC",
+  "ptr": [
+   "h1A5D8+1A5EC"
+  ],
+  "jp": "scale=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001CCC",
+  "ptr": [
+   "h1A5F4+1A608"
+  ],
+  "jp": "frame=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001D78",
+  "ptr": [
+   "h1C3AC+1C3B0"
+  ],
+  "jp": "{c14}に 猛毒の{kata}ダメージ∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001D8C",
+  "ptr": [
+   "h1C5D4+1C5D8"
+  ],
+  "jp": "{c14}は 行動不能{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001D9C",
+  "ptr": [],
+  "jp": "{c14}は 行動再開！{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001DAC",
+  "ptr": [
+   "h1C7E8+1C7EC"
+  ],
+  "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001DC0",
+  "ptr": [
+   "h1C9A4+1C9A8",
+   "h1CA3C+1CA40"
+  ],
+  "jp": "{c14}は、{br} 混乱している{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001DD0",
+  "ptr": [],
+  "jp": "{c14}は、{br} 混乱が解けた{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001DE0",
+  "ptr": [
+   "h1CE38+1CE3C"
+  ],
+  "jp": "{c14}は、{br} 能力転写が解けた{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001DF4",
+  "ptr": [
+   "h1CED0+1CED8"
+  ],
+  "jp": "%d copy level{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E1C",
+  "ptr": [
+   "h1DB80+1DB84"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E20",
+  "ptr": [
+   "p1E48"
+  ],
+  "jp": "{color:01}④{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E28",
+  "ptr": [
+   "p1E4C"
+  ],
+  "jp": "{color:07}⑤{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E30",
+  "ptr": [
+   "p1E50"
+  ],
+  "jp": "{color:05}⑥{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E38",
+  "ptr": [
+   "p1E54"
+  ],
+  "jp": "{color:03}⑦{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E40",
+  "ptr": [
+   "p1E58"
+  ],
+  "jp": "{color:0F}○{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E5C",
+  "ptr": [
+   "h1DC3C+1DC50"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E60",
+  "ptr": [
+   "h1DC54+1DC5C"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E64",
+  "ptr": [
+   "h1DD4C+1DD54"
+  ],
+  "jp": "やる気無し{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E70",
+  "ptr": [
+   "h1DD58+1DD60"
+  ],
+  "jp": "{color:03}退却準備{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E7C",
+  "ptr": [
+   "h1DD6C+1DD74"
+  ],
+  "jp": "{color:03}{c14}を 防御{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E88",
+  "ptr": [
+   "h1DD78+1DD80"
+  ],
+  "jp": "{color:03}防御して様子を見る{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001E9C",
+  "ptr": [
+   "h1DD8C+1DD94"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001EA8",
+  "ptr": [
+   "h1DDB4+1DDB8"
+  ],
+  "jp": "{color:01}{c14}の併せ {c13:00}人目{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001EB8",
+  "ptr": [
+   "h1DDF0+1DDF8"
+  ],
+  "jp": "{color:03}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001EC0",
+  "ptr": [
+   "h1DE28+1DE30"
+  ],
+  "jp": "{color:03}防御に専念する{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001ED0",
+  "ptr": [
+   "h1DE3C+1DE40"
+  ],
+  "jp": "{color:03}{c14}を かばう{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001EDC",
+  "ptr": [
+   "h1DE54+1DE58"
+  ],
+  "jp": "謎{br}{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001FC0",
+  "ptr": [
+   "h1DEB8+1DEC0"
+  ],
+  "jp": "{color:05}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001FC4",
+  "ptr": [
+   "h1DEC4+1DEC8"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001FC8",
+  "ptr": [
+   "h1DEF4+1DEF8"
+  ],
+  "jp": "{c14}に {c14}{x:34}{color:0D}{narrow}{c13:02}／{c13:03}{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_001FD8",
+  "ptr": [
+   "h1DF50+1DF54"
+  ],
+  "jp": "{color:09}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00230C",
+  "ptr": [
+   "h2357C+23580"
+  ],
+  "jp": "吸収{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002314",
+  "ptr": [
+   "h253EC+253F0"
+  ],
+  "jp": " {c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002318",
+  "ptr": [],
+  "jp": "{c06}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00231C",
+  "ptr": [],
+  "jp": "{c06}{c13:03}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002320",
+  "ptr": [
+   "h2549C+254A0"
+  ],
+  "jp": "{narrow}{x:1A}{c13:01}／８{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00232C",
+  "ptr": [
+   "h254C8+254D0"
+  ],
+  "jp": "{c06}無し{br}{c06}通常{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002338",
+  "ptr": [
+   "h25568+25570"
+  ],
+  "jp": "無し{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00233C",
+  "ptr": [
+   "h25574+2557C"
+  ],
+  "jp": "攻撃{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002344",
+  "ptr": [
+   "h25580+25588"
+  ],
+  "jp": "通常１{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00234C",
+  "ptr": [
+   "h2558C+25594"
+  ],
+  "jp": "通常２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002354",
+  "ptr": [
+   "h25598+255A0"
+  ],
+  "jp": "通常３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00235C",
+  "ptr": [
+   "h255A4+255AC"
+  ],
+  "jp": "通常４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002364",
+  "ptr": [
+   "h255B0+255B8"
+  ],
+  "jp": "通常１止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00236C",
+  "ptr": [
+   "h255BC+255C4"
+  ],
+  "jp": "通常２止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002374",
+  "ptr": [
+   "h255C8+255D0"
+  ],
+  "jp": "通常３止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00237C",
+  "ptr": [
+   "h255D4+255DC"
+  ],
+  "jp": "通常４止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002384",
+  "ptr": [
+   "h255E0+255E8"
+  ],
+  "jp": "骨吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00238C",
+  "ptr": [
+   "h255EC+255F4"
+  ],
+  "jp": "真空波{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002394",
+  "ptr": [
+   "h255F8+25600"
+  ],
+  "jp": "竜巻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00239C",
+  "ptr": [
+   "h25604+2560C"
+  ],
+  "jp": "鋭い爪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023A4",
+  "ptr": [
+   "h25610+25618"
+  ],
+  "jp": "落雷{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023AC",
+  "ptr": [
+   "h2561C+25624"
+  ],
+  "jp": "矛一閃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023B4",
+  "ptr": [
+   "h25628+25630"
+  ],
+  "jp": "大地震{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023BC",
+  "ptr": [
+   "h25634+2563C"
+  ],
+  "jp": "指攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023C4",
+  "ptr": [
+   "h25640+25648"
+  ],
+  "jp": "連続攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023CC",
+  "ptr": [
+   "h2564C+25654"
+  ],
+  "jp": "冷凍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023D4",
+  "ptr": [
+   "h25658+25660"
+  ],
+  "jp": "扇攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023DC",
+  "ptr": [
+   "h25664+2566C"
+  ],
+  "jp": "お色気{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023E4",
+  "ptr": [
+   "h25670+25678"
+  ],
+  "jp": "黒猫攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023EC",
+  "ptr": [
+   "h2567C+25684"
+  ],
+  "jp": "手招き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023F4",
+  "ptr": [
+   "h25688+25690"
+  ],
+  "jp": "傷なめ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0023FC",
+  "ptr": [
+   "h25694+2569C"
+  ],
+  "jp": "剣攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002404",
+  "ptr": [
+   "h256A0+256A8"
+  ],
+  "jp": "槍攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00240C",
+  "ptr": [
+   "h256AC+256B4"
+  ],
+  "jp": "投げ輪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002414",
+  "ptr": [
+   "h256B8+256C0"
+  ],
+  "jp": "殴る{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002418",
+  "ptr": [
+   "h256C4+256CC"
+  ],
+  "jp": "{kata}ゲップ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002420",
+  "ptr": [
+   "h256D0+256D8"
+  ],
+  "jp": "重い尻{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002428",
+  "ptr": [
+   "h256DC+256E4"
+  ],
+  "jp": "爪攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002430",
+  "ptr": [
+   "h256E8+256F0"
+  ],
+  "jp": "狂気光{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002438",
+  "ptr": [
+   "h256F4+256FC"
+  ],
+  "jp": "{narrow}（無{wide}し{narrow}）{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002444",
+  "ptr": [
+   "h25700+25708"
+  ],
+  "jp": "接吻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00244C",
+  "ptr": [
+   "h2570C+25714"
+  ],
+  "jp": "大変身{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002454",
+  "ptr": [
+   "h25718+25720"
+  ],
+  "jp": "昇天蹴{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00245C",
+  "ptr": [
+   "h25724+2572C"
+  ],
+  "jp": "霊剣薙ぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002464",
+  "ptr": [
+   "h25730+25738"
+  ],
+  "jp": "術封の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002470",
+  "ptr": [
+   "h2573C+25744"
+  ],
+  "jp": "混乱の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00247C",
+  "ptr": [
+   "h25748+25750"
+  ],
+  "jp": "火吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002484",
+  "ptr": [
+   "h25754+2575C"
+  ],
+  "jp": "氷吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00248C",
+  "ptr": [
+   "h25760+25768"
+  ],
+  "jp": "煙吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002494",
+  "ptr": [
+   "h2576C+25774"
+  ],
+  "jp": "岩吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00249C",
+  "ptr": [
+   "h25778+25780"
+  ],
+  "jp": "{narrow}？{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00279C",
+  "ptr": [
+   "h282C0+282C4"
+  ],
+  "jp": "{lf}サーチ%s{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002B20",
+  "ptr": [
+   "h28A3C+28A44"
+  ],
+  "jp": "{lf}%3d ->術 %3dに差し替え{end}",
+  "max": 23,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002BF4",
+  "ptr": [
+   "h28C34+28C38"
+  ],
+  "jp": "anmobj alloc error %08x byte{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C14",
+  "ptr": [
+   "h2B4E8+2B4F0"
+  ],
+  "jp": "{color:0F}{kata}ハズレ{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C1C",
+  "ptr": [
+   "h2B504+2B50C"
+  ],
+  "jp": "{x:08}{color:01}★{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C24",
+  "ptr": [
+   "h2B528+2B530"
+  ],
+  "jp": "{x:08}{color:05}{c14}{br}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C2C",
+  "ptr": [
+   "h2B53C+2B540"
+  ],
+  "jp": "{c14}{br}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C30",
+  "ptr": [
+   "h2B85C+2B868"
+  ],
+  "jp": "{lf}戦利品スロット番号 (%d){end}",
+  "max": 24,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C4C",
+  "ptr": [
+   "h2B9F8+2BA00"
+  ],
+  "jp": "{clear}{wait}戦利品決定{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C5C",
+  "ptr": [
+   "h2BA34+2BA38"
+  ],
+  "jp": "{lf}%d:%s{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C64",
+  "ptr": [
+   "h2BA54+2BA5C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C68",
+  "ptr": [
+   "h2BAD8+2BADC"
+  ],
+  "jp": "{lf}%d:{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C70",
+  "ptr": [
+   "h2BDEC+2BDF0"
+  ],
+  "jp": "%s は、{end}",
+  "max": 7,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C78",
+  "ptr": [
+   "h2BFFC+2C000"
+  ],
+  "jp": "%sが所持{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C84",
+  "ptr": [
+   "h2BF00+2BF08"
+  ],
+  "jp": "蔵にあり{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002C90",
+  "ptr": [
+   "h2BF90+2BF98"
+  ],
+  "jp": "すでにフラグ化{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002CA0",
+  "ptr": [
+   "h2BFB0+2BFB4"
+  ],
+  "jp": "携帯袋にあり{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002CB0",
+  "ptr": [],
+  "jp": "種別不明{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002CBC",
+  "ptr": [
+   "h2C014+2C01C"
+  ],
+  "jp": "{sj}Ｏ{sj}Ｋ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002CE8",
+  "ptr": [
+   "h2C200+2C208"
+  ],
+  "jp": "{color:01}★{color:0F}が３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{wait}{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002D08",
+  "ptr": [
+   "h2C210+2C214"
+  ],
+  "jp": "３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002D20",
+  "ptr": [
+   "h2C824+2C828"
+  ],
+  "jp": "{clear}{c14}は{narrow}、死地{wide}を脱した！{br}現体力１{narrow}、現技力{wide}０{narrow}、健康度{wide}０{wait}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002D50",
+  "ptr": [
+   "h2C9B4+2C9B8"
+  ],
+  "jp": "{lf}(3*5*%2d)/(4*8*%2d)=%3d(exp %5d->{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002D74",
+  "ptr": [
+   "h2C9F4+2C9F8"
+  ],
+  "jp": "%5d){end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002D7C",
+  "ptr": [
+   "h2CCA8+2CCD0"
+  ],
+  "jp": "{lf}face(%08x) (%d,%d){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002D94",
+  "ptr": [
+   "h2CDD4+2CDDC"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002D98",
+  "ptr": [
+   "h2CDE0+2CDE4"
+  ],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002D9C",
+  "ptr": [
+   "h2CE6C+2CE70"
+  ],
+  "jp": "{clear}成長終了{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002DB8",
+  "ptr": [
+   "h2CEEC+2CEF0"
+  ],
+  "jp": "{clear}次の成長まで{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002DD8",
+  "ptr": [
+   "h2D170+2D174"
+  ],
+  "jp": "①{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002DDC",
+  "ptr": [
+   "h2D180+2D184"
+  ],
+  "jp": "②{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002DE0",
+  "ptr": [
+   "h2D190+2D194"
+  ],
+  "jp": "③{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002DE4",
+  "ptr": [
+   "h2D394+2D398"
+  ],
+  "jp": "{clear}{color:0F}{c14}は{narrow}、奥義{wide}を{br}編み出した！{br}ひと呼んで{sj}…{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002E08",
+  "ptr": [
+   "h2D3BC+2D3C4"
+  ],
+  "jp": "{clear} {br}『{c14}』{br} {wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002E14",
+  "ptr": [
+   "h2D3D8+2D3DC"
+  ],
+  "jp": "{clear}{color:0F}{c14}は ついに{br}幻の奥義を{br}自力で 修得∥{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002E38",
+  "ptr": [
+   "h2D400+2D408"
+  ],
+  "jp": "{clear} {br}『{c14}』{br}　ここに復活∥{wait}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002E50",
+  "ptr": [
+   "h2D514+2D518"
+  ],
+  "jp": "{color:0F}{c14}{color:01}{narrow}{c13:03}　{color:07}{narrow}{c13:03}　{color:05}{narrow}{c13:03}　{color:03}{narrow}{c13:03}　{end}",
+  "max": 27,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002E6C",
+  "ptr": [
+   "h2D564+2D568"
+  ],
+  "jp": "{clear}戦勝点 奉納点獲得{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002E80",
+  "ptr": [
+   "h2D59C+2D5A8"
+  ],
+  "jp": "          {narrow}{c13:07}{br}{end}",
+  "max": 14,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002E90",
+  "ptr": [
+   "h2D5B0+2D5BC"
+  ],
+  "jp": "{y:20}戦勝点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002EA4",
+  "ptr": [
+   "h2D5CC+2D5D8"
+  ],
+  "jp": "{y:38}奉納点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002EB8",
+  "ptr": [
+   "h2D5DC+2D5E4"
+  ],
+  "jp": "{y:50}戦利品{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002EC4",
+  "ptr": [
+   "h2D604+2D608"
+  ],
+  "jp": "{x:0C}{c06}{c14}{br}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002ECC",
+  "ptr": [
+   "h2D668+2D66C"
+  ],
+  "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002EE4",
+  "ptr": [
+   "h2D678+2D690"
+  ],
+  "jp": "{y:B0}所持金  {narrow}{c13:07}両{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002F44",
+  "ptr": [],
+  "jp": "ＥＬＥＭＥＮＴ　ＥＲＲＯＲ{clear}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002F54",
+  "ptr": [
+   "h3917C+39188"
+  ],
+  "jp": "{lf}spell type %04x{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002F68",
+  "ptr": [
+   "h395A8+395B8"
+  ],
+  "jp": "{clear}{c14}は、未定義呪文処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002F80",
+  "ptr": [
+   "h395E8+395EC"
+  ],
+  "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002F94",
+  "ptr": [
+   "h39788+3978C"
+  ],
+  "jp": "{clear}{c14}は、{c14}を使った{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002FA0",
+  "ptr": [
+   "h397D0+397D4"
+  ],
+  "jp": "{clear}{c14}の術「{c14}」∥{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002FAC",
+  "ptr": [
+   "h398B4+398BC"
+  ],
+  "jp": "の {c14}を減少∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002FB8",
+  "ptr": [
+   "h398C8+398CC"
+  ],
+  "jp": "の {c14}を増加∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002FC4",
+  "ptr": [
+   "h3987C+39884"
+  ],
+  "jp": "の ？？{wait}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002FCC",
+  "ptr": [
+   "h39960+39968"
+  ],
+  "jp": "に {kata}ダメージ∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002FD8",
+  "ptr": [
+   "h3996C+39974"
+  ],
+  "jp": "の 体力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002FE8",
+  "ptr": [],
+  "jp": "の 技力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_002FF8",
+  "ptr": [
+   "h39980+39988"
+  ],
+  "jp": "の 技力奪取∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003008",
+  "ptr": [
+   "h3998C+39994"
+  ],
+  "jp": "に 技力譲渡∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003018",
+  "ptr": [
+   "h39A68+39A70"
+  ],
+  "jp": "攻撃力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003020",
+  "ptr": [],
+  "jp": "防御力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003028",
+  "ptr": [],
+  "jp": "素早さ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003030",
+  "ptr": [
+   "h39A84+39A8C"
+  ],
+  "jp": "命中率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003038",
+  "ptr": [],
+  "jp": "回避率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003040",
+  "ptr": [],
+  "jp": "技の火{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003048",
+  "ptr": [
+   "h39AA0+39AA8"
+  ],
+  "jp": "技の土{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003050",
+  "ptr": [],
+  "jp": "技の風{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003058",
+  "ptr": [],
+  "jp": "技の水{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003060",
+  "ptr": [
+   "h39ABC+39AC4"
+  ],
+  "jp": "全部の技{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003068",
+  "ptr": [],
+  "jp": "何？{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00306C",
+  "ptr": [
+   "h39B74+39B7C"
+  ],
+  "jp": "に 猛毒∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003078",
+  "ptr": [],
+  "jp": "に 強風∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003084",
+  "ptr": [],
+  "jp": "の 術を封印∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003094",
+  "ptr": [
+   "h39B90+39B98"
+  ],
+  "jp": "を 行動不能に∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0030A4",
+  "ptr": [],
+  "jp": "を 混乱に∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0030B0",
+  "ptr": [],
+  "jp": "を 釘付けに∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0030BC",
+  "ptr": [],
+  "jp": "の 状態は正常に∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0030CC",
+  "ptr": [
+   "h39BB4+39BBC"
+  ],
+  "jp": "の 力を転写∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0030DC",
+  "ptr": [],
+  "jp": "{narrow}？？{wait}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0030E4",
+  "ptr": [
+   "h3A374+3A37C"
+  ],
+  "jp": "{lf}effect read task start{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0030FC",
+  "ptr": [
+   "h3A3A0+3A3A4"
+  ],
+  "jp": "{lf}effect read task end{end}",
+  "max": 21,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003114",
+  "ptr": [
+   "h3B13C+3B140"
+  ],
+  "jp": "{clear}{c14}は 当主{kata}ノ指輪{hira}を{br}天に掲げた{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003130",
+  "ptr": [
+   "h3BAD4+3BAD8"
+  ],
+  "jp": "OYAJI STR = %d{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003140",
+  "ptr": [
+   "h3BBF0+3BBF4"
+  ],
+  "jp": "oyaji dmg(%d) (%d * %d / %d) = %d{lf}{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003164",
+  "ptr": [
+   "h3BD70+3BD84"
+  ],
+  "jp": "god %d:%d:%d{lf}{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003174",
+  "ptr": [
+   "h3BDEC+3BDF0"
+  ],
+  "jp": "{c14}は『{c14}』を使った！{br}『{c14}』降臨∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003190",
+  "ptr": [
+   "h3BFD0+3BFEC"
+  ],
+  "jp": "%3d:{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003198",
+  "ptr": [
+   "h3C018+3C020"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00319C",
+  "ptr": [
+   "h3C9F8+3C9FC"
+  ],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0031D0",
+  "ptr": [
+   "h3D968+3D974"
+  ],
+  "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003244",
+  "ptr": [
+   "h40114+40118"
+  ],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003268",
+  "ptr": [
+   "h40A24+40A34"
+  ],
+  "jp": "無敵設定{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003274",
+  "ptr": [
+   "h411DC+411FC"
+  ],
+  "jp": "cover %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003290",
+  "ptr": [
+   "h420C4+420C8"
+  ],
+  "jp": "%d]{end}",
+  "max": 3,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003294",
+  "ptr": [
+   "h43140+43144"
+  ],
+  "jp": "{clear}{c14}の 竜巻攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0032A4",
+  "ptr": [
+   "h43570+43574"
+  ],
+  "jp": "{clear}{c14}の 落雷攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0032C8",
+  "ptr": [
+   "h43BEC+43BF0"
+  ],
+  "jp": "{clear}{c14}の 大地震∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0032D8",
+  "ptr": [
+   "h441B8+441BC"
+  ],
+  "jp": "{clear}{c14}の 冷凍攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0032E8",
+  "ptr": [
+   "h44464+44468"
+  ],
+  "jp": "{clear}{c14}の 色仕掛け∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0032F8",
+  "ptr": [
+   "h44788+4478C"
+  ],
+  "jp": "{clear}{c14}の 手招き！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003304",
+  "ptr": [
+   "h44860+44864"
+  ],
+  "jp": "{clear}{c14}は 傷をなめた{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003310",
+  "ptr": [
+   "h44984+44988"
+  ],
+  "jp": "{clear}{c14}の くさい息！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00331C",
+  "ptr": [
+   "h44C9C+44CA0"
+  ],
+  "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00332C",
+  "ptr": [
+   "h44D94+44DA8"
+  ],
+  "jp": "%3d:%3d:%3d:%3d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003340",
+  "ptr": [
+   "h45138+4513C"
+  ],
+  "jp": "{clear}{c14}の 呪い攻撃∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003350",
+  "ptr": [
+   "p52294"
+  ],
+  "jp": "岩{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003354",
+  "ptr": [
+   "p52290"
+  ],
+  "jp": "煙{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003358",
+  "ptr": [
+   "p5228C"
+  ],
+  "jp": "氷{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00335C",
+  "ptr": [
+   "p52288"
+  ],
+  "jp": "炎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003360",
+  "ptr": [
+   "h453EC+453F0"
+  ],
+  "jp": "{clear}{c14}は {c14}を吐いた∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003370",
+  "ptr": [
+   "h465E8+465EC"
+  ],
+  "jp": "{clear}{c14}{narrow}、死{wide}の接吻！{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003380",
+  "ptr": [
+   "h46820+46824"
+  ],
+  "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003390",
+  "ptr": [
+   "h46BEC+46BF0"
+  ],
+  "jp": "%d:{end}",
+  "max": 3,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003394",
+  "ptr": [
+   "h46C54+46C58"
+  ],
+  "jp": "                     (%4d,%4d){end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0033B4",
+  "ptr": [
+   "h46C9C+46CA4"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0033B8",
+  "ptr": [
+   "h46CB0+46CC4"
+  ],
+  "jp": "{%3d,%3d},{lf}{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0033CC",
+  "ptr": [
+   "h47F9C+47FA4"
+  ],
+  "jp": "error {lf}{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0033D4",
+  "ptr": [
+   "h47FD0+47FDC",
+   "h48344+48350"
+  ],
+  "jp": "MoveImage( (%d,%d,%d,%d),%d,%d){end}",
+  "max": 31,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0033F4",
+  "ptr": [
+   "h48040+48048",
+   "h4837C+48384"
+  ],
+  "jp": "..end{lf}{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0033FC",
+  "ptr": [
+   "h49860+49864"
+  ],
+  "jp": "{name:80}一族よ 棄権するのか？{br}{x:04}{c06}は　い{x:18}{c06}いいえ{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00341C",
+  "ptr": [
+   "p60FC8"
+  ],
+  "jp": "おりん{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003420",
+  "ptr": [
+   "p60FC4"
+  ],
+  "jp": "お輪{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003428",
+  "ptr": [
+   "p60FA4"
+  ],
+  "jp": "け゛んそ゛う{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003430",
+  "ptr": [
+   "p60FA0"
+  ],
+  "jp": "源太{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003438",
+  "ptr": [
+   "h49C24+49C28"
+  ],
+  "jp": "{clear}%s　復活{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003444",
+  "ptr": [],
+  "jp": "{lf}神様復活はdmapで{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003458",
+  "ptr": [],
+  "jp": "復帰済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003464",
+  "ptr": [
+   "h49D4C+49D50"
+  ],
+  "jp": "{lf}%s:%d/16{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003470",
+  "ptr": [
+   "h49D88+49D90"
+  ],
+  "jp": "復活{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003478",
+  "ptr": [
+   "h49DA4+49DA8"
+  ],
+  "jp": "%sは欠損神では無い{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_00348C",
+  "ptr": [
+   "h4AFCC+4AFD0"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003490",
+  "ptr": [],
+  "jp": "呪{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_003494",
+  "ptr": [
+   "h4B024+4B028"
+  ],
+  "jp": "%sは装備混乱{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_061FBC",
+  "ptr": [
+   "h63640+63644"
+  ],
+  "jp": "{clear}{pause:E0}α対戦をもう一度{br}お試しになりますか？{br}{c14}{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_061FDC",
+  "ptr": [
+   "h63694+6369C"
+  ],
+  "jp": "{clear}{pause:E0}αそれでは{narrow}、{wide}またの対戦を{br}お待ちしております{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062000",
+  "ptr": [
+   "h63A80+63A88"
+  ],
+  "jp": "{clear}{pause:E0}α{kata}スロット１{hira}の{kata}データ{hira}を{br}読み込んでいます{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062020",
+  "ptr": [
+   "h63AB0+63AB8"
+  ],
+  "jp": "{clear}{pause:E0}α{kata}スロット２{hira}の{kata}データ{hira}を{br}読み込んでいます{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062040",
+  "ptr": [
+   "h63AD8+63AE0"
+  ],
+  "jp": "{clear}{pause:E0}α{kata}データ{hira}の読み込みを{br}完了しました{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062060",
+  "ptr": [
+   "h63B08+63B10"
+  ],
+  "jp": "{clear}{pause:E0}α対戦する{kata}データ{hira}のはいった{br}{kata}メモリーカード{hira}を{kata}スロット１{hira}と{br}{kata}スロット２{hira}に差してください{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06209C",
+  "ptr": [
+   "h63B14+63B18"
+  ],
+  "jp": "{clear}{pause:E0}αご両家とも 準備はよろしいですか？{br}{c14}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0620BC",
+  "ptr": [
+   "h63B88+63B8C"
+  ],
+  "jp": "{lf}du_load(%d,%d,%p){end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0620E8",
+  "ptr": [
+   "h63DA0+63DA8"
+  ],
+  "jp": "{clear}あ{kata}ッ！ {hira}こらこら{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0620F8",
+  "ptr": [
+   "h63DAC+63DB0"
+  ],
+  "jp": "{clear}{kata}イツ花{hira}の目を盗んで{br}{kata}スロット{c13:00}{hira}の {kata}メモリーカード{hira}を{br}差し替えました{kata}ネ！{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06212C",
+  "ptr": [
+   "h63DC0+63DC4"
+  ],
+  "jp": "{clear}え～っと{narrow}、{kata}{wide}スロット{c13:00}{hira}の{kata}カード{hira}は{br}{c13:00}代目{c14}様率いる {c14}家の{br}記録と お見受けしますが{sj}…{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06216C",
+  "ptr": [
+   "h63DE0+63DE4"
+  ],
+  "jp": "{clear}最初からやるのも 面倒くさいですし{br}養子の送り先は この家でいいです{kata}ネ？{br}{c14}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0621A0",
+  "ptr": [
+   "h63E30+63E34"
+  ],
+  "jp": "{clear}α{kata}スロット{c13:00}{hira}に{br}{kata}メモリーカード{hira}がないと{narrow}、{br}対戦{wide}できません{wait}{end}",
+  "max": 40,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0621CC",
+  "ptr": [
+   "h63E44+63E48"
+  ],
+  "jp": "{clear}{kata}スロット{c13:00}{hira}にも {kata}メモリーカード{hira}を{br}ちゃんと 差してください{kata}ネ！{br}{c14}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0621F8",
+  "ptr": [
+   "h63E98+63E9C"
+  ],
+  "jp": "{clear}拝見しましたところ{narrow}、{kata}{wide}スロット{c13:00}{hira}の{br}{kata}メモリーカード{hira}は 故障の可能性大{sj}…{br}ご愁傷様で ございます{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06223C",
+  "ptr": [
+   "h63EB0+63EB4"
+  ],
+  "jp": "{clear}お気をしっかりもって 跡継ぎの{br}{kata}メモリーカード{hira}を 差してください{br}{c14}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062268",
+  "ptr": [
+   "h63F00+63F04"
+  ],
+  "jp": "{clear}{kata}スロット{c13:00}{hira}の {kata}メモリーカード{hira}には{br}「俺の屍を越えてゆけ」の 記録が{br}見当たりませんけど{kata}ォ{sj}…{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0622A8",
+  "ptr": [
+   "h63F1C+63F20"
+  ],
+  "jp": "{clear}α{kata}スロット{c13:00}{hira}の {kata}メモリーカード{hira}を{br}対戦する記録が入った{br}{kata}メモリーカード{hira}に 替えてください{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0622E8",
+  "ptr": [
+   "h63F50+63F54"
+  ],
+  "jp": "{clear}{pause:E0}αこの対戦を中断しますか？{br}{c14}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062300",
+  "ptr": [
+   "h63FAC+63FB4"
+  ],
+  "jp": "{clear}さて{narrow}、対戦準備{wide}はよろしいですか？{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062318",
+  "ptr": [
+   "h63FD4+63FD8"
+  ],
+  "jp": "　{c06}{c14}家の準備{br}　{c06}{c14}家の準備{br}　{c06}　対戦開始{br}　{c06}　対戦終了{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062348",
+  "ptr": [
+   "h6413C+64140"
+  ],
+  "jp": "{clear}{pause:E0}αこの面子で対戦を始めます{br}{c14}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062364",
+  "ptr": [
+   "h641A0+641A4"
+  ],
+  "jp": "{name:80}家 討伐隊{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062370",
+  "ptr": [
+   "h64204+64208"
+  ],
+  "jp": "{br}{c14}{x:0C}{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062378",
+  "ptr": [
+   "h64270+64278"
+  ],
+  "jp": "{clear}{pause:E0}α＠家には討伐隊が一人もいません{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062394",
+  "ptr": [
+   "h6428C+64290"
+  ],
+  "jp": "{clear}{pause:E0}α＠家の討伐隊には隊長がいません{wait}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0623B0",
+  "ptr": [
+   "h642F0+642F4"
+  ],
+  "jp": "　{name:80}家{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0623B8",
+  "ptr": [
+   "h64324+64338"
+  ],
+  "jp": "{color:0D}　{c06}出撃隊指名{br}　{c06} {c14}隊長変更{pop}{br}　{c06} 陣形変更{br}　{c06} 道具選別{br}　{c06} 装備変更{end}",
+  "max": 64,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0623FC",
+  "ptr": [
+   "h64360+6436C"
+  ],
+  "jp": "{clear}α何をしますか？{br}{kata}コントローラ{c13:00}{hira}で操作してね{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06241C",
+  "ptr": [
+   "h64480+64484"
+  ],
+  "jp": "{clear}{pause:E0}{name:81}様自ら{narrow}、{wide}ご出陣の際は{br}隊長兼任は あ{kata}ッ{hira}たり前！{br}敵に なめられますよ{wait}{end}",
+  "max": 55,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06246C",
+  "ptr": [
+   "h64BEC+64BF0"
+  ],
+  "jp": "俺の屍を越えてゆけ：%s　第%D章{end}",
+  "max": 30,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06248C",
+  "ptr": [
+   "h64D54+64D58"
+  ],
+  "jp": "{lf}data_to_file(%p){end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624A4",
+  "ptr": [
+   "h65680+6568C"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624A8",
+  "ptr": [
+   "h662A0+662A4"
+  ],
+  "jp": "{clear}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624AC",
+  "ptr": [
+   "h66308+6630C"
+  ],
+  "jp": "{clear}{c14}{x:0C}{c14}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624B4",
+  "ptr": [
+   "h6631C+66328"
+  ],
+  "jp": "{clear}{c14}{x:0E}┬{narrow}{c13:03}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624C0",
+  "ptr": [],
+  "jp": "{clear}{c14}{x:0E}┴{narrow}{c13:03}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624CC",
+  "ptr": [
+   "h663B4+663B8"
+  ],
+  "jp": "im_setup(%p,%p){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624E0",
+  "ptr": [
+   "h66950+66954"
+  ],
+  "jp": "{color:0D}　{c06}{c14}{x:1C}{narrow}{c13:06}{end}",
+  "max": 10,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624EC",
+  "ptr": [
+   "h6696C+66974"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624F0",
+  "ptr": [
+   "h669F4+669F8"
+  ],
+  "jp": "{color:0D}　{c06}{c14}{x:18}　{c06}{c14}{end}",
+  "max": 10,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0624FC",
+  "ptr": [
+   "h66AC0+66AC4"
+  ],
+  "jp": "{color:0D}　{c06}{c14}{x:18}　{c06}{c14}{x:30}　{c06}{c14}{end}",
+  "max": 15,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06250C",
+  "ptr": [
+   "h66F14+66F18"
+  ],
+  "jp": "im_max %d{lf}{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062518",
+  "ptr": [
+   "h66FB0+66FB8"
+  ],
+  "jp": " 携帯袋{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062520",
+  "ptr": [
+   "h66FBC+66FC0"
+  ],
+  "jp": "蔵内{narrow}{c13:02}個{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06252C",
+  "ptr": [
+   "h66FA4+66FAC"
+  ],
+  "jp": "携帯{narrow}{c13:02}個{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062538",
+  "ptr": [
+   "h66FEC+66FF0"
+  ],
+  "jp": "im_mark_on(%d){lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062548",
+  "ptr": [
+   "h67064+6707C"
+  ],
+  "jp": "im_mark_off(%p){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06255C",
+  "ptr": [
+   "h670C8+670E0"
+  ],
+  "jp": "_mark_set(%d,%d){lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062570",
+  "ptr": [
+   "h67148+67150"
+  ],
+  "jp": "{color:09}装備を外す{pop}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062580",
+  "ptr": [
+   "h6782C+6783C"
+  ],
+  "jp": "{clear}③─ {narrow}{c13:03}　│┌　{narrow}{c13:03}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062594",
+  "ptr": [
+   "h67840+67850"
+  ],
+  "jp": "{br}②─ {narrow}{c13:03}　┐┘　{narrow}{c13:03}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0625A8",
+  "ptr": [
+   "h6786C+6787C"
+  ],
+  "jp": "{br}{c14}{x:12}└├ {narrow}{c13:03}{wide}　┗　┣{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0625BC",
+  "ptr": [
+   "h678B8+678C0"
+  ],
+  "jp": "　どなたを 隊長に{br}任命なさいますか？{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0625D8",
+  "ptr": [
+   "h67954+6795C"
+  ],
+  "jp": "討伐隊の並びを{br}入れ替えます{br}入れ替える２人を{br}選んでください{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062604",
+  "ptr": [
+   "h67AFC+67B04"
+  ],
+  "jp": "　前列後列の 変更指示を{br}○{kata}ボタン{hira}で お願いします{wait}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06262C",
+  "ptr": [
+   "h68204+68218"
+  ],
+  "jp": "{clear}│　{narrow}{c13:03}{br}┐{wide}　{narrow}{c13:03}{br}└{wide}　{narrow}{c13:03}{br}┳{wide}　{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06264C",
+  "ptr": [
+   "h682BC+682D4"
+  ],
+  "jp": "{y:00}{x:0E}{narrow}{c14}{c13:03}{br}{x:0E}{narrow}{c14}{c13:03}{br}{x:0E}{narrow}{c14}{c13:03}{color:0F}{end}",
+  "max": 24,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062668",
+  "ptr": [
+   "h6839C+683A4"
+  ],
+  "jp": "{color:03}↑{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062670",
+  "ptr": [
+   "h683BC+683C4"
+  ],
+  "jp": "{color:0F}  {end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062678",
+  "ptr": [
+   "h683B0+683B8"
+  ],
+  "jp": "{color:09}↓{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062680",
+  "ptr": [
+   "h68410+68414"
+  ],
+  "jp": "{clear}{x:04}{c06}{c14}{x:1C}{c06}{c14}{end}",
+  "max": 9,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06268C",
+  "ptr": [
+   "h6844C+68450"
+  ],
+  "jp": "{br}{x:04}{c06}{c14}{x:1C}{c06}{c14}{end}",
+  "max": 9,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062698",
+  "ptr": [
+   "h68494+6849C"
+  ],
+  "jp": "{clear}{y:28}{x:08}{color:0F}［携帯袋／蔵］{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0626AC",
+  "ptr": [
+   "h68580+68588"
+  ],
+  "jp": "{pause:E0}『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0626EC",
+  "ptr": [
+   "h685B4+685BC"
+  ],
+  "jp": "{pause:E0}携帯袋 満杯のため{br}外した装備を入れる 空きなし{narrow}、{br}装備{wide}を外すには 道具の処分が必要{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062730",
+  "ptr": [
+   "h68B38+68B40"
+  ],
+  "jp": "出撃隊を ご指名ください！{br}{x:0C}最大４名です{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062750",
+  "ptr": [
+   "h68E08+68E0C"
+  ],
+  "jp": "{br}{c14}{x:0C}{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062758",
+  "ptr": [
+   "h68E30+68E38"
+  ],
+  "jp": "{y:40}{x:00}{color:0D}解任も○{narrow}ぼたん{pop}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06276C",
+  "ptr": [
+   "h68F18+68F20"
+  ],
+  "jp": "この面子で よろしいですか？{br}{x:06}{color:0D}{c06}は　い　{c06}いいえ　{c06}中　止{end}",
+  "max": 37,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062794",
+  "ptr": [
+   "h68F88+68F8C"
+  ],
+  "jp": "　{kata}イツ花{hira}の見立てで{narrow}、{br}最強装備{wide}を 出撃隊に{br}お配りしましょうか？{br} {c14}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0627C8",
+  "ptr": [
+   "h69008+69010"
+  ],
+  "jp": "α出撃隊がお一人も{br}居ません{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0627E0",
+  "ptr": [
+   "h69110+69114"
+  ],
+  "jp": "auto_equip_one(%p) %s{lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0627F8",
+  "ptr": [
+   "h6925C+69260"
+  ],
+  "jp": "家じゅう 探した{kata}ン{hira}ですけど{kata}ォ{narrow}、{br}{c14}様{hira}{wide}に つけてさしあげる{br}装備は ひとつもない{kata}ン{hira}です！{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062834",
+  "ptr": [
+   "h69294+69298"
+  ],
+  "jp": "{c14}様には{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06283C",
+  "ptr": [
+   "h692AC+692B0"
+  ],
+  "jp": "{br}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062840",
+  "ptr": [
+   "h692C8+692CC"
+  ],
+  "jp": "{x:1A}{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062844",
+  "ptr": [
+   "h69340+69348"
+  ],
+  "jp": "{br}はい{kata}ッ{narrow}、{hira}{wide}どうぞ∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062854",
+  "ptr": [
+   "h6934C+69354"
+  ],
+  "jp": "{br}頑張ってください{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062864",
+  "ptr": [
+   "h69358+69360"
+  ],
+  "jp": "{br}武運長久を∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062874",
+  "ptr": [
+   "h69364+6936C"
+  ],
+  "jp": "{br}お気をつけて{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062880",
+  "ptr": [
+   "h69370+69378"
+  ],
+  "jp": "{br}お似合いですよ{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06288C",
+  "ptr": [
+   "h6937C+69384"
+  ],
+  "jp": "{br}{kata}カッコイイ{hira}です{kata}ネ∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06289C",
+  "ptr": [
+   "h69388+6938C"
+  ],
+  "jp": "{br}うん{narrow}、{wide}ぴったり∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0628C8",
+  "ptr": [
+   "h693E8+693EC"
+  ],
+  "jp": "{color:01}ない{kata}ン{hira}です{pop}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0628D4",
+  "ptr": [
+   "h693D4+693DC"
+  ],
+  "jp": "{sj}！{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0628D8",
+  "ptr": [
+   "h694E0+694E4"
+  ],
+  "jp": "{lf}max_equip_get(%x,%x,%p){end}",
+  "max": 24,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0628F4",
+  "ptr": [
+   "h69850+69854"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様は 鋭意訓練中！{br}実戦部隊への 編入は{br}{c13:00}月を 予定してまーす{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06292C",
+  "ptr": [
+   "h69ACC+69AD0"
+  ],
+  "jp": "{clear}{kata}イツ花{hira}が整理中{narrow}{c13:04}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062940",
+  "ptr": [
+   "h69D94+69D98"
+  ],
+  "jp": "{c14}{narrow}（{c14}）{br}{wide}{hira}{c14}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06294C",
+  "ptr": [
+   "h69E24+69E28"
+  ],
+  "jp": "fa_items{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062958",
+  "ptr": [
+   "h69EA0+69EA8"
+  ],
+  "jp": "処分{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062960",
+  "ptr": [
+   "h6A004+6A00C"
+  ],
+  "jp": "{clear}{color:0D}{c15:03}携→蔵　{c15:02}整理　{c15:03}蔵→携{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06297C",
+  "ptr": [
+   "h6A060+6A064"
+  ],
+  "jp": "{color:0D}　{c06}全て {c06}武器 {c06}防具 {c06}装飾 {c06}雑貨　{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0629A0",
+  "ptr": [
+   "h6A1DC+6A1E4"
+  ],
+  "jp": "蔵がいっぱいです{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0629AC",
+  "ptr": [
+   "h6A250+6A254"
+  ],
+  "jp": "携帯袋は もう{kata}パンパン！{br}{hira}これ以上入れると 破れます{wait}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0629D4",
+  "ptr": [
+   "h6A3B0+6A3B8"
+  ],
+  "jp": "{clear}『{c14}』を 蔵から携帯袋に{br}　いくつ 移しておきますか？{br}{x:10}{c06}{narrow}{c13:02}個{wide}／蔵内{narrow}{c13:02}個{br}{x:10}→携帯空{wide}き{narrow}{c13:02}個{wide}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062A20",
+  "ptr": [
+   "h6A424+6A428"
+  ],
+  "jp": "{color:0D}{c06}自分で{br}{c06}強い順{br}{c06}多い順{br}{c06}{narrow}５０音順{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062A5C",
+  "ptr": [
+   "h6A76C+6A770"
+  ],
+  "jp": "_im_setup(){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062A6C",
+  "ptr": [
+   "h6A7B0+6A7B8"
+  ],
+  "jp": "蔵内　個{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062A74",
+  "ptr": [],
+  "jp": " 携帯袋{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062A7C",
+  "ptr": [
+   "h6A87C+6A888"
+  ],
+  "jp": "_im_remove(){lf}{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062A8C",
+  "ptr": [
+   "h6ACB8+6ACBC"
+  ],
+  "jp": "{color:0D}{c06} 自分で{br}{c06}装備全部{br}{c06}銘器全部{end}",
+  "max": 29,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062AAC",
+  "ptr": [
+   "p6D220"
+  ],
+  "jp": "く゛れんたいげ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062AB4",
+  "ptr": [
+   "p6D21C"
+  ],
+  "jp": "愚連隊{sj}Ｄ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062AC0",
+  "ptr": [
+   "p6D1FC"
+  ],
+  "jp": "く゛れんたいぐ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062AC8",
+  "ptr": [
+   "p6D1F8"
+  ],
+  "jp": "愚連隊{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062AD4",
+  "ptr": [
+   "p6D1D8"
+  ],
+  "jp": "く゛れんたいぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062ADC",
+  "ptr": [
+   "p6D1D4"
+  ],
+  "jp": "愚連隊{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062AE8",
+  "ptr": [
+   "p6D1B4"
+  ],
+  "jp": "く゛れんたいが{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062AF0",
+  "ptr": [
+   "p6D1B0"
+  ],
+  "jp": "愚連隊{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062AFC",
+  "ptr": [
+   "p6D190"
+  ],
+  "jp": "ちゃやまちぐ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B04",
+  "ptr": [
+   "p6D18C"
+  ],
+  "jp": "茶屋町{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B10",
+  "ptr": [
+   "p6D16C"
+  ],
+  "jp": "ちゃやまちぎ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B18",
+  "ptr": [
+   "p6D168"
+  ],
+  "jp": "茶屋町{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B24",
+  "ptr": [
+   "p6D148"
+  ],
+  "jp": "ちゃやまちが{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B2C",
+  "ptr": [
+   "p6D144"
+  ],
+  "jp": "茶屋町{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B38",
+  "ptr": [
+   "p6D124"
+  ],
+  "jp": "きょうこ゛くげ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B40",
+  "ptr": [
+   "p6D120"
+  ],
+  "jp": "京極{sj}Ｄ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B48",
+  "ptr": [
+   "p6D100"
+  ],
+  "jp": "きょうこ゛くぐ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B50",
+  "ptr": [
+   "p6D0FC"
+  ],
+  "jp": "京極{sj}Ｃ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B58",
+  "ptr": [
+   "p6D0DC"
+  ],
+  "jp": "きょうこ゛くぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B60",
+  "ptr": [
+   "p6D0D8"
+  ],
+  "jp": "京極{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B68",
+  "ptr": [
+   "p6D0B8"
+  ],
+  "jp": "きょうこ゛くが{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B70",
+  "ptr": [
+   "p6D0B4"
+  ],
+  "jp": "京極{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B78",
+  "ptr": [
+   "p6D094"
+  ],
+  "jp": "ほんか゛んいんぐ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B84",
+  "ptr": [
+   "p6D090"
+  ],
+  "jp": "本願院{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B90",
+  "ptr": [
+   "p6D070"
+  ],
+  "jp": "ほんか゛んいんぎ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062B9C",
+  "ptr": [
+   "p6D06C"
+  ],
+  "jp": "本願院{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BA8",
+  "ptr": [
+   "p6D04C"
+  ],
+  "jp": "ほんか゛んいんが{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BB4",
+  "ptr": [
+   "p6D048"
+  ],
+  "jp": "本願院{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BC0",
+  "ptr": [
+   "p6D028"
+  ],
+  "jp": "らくらくぐ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BC8",
+  "ptr": [
+   "p6D024"
+  ],
+  "jp": "洛楽{sj}Ｃ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BD0",
+  "ptr": [
+   "p6D004"
+  ],
+  "jp": "らくらくぎ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BD8",
+  "ptr": [
+   "p6D000"
+  ],
+  "jp": "洛楽{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BE0",
+  "ptr": [
+   "p6CFE0"
+  ],
+  "jp": "らくらくが{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BE8",
+  "ptr": [
+   "p6CFDC"
+  ],
+  "jp": "洛楽{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BF0",
+  "ptr": [
+   "p6CFBC"
+  ],
+  "jp": "けんゆうかいげ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062BF8",
+  "ptr": [
+   "p6CFB8"
+  ],
+  "jp": "太泰{sj}Ｄ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C00",
+  "ptr": [
+   "p6CF98"
+  ],
+  "jp": "けんゆうかいぐ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C08",
+  "ptr": [
+   "p6CF94"
+  ],
+  "jp": "太泰{sj}Ｃ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C10",
+  "ptr": [
+   "p6CF74"
+  ],
+  "jp": "けんゆうかいぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C18",
+  "ptr": [
+   "p6CF70"
+  ],
+  "jp": "太泰{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C20",
+  "ptr": [
+   "p6CF50"
+  ],
+  "jp": "けんゆうかいが{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C28",
+  "ptr": [
+   "p6CF4C"
+  ],
+  "jp": "太泰{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C30",
+  "ptr": [
+   "p6CF2C"
+  ],
+  "jp": "いけた゛ぎ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C38",
+  "ptr": [
+   "p6CF28"
+  ],
+  "jp": "池田{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C40",
+  "ptr": [
+   "p6CF08"
+  ],
+  "jp": "いけた゛が{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C48",
+  "ptr": [
+   "p6CF04"
+  ],
+  "jp": "池田{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C50",
+  "ptr": [
+   "p6CEE4"
+  ],
+  "jp": "ももく゛みげ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C58",
+  "ptr": [
+   "p6CEE0"
+  ],
+  "jp": "桃組{sj}Ｄ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C60",
+  "ptr": [
+   "p6CEC0"
+  ],
+  "jp": "ももく゛みぐ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C68",
+  "ptr": [
+   "p6CEBC"
+  ],
+  "jp": "桃組{sj}Ｃ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C70",
+  "ptr": [
+   "p6CE9C"
+  ],
+  "jp": "ももく゛みぎ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C78",
+  "ptr": [
+   "?p51CE3",
+   "p6CE98"
+  ],
+  "jp": "桃組{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C80",
+  "ptr": [
+   "p6CE78"
+  ],
+  "jp": "ももく゛みが{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C88",
+  "ptr": [
+   "p6CE74"
+  ],
+  "jp": "桃組{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C90",
+  "ptr": [
+   "p6CE54"
+  ],
+  "jp": "けんとうかいぐ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062C98",
+  "ptr": [
+   "p6CE50"
+  ],
+  "jp": "拳闘会{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CA4",
+  "ptr": [
+   "p6CE30"
+  ],
+  "jp": "けんとうかいぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CAC",
+  "ptr": [
+   "p6CE2C"
+  ],
+  "jp": "拳闘会{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CB8",
+  "ptr": [
+   "p6CE0C"
+  ],
+  "jp": "けんとうかいが{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CC0",
+  "ptr": [
+   "p6CE08"
+  ],
+  "jp": "拳闘会{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CCC",
+  "ptr": [
+   "p6CDE8"
+  ],
+  "jp": "けっきたいぐ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CD4",
+  "ptr": [
+   "p6CDE4"
+  ],
+  "jp": "向日町{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CE0",
+  "ptr": [
+   "p6CDC4"
+  ],
+  "jp": "けっきたいぎ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CE8",
+  "ptr": [
+   "p6CDC0"
+  ],
+  "jp": "向日町{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CF4",
+  "ptr": [
+   "p6CDA0"
+  ],
+  "jp": "けっきたいが{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062CFC",
+  "ptr": [
+   "p6CD9C"
+  ],
+  "jp": "向日町{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D08",
+  "ptr": [
+   "p6CD7C"
+  ],
+  "jp": "いちは゛んほ゛しげ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D14",
+  "ptr": [
+   "p6CD78"
+  ],
+  "jp": "一番星{sj}Ｄ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D20",
+  "ptr": [
+   "p6CD58"
+  ],
+  "jp": "いちは゛んほ゛しぐ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D2C",
+  "ptr": [
+   "p6CD54"
+  ],
+  "jp": "一番星{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D38",
+  "ptr": [
+   "p6CD34"
+  ],
+  "jp": "いちは゛んほ゛しぎ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D44",
+  "ptr": [
+   "p6CD30"
+  ],
+  "jp": "一番星{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D50",
+  "ptr": [
+   "p6CD10"
+  ],
+  "jp": "いちは゛んほ゛しが{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D5C",
+  "ptr": [
+   "p6CD0C"
+  ],
+  "jp": "一番星{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D68",
+  "ptr": [
+   "p6CCEC"
+  ],
+  "jp": "こ゛し゛ょかいげ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D74",
+  "ptr": [
+   "p6CCE8"
+  ],
+  "jp": "互助会{sj}Ｄ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D80",
+  "ptr": [
+   "p6CCC8"
+  ],
+  "jp": "こ゛し゛ょかいぐ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D8C",
+  "ptr": [
+   "p6CCC4"
+  ],
+  "jp": "互助会{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062D98",
+  "ptr": [
+   "p6CCA4"
+  ],
+  "jp": "こ゛し゛ょかいぎ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DA4",
+  "ptr": [
+   "p6CCA0"
+  ],
+  "jp": "互助会{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DB0",
+  "ptr": [
+   "p6CC80"
+  ],
+  "jp": "こ゛し゛ょかいが{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DBC",
+  "ptr": [
+   "p6CC7C"
+  ],
+  "jp": "互助会{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DC8",
+  "ptr": [
+   "p6CC5C"
+  ],
+  "jp": "しもか゛もげ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DD0",
+  "ptr": [
+   "p6CC58"
+  ],
+  "jp": "下鴨{sj}Ｄ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DD8",
+  "ptr": [
+   "p6CC38"
+  ],
+  "jp": "しもか゛もぐ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DE0",
+  "ptr": [
+   "p6CC34"
+  ],
+  "jp": "下鴨{sj}Ｃ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DE8",
+  "ptr": [
+   "p6CC14"
+  ],
+  "jp": "しもか゛もぎ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DF0",
+  "ptr": [
+   "p6CC10"
+  ],
+  "jp": "下鴨{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062DF8",
+  "ptr": [
+   "?p51D03",
+   "p6CBF0"
+  ],
+  "jp": "しもか゛もが{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E00",
+  "ptr": [
+   "p6CBEC"
+  ],
+  "jp": "下鴨{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E08",
+  "ptr": [
+   "p6CBCC"
+  ],
+  "jp": "いしひやぐ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E10",
+  "ptr": [
+   "p6CBC8"
+  ],
+  "jp": "石火矢{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E1C",
+  "ptr": [
+   "p6CBA8"
+  ],
+  "jp": "いしひやぎ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E24",
+  "ptr": [
+   "p6CBA4"
+  ],
+  "jp": "石火矢{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E30",
+  "ptr": [
+   "p6CB84"
+  ],
+  "jp": "いしひやが{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E38",
+  "ptr": [
+   "p6CB80"
+  ],
+  "jp": "石火矢{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E44",
+  "ptr": [
+   "p6CB60"
+  ],
+  "jp": "さんし゛ゅうさんぐ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E50",
+  "ptr": [
+   "p6CB5C"
+  ],
+  "jp": "三十三{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E5C",
+  "ptr": [
+   "p6CB3C"
+  ],
+  "jp": "さんし゛ゅうさんぎ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E68",
+  "ptr": [
+   "p6CB38"
+  ],
+  "jp": "三十三{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E74",
+  "ptr": [
+   "p6CB18"
+  ],
+  "jp": "さんし゛ゅうさんが{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E80",
+  "ptr": [
+   "p6CB14"
+  ],
+  "jp": "三十三{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E8C",
+  "ptr": [
+   "p6CAF4"
+  ],
+  "jp": "あさひぐ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062E94",
+  "ptr": [
+   "p6CAF0"
+  ],
+  "jp": "あさひＣ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EA0",
+  "ptr": [
+   "p6CAD0"
+  ],
+  "jp": "あさひぎ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EA8",
+  "ptr": [
+   "p6CACC"
+  ],
+  "jp": "あさひＢ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EB4",
+  "ptr": [
+   "p6CAAC"
+  ],
+  "jp": "あさひが{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EBC",
+  "ptr": [
+   "p6CAA8"
+  ],
+  "jp": "あさひＡ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EC8",
+  "ptr": [
+   "p6CA88"
+  ],
+  "jp": "おうかぐ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062ED0",
+  "ptr": [
+   "p6CA84"
+  ],
+  "jp": "桜花{sj}Ｃ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062ED8",
+  "ptr": [
+   "p6CA64"
+  ],
+  "jp": "おうかぎ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EE0",
+  "ptr": [
+   "p6CA60"
+  ],
+  "jp": "桜花{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EE8",
+  "ptr": [
+   "p6CA40"
+  ],
+  "jp": "おうかが{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EF0",
+  "ptr": [
+   "p6CA3C"
+  ],
+  "jp": "桜花{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062EF8",
+  "ptr": [
+   "p6CA1C"
+  ],
+  "jp": "まし゛ゅつた゛んぐ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F04",
+  "ptr": [
+   "p6CA18"
+  ],
+  "jp": "魔術団{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F10",
+  "ptr": [
+   "p6C9F8"
+  ],
+  "jp": "まし゛ゅつた゛んぎ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F1C",
+  "ptr": [
+   "p6C9F4"
+  ],
+  "jp": "魔術団{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F28",
+  "ptr": [
+   "p6C9D4"
+  ],
+  "jp": "まし゛ゅつた゛んが{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F34",
+  "ptr": [
+   "p6C9D0"
+  ],
+  "jp": "魔術団{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F40",
+  "ptr": [
+   "p6C9B0"
+  ],
+  "jp": "ほ゜んとぐ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F48",
+  "ptr": [
+   "p6C9AC"
+  ],
+  "jp": "ぽんとＣ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F54",
+  "ptr": [
+   "p6C98C"
+  ],
+  "jp": "ほ゜んとぎ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F5C",
+  "ptr": [
+   "p6C988"
+  ],
+  "jp": "ぽんとＢ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F68",
+  "ptr": [
+   "p6C968"
+  ],
+  "jp": "ほ゜んとが{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F70",
+  "ptr": [
+   "p6C964"
+  ],
+  "jp": "ぽんとＡ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F7C",
+  "ptr": [
+   "p6C944"
+  ],
+  "jp": "けいはんようへいげ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F88",
+  "ptr": [
+   "p6C940"
+  ],
+  "jp": "京阪傭兵{sj}Ｄ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062F94",
+  "ptr": [
+   "p6C920"
+  ],
+  "jp": "けいはんようへいぐ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FA0",
+  "ptr": [
+   "p6C91C"
+  ],
+  "jp": "京阪傭兵{sj}Ｃ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FAC",
+  "ptr": [
+   "p6C8FC"
+  ],
+  "jp": "けいはんようへいぎ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FB8",
+  "ptr": [
+   "p6C8F8"
+  ],
+  "jp": "京阪傭兵{sj}Ｂ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FC4",
+  "ptr": [
+   "p6C8D8"
+  ],
+  "jp": "けいはんようへいが{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FD0",
+  "ptr": [
+   "p6C8D4"
+  ],
+  "jp": "京阪傭兵{sj}Ａ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FDC",
+  "ptr": [
+   "p6C8B4"
+  ],
+  "jp": "もと゛りは゛しぐ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FE8",
+  "ptr": [
+   "p6C8B0"
+  ],
+  "jp": "戻橋{sj}Ｃ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FF0",
+  "ptr": [
+   "p6C890"
+  ],
+  "jp": "もと゛りは゛しぎ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_062FFC",
+  "ptr": [
+   "p6C88C"
+  ],
+  "jp": "戻橋{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063004",
+  "ptr": [
+   "p6C86C"
+  ],
+  "jp": "もと゛りは゛しが{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063010",
+  "ptr": [
+   "p6C868"
+  ],
+  "jp": "戻橋{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063018",
+  "ptr": [
+   "p6C848"
+  ],
+  "jp": "ふしみと゛うし゛ょうげ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063024",
+  "ptr": [
+   "p6C844"
+  ],
+  "jp": "伏見道場{sj}Ｄ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063030",
+  "ptr": [
+   "p6C824"
+  ],
+  "jp": "ふしみと゛うし゛ょうぐ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06303C",
+  "ptr": [
+   "p6C820"
+  ],
+  "jp": "伏見道場{sj}Ｃ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063048",
+  "ptr": [
+   "p6C800"
+  ],
+  "jp": "ふしみと゛うし゛ょうぎ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063054",
+  "ptr": [
+   "p6C7FC"
+  ],
+  "jp": "伏見道場{sj}Ｂ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063060",
+  "ptr": [
+   "p6C7DC"
+  ],
+  "jp": "ふしみと゛うし゛ょうが{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06306C",
+  "ptr": [
+   "p6C7D8"
+  ],
+  "jp": "伏見道場{sj}Ａ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063078",
+  "ptr": [
+   "p6C7B8"
+  ],
+  "jp": "ひえいさ゛んげ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063080",
+  "ptr": [
+   "p6C7B4"
+  ],
+  "jp": "比影山{sj}Ｄ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06308C",
+  "ptr": [
+   "p6C794"
+  ],
+  "jp": "ひえいさ゛んぐ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063094",
+  "ptr": [
+   "p6C790"
+  ],
+  "jp": "比影山{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630A0",
+  "ptr": [
+   "p6C770"
+  ],
+  "jp": "ひえいさ゛んぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630A8",
+  "ptr": [
+   "p6C76C"
+  ],
+  "jp": "比影山{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630B4",
+  "ptr": [
+   "p6C74C"
+  ],
+  "jp": "ひえいさ゛んが{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630BC",
+  "ptr": [
+   "p6C748"
+  ],
+  "jp": "比影山{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630C8",
+  "ptr": [
+   "p6C728"
+  ],
+  "jp": "ひ゛しゃもんかいげ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630D4",
+  "ptr": [
+   "p6C724"
+  ],
+  "jp": "毘沙門会{sj}Ｄ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630E0",
+  "ptr": [
+   "p6C704"
+  ],
+  "jp": "ひ゛しゃもんかいぐ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630EC",
+  "ptr": [
+   "p6C700"
+  ],
+  "jp": "毘沙門会{sj}Ｃ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0630F8",
+  "ptr": [
+   "p6C6E0"
+  ],
+  "jp": "ひ゛しゃもんかいぎ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063104",
+  "ptr": [
+   "p6C6DC"
+  ],
+  "jp": "毘沙門会{sj}Ｂ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063110",
+  "ptr": [
+   "p6C6BC"
+  ],
+  "jp": "ひ゛しゃもんかいが{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06311C",
+  "ptr": [
+   "p6C6B8"
+  ],
+  "jp": "毘沙門会{sj}Ａ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063128",
+  "ptr": [
+   "p6C698"
+  ],
+  "jp": "りつめいかんぐ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063130",
+  "ptr": [
+   "p6C694"
+  ],
+  "jp": "立命冠{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06313C",
+  "ptr": [
+   "p6C674"
+  ],
+  "jp": "りつめいかんぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063144",
+  "ptr": [
+   "p6C670"
+  ],
+  "jp": "立命冠{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063150",
+  "ptr": [
+   "p6C650"
+  ],
+  "jp": "りつめいかんが{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063158",
+  "ptr": [
+   "p6C64C"
+  ],
+  "jp": "立命冠{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063164",
+  "ptr": [
+   "p6C62C"
+  ],
+  "jp": "せいしんし゛ょしぐ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063170",
+  "ptr": [
+   "p6C628"
+  ],
+  "jp": "誠心女子{sj}Ｃ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06317C",
+  "ptr": [
+   "p6C608"
+  ],
+  "jp": "せいしんし゛ょしぎ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063188",
+  "ptr": [
+   "p6C604"
+  ],
+  "jp": "誠心女子{sj}Ｂ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063194",
+  "ptr": [
+   "p6C5E4"
+  ],
+  "jp": "せいしんし゛ょしが{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0631A0",
+  "ptr": [
+   "p6C5E0"
+  ],
+  "jp": "誠心女子{sj}Ａ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0631AC",
+  "ptr": [
+   "p6C5C0"
+  ],
+  "jp": "ふ゛とうた゛んげ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0631B8",
+  "ptr": [
+   "p6C5BC"
+  ],
+  "jp": "舞踏団{sj}Ｄ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0631C4",
+  "ptr": [
+   "p6C59C"
+  ],
+  "jp": "ふ゛とうた゛んぐ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0631D0",
+  "ptr": [
+   "p6C598"
+  ],
+  "jp": "舞踏団{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0631DC",
+  "ptr": [
+   "p6C578"
+  ],
+  "jp": "ふ゛とうた゛んぎ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0631E8",
+  "ptr": [
+   "p6C574"
+  ],
+  "jp": "舞踏団{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0631F4",
+  "ptr": [
+   "p6C554"
+  ],
+  "jp": "ふ゛とうた゛んが{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063200",
+  "ptr": [
+   "p6C550"
+  ],
+  "jp": "舞踏団{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06320C",
+  "ptr": [
+   "p6C530"
+  ],
+  "jp": "ほ゛うえいく゛んげ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063218",
+  "ptr": [
+   "p6C52C"
+  ],
+  "jp": "防衛軍{sj}Ｄ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063224",
+  "ptr": [
+   "p6C50C"
+  ],
+  "jp": "ほ゛うえいく゛んぐ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063230",
+  "ptr": [
+   "p6C508"
+  ],
+  "jp": "防衛軍{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06323C",
+  "ptr": [
+   "p6C4E8"
+  ],
+  "jp": "ほ゛うえいく゛んぎ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063248",
+  "ptr": [
+   "p6C4E4"
+  ],
+  "jp": "防衛軍{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063254",
+  "ptr": [
+   "p6C4C4"
+  ],
+  "jp": "ほ゛うえいく゛んが{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063260",
+  "ptr": [
+   "p6C4C0"
+  ],
+  "jp": "防衛軍{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06326C",
+  "ptr": [
+   "p6C4A0"
+  ],
+  "jp": "すさ゛くもんげ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063274",
+  "ptr": [
+   "p6C49C"
+  ],
+  "jp": "朱雀門{sj}Ｄ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063280",
+  "ptr": [
+   "p6C47C"
+  ],
+  "jp": "すさ゛くもんぐ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063288",
+  "ptr": [
+   "p6C478"
+  ],
+  "jp": "朱雀門{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063294",
+  "ptr": [
+   "p6C458"
+  ],
+  "jp": "すさ゛くもんぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06329C",
+  "ptr": [
+   "p6C454"
+  ],
+  "jp": "朱雀門{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632A8",
+  "ptr": [
+   "p6C434"
+  ],
+  "jp": "すさ゛くもんが{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632B0",
+  "ptr": [
+   "p6C430"
+  ],
+  "jp": "朱雀門{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632BC",
+  "ptr": [
+   "p6C410"
+  ],
+  "jp": "きんたろうぐ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632C4",
+  "ptr": [
+   "p6C40C"
+  ],
+  "jp": "金太郎{sj}Ｃ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632D0",
+  "ptr": [
+   "p6C3EC"
+  ],
+  "jp": "きんたろうぎ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632D8",
+  "ptr": [
+   "p6C3E8"
+  ],
+  "jp": "金太郎{sj}Ｂ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632E4",
+  "ptr": [
+   "p6C3C8"
+  ],
+  "jp": "きんたろうが{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632EC",
+  "ptr": [
+   "p6C3C4"
+  ],
+  "jp": "金太郎{sj}Ａ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0632F8",
+  "ptr": [
+   "p6C3A4"
+  ],
+  "jp": "うらへ゛わたなへ゛ぐ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063304",
+  "ptr": [
+   "p6C3A0"
+  ],
+  "jp": "卜部渡辺{sj}Ｃ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063310",
+  "ptr": [
+   "p6C380"
+  ],
+  "jp": "うらへ゛わたなへ゛ぎ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06331C",
+  "ptr": [
+   "p6C37C"
+  ],
+  "jp": "卜部渡辺{sj}Ｂ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063328",
+  "ptr": [
+   "p6C35C"
+  ],
+  "jp": "うらへ゛わたなへ゛が{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063334",
+  "ptr": [
+   "p6C358"
+  ],
+  "jp": "卜部渡辺{sj}Ａ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063340",
+  "ptr": [
+   "p6C338"
+  ],
+  "jp": "よりみつぐ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063348",
+  "ptr": [
+   "p6C334"
+  ],
+  "jp": "頼満{sj}Ｃ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063350",
+  "ptr": [
+   "p6C314"
+  ],
+  "jp": "よりみつぎ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063358",
+  "ptr": [
+   "p6C310"
+  ],
+  "jp": "頼満{sj}Ｂ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063360",
+  "ptr": [
+   "p6C2F0"
+  ],
+  "jp": "よりみつが{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063368",
+  "ptr": [
+   "p6C2EC"
+  ],
+  "jp": "頼満{sj}Ａ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063370",
+  "ptr": [
+   "p6C2CC"
+  ],
+  "jp": "あへ゛のせいめいげ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06337C",
+  "ptr": [
+   "p6C2C8"
+  ],
+  "jp": "阿部清明{sj}Ｄ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063388",
+  "ptr": [
+   "p6C2A8"
+  ],
+  "jp": "あへ゛のせいめいぐ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063394",
+  "ptr": [
+   "p6C2A4"
+  ],
+  "jp": "阿部清明{sj}Ｃ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0633A0",
+  "ptr": [
+   "p6C284"
+  ],
+  "jp": "あへ゛のせいめいぎ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0633AC",
+  "ptr": [
+   "p6C280"
+  ],
+  "jp": "阿部清明{sj}Ｂ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0633B8",
+  "ptr": [
+   "p6C260"
+  ],
+  "jp": "あへ゛のせいめいが{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0633C4",
+  "ptr": [
+   "p6C25C"
+  ],
+  "jp": "阿部清明{sj}Ａ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0633D0",
+  "ptr": [
+   "h6B214+6B21C"
+  ],
+  "jp": "周囲の敵の動きが しばらく停止{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_0633E8",
+  "ptr": [
+   "h6B220+6B228"
+  ],
+  "jp": "周囲の敵の動きが しばらく混乱{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063400",
+  "ptr": [
+   "h6B22C+6B234"
+  ],
+  "jp": "周囲の宝箱などの{kata}ワナ{hira}を 無効に{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063418",
+  "ptr": [
+   "h6B238+6B240"
+  ],
+  "jp": "敵の接近を しばらく防ぐ{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06342C",
+  "ptr": [
+   "h6B244+6B24C"
+  ],
+  "jp": "周囲の敵の数を 半減する{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063440",
+  "ptr": [
+   "h6B250+6B258"
+  ],
+  "jp": "最寄りの進入口へ 瞬時に戻る{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063458",
+  "ptr": [
+   "h6B25C+6B264"
+  ],
+  "jp": "仲間の移動速度を しばらく大増加{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_063474",
+  "ptr": [
+   "h6B268+6B270"
+  ],
+  "jp": "周囲の敵の動きが しばらく遅鈍{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DUEL_06348C",
+  "ptr": [
+   "h6B274+6B27C"
+  ],
+  "jp": "迷宮の構造を しばらく表示{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "TOWN_000024",
+  "ptr": [
+   "h4CC+4D0"
+  ],
+  "jp": "お仕事に お戻りです{kata}ネ？{br}{x:04}{c14}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "TOWN_00003C",
+  "ptr": [
+   "h720+728"
+  ],
+  "jp": "bcd_dat %p wid %d hei %d{lf}{end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "TOWN_000058",
+  "ptr": [
+   "h740+754"
+  ],
+  "jp": "bg_tim[0] type %d  ouv(%d,%d){lf}{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "TOWN_000078",
+  "ptr": [
+   "h774+788"
+  ],
+  "jp": "bg_tim[1] type %d  ouv(%d,%d){lf}{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

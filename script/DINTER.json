@@ -1,0 +1,926 @@
+[
+ {
+  "id": "DINTER_000004",
+  "ptr": [
+   "hB74+B78"
+  ],
+  "jp": "\\ORE3.STR;1{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000010",
+  "ptr": [
+   "hBC4+BC8"
+  ],
+  "jp": "\\ORE4.STR;1{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00001C",
+  "ptr": [
+   "hC14+C18"
+  ],
+  "jp": "\\ORE5.STR;1{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000028",
+  "ptr": [
+   "hC78+C80"
+  ],
+  "jp": "ああ～ぁ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000034",
+  "ptr": [
+   "hC9C+CA4"
+  ],
+  "jp": "アハハ… こんちわ！{end}",
+  "max": 19,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000048",
+  "ptr": [
+   "hCB0+CB8"
+  ],
+  "jp": "やっぱり君たちだったね､こいつの{lf}中から ボクを助けだしてくれたのは∥{end}",
+  "max": 67,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00008C",
+  "ptr": [
+   "hCC4+CCC"
+  ],
+  "jp": "ありがと！ やっと会えたね∥{end}",
+  "max": 27,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0000A8",
+  "ptr": [
+   "hCD8+CE0"
+  ],
+  "jp": "あッ､ボク？{lf}ボクはね､これでも 皇子なんだ！{end}",
+  "max": 42,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0000D4",
+  "ptr": [
+   "hCFC+D04"
+  ],
+  "jp": "昔､ここに小さいけど都があったんだ{end}",
+  "max": 33,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0000F8",
+  "ptr": [
+   "hD10+D18"
+  ],
+  "jp": "ある日､悪い奴らが来て､{lf}火をつけて 燃えちゃったけどね…{end}",
+  "max": 54,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000130",
+  "ptr": [
+   "hD34+D3C"
+  ],
+  "jp": "みんな殺されたよ{end}",
+  "max": 16,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000144",
+  "ptr": [
+   "hD48+D50"
+  ],
+  "jp": "父さんは 女に化けた奴に{lf}後ろから斬られた{end}",
+  "max": 40,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000170",
+  "ptr": [
+   "hD5C+D64"
+  ],
+  "jp": "母さんは 自分から身を差し出したんだ{lf}ボクと姉さんを 助けるためにね{end}",
+  "max": 65,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0001B4",
+  "ptr": [
+   "hD70+D78"
+  ],
+  "jp": "奴らは 母さんを好きにした後で､{lf}ボクに 呪いをかけた…{end}",
+  "max": 52,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0001EC",
+  "ptr": [
+   "hD84+D8C"
+  ],
+  "jp": "ボクの力を 封印するためにね{end}",
+  "max": 27,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000208",
+  "ptr": [
+   "hDA8+DB0"
+  ],
+  "jp": "それで ボク､{lf}鬼の中に 入ってたってわけさ{end}",
+  "max": 40,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000234",
+  "ptr": [
+   "hDBC+DC4"
+  ],
+  "jp": "アハハハ…{lf}ひどい話だろ？{end}",
+  "max": 25,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000250",
+  "ptr": [
+   "hDD0+DD8"
+  ],
+  "jp": "だから！ 同じお返しをしたくらいじゃ{lf}ゼンゼン足りない∥{end}",
+  "max": 54,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000288",
+  "ptr": [
+   "hDE4+DEC"
+  ],
+  "jp": "ボクはあの日､誓ったんだ{end}",
+  "max": 23,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0002A0",
+  "ptr": [
+   "hDF8+E00"
+  ],
+  "jp": "奴らと奴らの家族､子孫まで{lf}ひとり残らず 呪い殺してやるってね！{end}",
+  "max": 61,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0002E0",
+  "ptr": [
+   "hE0C+E14"
+  ],
+  "jp": "ボクは君たちを 断じて許さないッ！{lf}生まれ育った都を 焼き払い！{end}",
+  "max": 61,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000320",
+  "ptr": [
+   "hE20+E28"
+  ],
+  "jp": "両親を殺した！{lf}あいつらと 京の人間どもをね！{end}",
+  "max": 44,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000350",
+  "ptr": [
+   "hE4C+E54"
+  ],
+  "jp": "そうそう､君たちには感謝しているよ！{end}",
+  "max": 35,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000374",
+  "ptr": [
+   "hE60+E68"
+  ],
+  "jp": "あのカッコの悪い{lf}鬼のまんまじゃ…{end}",
+  "max": 33,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000398",
+  "ptr": [
+   "hE74+E7C"
+  ],
+  "jp": "ボクの力は 半分も{lf}出せなかったんだからね{end}",
+  "max": 40,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0003C4",
+  "ptr": [
+   "hE88+E90"
+  ],
+  "jp": "さあ∥{lf}復讐の本番は これからだ∥{end}",
+  "max": 32,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0003E8",
+  "ptr": [
+   "hEAC+EB4"
+  ],
+  "jp": "また会おうゼ､兄弟∥{end}",
+  "max": 19,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0003FC",
+  "ptr": [
+   "hEF0+EF8"
+  ],
+  "jp": "あッ…{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000404",
+  "ptr": [
+   "hF14+F1C"
+  ],
+  "jp": "ギャあああああ…∥{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000418",
+  "ptr": [
+   "hF38+F40"
+  ],
+  "jp": "へへへへ…{lf}ここは 暖っかくていいや{end}",
+  "max": 34,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00043C",
+  "ptr": [
+   "hF5C+F64"
+  ],
+  "jp": "さあ､どうだ〆{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00044C",
+  "ptr": [
+   "hF70+F78"
+  ],
+  "jp": "ボクを殺せば､{lf}この女も一緒に お陀仏だわよン{end}",
+  "max": 43,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000478",
+  "ptr": [
+   "hF84+F8C"
+  ],
+  "jp": "あーら､どーしたの？{lf}かかってこないのかしら？{end}",
+  "max": 44,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0004A8",
+  "ptr": [
+   "hFA8+FB0"
+  ],
+  "jp": "じゃ､こっちは勝手に 戦闘準備を{lf}させてもらうゼ､ハハハ…{end}",
+  "max": 54,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0004E0",
+  "ptr": [
+   "hFCC+FD4"
+  ],
+  "jp": "弱点は ここだわよ{lf}さッ､遠慮なくグチャグチャにして～ン{end}",
+  "max": 53,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000518",
+  "ptr": [
+   "hFF0+FF8"
+  ],
+  "jp": "斬れッ！{lf}この鬼を殺してッ∥{end}",
+  "max": 27,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000534",
+  "ptr": [
+   "h1014+101C"
+  ],
+  "jp": "そんなひどいコト言うなよ､{lf}母さん…{end}",
+  "max": 34,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000558",
+  "ptr": [
+   "h1028+1030"
+  ],
+  "jp": "ふたりで力を 合わせてさあ！{lf}こいつらを ぶち殺してさあ…！{end}",
+  "max": 57,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000594",
+  "ptr": [
+   "h103C+1044"
+  ],
+  "jp": "その後でまた､{lf}優しく抱いてくれよ､母さん…{end}",
+  "max": 41,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0005C0",
+  "ptr": [
+   "h1050+1058"
+  ],
+  "jp": "ボクのこと､{lf}愛してるって 言ってくれよォ……{end}",
+  "max": 43,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0005EC",
+  "ptr": [
+   "h1064+106C"
+  ],
+  "jp": "は､早く∥ 迷うなッ∥ ヤれッ∥{end}",
+  "max": 29,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00060C",
+  "ptr": [
+   "h1078+1080"
+  ],
+  "jp": "みんなで 地獄に堕ちようよ！{lf}ねッ､母さん…{end}",
+  "max": 41,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000638",
+  "ptr": [
+   "h10BC+10C4"
+  ],
+  "jp": "おぉ､よしよし{lf}いいコだね{end}",
+  "max": 24,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000654",
+  "ptr": [
+   "h10E0+10E8"
+  ],
+  "jp": "…ありがと､もう大丈夫よ{end}",
+  "max": 23,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00066C",
+  "ptr": [
+   "h10F4+10FC"
+  ],
+  "jp": "ほら見て､{lf}この子､誰だかわかる？{end}",
+  "max": 31,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00068C",
+  "ptr": [
+   "h1108+1110"
+  ],
+  "jp": "そう､あの子よ！{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00069C",
+  "ptr": [
+   "h111C+1124"
+  ],
+  "jp": "これなら 神様も気づきゃしない{end}",
+  "max": 29,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0006BC",
+  "ptr": [
+   "h1130+1138"
+  ],
+  "jp": "それに母親の元へ 帰るのを{lf}誰も止められやしないよ{end}",
+  "max": 48,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0006F0",
+  "ptr": [
+   "h1144+114C"
+  ],
+  "jp": "それでも ウダウダ{lf}難癖つけるようなら…{end}",
+  "max": 38,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000718",
+  "ptr": [
+   "h1158+1160"
+  ],
+  "jp": "あたしが 神様のケツに{lf}一発ずつ 蹴りィ入れてやる∥{end}",
+  "max": 49,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_00074C",
+  "ptr": [
+   "h116C+1174"
+  ],
+  "jp": "……もういいのよ{lf}みんな､チャラでいいのよ{end}",
+  "max": 40,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000778",
+  "ptr": [
+   "h1180+1188"
+  ],
+  "jp": "だって､ほら､うふふ…{lf}こんなに かわいいんだよ！{end}",
+  "max": 46,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0007A8",
+  "ptr": [
+   "h11A4+11AC"
+  ],
+  "jp": "おぉ､よしよし{lf}いい子､いい子…{end}",
+  "max": 29,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0007C8",
+  "ptr": [
+   "h11B8+11C0"
+  ],
+  "jp": "直に 母さんのところへ{lf}連れてって あげるからね{end}",
+  "max": 45,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0007F8",
+  "ptr": [
+   "h11DC+11E4"
+  ],
+  "jp": "悲しまなくていいのよ{end}",
+  "max": 20,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000810",
+  "ptr": [
+   "h11F0+11F8"
+  ],
+  "jp": "子供たちが ひとりでしっかりと{lf}歩いて行くのが 確かめられれば…{end}",
+  "max": 61,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000850",
+  "ptr": [
+   "h1204+120C"
+  ],
+  "jp": "人間は いつだって{lf}死を 受け入れられるんだから{end}",
+  "max": 45,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000880",
+  "ptr": [
+   "h1218+1220"
+  ],
+  "jp": "そりゃ､血を分けたおまえたちの{lf}行く末を ずっと見ていたいけど…{end}",
+  "max": 61,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0008C0",
+  "ptr": [
+   "h122C+1234"
+  ],
+  "jp": "それは 誰にもできない{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0008D8",
+  "ptr": [
+   "h1240+1248"
+  ],
+  "jp": "でも… あたしは信じているわ！{end}",
+  "max": 29,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0008F8",
+  "ptr": [
+   "h1264+126C"
+  ],
+  "jp": "おまえたちなら､どんな悲しみも{lf}必ず越えてゆく！{end}",
+  "max": 46,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000928",
+  "ptr": [
+   "h1278+1280"
+  ],
+  "jp": "大丈夫{sj}！{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000934",
+  "ptr": [
+   "h128C+1294"
+  ],
+  "jp": "おまえたちの 子供たちも､{lf}その子供たちも…{end}",
+  "max": 41,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000960",
+  "ptr": [
+   "h12A0+12A8"
+  ],
+  "jp": "大丈夫よ∥∥{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000970",
+  "ptr": [
+   "h12B4+12BC"
+  ],
+  "jp": "元気でね！{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000980",
+  "ptr": [
+   "h1514+1518"
+  ],
+  "jp": "sim:{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000988",
+  "ptr": [
+   "h1540+1544"
+  ],
+  "jp": "\\FACE.STD;1{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000994",
+  "ptr": [
+   "h1548+154C"
+  ],
+  "jp": "str_play:%s{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0009A4",
+  "ptr": [
+   "h1568+1570"
+  ],
+  "jp": "file not found{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0009B4",
+  "ptr": [
+   "h1610+1620"
+  ],
+  "jp": "Ring_buff:$%08x{lf}vlcbuf0  :$%08x{lf}vlcbuf1  :$%08x{lf}imgbuf   :$%08x{lf}{end}",
+  "max": 64,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_0009FC",
+  "ptr": [
+   "h21EC+2208"
+  ],
+  "jp": "{lf}StrWidth=%d,StrHeight=%d{end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000A18",
+  "ptr": [
+   "h22D8+2308"
+  ],
+  "jp": "{lf}time out in decoding !{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000A30",
+  "ptr": [
+   "h23AC+23B0"
+  ],
+  "jp": "{lf}DsRead2(%2x,%2x,%2x,%2x){end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000A4C",
+  "ptr": [
+   "h2870+2878"
+  ],
+  "jp": "MDEC_rest:bad option(%d){lf}{end}",
+  "max": 25,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000A68",
+  "ptr": [
+   "h29F8+2A00"
+  ],
+  "jp": "MDEC_in_sync{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000A78",
+  "ptr": [
+   "h2A8C+2A94"
+  ],
+  "jp": "MDEC_out_sync{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DINTER_000A88",
+  "ptr": [
+   "h2AF0+2AF4"
+  ],
+  "jp": "%s timeout:{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

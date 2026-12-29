@@ -33,9 +33,12 @@ codes `0x00-0xA0`). Decoder: `tools/gametext.py`.
 | `12`, `14`, `19` | 0 | helpers (`19` = home, guess) |
 | `16` | 1 | draw one 8x16 glyph |
 
-Not yet explained: bytes such as `0x80` followed by a kanji in `MAIN.BIN` ("`\x80`家"), probably a family-name
-placeholder substituted before display. Phase 4 must settle it, along with `%s %d` format strings (`print_ascii_kana`'s
-caller is a printf).
+Verified by disassembly in phase 4. The `18 80` before 家 in `MAIN.BIN` is a single instruction.
+The handler at `0x8001EB2C` reads an unsigned byte and calls `chain_ins_name` at `0x8001F1E8`.
+Selector 80 pushes the family name at the start of the save structure, 81 uses offset 0xC,
+and 82 obtains a member name through `0x80028C4C`. Preserve the selector, including 00.
+The format strings use ASCII specifiers. For example, `25 64` in a printf template is `%d`,
+while 64 by itself draws げ in the interpreter. See [extraction.md](extraction.md) for the codecs.
 
 ## Where the text is (verified: SJIS/kana scan of every file, `tools/sjisscan.py`)
 
@@ -44,10 +47,11 @@ All text is in the EXE and the `.BIN` modules, uncompressed, NUL-terminated. Abo
 counts as rough). Biggest: `MAIN.BIN`, `TITLE.BIN`, the EXE (item, god and monster names), `BTL.BIN`, `OPEN.BIN`,
 `GOZEN.BIN`, `FIELD.BIN`. The nine `DMAP*.BIN` modules repeat most of each other's strings.
 
-## Text ranges
+## Recon scan
 
 File offsets of the dense clusters (15+ strings within `0x200` of each other) from the recon scan; a guide to where the
-tables are, **not** the extraction bounds. Phase 4 sets exact ranges from the pointer references.
+tables are. The [phase 4 ranges](../../tbl/coverage.tsv) supersede these estimates, including the
+false positives in compressed graphics. Packed spell and deity records also have inline fields.
 
 | File (`work/dat/`) | Ranges |
 |---|---|

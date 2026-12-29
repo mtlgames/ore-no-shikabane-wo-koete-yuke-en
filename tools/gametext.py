@@ -15,9 +15,10 @@ EXE_BASE = 0x8000F800
 ONE_ARG = {0x07, 0x08, 0x0C, 0x0E, 0x10, 0x11, 0x13, 0x15, 0x16, 0x17, 0x18, 0x1C}
 
 
-def tables():
+def tables(exe=None):
     """{byte: full-width character} from the EXE's two SJIS tables."""
-    exe = EXE.read_bytes()
+    if exe is None:
+        exe = EXE.read_bytes()
     out = {}
     for address, first, count in ((0x80011C18, 0x20, 96), (0x80011CD8, 0xA0, 64)):
         for i, code in enumerate(struct.unpack_from("<%dH" % count, exe, address - EXE_BASE)):

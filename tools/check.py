@@ -1,7 +1,7 @@
 """check.py: the repo's one-command check, run by the pre-commit hook. Exit 0 only when every step passes.
 
-Steps run side by side. pytest leaves out the `slow` marker (disc builds and emulator runs); add the text lint
-(`tools/batches.py lint`) to STEPS once script/ exists."""
+Steps run side by side. pytest leaves out the `slow` marker (disc checks including extraction).
+Add text lint to STEPS when the translation batches are wired up."""
 import subprocess
 import sys
 from pathlib import Path

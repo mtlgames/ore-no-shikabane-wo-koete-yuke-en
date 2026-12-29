@@ -1,0 +1,1618 @@
+[
+ {
+  "id": "YOSHI_000004",
+  "ptr": [
+   "h1798+17A0"
+  ],
+  "jp": "{clear}{pause:E0}本日はお日柄も よろしいようで{narrow}、{br}{wide}これより 養子縁組の儀を{br}執り行いたいと 存じます{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000044",
+  "ptr": [
+   "h17BC+17C4"
+  ],
+  "jp": "{clear}{pause:E0}儀式に先立ち{br}ご両家の相性を 占います{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000068",
+  "ptr": [
+   "h17C8+17D0"
+  ],
+  "jp": "{clear}{pause:E0}まずは{narrow}すろっと１{wide}の {narrow}ろーど{wide}からです{narrow}、{br}めもりーかーど{wide}に さわらないように{br}しばし ご歓談くださいませ{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0000A8",
+  "ptr": [
+   "h17F4+17FC"
+  ],
+  "jp": "{clear}{pause:E0}次は{narrow}すろっと２{wide}を {narrow}ろーど{wide}いたします{br}{narrow}めもりーかーど{wide}に お手を触れぬよう{br}もう少しだけ お待ちください{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0000EC",
+  "ptr": [
+   "h186C+1870"
+  ],
+  "jp": "{clear}{pause:E0}養子縁組の儀{narrow}、{br}今一度　{wide}お試しになりますか？{br}{c14}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000114",
+  "ptr": [
+   "h18A0+18A8"
+  ],
+  "jp": "{clear}{pause:E0}では これをもちまして{br}本日の 養子縁組の儀{narrow}、{br}{wide}お開きと させていただきます{wait}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00014C",
+  "ptr": [
+   "h18B4+18BC"
+  ],
+  "jp": "{clear}{pause:E0}ご両家の 変わらぬ{br}友好と繁栄を 心より{br}{kata}バーン{hira}と{kata}ォ！ {hira}お祈り申し上げます{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000188",
+  "ptr": [
+   "h1900+1908"
+  ],
+  "jp": "{clear}{pause:E0}では養子を お出しになるご一族の{br}{narrow}めもりーかーど{wide}を {narrow}すろっと１{wide}へ{wait}{end}",
+  "max": 45,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0001B8",
+  "ptr": [
+   "h190C+1914"
+  ],
+  "jp": "{clear}{pause:E0}養子を受け入れる ご一族の{br}{narrow}めもりーかーど{wide}を {narrow}すろっと２{wide}へ{br}静粛に お差し込みくださいませ{wait}{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0001F8",
+  "ptr": [
+   "h1918+191C"
+  ],
+  "jp": "{clear}{pause:E0}{narrow}げーむでーた{wide}を {narrow}ろーど{wide}いたします{br}ご両家とも 準備はよろしいですか？{br}{c14}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000228",
+  "ptr": [
+   "h19B0+19B4"
+  ],
+  "jp": "から{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00022C",
+  "ptr": [
+   "h19EC+19F0"
+  ],
+  "jp": "へ{end}",
+  "max": 1,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000230",
+  "ptr": [
+   "h1A10+1A14"
+  ],
+  "jp": "{clear}{pause:E0}{c14}{wait}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000238",
+  "ptr": [
+   "h1A44+1A4C"
+  ],
+  "jp": "　{c06}養　子{br}　{c06}説　明{br}　{c06}やめる{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000250",
+  "ptr": [
+   "h1A68+1A6C"
+  ],
+  "jp": "{clear}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000254",
+  "ptr": [
+   "h1B50+1B5C"
+  ],
+  "jp": "{kata}スロット{c13:00}{br}{c14}一族{br}{y:08}{x:18}{wide}{hira}{c14}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00026C",
+  "ptr": [
+   "h1B8C+1B94"
+  ],
+  "jp": "{clear}{pause:E0}他家の血を 入れることで{br}一族に 新しい息吹を加えること{narrow}、{br}{wide}それが「養子」の目的です{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0002AC",
+  "ptr": [
+   "h1B98+1BA0"
+  ],
+  "jp": "{clear}{pause:E0}もしかして 養子を出すと{br}大切な家族が いなくなると{narrow}、{br}{wide}ご心配だったり しますか？{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0002E8",
+  "ptr": [
+   "h1BA4+1BAC"
+  ],
+  "jp": "{clear}{pause:E0}比叡に伝わる 子秘移{narrow}（こぴー）{wide}の{br}転生術を用いますから 大丈夫{narrow}、{br}万事{kata}{wide}バーン{hira}と{kata}ォ！ {hira}お任せください{wait}{end}",
+  "max": 77,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000338",
+  "ptr": [
+   "h1BDC+1BE0"
+  ],
+  "jp": "{lf}yo_load(%d,%d,%p){end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00034C",
+  "ptr": [],
+  "jp": "{clear}{kata}スロット{c13:00} 読{hira}み込み中{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00037C",
+  "ptr": [
+   "h1DC0+1DC8"
+  ],
+  "jp": "{clear}あ{kata}ッ{sj}… {hira}こらこら！{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00038C",
+  "ptr": [
+   "h1DCC+1DD0"
+  ],
+  "jp": "{clear}{kata}イツ花{hira}の目を盗んで{br}{narrow}すろっと{c13:00}{wide}の {narrow}めもりーかーど{wide}を{br}差し替えました{kata}ネ！{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0003C0",
+  "ptr": [
+   "h1DE0+1DE4"
+  ],
+  "jp": "{clear}現在{narrow}すろっと{c13:00}{wide}の {narrow}げーむでーた{wide}は{br}{c13:00}代目{c14}様率いる {c14}家{narrow}、{br}{wide}と お見受けいたしますが{sj}…{wait}{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000400",
+  "ptr": [
+   "h1E00+1E04"
+  ],
+  "jp": "{clear}最初からやるのも 面倒くさいですし{kata}ィ{br}養子{hira}の送り先は この家でいいです{kata}ネ？{br}{c14}{end}",
+  "max": 52,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000438",
+  "ptr": [
+   "h1E54+1E5C"
+  ],
+  "jp": "{clear}{narrow}すろっと１{wide}に{br}{narrow}めもりーかーど{wide}がないと{narrow}、養子{wide}を{br}送り出すことは できません{sj}…{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00046C",
+  "ptr": [
+   "h1E60+1E64"
+  ],
+  "jp": "{clear}{narrow}すろっと２{wide}に {narrow}めもりーかーど{wide}がないと{narrow}、{br}養子{wide}を お迎えできません{br}路頭に迷われたら 大変です！{wait}{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0004AC",
+  "ptr": [
+   "h1E70+1E74"
+  ],
+  "jp": "{clear}{narrow}すろっと{c13:00}{wide}に {narrow}めもりーかーど{wide}を{br}ちゃ～んと 差してください{kata}ネ！{br}{c14}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0004D8",
+  "ptr": [
+   "h1EC4+1EC8"
+  ],
+  "jp": "{clear}拝見しましたところ{narrow}、すろっと{c13:00}{wide}の{br}{narrow}ろーど{wide}に 失敗したようです{sj}…{br}ご愁傷様で ございます{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000514",
+  "ptr": [
+   "h1EE0+1EE4"
+  ],
+  "jp": "{clear}{narrow}すろっと{c13:00}{wide}へ {narrow}めもりーかーど{wide}を{br}正しく差してください{br}{c14}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00053C",
+  "ptr": [
+   "h1F34+1F38"
+  ],
+  "jp": "{clear}{narrow}すろっと{c13:00}{wide}の {narrow}めもりーかーど{wide}には{br}『俺の屍～』の {narrow}げーむでーた{wide}が{br}見当たりませんけど{kata}ォ{sj}…{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00057C",
+  "ptr": [
+   "h1F50+1F58"
+  ],
+  "jp": "{clear}{narrow}すろっと１{wide}に 養子を出す{br}ご家族の {narrow}げーむでーた{wide}がある{br}{narrow}めもりーかーど{wide}を 差してください{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0005B8",
+  "ptr": [
+   "h1F5C+1F60"
+  ],
+  "jp": "{clear}{narrow}すろっと２{wide}に 養子を迎える{br}ご家族の {narrow}げーむでーた{wide}がある{br}{narrow}めもりーかーど{wide}を 差してください{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0005F4",
+  "ptr": [
+   "h1F90+1F94"
+  ],
+  "jp": "{clear}{pause:E0}この養子縁組{narrow}、白紙{wide}になさいますか？{br}{c14}{end}",
+  "max": 30,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000614",
+  "ptr": [
+   "h2014+201C"
+  ],
+  "jp": "{clear}{pause:E0}お喜びください！{br}またとない 良縁のようです∥{br}てことで{kata}ェ{narrow}、始{hira}{wide}めまーす{wait}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000648",
+  "ptr": [
+   "h2028+2030"
+  ],
+  "jp": "{clear}{pause:E0}ご両家には 前世よりの{br}ただならぬ因縁がある{narrow}、{wide}と出ました{br}さて それでは{sj}…{wait}{end}",
+  "max": 51,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00067C",
+  "ptr": [
+   "h203C+2044"
+  ],
+  "jp": "{clear}{pause:E0}「ご両家の未来は 昇る陽のごとし」{br}そう占いに 出ましたよ！{br}さ～てと∥{wait}{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0006B0",
+  "ptr": [
+   "h2050+2054"
+  ],
+  "jp": "{clear}{pause:E0}申し上げにくいのですが{narrow}、{br}占{wide}いでは ご両家の相性は今ひとつ{narrow}、{br}{wide}でも気を取り直して 参りましょう{kata}ネ{wait}{end}",
+  "max": 69,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0006F8",
+  "ptr": [
+   "h20C8+20CC"
+  ],
+  "jp": "{name:80}一族{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000700",
+  "ptr": [
+   "h2150+2158"
+  ],
+  "jp": "{clear}{pause:E0}どなたの分身を{br}養子に 送り出されますか？{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000720",
+  "ptr": [
+   "h2240+2244"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様{sj}… おやめください∥{br}当主様が 養子に行かれるなんて{br}世間体が 悪いですよ{wait}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00075C",
+  "ptr": [
+   "h2260+2264"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様で よろしいです{kata}ネ？{br}{c14}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000770",
+  "ptr": [
+   "h22B0+22B4"
+  ],
+  "jp": "{clear}{pause:E0}ほかに 養子に出向かれる方は{br}いらっしゃいますか？{br}{c14}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000794",
+  "ptr": [
+   "h2358+235C"
+  ],
+  "jp": "{clear}{pause:E0}では念のため {narrow}すろっと２{wide}を{br}今一度{narrow}ろーど{wide}し{narrow}、{c14}様{wide}の{br}ご養子先を 確認いたします{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0007D0",
+  "ptr": [
+   "h2368+236C"
+  ],
+  "jp": "{clear}{pause:E0}支障なきようなら{narrow}、{c14}様{wide}の分身を{br}{narrow}すろっと２{wide}の{narrow}めもりーかーど{wide}へ {narrow}せーぶ{wide}します{kata}ネ？{br}{c14}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00080C",
+  "ptr": [
+   "h2400+2408"
+  ],
+  "jp": "{clear}{pause:E0}この国では{narrow}、すろっと１{wide}と{br}{narrow}すろっと２間{wide}での 同姓の養子縁組は{br}禁止されております{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000848",
+  "ptr": [
+   "h240C+2414"
+  ],
+  "jp": "{clear}{pause:E0}だって{kata}ズル{hira}する人{narrow}、多{wide}い{kata}ン{hira}だもん{sj}…{br}てことで{kata}ェ{narrow}、趣旨{hira}{wide}をご理解のうえ{br}ご了承くださいませ{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00088C",
+  "ptr": [
+   "h2434+2438"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様と 瓜ふたつの方が{br}{c14}家にも いらっしゃいます{br}養子を送ることは できません{kata}ネ{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0008C4",
+  "ptr": [
+   "h246C+2470"
+  ],
+  "jp": "{clear}{pause:E0}残念ながら 現在{c14}様の{br}屋敷には 養子を受け入れる{br}部屋の余裕が ございません{sj}…{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000904",
+  "ptr": [
+   "h247C+2484"
+  ],
+  "jp": "{clear}{pause:E0}養子縁組の儀は 日を改めまして{br}またの機会に いたしましょう{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000930",
+  "ptr": [
+   "h2498+249C"
+  ],
+  "jp": "{clear}{pause:E0}既に {c14}家の歴史書は{br}いっぱいに なっています{br}養子の受け入れは できません{wait}{end}",
+  "max": 51,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000964",
+  "ptr": [
+   "h24A8+24AC"
+  ],
+  "jp": "{clear}{pause:E0}養子縁組の儀は おあきらめください{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000980",
+  "ptr": [
+   "h24C8+24CC"
+  ],
+  "jp": "{clear}ただ今{narrow}、{c14}様{wide}の分身が{br}{narrow}すろっと２{wide}を目指して 出立∥{br}{narrow}めもりーかーど{wide}には 触れないで{kata}ネ{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0009C0",
+  "ptr": [
+   "h2680+2684"
+  ],
+  "jp": "{clear}{kata}スロット{c13:00} 書{hira}き込み中{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0009D4",
+  "ptr": [
+   "h26E8+26EC"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様の消息が 途絶えました{sj}…{br}{narrow}こぴー{wide}に 失敗したようです{br}今一度 やり直してくださいませ{wait}{end}",
+  "max": 62,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000A14",
+  "ptr": [
+   "h26C8+26CC"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様{narrow}、すろっと２{wide}の{br}{narrow}めもりーかーど{wide}に 無事到着！{br}{narrow}せーぶ{wide}も 終了しました{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000A4C",
+  "ptr": [
+   "h29F0+29F4"
+  ],
+  "jp": "{color:0D}　詳細情報{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000A58",
+  "ptr": [
+   "h2DDC+2DE4"
+  ],
+  "jp": "{clear}{pause:E0}やおよろずの神の おん前にて{br}分社の式典の 開催を{br}ここに 宣言いたしま～す！{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000A90",
+  "ptr": [
+   "h2E00+2E08"
+  ],
+  "jp": "{clear}{pause:E0}では最初に 分社式典の成功を願って{br}ご両家で お祈りを捧げましょう{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000AC4",
+  "ptr": [
+   "h2E0C+2E14"
+  ],
+  "jp": "{clear}{pause:E0}まず{narrow}すろっと１{wide}を {narrow}ろーど{wide}いたします{br}皆様{narrow}、めもりーかーど{wide}に 触れぬよう{br}合掌し{narrow}、{wide}お待ちくださいませ{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000B08",
+  "ptr": [
+   "h2E48+2E50"
+  ],
+  "jp": "{clear}{pause:E0}続きまして {narrow}すろっと２{wide}の{narrow}ろーど{wide}です{br}お祈りを 捧げつつ{br}今しばらく お待ちください{wait}{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000B40",
+  "ptr": [
+   "h2E94+2E9C"
+  ],
+  "jp": "{clear}{pause:E0}はい{kata}ッ{narrow}、{hira}{wide}お祈り終わり{kata}ィ！{br}氏神様{hira}も 降臨されたご様子ですし{kata}ィ{br}バーン{hira}と{kata}ォ！ 分社{hira}に移りまーす{wait}{end}",
+  "max": 72,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000B8C",
+  "ptr": [
+   "h2ECC+2ED0"
+  ],
+  "jp": "{clear}{pause:E0}分社の式典{narrow}、{br}今一度　{wide}お試しになりますか？{br}{c14}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000BB4",
+  "ptr": [
+   "h2F14+2F1C"
+  ],
+  "jp": "{clear}{pause:E0}やおよろずの神の 厚いご加護を賜り{narrow}、{br}本日{wide}の式典が とどこおりなく{br}進みましたことに 感謝いたします{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000BFC",
+  "ptr": [
+   "h2F20+2F28"
+  ],
+  "jp": "{clear}{pause:E0}では これをもちまして{br}分社の式典を{br}お開きと させていただきます{wait}{end}",
+  "max": 42,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000C28",
+  "ptr": [
+   "h2F6C+2F74"
+  ],
+  "jp": "{clear}{pause:E0}では氏神様を お送りになるご一族の{br}{narrow}めもりーかーど{wide}を {narrow}すろっと１{wide}へ{wait}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000C58",
+  "ptr": [
+   "h2F78+2F80"
+  ],
+  "jp": "{clear}{pause:E0}氏神様をお迎えする ご一族の{br}{narrow}めもりーかーど{wide}を {narrow}すろっと２{wide}へ{br}厳かに お差し込みくださいませ{wait}{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000C98",
+  "ptr": [
+   "h2F84+2F88"
+  ],
+  "jp": "{clear}{pause:E0}{narrow}げーむでーた{wide}を {narrow}ろーど{wide}いたします{br}ご両家とも 準備はよろしいですか？{br}{c14}{end}",
+  "max": 47,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000CC8",
+  "ptr": [
+   "h301C+3020"
+  ],
+  "jp": "から{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000CCC",
+  "ptr": [
+   "h3058+305C"
+  ],
+  "jp": "へ{end}",
+  "max": 1,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000CD0",
+  "ptr": [
+   "h307C+3080"
+  ],
+  "jp": "{clear}{pause:E0}{c14}{wait}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000CD8",
+  "ptr": [
+   "h30B0+30B8"
+  ],
+  "jp": "　{c06}分　社{br}　{c06}説　明{br}　{c06}やめる{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000CF0",
+  "ptr": [
+   "h30D4+30D8"
+  ],
+  "jp": "{clear}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000CF4",
+  "ptr": [
+   "h31CC+31D8"
+  ],
+  "jp": "{kata}スロット{c13:00}{br}{c14}一族{br}{y:08}{x:18}{wide}{hira}{c14}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000D0C",
+  "ptr": [
+   "h3208+3210"
+  ],
+  "jp": "{clear}{pause:E0}“分社”って なじみのない{br}言葉だと 思う{kata}ン{hira}で{kata}ェ{br}簡単{hira}に ご説明いたしま～す！{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000D48",
+  "ptr": [
+   "h3214+321C"
+  ],
+  "jp": "{clear}{pause:E0}たとえば日本中にある 八幡様！{br}大分の辛嶋さん{kata}チ{hira}の 総本宮を除く{br}１０万社は {kata}ナント{hira}すべて分社！{wait}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000D94",
+  "ptr": [
+   "h3220+3228"
+  ],
+  "jp": "{clear}{pause:E0}もっと身近な例では あちこちの{br}結婚式場の かわいい祠にお住まいの{br}出雲や伊勢の神様たちも 分社です{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000DDC",
+  "ptr": [
+   "h322C+3234"
+  ],
+  "jp": "{clear}{pause:E0}つまり“分社”は平たく言えば{narrow}、{br}人気爆発{wide}の神様の分身に ご近所まで{br}お引っ越し いただく{kata}コト！{wait}{end}",
+  "max": 71,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000E24",
+  "ptr": [
+   "h3238+3240"
+  ],
+  "jp": "{clear}{pause:E0}ちなみに分身だからって お力は{br}大本と {kata}ゼンゼン変{hira}わりません{br}さ{kata}ッ{hira}すが 神様です{kata}ネ∥{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000E64",
+  "ptr": [
+   "h3280+3284"
+  ],
+  "jp": "{clear}{pause:E0}{narrow}すろっと１{wide}の{c14}家は 新興の一族{narrow}、{br}未{wide}だ おひとかたの氏神様も{br}お奉りになられていない ご様子です{wait}{end}",
+  "max": 68,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000EAC",
+  "ptr": [
+   "h32C0+32C4"
+  ],
+  "jp": "{lf}bu_load(%d,%d,%p){end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000EC0",
+  "ptr": [],
+  "jp": "{clear}{kata}スロット{c13:00} 読{hira}み込み中{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000EF0",
+  "ptr": [
+   "h34A4+34AC"
+  ],
+  "jp": "{clear}あ{kata}ッ{sj}… {hira}こらこら！{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000F00",
+  "ptr": [
+   "h34B0+34B4"
+  ],
+  "jp": "{clear}{kata}イツ花{hira}の目を盗んで{br}{narrow}すろっと{c13:00}{wide}の {narrow}めもりーかーど{wide}を{br}差し替えました{kata}ネ！{wait}{end}",
+  "max": 50,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000F34",
+  "ptr": [
+   "h34C4+34C8"
+  ],
+  "jp": "{clear}現在{narrow}すろっと{c13:00}{wide}の {narrow}げーむでーた{wide}は{br}{c13:00}代目{c14}様率いる {c14}家{narrow}、{br}{wide}と お見受けいたしますが{sj}…{wait}{end}",
+  "max": 63,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000F74",
+  "ptr": [
+   "h34EC+34F0"
+  ],
+  "jp": "{clear}この際 細かい{kata}コト{hira}には目をつぶって{br}氏神様をこの家に あげちゃいますか？{br}{c14}{end}",
+  "max": 48,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000FA8",
+  "ptr": [
+   "h353C+3540"
+  ],
+  "jp": "{clear}{narrow}すろっと{c13:00}{wide}に{br}{narrow}めもりーかーど{wide}が なければ{narrow}、{br}分社{wide}の式典は 成り立ちません{sj}…{wait}{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_000FE0",
+  "ptr": [
+   "h3550+3554"
+  ],
+  "jp": "{clear}{narrow}すろっと{c13:00}{wide}に {narrow}めもりーかーど{wide}を{br}ちゃ～んと 差してください{kata}ネ！{br}{c14}{end}",
+  "max": 41,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00100C",
+  "ptr": [
+   "h35A4+35A8"
+  ],
+  "jp": "{clear}拝見しましたところ{narrow}、すろっと{c13:00}{wide}の{br}{narrow}ろーど{wide}に 失敗したようです{sj}…{br}ご愁傷様で ございます{wait}{end}",
+  "max": 58,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001048",
+  "ptr": [
+   "h35C0+35C4"
+  ],
+  "jp": "{clear}{narrow}すろっと{c13:00}{wide}へ {narrow}めもりーかーど{wide}を{br}正しく差してください{br}{c14}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001070",
+  "ptr": [
+   "h3614+3618"
+  ],
+  "jp": "{clear}{narrow}すろっと{c13:00}{wide}の {narrow}めもりーかーど{wide}には{br}『俺の屍～』の {narrow}げーむでーた{wide}が{br}見当たりませんけど{kata}ォ{sj}…{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0010B0",
+  "ptr": [
+   "h3630+3638"
+  ],
+  "jp": "{clear}{narrow}すろっと１{wide}に 氏神様をお送りできる{br}{narrow}げーむでーた{wide}がある {narrow}めもりーかーど{wide}を{br}差してくださいませ{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0010EC",
+  "ptr": [
+   "h363C+3640"
+  ],
+  "jp": "{clear}{narrow}すろっと２{wide}に 氏神様をお迎えできる{br}{narrow}げーむでーた{wide}がある {narrow}めもりーかーど{wide}を{br}差してくださいませ{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001128",
+  "ptr": [
+   "h3670+3674"
+  ],
+  "jp": "{clear}{pause:E0}この分社は 中止なさいますか？{br}{c14}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001144",
+  "ptr": [
+   "h3718+371C"
+  ],
+  "jp": "神様名{x:1A}奉納点 属{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001158",
+  "ptr": [
+   "h37A0+37A8"
+  ],
+  "jp": "{clear}{pause:E0}どちらの 氏神様を{br}分社なさいますか？{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001178",
+  "ptr": [
+   "h3878+387C"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様で よろしいです{kata}ネ？{br}{c14}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00118C",
+  "ptr": [
+   "h38C8+38CC"
+  ],
+  "jp": "{clear}{pause:E0}ほかに 分社される氏神様は{br}おいでになりますか？{br}{c14}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0011B0",
+  "ptr": [
+   "h3964+3968"
+  ],
+  "jp": "{clear}{pause:E0}では{c14}様が お乗りになる{br}おみこしを しつらえる間をお借りし{br}{narrow}すろっと２{wide}の{narrow}めもりーかーど{wide}を 再確認します{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0011F4",
+  "ptr": [
+   "h3974+3978"
+  ],
+  "jp": "{clear}{pause:E0}万障なければ{narrow}、{c14}様{wide}の分社を{br}{narrow}すろっと２{wide}の{narrow}めもりーかーど{wide}へ {narrow}せーぶ{wide}します{kata}ネ？{br}{c14}{end}",
+  "max": 56,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001230",
+  "ptr": [
+   "h3A04+3A08"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様は 既に{br}{c14}家にも 奉られておいでです{br}新たな分社は できかねます{wait}{end}",
+  "max": 46,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001260",
+  "ptr": [
+   "h3A44+3A48"
+  ],
+  "jp": "{clear}{pause:E0}{c14}家は 既に{c13:00}柱のご立派な{br}氏神様を お奉りになられており{br}十分なご加護を 賜っておいでです{wait}{end}",
+  "max": 65,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0012A4",
+  "ptr": [
+   "h3A58+3A60"
+  ],
+  "jp": "{clear}{pause:E0}これ以上 氏神様をお招きになるのは{br}かえって 災いの元となるでしょう{br}新たな分社は あきらめてください{wait}{end}",
+  "max": 66,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0012E8",
+  "ptr": [
+   "h3A74+3A78"
+  ],
+  "jp": "{clear}ただ今{narrow}、{c14}様{wide}の{br}おみこしが {narrow}すろっと２{wide}へ出立∥{br}{narrow}めもりーかーど{wide}には 触れないで{kata}ネ{end}",
+  "max": 54,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001320",
+  "ptr": [
+   "h3B1C+3B20"
+  ],
+  "jp": "{clear}{kata}スロット{c13:00} 書{hira}き込み中{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001334",
+  "ptr": [
+   "h3B90+3B98"
+  ],
+  "jp": "{clear}{pause:E0}朱点童子の 呪いでしょうか{sj}…{br}{narrow}こぴー{wide}に 失敗しました{br}今一度 やり直してくださいませ{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001374",
+  "ptr": [
+   "h3B64+3B68"
+  ],
+  "jp": "{clear}{pause:E0}{c14}様の ご神体、{br}{narrow}すろっと２{wide}の {narrow}めもりーかーど{wide}へご到着！{br}{narrow}せーぶ{wide}も 終了しました{wait}{end}",
+  "max": 57,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0013B0",
+  "ptr": [
+   "h3E44+3E48"
+  ],
+  "jp": "{color:0D}　遺伝情報{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0013BC",
+  "ptr": [
+   "h4318+4320"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0013C0",
+  "ptr": [
+   "h437C+4380"
+  ],
+  "jp": "{c14}{c06}{c14}{x:10}{narrow}{c13:02}才{c13:02}{kata}ヶ月{wide}　{c14}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0013D8",
+  "ptr": [
+   "h45AC+45B0"
+  ],
+  "jp": "{lf}sm_setup(%p,%p,%d){end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0013EC",
+  "ptr": [
+   "h493C+4944"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0013F0",
+  "ptr": [
+   "h4968+496C"
+  ],
+  "jp": "{color:0D}{c06}{c14}{x:1C}{narrow}{c13:05}　{c14}{end}",
+  "max": 11,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0013FC",
+  "ptr": [
+   "h50C4+50CC"
+  ],
+  "jp": " 母系遺伝子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001408",
+  "ptr": [
+   "h50EC+50F4"
+  ],
+  "jp": " 父系遺伝子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001414",
+  "ptr": [
+   "h5350+5354"
+  ],
+  "jp": "{clear}{c14}{br}{narrow}{c14}{br}交神回数{narrow}{c13:04}{br}　　　奉納点{br}{narrow}{c13:09}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001434",
+  "ptr": [
+   "h54CC+54D0"
+  ],
+  "jp": "{c14}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{br}{color:01}④{pop}{br}{color:07}⑤{pop}{br}{color:05}⑥{pop}{br}{color:03}⑦{pop}{end}",
+  "max": 73,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001484",
+  "ptr": [
+   "h6050+605C"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001488",
+  "ptr": [
+   "h6440+6448"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00148C",
+  "ptr": [
+   "h661C+6630"
+  ],
+  "jp": "{sj}？{sj}？{sj}？{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001494",
+  "ptr": [
+   "h66C0+66C4"
+  ],
+  "jp": "{clear}{c14}{x:10}{c14}{br}　{c14}{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0014A0",
+  "ptr": [
+   "h66F8+670C"
+  ],
+  "jp": "{br} 親{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0014A8",
+  "ptr": [
+   "h6728+6730"
+  ],
+  "jp": "{br}　{c14}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0014AC",
+  "ptr": [
+   "h6858+685C"
+  ],
+  "jp": "{clear}　{br}③─{narrow}{c13:04}／{c13:03}　②─{narrow}{c13:04}／{c13:03}{br}│┌{narrow}{c13:08}　┬┤{narrow}{c14}{c13:08}{pop}{br}┐┘{narrow}{c13:08}　┴①{narrow}{c13:08}{br}└├{narrow}{c13:08}　┼━{narrow}{c13:08}{end}",
+  "max": 74,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0014F8",
+  "ptr": [
+   "h6958+695C"
+  ],
+  "jp": "{clear}　{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{br}　{c06}{c14}{x:19}{c14}{end}",
+  "max": 30,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_001518",
+  "ptr": [
+   "h6B04+6B08"
+  ],
+  "jp": "{clear}　　　　① 　　② 　　③{br}　　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}　{color:01}④{pop}{narrow}{c13:04}{br}{wide}　　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}　{color:07}⑤{pop}{narrow}{c13:04}{br}{wide}　　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}　{color:05}⑥{pop}{narrow}{c13:04}{br}{wide}　　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}　{color:03}⑦{pop}{narrow}{c13:04}{end}",
+  "max": 136,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0015A4",
+  "ptr": [
+   "h6C2C+6C30"
+  ],
+  "jp": "{color:07}{wide}装備なし{pop}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0015B0",
+  "ptr": [
+   "h73EC+73F4"
+  ],
+  "jp": "オレシカ・体験版{end}",
+  "max": 16,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0015C4",
+  "ptr": [
+   "h73F8+7400"
+  ],
+  "jp": "俺屍{sj}・体験版{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0015D4",
+  "ptr": [],
+  "jp": "俺の屍を越えてゆけ{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0015E8",
+  "ptr": [
+   "h70B0+70B4"
+  ],
+  "jp": "{lf}mfile_readhead()%d{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_0015FC",
+  "ptr": [
+   "h7420+7424"
+  ],
+  "jp": "%s{sj}：%s{sj}　第%D章{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_00160C",
+  "ptr": [
+   "h79A4+79A8"
+  ],
+  "jp": "{lf}McExist(%x):%d rw_after %d{end}",
+  "max": 27,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_04D86C",
+  "ptr": [
+   "h1A0C+1A1C",
+   "h1A70+1A78"
+  ],
+  "jp": "では改めまして{sj}…{narrow}、若輩者{wide}ですが{br}これより 養子縁組の仲人をば{br}相勤めさせて いただきます{end}",
+  "max": 59,
+  "kind": "adoption",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "YOSHI_04D8C4",
+  "ptr": [
+   "h3078+3088",
+   "h30DC+30E4"
+  ],
+  "jp": "では 分社の本儀へと{br}移らせていただきます{end}",
+  "max": 27,
+  "kind": "adoption",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

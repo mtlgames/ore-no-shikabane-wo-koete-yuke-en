@@ -1,0 +1,7490 @@
+[
+ {
+  "id": "BTLMOD2_000004",
+  "ptr": [
+   "h370C+3710"
+  ],
+  "jp": "malloc BTL_CHAR %d byte{lf}{end}",
+  "max": 24,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000020",
+  "ptr": [
+   "h3C24+3C2C"
+  ],
+  "jp": "先手を 取った！{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000020"
+ },
+ {
+  "id": "BTLMOD2_000030",
+  "ptr": [
+   "h3C38+3C3C"
+  ],
+  "jp": "背後から 敵襲∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000030"
+ },
+ {
+  "id": "BTLMOD2_000040",
+  "ptr": [
+   "h3DE0+3DE4"
+  ],
+  "jp": "{lf}%sが行動した(%d){end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000040"
+ },
+ {
+  "id": "BTLMOD2_000054",
+  "ptr": [
+   "h4128+413C"
+  ],
+  "jp": "M %04x{lf}p {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000060",
+  "ptr": [],
+  "jp": "%04x:%2d {end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00006C",
+  "ptr": [
+   "h41B4+41D0"
+  ],
+  "jp": "{clear}Ｅ　{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00006C"
+ },
+ {
+  "id": "BTLMOD2_000070",
+  "ptr": [
+   "h4208+4218"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000074",
+  "ptr": [
+   "h445C+4460"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000078",
+  "ptr": [],
+  "jp": "{x:2A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00007C",
+  "ptr": [],
+  "jp": "{x:1C}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000080",
+  "ptr": [],
+  "jp": "{x:0E}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000084",
+  "ptr": [],
+  "jp": "{x:00}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000088",
+  "ptr": [
+   "h4700+4704"
+  ],
+  "jp": "{y:00}{c14}{c14}③ {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000088"
+ },
+ {
+  "id": "BTLMOD2_000094",
+  "ptr": [
+   "h471C+4720"
+  ],
+  "jp": "{y:10}{c14}{c14}② {narrow}{c13:03}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000094"
+ },
+ {
+  "id": "BTLMOD2_0000A0",
+  "ptr": [],
+  "jp": "{y:20}{c14}{c14}{c06}{c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0000A8",
+  "ptr": [
+   "h4894+48AC"
+  ],
+  "jp": "party num = %2d:(start %2d) (exp %5d):(kill %2d)(total DMG %4d)(行動 %2d回){lf}{end}",
+  "max": 76,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0000A8"
+ },
+ {
+  "id": "BTLMOD2_0000F8",
+  "ptr": [],
+  "jp": "敵を一掃∥ 完全勝利∥{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0000F8"
+ },
+ {
+  "id": "BTLMOD2_000110",
+  "ptr": [],
+  "jp": "敵の大将を 討ち取った∥{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000110"
+ },
+ {
+  "id": "BTLMOD2_000124",
+  "ptr": [],
+  "jp": "敵を蹴散らした∥{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000124"
+ },
+ {
+  "id": "BTLMOD2_000134",
+  "ptr": [],
+  "jp": "無事に逃げ出した{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000134"
+ },
+ {
+  "id": "BTLMOD2_000144",
+  "ptr": [],
+  "jp": "何とか逃げ延びた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000144"
+ },
+ {
+  "id": "BTLMOD2_000150",
+  "ptr": [],
+  "jp": "敵全員逃げた{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000150"
+ },
+ {
+  "id": "BTLMOD2_00015C",
+  "ptr": [],
+  "jp": "謎{narrow}（継続中）{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00015C"
+ },
+ {
+  "id": "BTLMOD2_000168",
+  "ptr": [],
+  "jp": "哀れ{name:80}一族{narrow}、{br}京{wide}へと敗走{sj}…{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000168"
+ },
+ {
+  "id": "BTLMOD2_000180",
+  "ptr": [
+   "h4E14+4E38"
+  ],
+  "jp": "{c14}{wait}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0001D0",
+  "ptr": [
+   "h5970+5974"
+  ],
+  "jp": "turn base %d{lf}{end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0001E0",
+  "ptr": [
+   "h5A88+5A8C"
+  ],
+  "jp": "{lf}%dターン目{lf}{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0001E0"
+ },
+ {
+  "id": "BTLMOD2_0001F0",
+  "ptr": [
+   "h5BE0+5BE8"
+  ],
+  "jp": "turn_effect error{lf}{end}",
+  "max": 18,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000204",
+  "ptr": [
+   "h5E60+5E64"
+  ],
+  "jp": "HUMAN %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000210",
+  "ptr": [
+   "h5E80+5E88"
+  ],
+  "jp": "パーティリーダー発見{lf}{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000210"
+ },
+ {
+  "id": "BTLMOD2_000228",
+  "ptr": [
+   "h5F64+5F6C",
+   "h610C+6114"
+  ],
+  "jp": "先頭のキャラをリーダーにします。{lf}{end}",
+  "max": 33,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000228"
+ },
+ {
+  "id": "BTLMOD2_00024C",
+  "ptr": [],
+  "jp": "封印{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00024C"
+ },
+ {
+  "id": "BTLMOD2_000254",
+  "ptr": [],
+  "jp": "混乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000254"
+ },
+ {
+  "id": "BTLMOD2_00025C",
+  "ptr": [],
+  "jp": "眠り{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00025C"
+ },
+ {
+  "id": "BTLMOD2_000264",
+  "ptr": [],
+  "jp": "毒{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000264"
+ },
+ {
+  "id": "BTLMOD2_000268",
+  "ptr": [],
+  "jp": "試作２０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000268"
+ },
+ {
+  "id": "BTLMOD2_000270",
+  "ptr": [],
+  "jp": "変身後{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000270"
+ },
+ {
+  "id": "BTLMOD2_000278",
+  "ptr": [],
+  "jp": "試作１８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000278"
+ },
+ {
+  "id": "BTLMOD2_000280",
+  "ptr": [],
+  "jp": "試作１７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000280"
+ },
+ {
+  "id": "BTLMOD2_000288",
+  "ptr": [],
+  "jp": "試作１６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000288"
+ },
+ {
+  "id": "BTLMOD2_000290",
+  "ptr": [],
+  "jp": "試作１５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000290"
+ },
+ {
+  "id": "BTLMOD2_000298",
+  "ptr": [],
+  "jp": "試作１４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000298"
+ },
+ {
+  "id": "BTLMOD2_0002A0",
+  "ptr": [],
+  "jp": "試作１３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002A0"
+ },
+ {
+  "id": "BTLMOD2_0002A8",
+  "ptr": [],
+  "jp": "試作１２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002A8"
+ },
+ {
+  "id": "BTLMOD2_0002B0",
+  "ptr": [],
+  "jp": "試作１１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002B0"
+ },
+ {
+  "id": "BTLMOD2_0002B8",
+  "ptr": [],
+  "jp": "試作１０{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002B8"
+ },
+ {
+  "id": "BTLMOD2_0002C0",
+  "ptr": [],
+  "jp": "試作０９{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002C0"
+ },
+ {
+  "id": "BTLMOD2_0002C8",
+  "ptr": [],
+  "jp": "試作０８{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002C8"
+ },
+ {
+  "id": "BTLMOD2_0002D0",
+  "ptr": [],
+  "jp": "試作０７{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002D0"
+ },
+ {
+  "id": "BTLMOD2_0002D8",
+  "ptr": [],
+  "jp": "試作０６{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002D8"
+ },
+ {
+  "id": "BTLMOD2_0002E0",
+  "ptr": [],
+  "jp": "試作０５{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002E0"
+ },
+ {
+  "id": "BTLMOD2_0002E8",
+  "ptr": [],
+  "jp": "試作０４{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002E8"
+ },
+ {
+  "id": "BTLMOD2_0002F0",
+  "ptr": [],
+  "jp": "試作０３{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002F0"
+ },
+ {
+  "id": "BTLMOD2_0002F8",
+  "ptr": [],
+  "jp": "試作０２{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0002F8"
+ },
+ {
+  "id": "BTLMOD2_000300",
+  "ptr": [],
+  "jp": "試作０１{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000300"
+ },
+ {
+  "id": "BTLMOD2_000308",
+  "ptr": [],
+  "jp": "分裂屋{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000308"
+ },
+ {
+  "id": "BTLMOD2_000310",
+  "ptr": [],
+  "jp": "土鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000310"
+ },
+ {
+  "id": "BTLMOD2_000318",
+  "ptr": [],
+  "jp": "風鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000318"
+ },
+ {
+  "id": "BTLMOD2_000320",
+  "ptr": [],
+  "jp": "水鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000320"
+ },
+ {
+  "id": "BTLMOD2_000328",
+  "ptr": [],
+  "jp": "火鬼{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000328"
+ },
+ {
+  "id": "BTLMOD2_000330",
+  "ptr": [],
+  "jp": "経験値{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000330"
+ },
+ {
+  "id": "BTLMOD2_000338",
+  "ptr": [],
+  "jp": "かたいコウレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000338"
+ },
+ {
+  "id": "BTLMOD2_000348",
+  "ptr": [],
+  "jp": "かたいゼンレツ{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000348"
+ },
+ {
+  "id": "BTLMOD2_000358",
+  "ptr": [],
+  "jp": "かたいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000358"
+ },
+ {
+  "id": "BTLMOD2_000364",
+  "ptr": [],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000368",
+  "ptr": [],
+  "jp": "よわいボス{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000368"
+ },
+ {
+  "id": "BTLMOD2_000374",
+  "ptr": [],
+  "jp": "さんす゛のわたし{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000374"
+ },
+ {
+  "id": "BTLMOD2_000380",
+  "ptr": [],
+  "jp": "三途の渡し{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000380"
+ },
+ {
+  "id": "BTLMOD2_00038C",
+  "ptr": [],
+  "jp": "た゛つえは゛あ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00038C"
+ },
+ {
+  "id": "BTLMOD2_000394",
+  "ptr": [],
+  "jp": "脱衣婆{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000394"
+ },
+ {
+  "id": "BTLMOD2_00039C",
+  "ptr": [],
+  "jp": "ふつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00039C"
+ },
+ {
+  "id": "BTLMOD2_0003A4",
+  "ptr": [],
+  "jp": "二ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003A4"
+ },
+ {
+  "id": "BTLMOD2_0003AC",
+  "ptr": [],
+  "jp": "みつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003AC"
+ },
+ {
+  "id": "BTLMOD2_0003B4",
+  "ptr": [],
+  "jp": "三ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003B4"
+ },
+ {
+  "id": "BTLMOD2_0003BC",
+  "ptr": [],
+  "jp": "いつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003BC"
+ },
+ {
+  "id": "BTLMOD2_0003C4",
+  "ptr": [],
+  "jp": "五ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003C4"
+ },
+ {
+  "id": "BTLMOD2_0003CC",
+  "ptr": [],
+  "jp": "むつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003CC"
+ },
+ {
+  "id": "BTLMOD2_0003D4",
+  "ptr": [],
+  "jp": "六ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003D4"
+ },
+ {
+  "id": "BTLMOD2_0003DC",
+  "ptr": [],
+  "jp": "ひつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003DC"
+ },
+ {
+  "id": "BTLMOD2_0003E4",
+  "ptr": [],
+  "jp": "一ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003E4"
+ },
+ {
+  "id": "BTLMOD2_0003EC",
+  "ptr": [],
+  "jp": "ななつか゛み{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003EC"
+ },
+ {
+  "id": "BTLMOD2_0003F4",
+  "ptr": [],
+  "jp": "七ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003F4"
+ },
+ {
+  "id": "BTLMOD2_0003FC",
+  "ptr": [],
+  "jp": "よつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0003FC"
+ },
+ {
+  "id": "BTLMOD2_000404",
+  "ptr": [],
+  "jp": "四ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000404"
+ },
+ {
+  "id": "BTLMOD2_00040C",
+  "ptr": [],
+  "jp": "あしゅら{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00040C"
+ },
+ {
+  "id": "BTLMOD2_000414",
+  "ptr": [],
+  "jp": "阿朱羅{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000414"
+ },
+ {
+  "id": "BTLMOD2_00041C",
+  "ptr": [],
+  "jp": "やつか゛み{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00041C"
+ },
+ {
+  "id": "BTLMOD2_000424",
+  "ptr": [],
+  "jp": "八ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000424"
+ },
+ {
+  "id": "BTLMOD2_00042C",
+  "ptr": [],
+  "jp": "しゅてんと゛うし゛{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00042C"
+ },
+ {
+  "id": "BTLMOD2_000438",
+  "ptr": [],
+  "jp": "朱点童子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000438"
+ },
+ {
+  "id": "BTLMOD2_000444",
+  "ptr": [],
+  "jp": "らいて゛んこ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000444"
+ },
+ {
+  "id": "BTLMOD2_000450",
+  "ptr": [],
+  "jp": "雷電五郎{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000450"
+ },
+ {
+  "id": "BTLMOD2_00045C",
+  "ptr": [],
+  "jp": "たちかせ゛こ゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00045C"
+ },
+ {
+  "id": "BTLMOD2_000468",
+  "ptr": [],
+  "jp": "太刀風五郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000468"
+ },
+ {
+  "id": "BTLMOD2_000474",
+  "ptr": [],
+  "jp": "おおえのすてまるみき゛{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000474"
+ },
+ {
+  "id": "BTLMOD2_000480",
+  "ptr": [],
+  "jp": "大江ノ捨丸右{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000480"
+ },
+ {
+  "id": "BTLMOD2_000490",
+  "ptr": [],
+  "jp": "おおえのすてまるひた゛り{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000490"
+ },
+ {
+  "id": "BTLMOD2_0004A0",
+  "ptr": [],
+  "jp": "大江ノ捨丸左{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0004A0"
+ },
+ {
+  "id": "BTLMOD2_0004B0",
+  "ptr": [],
+  "jp": "おおえのすてまるなか{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0004B0"
+ },
+ {
+  "id": "BTLMOD2_0004BC",
+  "ptr": [],
+  "jp": "大江ノ捨丸中{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0004BC"
+ },
+ {
+  "id": "BTLMOD2_0004CC",
+  "ptr": [],
+  "jp": "あかねこおなつ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0004CC"
+ },
+ {
+  "id": "BTLMOD2_0004D4",
+  "ptr": [],
+  "jp": "赤猫お夏{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0004D4"
+ },
+ {
+  "id": "BTLMOD2_0004E0",
+  "ptr": [],
+  "jp": "あか゛らしんのう{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0004E0"
+ },
+ {
+  "id": "BTLMOD2_0004EC",
+  "ptr": [],
+  "jp": "崇良親王{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0004EC"
+ },
+ {
+  "id": "BTLMOD2_0004F8",
+  "ptr": [],
+  "jp": "こおりのおうし゛{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0004F8"
+ },
+ {
+  "id": "BTLMOD2_000504",
+  "ptr": [],
+  "jp": "氷ノ皇子{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000504"
+ },
+ {
+  "id": "BTLMOD2_000510",
+  "ptr": [],
+  "jp": "かたはのおこ゛う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000510"
+ },
+ {
+  "id": "BTLMOD2_00051C",
+  "ptr": [],
+  "jp": "片羽ノお業{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00051C"
+ },
+ {
+  "id": "BTLMOD2_000528",
+  "ptr": [],
+  "jp": "くひ゛つりおこん{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000528"
+ },
+ {
+  "id": "BTLMOD2_000534",
+  "ptr": [],
+  "jp": "九尾吊りお紺{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000534"
+ },
+ {
+  "id": "BTLMOD2_000544",
+  "ptr": [],
+  "jp": "おおた゛こ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000544"
+ },
+ {
+  "id": "BTLMOD2_00054C",
+  "ptr": [],
+  "jp": "大八手{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00054C"
+ },
+ {
+  "id": "BTLMOD2_000554",
+  "ptr": [],
+  "jp": "おおむかて゛{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000554"
+ },
+ {
+  "id": "BTLMOD2_00055C",
+  "ptr": [],
+  "jp": "大百足{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00055C"
+ },
+ {
+  "id": "BTLMOD2_000564",
+  "ptr": [],
+  "jp": "あか゛らふういんそ゛う{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000564"
+ },
+ {
+  "id": "BTLMOD2_000570",
+  "ptr": [],
+  "jp": "アガラ封印像{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000570"
+ },
+ {
+  "id": "BTLMOD2_000580",
+  "ptr": [],
+  "jp": "さんしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000580"
+ },
+ {
+  "id": "BTLMOD2_00058C",
+  "ptr": [],
+  "jp": "参式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00058C"
+ },
+ {
+  "id": "BTLMOD2_000598",
+  "ptr": [],
+  "jp": "にしきと゛く゛うき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000598"
+ },
+ {
+  "id": "BTLMOD2_0005A4",
+  "ptr": [],
+  "jp": "弐式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0005A4"
+ },
+ {
+  "id": "BTLMOD2_0005B0",
+  "ptr": [],
+  "jp": "いちしきと゛く゛うき{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0005B0"
+ },
+ {
+  "id": "BTLMOD2_0005BC",
+  "ptr": [],
+  "jp": "壱式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0005BC"
+ },
+ {
+  "id": "BTLMOD2_0005C8",
+  "ptr": [],
+  "jp": "せ゛ろしきと゛く゛うき{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0005C8"
+ },
+ {
+  "id": "BTLMOD2_0005D4",
+  "ptr": [],
+  "jp": "零式土偶器{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0005D4"
+ },
+ {
+  "id": "BTLMOD2_0005E0",
+  "ptr": [],
+  "jp": "なるか゛みこたろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0005E0"
+ },
+ {
+  "id": "BTLMOD2_0005EC",
+  "ptr": [],
+  "jp": "鳴神小太郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0005EC"
+ },
+ {
+  "id": "BTLMOD2_0005F8",
+  "ptr": [],
+  "jp": "ひた゛りかいな{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0005F8"
+ },
+ {
+  "id": "BTLMOD2_000600",
+  "ptr": [],
+  "jp": "左カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000600"
+ },
+ {
+  "id": "BTLMOD2_00060C",
+  "ptr": [],
+  "jp": "みき゛かいな{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00060C"
+ },
+ {
+  "id": "BTLMOD2_000614",
+  "ptr": [],
+  "jp": "右カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000614"
+ },
+ {
+  "id": "BTLMOD2_000620",
+  "ptr": [],
+  "jp": "うらみあし{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000620"
+ },
+ {
+  "id": "BTLMOD2_000628",
+  "ptr": [],
+  "jp": "恨み足{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000628"
+ },
+ {
+  "id": "BTLMOD2_000630",
+  "ptr": [],
+  "jp": "つるか゛のまなひめ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000630"
+ },
+ {
+  "id": "BTLMOD2_00063C",
+  "ptr": [],
+  "jp": "敦賀ノ真名姫{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00063C"
+ },
+ {
+  "id": "BTLMOD2_00064C",
+  "ptr": [],
+  "jp": "いなりのこし゛ろう{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00064C"
+ },
+ {
+  "id": "BTLMOD2_000658",
+  "ptr": [],
+  "jp": "稲荷ノ狐次郎{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000658"
+ },
+ {
+  "id": "BTLMOD2_000668",
+  "ptr": [],
+  "jp": "しちてんさいはっき{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000668"
+ },
+ {
+  "id": "BTLMOD2_000674",
+  "ptr": [],
+  "jp": "七天斎八起{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000674"
+ },
+ {
+  "id": "BTLMOD2_000680",
+  "ptr": [],
+  "jp": "かんきのまいＤ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000680"
+ },
+ {
+  "id": "BTLMOD2_000688",
+  "ptr": [],
+  "jp": "歓喜の舞D{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000688"
+ },
+ {
+  "id": "BTLMOD2_000694",
+  "ptr": [],
+  "jp": "かんきのまいＣ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000694"
+ },
+ {
+  "id": "BTLMOD2_00069C",
+  "ptr": [],
+  "jp": "歓喜の舞C{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00069C"
+ },
+ {
+  "id": "BTLMOD2_0006A8",
+  "ptr": [],
+  "jp": "かんきのまいＢ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006A8"
+ },
+ {
+  "id": "BTLMOD2_0006B0",
+  "ptr": [],
+  "jp": "歓喜の舞B{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006B0"
+ },
+ {
+  "id": "BTLMOD2_0006BC",
+  "ptr": [],
+  "jp": "かんきのまいＡ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006BC"
+ },
+ {
+  "id": "BTLMOD2_0006C4",
+  "ptr": [],
+  "jp": "歓喜の舞A{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006C4"
+ },
+ {
+  "id": "BTLMOD2_0006D0",
+  "ptr": [],
+  "jp": "いしさ゛るて゛んえもん{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006D0"
+ },
+ {
+  "id": "BTLMOD2_0006DC",
+  "ptr": [],
+  "jp": "石猿田衛門{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006DC"
+ },
+ {
+  "id": "BTLMOD2_0006E8",
+  "ptr": [],
+  "jp": "ふとりにおう{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006E8"
+ },
+ {
+  "id": "BTLMOD2_0006F0",
+  "ptr": [],
+  "jp": "太り仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006F0"
+ },
+ {
+  "id": "BTLMOD2_0006FC",
+  "ptr": [],
+  "jp": "やせにおう{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0006FC"
+ },
+ {
+  "id": "BTLMOD2_000704",
+  "ptr": [],
+  "jp": "痩せ仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000704"
+ },
+ {
+  "id": "BTLMOD2_000710",
+  "ptr": [],
+  "jp": "なそ゛{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000710"
+ },
+ {
+  "id": "BTLMOD2_000714",
+  "ptr": [],
+  "jp": "謎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000714"
+ },
+ {
+  "id": "BTLMOD2_000718",
+  "ptr": [
+   "h77A8+77B0"
+  ],
+  "jp": "BS%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000720",
+  "ptr": [
+   "h7818+781C"
+  ],
+  "jp": "%c{end}",
+  "max": 2,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000724",
+  "ptr": [
+   "h77E8+77EC"
+  ],
+  "jp": "BM%02d{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00072C",
+  "ptr": [
+   "h7C00+7C04"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000730",
+  "ptr": [
+   "h7C78+7C8C"
+  ],
+  "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000730"
+ },
+ {
+  "id": "BTLMOD2_00075C",
+  "ptr": [
+   "h7C90+7C98",
+   "h7CB8+7CC0"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000760",
+  "ptr": [
+   "h7C9C+7CA0",
+   "h7CD0+7CD4"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00077C",
+  "ptr": [
+   "h82AC+82B0"
+  ],
+  "jp": "{color:0D}{c06}道具{br}{c06}装備{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00077C"
+ },
+ {
+  "id": "BTLMOD2_00078C",
+  "ptr": [
+   "h84E0+84EC"
+  ],
+  "jp": "{lf}cur win %p;choose %p{lf}{end}",
+  "max": 22,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0007A4",
+  "ptr": [
+   "h875C+8760"
+  ],
+  "jp": "『当主{kata}ノ指輪』{hira}は {name:80}家{br}当主の証し！ 当主交代の日まで{br}外すことは できません{wait}{end}",
+  "max": 59,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0007A4"
+ },
+ {
+  "id": "BTLMOD2_0007E0",
+  "ptr": [],
+  "jp": "装飾品{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0007E0"
+ },
+ {
+  "id": "BTLMOD2_0007E8",
+  "ptr": [],
+  "jp": "頭部防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0007E8"
+ },
+ {
+  "id": "BTLMOD2_0007F4",
+  "ptr": [],
+  "jp": "胴体防具{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0007F4"
+ },
+ {
+  "id": "BTLMOD2_000800",
+  "ptr": [],
+  "jp": "武器{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000800"
+ },
+ {
+  "id": "BTLMOD2_000808",
+  "ptr": [
+   "h87D8+87DC"
+  ],
+  "jp": "{c14}は {c14}を{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000808"
+ },
+ {
+  "id": "BTLMOD2_000810",
+  "ptr": [
+   "h8804+880C"
+  ],
+  "jp": "解除した{wait}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000810"
+ },
+ {
+  "id": "BTLMOD2_000818",
+  "ptr": [
+   "h8820+8824"
+  ],
+  "jp": "『{c14}』に変更{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000818"
+ },
+ {
+  "id": "BTLMOD2_000824",
+  "ptr": [
+   "h887C+88B4",
+   "h8930+8934"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000828",
+  "ptr": [
+   "h88E0+88E4"
+  ],
+  "jp": " {c14} {x:18}{narrow}（{c14}）{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000828"
+ },
+ {
+  "id": "BTLMOD2_000834",
+  "ptr": [
+   "h88FC+8900"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000838",
+  "ptr": [
+   "h8970+8974"
+  ],
+  "jp": "{x:08}{c06}  {c14}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000840",
+  "ptr": [
+   "h89A4+89A8"
+  ],
+  "jp": "{x:28}{c06}  {c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000898",
+  "ptr": [
+   "h8C7C+8C80"
+  ],
+  "jp": "{c06}自動{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000898"
+ },
+ {
+  "id": "BTLMOD2_0008A0",
+  "ptr": [
+   "h8D28+8D2C"
+  ],
+  "jp": "{c06}全体{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0008A0"
+ },
+ {
+  "id": "BTLMOD2_0008A8",
+  "ptr": [
+   "h8E04+8E08"
+  ],
+  "jp": "{c06}敵全体{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0008A8"
+ },
+ {
+  "id": "BTLMOD2_0008B0",
+  "ptr": [
+   "h8EE0+8EE4"
+  ],
+  "jp": "{c06}敵前列{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0008B0"
+ },
+ {
+  "id": "BTLMOD2_0008B8",
+  "ptr": [
+   "h9034+903C",
+   "h93BC+93C4",
+   "h9500+9508",
+   "h964C+9654",
+   "h97A0+97A8",
+   "h9938+993C"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0008BC",
+  "ptr": [
+   "h907C+9084"
+  ],
+  "jp": "{c06}敵前列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0008BC"
+ },
+ {
+  "id": "BTLMOD2_0008C8",
+  "ptr": [
+   "h9088+9090"
+  ],
+  "jp": "{c06}敵後列{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0008C8"
+ },
+ {
+  "id": "BTLMOD2_0008D4",
+  "ptr": [],
+  "jp": "{c06}謎{br}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0008D4"
+ },
+ {
+  "id": "BTLMOD2_0008DC",
+  "ptr": [
+   "h919C+91A0"
+  ],
+  "jp": "{c06}味方全体{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0008DC"
+ },
+ {
+  "id": "BTLMOD2_0008E8",
+  "ptr": [
+   "h9284+92A0",
+   "h93D4+93EC",
+   "h9518+9530",
+   "h9664+967C",
+   "h97B8+97D0",
+   "h995C+9974"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00090C",
+  "ptr": [
+   "hA0C8+A0D0"
+  ],
+  "jp": "{clear}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000910",
+  "ptr": [
+   "hA110+A120"
+  ],
+  "jp": "②{narrow}　{c13:03}／{c13:03}{color:0F}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000910"
+ },
+ {
+  "id": "BTLMOD2_00091C",
+  "ptr": [
+   "hA134+A13C"
+  ],
+  "jp": "③{narrow}　{c14}{c13:03}／{c13:03}{color:0F}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00091C"
+ },
+ {
+  "id": "BTLMOD2_00092C",
+  "ptr": [
+   "hA170+A178"
+  ],
+  "jp": "{color:05}毒{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00092C"
+ },
+ {
+  "id": "BTLMOD2_000934",
+  "ptr": [
+   "hA188+A190"
+  ],
+  "jp": "{color:0B}眠{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000934"
+ },
+ {
+  "id": "BTLMOD2_00093C",
+  "ptr": [
+   "hA1A0+A1A8"
+  ],
+  "jp": "{color:07}乱{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00093C"
+ },
+ {
+  "id": "BTLMOD2_000944",
+  "ptr": [
+   "hA1B8+A1C0"
+  ],
+  "jp": "{color:0F}封{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000944"
+ },
+ {
+  "id": "BTLMOD2_00094C",
+  "ptr": [
+   "hA1D0+A1D8"
+  ],
+  "jp": "{color:0A}影{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00094C"
+ },
+ {
+  "id": "BTLMOD2_000954",
+  "ptr": [
+   "hA214+A218"
+  ],
+  "jp": "{narrow}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000958",
+  "ptr": [
+   "hA248+A258"
+  ],
+  "jp": "{br}②{narrow}　{c13:05}／{c13:05}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000958"
+ },
+ {
+  "id": "BTLMOD2_000964",
+  "ptr": [
+   "hA26C+A270"
+  ],
+  "jp": "{br}③{narrow}　{c14}{c13:05}／{c13:05}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000964"
+ },
+ {
+  "id": "BTLMOD2_000970",
+  "ptr": [
+   "hACE4+ACE8"
+  ],
+  "jp": "{c14}の親神は 遠き地にあり{br}召喚は 不可能！{wait}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000970"
+ },
+ {
+  "id": "BTLMOD2_000990",
+  "ptr": [
+   "hADCC+ADD0"
+  ],
+  "jp": "{clear}{color:0D}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000994",
+  "ptr": [
+   "hAE1C+AE20"
+  ],
+  "jp": "{x:08}{c06}  {c14}{c14}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00099C",
+  "ptr": [
+   "hAE5C+AE60"
+  ],
+  "jp": "{x:28}{c06}  {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009A8",
+  "ptr": [
+   "hAF00+AF3C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009AC",
+  "ptr": [
+   "hAF74+AF78"
+  ],
+  "jp": "{c14}{narrow}（{c14}）{br}{wide}{hira}{c14}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0009AC"
+ },
+ {
+  "id": "BTLMOD2_0009B8",
+  "ptr": [
+   "hB168+B16C"
+  ],
+  "jp": "{c14}は術を修得していない{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0009B8"
+ },
+ {
+  "id": "BTLMOD2_0009C8",
+  "ptr": [
+   "hB434+B43C"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009CC",
+  "ptr": [
+   "hB458+B45C"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009D0",
+  "ptr": [
+   "hB480+B488"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009D4",
+  "ptr": [],
+  "jp": "{color:0B}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009D8",
+  "ptr": [],
+  "jp": "{color:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009DC",
+  "ptr": [],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009E0",
+  "ptr": [],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009E4",
+  "ptr": [
+   "hB5AC+B5B0"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0009E8",
+  "ptr": [
+   "hB604+B608"
+  ],
+  "jp": " {c14}{narrow}（{c14}）{x:30}②{narrow}{c13:03}／{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0009E8"
+ },
+ {
+  "id": "BTLMOD2_0009F8",
+  "ptr": [
+   "hB624+B62C"
+  ],
+  "jp": "{x:30}②{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0009F8"
+ },
+ {
+  "id": "BTLMOD2_000A00",
+  "ptr": [
+   "hB638+B644"
+  ],
+  "jp": "{x:3C}{narrow}{c13:03}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000A08",
+  "ptr": [
+   "hB668+B674"
+  ],
+  "jp": "{br}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000A0C",
+  "ptr": [
+   "hB760+B764"
+  ],
+  "jp": "{color:0D}{c06}単独{br}{c06}併せ{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000A0C"
+ },
+ {
+  "id": "BTLMOD2_000A1C",
+  "ptr": [
+   "hB888+B890"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態  {end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000A1C"
+ },
+ {
+  "id": "BTLMOD2_000A2C",
+  "ptr": [
+   "hB894+B898"
+  ],
+  "jp": "{x:08}{color:0D}{c15:02}状態{x:28}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000A2C"
+ },
+ {
+  "id": "BTLMOD2_000A3C",
+  "ptr": [
+   "hB8B4+B8BC",
+   "hBCC4+BCCC"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000A40",
+  "ptr": [
+   "hB8C0+B8C4",
+   "hBCD0+BCD4"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000A44",
+  "ptr": [
+   "hB8C8+B8D0"
+  ],
+  "jp": "{c14}{c15:02}陣形{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000A44"
+ },
+ {
+  "id": "BTLMOD2_000A4C",
+  "ptr": [
+   "hB8E4+B8EC"
+  ],
+  "jp": "{y:10}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000A54",
+  "ptr": [
+   "hB904+B90C"
+  ],
+  "jp": "{y:10}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000A5C",
+  "ptr": [
+   "hB920+B928"
+  ],
+  "jp": "{y:20}{x:08}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000A64",
+  "ptr": [
+   "hB93C+B944"
+  ],
+  "jp": "{y:20}{x:28}{c15:06}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000A6C",
+  "ptr": [
+   "hB984+B98C"
+  ],
+  "jp": "{y:00}{x:28}{c15:06}{c14}当主{kata}ノ指輪{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000A6C"
+ },
+ {
+  "id": "BTLMOD2_000AA0",
+  "ptr": [
+   "hBCA4+BCC0"
+  ],
+  "jp": "{c14}{c14}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000AA4",
+  "ptr": [
+   "hBD90+BD94"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_000AA8",
+  "ptr": [
+   "hBDD0+BDD8"
+  ],
+  "jp": "現在の状態を 詳しく確認{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000AA8"
+ },
+ {
+  "id": "BTLMOD2_000ABC",
+  "ptr": [
+   "hBDDC+BDE4"
+  ],
+  "jp": "前後列を変える（{kata}ターン消費{hira}なし）{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000ABC"
+ },
+ {
+  "id": "BTLMOD2_000AD8",
+  "ptr": [
+   "hBE60+BE6C"
+  ],
+  "jp": "{c14}{br}{x:28}健康度{narrow}{c13:02}{wide}～{narrow}{c13:02}／{c13:03}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000AD8"
+ },
+ {
+  "id": "BTLMOD2_000AF0",
+  "ptr": [
+   "hBEBC+BEC0"
+  ],
+  "jp": "先祖の力を借りて攻撃（１冒険に１回）{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000AF0"
+ },
+ {
+  "id": "BTLMOD2_000B28",
+  "ptr": [
+   "hC054+C05C"
+  ],
+  "jp": "{color:0D}{c06}後列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000B28"
+ },
+ {
+  "id": "BTLMOD2_000B38",
+  "ptr": [
+   "hC060+C064"
+  ],
+  "jp": "{color:0D}{c06}前列に移動{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000B38"
+ },
+ {
+  "id": "BTLMOD2_000B48",
+  "ptr": [
+   "hC11C+C124"
+  ],
+  "jp": "{c06}勝ち{br}{c06}{narrow}ＨＰ１{br}{c06}負{wide}け{br}{c06}親神{br}{c06}復活{br}{c06}{kata}パス{br}{c06}逃{hira}げ{end}",
+  "max": 39,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000B48"
+ },
+ {
+  "id": "BTLMOD2_000BC4",
+  "ptr": [],
+  "jp": "{lf}ここでは処理出来ない{end}",
+  "max": 21,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000BC4"
+ },
+ {
+  "id": "BTLMOD2_000BDC",
+  "ptr": [
+   "hF984+F998"
+  ],
+  "jp": "地形効果　（火　%d）（土　%d）（風　%d）（水　%d）{clear}{end}",
+  "max": 38,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000BDC"
+ },
+ {
+  "id": "BTLMOD2_000C04",
+  "ptr": [],
+  "jp": "{c14}の 攻撃力を増加{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C04"
+ },
+ {
+  "id": "BTLMOD2_000C14",
+  "ptr": [],
+  "jp": "{c14}を 行動不能に{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C14"
+ },
+ {
+  "id": "BTLMOD2_000C24",
+  "ptr": [],
+  "jp": "{c14}に 体力の半分を移譲{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C24"
+ },
+ {
+  "id": "BTLMOD2_000C38",
+  "ptr": [],
+  "jp": "{c14}に 強風{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C38"
+ },
+ {
+  "id": "BTLMOD2_000C40",
+  "ptr": [],
+  "jp": "{c14}に ３連発{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C40"
+ },
+ {
+  "id": "BTLMOD2_000C4C",
+  "ptr": [],
+  "jp": "{c14}に 必殺の蹴り{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C4C"
+ },
+ {
+  "id": "BTLMOD2_000C58",
+  "ptr": [],
+  "jp": "{c14}に 捨て身の一撃{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C58"
+ },
+ {
+  "id": "BTLMOD2_000C68",
+  "ptr": [],
+  "jp": "“気”を溜めて 攻守の力を増加{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C68"
+ },
+ {
+  "id": "BTLMOD2_000C80",
+  "ptr": [],
+  "jp": "自陣への攻撃を 無効に{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C80"
+ },
+ {
+  "id": "BTLMOD2_000C94",
+  "ptr": [],
+  "jp": "{c14}に 特攻の一撃{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000C94"
+ },
+ {
+  "id": "BTLMOD2_000CA4",
+  "ptr": [],
+  "jp": "自分への攻撃を 無効に{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000CA4"
+ },
+ {
+  "id": "BTLMOD2_000CB8",
+  "ptr": [],
+  "jp": "敵陣に走る 強烈な閃光{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000CB8"
+ },
+ {
+  "id": "BTLMOD2_000CCC",
+  "ptr": [],
+  "jp": "{c14}に“気”を放つ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000CCC"
+ },
+ {
+  "id": "BTLMOD2_000CD8",
+  "ptr": [],
+  "jp": "{c14}に 続けて発砲{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000CD8"
+ },
+ {
+  "id": "BTLMOD2_000CE4",
+  "ptr": [],
+  "jp": "{c14}に 水を噴射{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000CE4"
+ },
+ {
+  "id": "BTLMOD2_000CF0",
+  "ptr": [],
+  "jp": "{c14}に 火炎放射{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000CF0"
+ },
+ {
+  "id": "BTLMOD2_000CFC",
+  "ptr": [],
+  "jp": "{c14}に 混乱{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000CFC"
+ },
+ {
+  "id": "BTLMOD2_000D0C",
+  "ptr": [],
+  "jp": "{c14}に 気絶{kata}ダメージ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D0C"
+ },
+ {
+  "id": "BTLMOD2_000D1C",
+  "ptr": [],
+  "jp": "{c14}を 完全粉砕{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D1C"
+ },
+ {
+  "id": "BTLMOD2_000D28",
+  "ptr": [],
+  "jp": "{c14}に 地震で大{kata}ダメージ{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D28"
+ },
+ {
+  "id": "BTLMOD2_000D38",
+  "ptr": [],
+  "jp": "{c14}に {kata}ダメージ反射{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D38"
+ },
+ {
+  "id": "BTLMOD2_000D48",
+  "ptr": [],
+  "jp": "猛毒の刃が 敵に継続{kata}ダメージ{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D48"
+ },
+ {
+  "id": "BTLMOD2_000D60",
+  "ptr": [],
+  "jp": "衝撃波が 敵陣を襲う{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D60"
+ },
+ {
+  "id": "BTLMOD2_000D74",
+  "ptr": [],
+  "jp": "敵前列を 素早く２度なぎ払う{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D74"
+ },
+ {
+  "id": "BTLMOD2_000D8C",
+  "ptr": [],
+  "jp": "{c14}を 貫く一線の矢{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D8C"
+ },
+ {
+  "id": "BTLMOD2_000D9C",
+  "ptr": [],
+  "jp": "敵陣に 燃え拡がる炎{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000D9C"
+ },
+ {
+  "id": "BTLMOD2_000DAC",
+  "ptr": [],
+  "jp": "{c14}に ３連の矢{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000DAC"
+ },
+ {
+  "id": "BTLMOD2_000DB8",
+  "ptr": [],
+  "jp": "敵陣に降り注ぐ 無数の矢{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000DB8"
+ },
+ {
+  "id": "BTLMOD2_000DCC",
+  "ptr": [],
+  "jp": "{c14}に {kata}ダメージ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000DCC"
+ },
+ {
+  "id": "BTLMOD2_000DD8",
+  "ptr": [],
+  "jp": "{c14}を 切り裂く風{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000DD8"
+ },
+ {
+  "id": "BTLMOD2_000DE4",
+  "ptr": [],
+  "jp": "{c14}に 大{kata}ダメージ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000DE4"
+ },
+ {
+  "id": "BTLMOD2_000DF0",
+  "ptr": [],
+  "jp": "{c14}に 即座に報復{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000DF0"
+ },
+ {
+  "id": "BTLMOD2_000E00",
+  "ptr": [
+   "hFEA4+FEA8"
+  ],
+  "jp": "{clear}奥義「{c14}何もしない」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000E00"
+ },
+ {
+  "id": "BTLMOD2_000E10",
+  "ptr": [
+   "h10070+10074"
+  ],
+  "jp": "{clear}{c14}の奥義「{c14}」{br}{c14}∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000E10"
+ },
+ {
+  "id": "BTLMOD2_000E20",
+  "ptr": [
+   "h100E8+100F8"
+  ],
+  "jp": "{clear}奥義「{c14}制作中」{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000E20"
+ },
+ {
+  "id": "BTLMOD2_000E94",
+  "ptr": [
+   "h10A58+10A5C"
+  ],
+  "jp": "{clear}{c14}は、未定義処理をした{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_000E94"
+ },
+ {
+  "id": "BTLMOD2_00107C",
+  "ptr": [
+   "h10B9C+10BA4"
+  ],
+  "jp": "{clear}そして、{c14}に{br}貫通した{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00107C"
+ },
+ {
+  "id": "BTLMOD2_00108C",
+  "ptr": [
+   "h10DA8+10DB0"
+  ],
+  "jp": "は 骨片を吐いた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00108C"
+ },
+ {
+  "id": "BTLMOD2_001098",
+  "ptr": [
+   "h10DB4+10DBC"
+  ],
+  "jp": "の {kata}カマイタチ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001098"
+ },
+ {
+  "id": "BTLMOD2_0010A4",
+  "ptr": [
+   "h10DC0+10DC8"
+  ],
+  "jp": "の 鋭い爪{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010A4"
+ },
+ {
+  "id": "BTLMOD2_0010AC",
+  "ptr": [
+   "h10DCC+10DD4"
+  ],
+  "jp": "の 矛が一閃{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010AC"
+ },
+ {
+  "id": "BTLMOD2_0010B8",
+  "ptr": [
+   "h10E5C+10E60"
+  ],
+  "jp": "の 攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010B8"
+ },
+ {
+  "id": "BTLMOD2_0010C0",
+  "ptr": [
+   "h10DD8+10DE0"
+  ],
+  "jp": "の 連続攻撃{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010C0"
+ },
+ {
+  "id": "BTLMOD2_0010CC",
+  "ptr": [
+   "h10DE4+10DEC"
+  ],
+  "jp": "の 扇が舞う{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010CC"
+ },
+ {
+  "id": "BTLMOD2_0010D8",
+  "ptr": [
+   "h10DF0+10DF8"
+  ],
+  "jp": "の 引っ掻き{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010D8"
+ },
+ {
+  "id": "BTLMOD2_0010E4",
+  "ptr": [
+   "h10DFC+10E04"
+  ],
+  "jp": "の 剣がうなる{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010E4"
+ },
+ {
+  "id": "BTLMOD2_0010F0",
+  "ptr": [
+   "h10E08+10E10"
+  ],
+  "jp": "の 必殺の突き{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010F0"
+ },
+ {
+  "id": "BTLMOD2_0010FC",
+  "ptr": [
+   "h10E14+10E1C"
+  ],
+  "jp": "、地獄の投げ輪{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0010FC"
+ },
+ {
+  "id": "BTLMOD2_001108",
+  "ptr": [
+   "h10E20+10E28"
+  ],
+  "jp": "の げんこつ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001108"
+ },
+ {
+  "id": "BTLMOD2_001110",
+  "ptr": [
+   "h10E2C+10E34"
+  ],
+  "jp": "の 昇天蹴り{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001110"
+ },
+ {
+  "id": "BTLMOD2_00111C",
+  "ptr": [
+   "h10E38+10E40"
+  ],
+  "jp": "の 剣が踊る{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00111C"
+ },
+ {
+  "id": "BTLMOD2_001128",
+  "ptr": [
+   "h10E44+10E4C"
+  ],
+  "jp": "の 爪が切り裂く{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001128"
+ },
+ {
+  "id": "BTLMOD2_001134",
+  "ptr": [
+   "h10E50+10E58"
+  ],
+  "jp": "の 狂った光{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001134"
+ },
+ {
+  "id": "BTLMOD2_001140",
+  "ptr": [
+   "h10E6C+10E70"
+  ],
+  "jp": "{clear}{c14}{c14}∥{br}{c14}{hira}に {kata}ダメージ∥{wait}{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001140"
+ },
+ {
+  "id": "BTLMOD2_001208",
+  "ptr": [
+   "h10EE4+10EEC"
+  ],
+  "jp": "敵前列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001208"
+ },
+ {
+  "id": "BTLMOD2_001210",
+  "ptr": [
+   "h10EF0+10EF8"
+  ],
+  "jp": "敵後列{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001210"
+ },
+ {
+  "id": "BTLMOD2_001218",
+  "ptr": [
+   "h10EFC+10F04"
+  ],
+  "jp": "敵全員{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001218"
+ },
+ {
+  "id": "BTLMOD2_001220",
+  "ptr": [
+   "h10F08+10F10"
+  ],
+  "jp": "仲間前列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001220"
+ },
+ {
+  "id": "BTLMOD2_00122C",
+  "ptr": [
+   "h10F14+10F1C"
+  ],
+  "jp": "仲間後列{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00122C"
+ },
+ {
+  "id": "BTLMOD2_001238",
+  "ptr": [
+   "h10F20+10F28"
+  ],
+  "jp": "仲間全員{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001238"
+ },
+ {
+  "id": "BTLMOD2_001244",
+  "ptr": [
+   "h10F3C+10F44"
+  ],
+  "jp": "おかしな{kata}ターゲット{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001244"
+ },
+ {
+  "id": "BTLMOD2_001250",
+  "ptr": [
+   "h10F68+10F70"
+  ],
+  "jp": "自分{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001250"
+ },
+ {
+  "id": "BTLMOD2_001294",
+  "ptr": [
+   "h11688+11690"
+  ],
+  "jp": "{clear}{c14}は 後列に退いた{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001294"
+ },
+ {
+  "id": "BTLMOD2_0012A4",
+  "ptr": [
+   "h11694+11698"
+  ],
+  "jp": "{clear}{c14}は 前列に進み出た{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012A4"
+ },
+ {
+  "id": "BTLMOD2_0012B8",
+  "ptr": [],
+  "jp": "影縫い{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012B8"
+ },
+ {
+  "id": "BTLMOD2_0012C0",
+  "ptr": [],
+  "jp": "大逆転{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012C0"
+ },
+ {
+  "id": "BTLMOD2_0012C8",
+  "ptr": [],
+  "jp": "力溜め{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012C8"
+ },
+ {
+  "id": "BTLMOD2_0012D0",
+  "ptr": [],
+  "jp": "自爆{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012D0"
+ },
+ {
+  "id": "BTLMOD2_0012D8",
+  "ptr": [],
+  "jp": "持逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012D8"
+ },
+ {
+  "id": "BTLMOD2_0012E0",
+  "ptr": [],
+  "jp": "持逃中{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012E0"
+ },
+ {
+  "id": "BTLMOD2_0012E8",
+  "ptr": [],
+  "jp": "持逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012E8"
+ },
+ {
+  "id": "BTLMOD2_0012F0",
+  "ptr": [],
+  "jp": "盗逃大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012F0"
+ },
+ {
+  "id": "BTLMOD2_0012F8",
+  "ptr": [],
+  "jp": "盗逃小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0012F8"
+ },
+ {
+  "id": "BTLMOD2_001300",
+  "ptr": [],
+  "jp": "背水の陣{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001300"
+ },
+ {
+  "id": "BTLMOD2_00130C",
+  "ptr": [],
+  "jp": "撤退命令{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00130C"
+ },
+ {
+  "id": "BTLMOD2_001318",
+  "ptr": [],
+  "jp": "集中攻撃指示{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001318"
+ },
+ {
+  "id": "BTLMOD2_001328",
+  "ptr": [],
+  "jp": "合体{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001328"
+ },
+ {
+  "id": "BTLMOD2_001330",
+  "ptr": [],
+  "jp": "分裂{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001330"
+ },
+ {
+  "id": "BTLMOD2_001338",
+  "ptr": [],
+  "jp": "援軍別{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001338"
+ },
+ {
+  "id": "BTLMOD2_001340",
+  "ptr": [],
+  "jp": "援軍大{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001340"
+ },
+ {
+  "id": "BTLMOD2_001348",
+  "ptr": [],
+  "jp": "援軍小{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001348"
+ },
+ {
+  "id": "BTLMOD2_001350",
+  "ptr": [],
+  "jp": "変身{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001350"
+ },
+ {
+  "id": "BTLMOD2_00135C",
+  "ptr": [
+   "h11AB8+11ABC"
+  ],
+  "jp": "{clear}{c14}は、未定義怪物処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00135C"
+ },
+ {
+  "id": "BTLMOD2_0013C4",
+  "ptr": [
+   "h11B00+11B08"
+  ],
+  "jp": "{clear}{c14}は 笑っている{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0013C4"
+ },
+ {
+  "id": "BTLMOD2_0013D0",
+  "ptr": [
+   "h11B0C+11B10"
+  ],
+  "jp": "{clear}{c14}は 何もしない{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0013D0"
+ },
+ {
+  "id": "BTLMOD2_0013DC",
+  "ptr": [
+   "h11B44+11B48"
+  ],
+  "jp": "{c14}は 自爆∥{br}{c14}に {kata}ダメージ∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0013DC"
+ },
+ {
+  "id": "BTLMOD2_0013F4",
+  "ptr": [
+   "h11F94+11F98"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を盗んで逃げた！{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0013F4"
+ },
+ {
+  "id": "BTLMOD2_00140C",
+  "ptr": [
+   "h1229C+122A0"
+  ],
+  "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を持ち逃げした！{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00140C"
+ },
+ {
+  "id": "BTLMOD2_001424",
+  "ptr": [
+   "h122B8+122C0",
+   "h1238C+12394"
+  ],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001428",
+  "ptr": [
+   "h12374+12378"
+  ],
+  "jp": "{c14}は{narrow}、{br}敵{wide}の宝全部を 持ち逃げした！{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001428"
+ },
+ {
+  "id": "BTLMOD2_001444",
+  "ptr": [
+   "h12480+12484"
+  ],
+  "jp": "{c14}は{br}集中攻撃作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001444"
+ },
+ {
+  "id": "BTLMOD2_001460",
+  "ptr": [
+   "h1254C+12550"
+  ],
+  "jp": "{c14}は{br}撤退命令作戦を 指示した{wait}{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001460"
+ },
+ {
+  "id": "BTLMOD2_00147C",
+  "ptr": [
+   "h125B8+125BC"
+  ],
+  "jp": "{c14}は{br}背水の陣作戦を 指示した{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00147C"
+ },
+ {
+  "id": "BTLMOD2_001494",
+  "ptr": [
+   "h12698+1269C"
+  ],
+  "jp": "{c14}は{br}{c14}の 力を吸収∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001494"
+ },
+ {
+  "id": "BTLMOD2_0014A8",
+  "ptr": [
+   "h128D8+128DC"
+  ],
+  "jp": "{c14}は{narrow}、{br}{wide}２体に分裂∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0014A8"
+ },
+ {
+  "id": "BTLMOD2_0014BC",
+  "ptr": [
+   "h129A8+129AC"
+  ],
+  "jp": "{c14}の『大逆転』∥{br}前後列が 入れ換えられた∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0014BC"
+ },
+ {
+  "id": "BTLMOD2_0014E0",
+  "ptr": [
+   "h12AF4+12AF8"
+  ],
+  "jp": "{c14}の影縫い！{br}{c14}を 釘付けに∥{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0014E0"
+ },
+ {
+  "id": "BTLMOD2_0014F8",
+  "ptr": [
+   "h12B44+12B48"
+  ],
+  "jp": "{c14}は{br}力を 溜めはじめた∥{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0014F8"
+ },
+ {
+  "id": "BTLMOD2_00150C",
+  "ptr": [
+   "h12CA4+12CA8",
+   "h12E68+12E6C"
+  ],
+  "jp": "{c14}の『変身』∥{br}敵陣に {c14}が出現∥{wait}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00150C"
+ },
+ {
+  "id": "BTLMOD2_00152C",
+  "ptr": [
+   "h12F74+12F78",
+   "h13014+13018"
+  ],
+  "jp": "{c14}は 援軍を呼んだ∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00152C"
+ },
+ {
+  "id": "BTLMOD2_00153C",
+  "ptr": [
+   "h13534+13538"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}始{wide}め∥{wait}{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00153C"
+ },
+ {
+  "id": "BTLMOD2_001554",
+  "ptr": [
+   "h13610+13614"
+  ],
+  "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001554"
+ },
+ {
+  "id": "BTLMOD2_001570",
+  "ptr": [
+   "h13828+1382C"
+  ],
+  "jp": "{clear}{c14}の術 『{c14}』∥{br}{wide}{c13:00}人併せて 効果{c13:00}倍∥{wait}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001570"
+ },
+ {
+  "id": "BTLMOD2_001594",
+  "ptr": [
+   "h13D0C+13D18"
+  ],
+  "jp": "counter task(%p){lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0015A8",
+  "ptr": [
+   "h13F94+13F98"
+  ],
+  "jp": "{clear}%s反撃設定{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0015A8"
+ },
+ {
+  "id": "BTLMOD2_0015B4",
+  "ptr": [
+   "h14758+1475C"
+  ],
+  "jp": "{clear}{c14}は 退却出来ない！{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0015B4"
+ },
+ {
+  "id": "BTLMOD2_0015C8",
+  "ptr": [
+   "h1479C+147A0"
+  ],
+  "jp": "{clear}{c14}は 退却した{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0015C8"
+ },
+ {
+  "id": "BTLMOD2_0015D4",
+  "ptr": [
+   "h14800+14808"
+  ],
+  "jp": "逃げられない{wait}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0015D4"
+ },
+ {
+  "id": "BTLMOD2_0015E0",
+  "ptr": [
+   "h1481C+14820"
+  ],
+  "jp": "{c14}は 引波の御守を使った∥{br}仲間全員{narrow}、退却∥{wait}{end}",
+  "max": 37,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0015E0"
+ },
+ {
+  "id": "BTLMOD2_001608",
+  "ptr": [
+   "h14900+14904"
+  ],
+  "jp": "{clear}{c14}は 退却準備{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001608"
+ },
+ {
+  "id": "BTLMOD2_001618",
+  "ptr": [
+   "h14A6C+14A70"
+  ],
+  "jp": "{clear}{c14}は{c14}{c14}をかばった{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001618"
+ },
+ {
+  "id": "BTLMOD2_001624",
+  "ptr": [
+   "h14A88+14A90"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001628",
+  "ptr": [
+   "h14A94+14A98"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00162C",
+  "ptr": [
+   "h14D70+14D74"
+  ],
+  "jp": "{clear}しかし{c14}は、{br} {c14}に守られている{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00162C"
+ },
+ {
+  "id": "BTLMOD2_001640",
+  "ptr": [
+   "h14DE8+14DEC"
+  ],
+  "jp": "{clear}{c14}は 守りに徹した{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001640"
+ },
+ {
+  "id": "BTLMOD2_001670",
+  "ptr": [
+   "h15930+15934"
+  ],
+  "jp": "{clear}{c14}の式神が、{c14}を襲う{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001670"
+ },
+ {
+  "id": "BTLMOD2_001680",
+  "ptr": [],
+  "jp": "{clear}{c14}は、未定義道具処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001680"
+ },
+ {
+  "id": "BTLMOD2_001778",
+  "ptr": [],
+  "jp": "母親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001778"
+ },
+ {
+  "id": "BTLMOD2_001780",
+  "ptr": [],
+  "jp": "父親{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001780"
+ },
+ {
+  "id": "BTLMOD2_001788",
+  "ptr": [],
+  "jp": "剣士４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001788"
+ },
+ {
+  "id": "BTLMOD2_001790",
+  "ptr": [],
+  "jp": "剣士３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001790"
+ },
+ {
+  "id": "BTLMOD2_001798",
+  "ptr": [],
+  "jp": "剣士２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001798"
+ },
+ {
+  "id": "BTLMOD2_0017A0",
+  "ptr": [],
+  "jp": "阿倍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017A0"
+ },
+ {
+  "id": "BTLMOD2_0017A8",
+  "ptr": [],
+  "jp": "踊り屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017A8"
+ },
+ {
+  "id": "BTLMOD2_0017B0",
+  "ptr": [],
+  "jp": "拳法家{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017B0"
+ },
+ {
+  "id": "BTLMOD2_0017B8",
+  "ptr": [],
+  "jp": "槍使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017B8"
+ },
+ {
+  "id": "BTLMOD2_0017C0",
+  "ptr": [],
+  "jp": "大筒士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017C0"
+ },
+ {
+  "id": "BTLMOD2_0017C8",
+  "ptr": [],
+  "jp": "壊し屋{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017C8"
+ },
+ {
+  "id": "BTLMOD2_0017D0",
+  "ptr": [],
+  "jp": "薙刀士{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017D0"
+ },
+ {
+  "id": "BTLMOD2_0017D8",
+  "ptr": [],
+  "jp": "弓使い{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017D8"
+ },
+ {
+  "id": "BTLMOD2_0017E0",
+  "ptr": [],
+  "jp": "剣士{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017E0"
+ },
+ {
+  "id": "BTLMOD2_0017E8",
+  "ptr": [
+   "h15E80+15EA4"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0017EC",
+  "ptr": [
+   "h15EB4+15EB8"
+  ],
+  "jp": "{x:04}{c14} {c14} {x:20}{c14} {x:28}{wide}{c14}{br}{end}",
+  "max": 15,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0017FC",
+  "ptr": [
+   "h15ED4+15EDC"
+  ],
+  "jp": "男{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0017FC"
+ },
+ {
+  "id": "BTLMOD2_001800",
+  "ptr": [
+   "h15EE0+15EE4"
+  ],
+  "jp": "女{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001800"
+ },
+ {
+  "id": "BTLMOD2_001804",
+  "ptr": [
+   "h15F08+15F10"
+  ],
+  "jp": "{y:18}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001808",
+  "ptr": [
+   "h15F18+15F30"
+  ],
+  "jp": " ③─ {narrow}{c13:03}／{c13:03}　②─　{narrow}{c13:03}／{c13:03}{br}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001808"
+ },
+ {
+  "id": "BTLMOD2_001824",
+  "ptr": [
+   "h15F50+15F54"
+  ],
+  "jp": " │┌ {narrow}{c13:07}　┬┤　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001824"
+ },
+ {
+  "id": "BTLMOD2_001838",
+  "ptr": [
+   "h15F9C+15FA0"
+  ],
+  "jp": " ┐┘ {narrow}{c13:07}　┴①　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001838"
+ },
+ {
+  "id": "BTLMOD2_00184C",
+  "ptr": [
+   "h15FCC+15FD0"
+  ],
+  "jp": " └├ {narrow}{c13:07}　┼━　{narrow}{c13:07}{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00184C"
+ },
+ {
+  "id": "BTLMOD2_001860",
+  "ptr": [
+   "h15FE4+15FEC"
+  ],
+  "jp": "{y:60}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001864",
+  "ptr": [
+   "h15FF0+15FF8"
+  ],
+  "jp": "{x:0A}   {color:01}④{pop}   {color:07}⑤{pop}   {color:05}⑥{pop}   {color:03}⑦{pop}{br}{end}",
+  "max": 35,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001864"
+ },
+ {
+  "id": "BTLMOD2_001888",
+  "ptr": [
+   "h1604C+16050"
+  ],
+  "jp": "{color:0F}{x:06}① {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001888"
+ },
+ {
+  "id": "BTLMOD2_0018A8",
+  "ptr": [
+   "h160A8+160B0"
+  ],
+  "jp": "{color:0F}{x:06}② {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0018A8"
+ },
+ {
+  "id": "BTLMOD2_0018C8",
+  "ptr": [
+   "h16110+16128"
+  ],
+  "jp": "{color:0F}{x:06}③ {color:01}{narrow}{c13:04}　{color:07}{narrow}{c13:04}　{color:05}{narrow}{c13:04}　{color:03}{narrow}{c13:04}{br}{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0018C8"
+ },
+ {
+  "id": "BTLMOD2_0018E8",
+  "ptr": [
+   "h1612C+16134"
+  ],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0018EC",
+  "ptr": [
+   "h1614C+16150"
+  ],
+  "jp": "{x:06}{c14}{x:1E}{c14}{br}{end}",
+  "max": 7,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0018F4",
+  "ptr": [
+   "h161EC+161F8"
+  ],
+  "jp": "%s %s{end}",
+  "max": 5,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001924",
+  "ptr": [
+   "h174FC+1750C"
+  ],
+  "jp": "mons HP = %d->%d{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001B74",
+  "ptr": [
+   "h1A64C+1A650"
+  ],
+  "jp": "データ番号未定義[%s]{end}",
+  "max": 20,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001B74"
+ },
+ {
+  "id": "BTLMOD2_001B8C",
+  "ptr": [
+   "h1A73C+1A764"
+  ],
+  "jp": "dummy data free(%p){end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001BA0",
+  "ptr": [
+   "h1B56C+1B58C"
+  ],
+  "jp": "pos  =(%4x,%4x)projection=(%5x){lf}{end}",
+  "max": 32,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001BC4",
+  "ptr": [
+   "h1B590+1B5A8"
+  ],
+  "jp": "     =(%4x,%4x){lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001BD8",
+  "ptr": [
+   "h1B5AC+1B5C8"
+  ],
+  "jp": "angle=(%4x,%4x,%4x){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001BF0",
+  "ptr": [
+   "h1B5CC+1B5E0"
+  ],
+  "jp": "scale=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001C00",
+  "ptr": [
+   "h1B5E8+1B5FC"
+  ],
+  "jp": "frame=(%4x){lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001CD0",
+  "ptr": [
+   "h1D0B8+1D0BC"
+  ],
+  "jp": "{c14}に{c14}猛毒の{kata}ダメージ∥{wait}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001CD0"
+ },
+ {
+  "id": "BTLMOD2_001CE4",
+  "ptr": [
+   "h1D0D0+1D0D8"
+  ],
+  "jp": " {end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001CE8",
+  "ptr": [
+   "h1D0DC+1D0E0"
+  ],
+  "jp": "{br}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001CEC",
+  "ptr": [
+   "h1D31C+1D320"
+  ],
+  "jp": "{c14}は 行動不能{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001CEC"
+ },
+ {
+  "id": "BTLMOD2_001CFC",
+  "ptr": [],
+  "jp": "{c14}は 行動再開！{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001CFC"
+ },
+ {
+  "id": "BTLMOD2_001D0C",
+  "ptr": [
+   "h1D548+1D54C"
+  ],
+  "jp": "{c14}の{br} 術の封印が解けた{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001D0C"
+ },
+ {
+  "id": "BTLMOD2_001D20",
+  "ptr": [
+   "h1D704+1D708",
+   "h1D79C+1D7A0"
+  ],
+  "jp": "{c14}は、{br} 混乱している{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001D20"
+ },
+ {
+  "id": "BTLMOD2_001D30",
+  "ptr": [],
+  "jp": "{c14}は、{br} 混乱が解けた{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001D30"
+ },
+ {
+  "id": "BTLMOD2_001D40",
+  "ptr": [
+   "h1DBD4+1DBD8"
+  ],
+  "jp": "{c14}は、{br} 能力転写が解けた{wait}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001D40"
+ },
+ {
+  "id": "BTLMOD2_001D54",
+  "ptr": [
+   "h1DC6C+1DC74"
+  ],
+  "jp": "%d copy level{lf}{end}",
+  "max": 14,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001D7C",
+  "ptr": [
+   "h1E938+1E93C"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001D80",
+  "ptr": [
+   "p1DA8"
+  ],
+  "jp": "{color:01}④{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001D80"
+ },
+ {
+  "id": "BTLMOD2_001D88",
+  "ptr": [
+   "p1DAC"
+  ],
+  "jp": "{color:07}⑤{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001D88"
+ },
+ {
+  "id": "BTLMOD2_001D90",
+  "ptr": [
+   "p1DB0"
+  ],
+  "jp": "{color:05}⑥{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001D90"
+ },
+ {
+  "id": "BTLMOD2_001D98",
+  "ptr": [
+   "p1DB4"
+  ],
+  "jp": "{color:03}⑦{pop}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001D98"
+ },
+ {
+  "id": "BTLMOD2_001DA0",
+  "ptr": [
+   "p1DB8"
+  ],
+  "jp": "{color:0F}○{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001DA0"
+ },
+ {
+  "id": "BTLMOD2_001DBC",
+  "ptr": [
+   "h1E9F4+1EA08"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001DC0",
+  "ptr": [
+   "h1EA0C+1EA14"
+  ],
+  "jp": "{c06}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001DC4",
+  "ptr": [],
+  "jp": "前列で {end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001DC4"
+ },
+ {
+  "id": "BTLMOD2_001DCC",
+  "ptr": [],
+  "jp": "後列で {end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001DCC"
+ },
+ {
+  "id": "BTLMOD2_001DD4",
+  "ptr": [],
+  "jp": "{narrow}（前）{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001DD4"
+ },
+ {
+  "id": "BTLMOD2_001DDC",
+  "ptr": [],
+  "jp": "{narrow}（後）{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001DDC"
+ },
+ {
+  "id": "BTLMOD2_001DE4",
+  "ptr": [
+   "h1EB04+1EB0C"
+  ],
+  "jp": "やる気無し{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001DE4"
+ },
+ {
+  "id": "BTLMOD2_001DF0",
+  "ptr": [
+   "h1EB10+1EB18"
+  ],
+  "jp": "{color:03}退却準備{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001DF0"
+ },
+ {
+  "id": "BTLMOD2_001DFC",
+  "ptr": [
+   "h1EB24+1EB2C"
+  ],
+  "jp": "{color:03}{c14}を 防御{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001DFC"
+ },
+ {
+  "id": "BTLMOD2_001E08",
+  "ptr": [
+   "h1EB30+1EB38"
+  ],
+  "jp": "{color:03}防御して様子を見る{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E08"
+ },
+ {
+  "id": "BTLMOD2_001E1C",
+  "ptr": [
+   "h1EB44+1EB4C"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{br}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E1C"
+ },
+ {
+  "id": "BTLMOD2_001E28",
+  "ptr": [
+   "h1EB58+1EB68",
+   "h1EB74+1EB78"
+  ],
+  "jp": "{color:0D}{c14}に 攻撃{c14}{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E28"
+ },
+ {
+  "id": "BTLMOD2_001E34",
+  "ptr": [
+   "h1EBBC+1EBC0"
+  ],
+  "jp": "{color:01}{c14}の併せ {c13:00}人目{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E34"
+ },
+ {
+  "id": "BTLMOD2_001E44",
+  "ptr": [
+   "h1EBF4+1EBFC"
+  ],
+  "jp": "{color:03}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E44"
+ },
+ {
+  "id": "BTLMOD2_001E4C",
+  "ptr": [
+   "h1EC48+1EC5C",
+   "h1EC7C+1EC80"
+  ],
+  "jp": "{color:03}{c14}に {c14}{c14}{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E4C"
+ },
+ {
+  "id": "BTLMOD2_001E58",
+  "ptr": [
+   "h1ECBC+1ECC4"
+  ],
+  "jp": "{color:03}防御に専念する{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E58"
+ },
+ {
+  "id": "BTLMOD2_001E68",
+  "ptr": [
+   "h1ECD0+1ECD4"
+  ],
+  "jp": "{color:03}{c14}を かばう{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E68"
+ },
+ {
+  "id": "BTLMOD2_001E74",
+  "ptr": [
+   "h1ECE8+1ECEC"
+  ],
+  "jp": "謎{br}{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001E74"
+ },
+ {
+  "id": "BTLMOD2_001F58",
+  "ptr": [
+   "h1ED4C+1ED54"
+  ],
+  "jp": "{color:05}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001F5C",
+  "ptr": [
+   "h1ED58+1ED5C"
+  ],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_001F60",
+  "ptr": [
+   "h1ED88+1ED8C"
+  ],
+  "jp": "{c14}に {c14}{x:34}{color:0D}{narrow}{c13:02}／{c13:03}{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001F60"
+ },
+ {
+  "id": "BTLMOD2_001F70",
+  "ptr": [
+   "h1EDE4+1EDE8"
+  ],
+  "jp": "{color:09}{c14}に {c14}{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_001F70"
+ },
+ {
+  "id": "BTLMOD2_0022B8",
+  "ptr": [
+   "h26308+2630C"
+  ],
+  "jp": "{clear}{color:0F} {c14}{br}{end}",
+  "max": 6,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0022C0",
+  "ptr": [
+   "h26320+26324"
+  ],
+  "jp": "{c15:09}★{c14}{br}{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0022C0"
+ },
+ {
+  "id": "BTLMOD2_0022C8",
+  "ptr": [
+   "h2637C+26384"
+  ],
+  "jp": "{color:0A}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0022CC",
+  "ptr": [
+   "h26398+263A0"
+  ],
+  "jp": "{color:0D}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0022D0",
+  "ptr": [
+   "h263B4+263BC"
+  ],
+  "jp": "{c15:09}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0022D4",
+  "ptr": [
+   "h263EC+263F4"
+  ],
+  "jp": "{color:0D}{c15:04}無し{x:12}{c15:04}逃げ{br}{c15:04}ＡＩ判断{x:12}{c15:04}自分攻撃{br}{end}",
+  "max": 36,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0022D4"
+ },
+ {
+  "id": "BTLMOD2_0022FC",
+  "ptr": [
+   "h26454+2645C"
+  ],
+  "jp": "{color:0D}{c15:08}{kata}リーダー持{hira}ち逃げ{br}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0022FC"
+ },
+ {
+  "id": "BTLMOD2_002310",
+  "ptr": [
+   "h265CC+265D4"
+  ],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002314",
+  "ptr": [
+   "h265E4+265F0"
+  ],
+  "jp": "{c06}{c14}{br}{end}",
+  "max": 3,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002318",
+  "ptr": [
+   "h266DC+266E0",
+   "h26780+26788",
+   "h26794+26798"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00231C",
+  "ptr": [
+   "h2672C+26738"
+  ],
+  "jp": "援軍{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00231C"
+ },
+ {
+  "id": "BTLMOD2_002324",
+  "ptr": [
+   "h26748+26754"
+  ],
+  "jp": "変身{narrow}：{c14}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002324"
+ },
+ {
+  "id": "BTLMOD2_00232C",
+  "ptr": [
+   "h26764+26770"
+  ],
+  "jp": "変身２{narrow}：{c14}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00232C"
+ },
+ {
+  "id": "BTLMOD2_002338",
+  "ptr": [],
+  "jp": "{c13:03}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00233C",
+  "ptr": [
+   "h267B0+267BC"
+  ],
+  "jp": "{narrow}{x:1E}{c13:01}／８{br}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00233C"
+ },
+ {
+  "id": "BTLMOD2_002348",
+  "ptr": [
+   "h267F8+26800"
+  ],
+  "jp": "無し{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002348"
+ },
+ {
+  "id": "BTLMOD2_00234C",
+  "ptr": [
+   "h26804+2680C"
+  ],
+  "jp": "攻撃{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00234C"
+ },
+ {
+  "id": "BTLMOD2_002354",
+  "ptr": [
+   "h26810+26818"
+  ],
+  "jp": "通常１{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002354"
+ },
+ {
+  "id": "BTLMOD2_00235C",
+  "ptr": [
+   "h2681C+26824"
+  ],
+  "jp": "通常２{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00235C"
+ },
+ {
+  "id": "BTLMOD2_002364",
+  "ptr": [
+   "h26828+26830"
+  ],
+  "jp": "通常３{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002364"
+ },
+ {
+  "id": "BTLMOD2_00236C",
+  "ptr": [
+   "h26834+2683C"
+  ],
+  "jp": "通常４{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00236C"
+ },
+ {
+  "id": "BTLMOD2_002374",
+  "ptr": [
+   "h26840+26848"
+  ],
+  "jp": "通常１止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002374"
+ },
+ {
+  "id": "BTLMOD2_00237C",
+  "ptr": [
+   "h2684C+26854"
+  ],
+  "jp": "通常２止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00237C"
+ },
+ {
+  "id": "BTLMOD2_002384",
+  "ptr": [
+   "h26858+26860"
+  ],
+  "jp": "通常３止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002384"
+ },
+ {
+  "id": "BTLMOD2_00238C",
+  "ptr": [
+   "h26864+2686C"
+  ],
+  "jp": "通常４止{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00238C"
+ },
+ {
+  "id": "BTLMOD2_002394",
+  "ptr": [
+   "h26870+26878"
+  ],
+  "jp": "骨吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002394"
+ },
+ {
+  "id": "BTLMOD2_00239C",
+  "ptr": [
+   "h2687C+26884"
+  ],
+  "jp": "真空波{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00239C"
+ },
+ {
+  "id": "BTLMOD2_0023A4",
+  "ptr": [
+   "h26888+26890"
+  ],
+  "jp": "竜巻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023A4"
+ },
+ {
+  "id": "BTLMOD2_0023AC",
+  "ptr": [
+   "h26894+2689C"
+  ],
+  "jp": "鋭い爪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023AC"
+ },
+ {
+  "id": "BTLMOD2_0023B4",
+  "ptr": [
+   "h268A0+268A8"
+  ],
+  "jp": "落雷{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023B4"
+ },
+ {
+  "id": "BTLMOD2_0023BC",
+  "ptr": [
+   "h268AC+268B4"
+  ],
+  "jp": "矛一閃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023BC"
+ },
+ {
+  "id": "BTLMOD2_0023C4",
+  "ptr": [
+   "h268B8+268C0"
+  ],
+  "jp": "大地震{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023C4"
+ },
+ {
+  "id": "BTLMOD2_0023CC",
+  "ptr": [
+   "h268C4+268CC"
+  ],
+  "jp": "指攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023CC"
+ },
+ {
+  "id": "BTLMOD2_0023D4",
+  "ptr": [
+   "h268D0+268D8"
+  ],
+  "jp": "連続攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023D4"
+ },
+ {
+  "id": "BTLMOD2_0023DC",
+  "ptr": [
+   "h268DC+268E4"
+  ],
+  "jp": "冷凍{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023DC"
+ },
+ {
+  "id": "BTLMOD2_0023E4",
+  "ptr": [
+   "h268E8+268F0"
+  ],
+  "jp": "扇攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023E4"
+ },
+ {
+  "id": "BTLMOD2_0023EC",
+  "ptr": [
+   "h268F4+268FC"
+  ],
+  "jp": "お色気{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023EC"
+ },
+ {
+  "id": "BTLMOD2_0023F4",
+  "ptr": [
+   "h26900+26908"
+  ],
+  "jp": "黒猫攻{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023F4"
+ },
+ {
+  "id": "BTLMOD2_0023FC",
+  "ptr": [
+   "h2690C+26914"
+  ],
+  "jp": "手招き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0023FC"
+ },
+ {
+  "id": "BTLMOD2_002404",
+  "ptr": [
+   "h26918+26920"
+  ],
+  "jp": "傷なめ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002404"
+ },
+ {
+  "id": "BTLMOD2_00240C",
+  "ptr": [
+   "h26924+2692C"
+  ],
+  "jp": "剣攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00240C"
+ },
+ {
+  "id": "BTLMOD2_002414",
+  "ptr": [
+   "h26930+26938"
+  ],
+  "jp": "槍攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002414"
+ },
+ {
+  "id": "BTLMOD2_00241C",
+  "ptr": [
+   "h2693C+26944"
+  ],
+  "jp": "投げ輪{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00241C"
+ },
+ {
+  "id": "BTLMOD2_002424",
+  "ptr": [
+   "h26948+26950"
+  ],
+  "jp": "殴る{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002424"
+ },
+ {
+  "id": "BTLMOD2_002428",
+  "ptr": [
+   "h26954+2695C"
+  ],
+  "jp": "{kata}ゲップ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002428"
+ },
+ {
+  "id": "BTLMOD2_002430",
+  "ptr": [
+   "h26960+26968"
+  ],
+  "jp": "重い尻{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002430"
+ },
+ {
+  "id": "BTLMOD2_002438",
+  "ptr": [
+   "h2696C+26974"
+  ],
+  "jp": "爪攻撃{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002438"
+ },
+ {
+  "id": "BTLMOD2_002440",
+  "ptr": [
+   "h26978+26980"
+  ],
+  "jp": "狂気光{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002440"
+ },
+ {
+  "id": "BTLMOD2_002448",
+  "ptr": [
+   "h26984+2698C"
+  ],
+  "jp": "{narrow}（無{wide}し{narrow}）{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002448"
+ },
+ {
+  "id": "BTLMOD2_002454",
+  "ptr": [
+   "h26990+26998"
+  ],
+  "jp": "接吻{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002454"
+ },
+ {
+  "id": "BTLMOD2_00245C",
+  "ptr": [
+   "h2699C+269A4"
+  ],
+  "jp": "大変身{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00245C"
+ },
+ {
+  "id": "BTLMOD2_002464",
+  "ptr": [
+   "h269A8+269B0"
+  ],
+  "jp": "昇天蹴{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002464"
+ },
+ {
+  "id": "BTLMOD2_00246C",
+  "ptr": [
+   "h269B4+269BC"
+  ],
+  "jp": "霊剣薙ぎ{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00246C"
+ },
+ {
+  "id": "BTLMOD2_002474",
+  "ptr": [
+   "h269C0+269C8"
+  ],
+  "jp": "術封の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002474"
+ },
+ {
+  "id": "BTLMOD2_002480",
+  "ptr": [
+   "h269CC+269D4"
+  ],
+  "jp": "混乱の呪い{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002480"
+ },
+ {
+  "id": "BTLMOD2_00248C",
+  "ptr": [
+   "h269D8+269E0"
+  ],
+  "jp": "火吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00248C"
+ },
+ {
+  "id": "BTLMOD2_002494",
+  "ptr": [
+   "h269E4+269EC"
+  ],
+  "jp": "氷吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002494"
+ },
+ {
+  "id": "BTLMOD2_00249C",
+  "ptr": [
+   "h269F0+269F8"
+  ],
+  "jp": "煙吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00249C"
+ },
+ {
+  "id": "BTLMOD2_0024A4",
+  "ptr": [
+   "h269FC+26A04"
+  ],
+  "jp": "岩吐き{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0024A4"
+ },
+ {
+  "id": "BTLMOD2_0024AC",
+  "ptr": [
+   "h26A08+26A10"
+  ],
+  "jp": "{narrow}？{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0024AC"
+ },
+ {
+  "id": "BTLMOD2_002684",
+  "ptr": [
+   "h26B5C+26B60"
+  ],
+  "jp": "{lf}else id=%d{lf}{end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0027D8",
+  "ptr": [
+   "h297A4+297A8"
+  ],
+  "jp": "{lf}サーチ%s{end}",
+  "max": 9,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0027D8"
+ },
+ {
+  "id": "BTLMOD2_002B5C",
+  "ptr": [
+   "h29F34+29F3C"
+  ],
+  "jp": "{lf}%3d ->術 %3dに差し替え{end}",
+  "max": 23,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002B5C"
+ },
+ {
+  "id": "BTLMOD2_002C30",
+  "ptr": [
+   "h2A144+2A148"
+  ],
+  "jp": "anmobj alloc error %08x byte{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002C50",
+  "ptr": [],
+  "jp": "slot error{lf}{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002C5C",
+  "ptr": [],
+  "jp": "{color:0F}{kata}ハズレ{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002C5C"
+ },
+ {
+  "id": "BTLMOD2_002C64",
+  "ptr": [],
+  "jp": "{x:08}{color:01}★{br}{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002C64"
+ },
+ {
+  "id": "BTLMOD2_002C6C",
+  "ptr": [],
+  "jp": "{color:05}{c14}{br}{end}",
+  "max": 4,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002C74",
+  "ptr": [],
+  "jp": "{c14}{br}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002C78",
+  "ptr": [],
+  "jp": "{lf}戦利品スロット番号 (%d){end}",
+  "max": 24,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002C78"
+ },
+ {
+  "id": "BTLMOD2_002C94",
+  "ptr": [],
+  "jp": "{clear}{wait}戦利品決定{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002C94"
+ },
+ {
+  "id": "BTLMOD2_002CA4",
+  "ptr": [],
+  "jp": "{lf}%d:%s{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002CAC",
+  "ptr": [],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002CB0",
+  "ptr": [],
+  "jp": "{lf}%d:{end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002CB8",
+  "ptr": [],
+  "jp": "{lf}スロット連続{lf}{end}",
+  "max": 14,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002CB8"
+ },
+ {
+  "id": "BTLMOD2_002CC8",
+  "ptr": [],
+  "jp": "{lf}スロット連続2{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002CC8"
+ },
+ {
+  "id": "BTLMOD2_002CD8",
+  "ptr": [],
+  "jp": "%s は、{end}",
+  "max": 7,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002CD8"
+ },
+ {
+  "id": "BTLMOD2_002CE0",
+  "ptr": [],
+  "jp": "入手済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002CE0"
+ },
+ {
+  "id": "BTLMOD2_002CEC",
+  "ptr": [],
+  "jp": "種別不明{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002CEC"
+ },
+ {
+  "id": "BTLMOD2_002CF8",
+  "ptr": [],
+  "jp": "{sj}Ｏ{sj}Ｋ{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002CF8"
+ },
+ {
+  "id": "BTLMOD2_002D00",
+  "ptr": [],
+  "jp": "{color:01}★{color:0F}が３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002D00"
+ },
+ {
+  "id": "BTLMOD2_002D20",
+  "ptr": [],
+  "jp": "３つそろって{narrow}、戦勝点{wide}{c13:00}倍∥{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002D20"
+ },
+ {
+  "id": "BTLMOD2_002D38",
+  "ptr": [],
+  "jp": "{wait}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002D3C",
+  "ptr": [],
+  "jp": "{clear}{c14}は{narrow}、死地{wide}を脱した！{br}現体力１{narrow}、現技力{wide}０{narrow}、健康度{wide}０{end}",
+  "max": 44,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002D3C"
+ },
+ {
+  "id": "BTLMOD2_002D6C",
+  "ptr": [],
+  "jp": "{lf}(3*5*%2d)/(4*8*%2d)=%3d(exp %5d->{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002D90",
+  "ptr": [],
+  "jp": "%5d){end}",
+  "max": 4,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002D98",
+  "ptr": [],
+  "jp": "{lf}face(%08x) (%d,%d){lf}{end}",
+  "max": 20,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002DB0",
+  "ptr": [],
+  "jp": "{color:01}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002DB4",
+  "ptr": [],
+  "jp": "{color:0F}{end}",
+  "max": 2,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002DB8",
+  "ptr": [],
+  "jp": "{clear}成長終了{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002DB8"
+ },
+ {
+  "id": "BTLMOD2_002DD4",
+  "ptr": [],
+  "jp": "{clear}次の成長まで{br}{x:0E}{narrow}{c13:05}{br}体力　{narrow}{c13:03}／{c13:03}{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002DD4"
+ },
+ {
+  "id": "BTLMOD2_002DF4",
+  "ptr": [],
+  "jp": "①{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002DF4"
+ },
+ {
+  "id": "BTLMOD2_002DF8",
+  "ptr": [],
+  "jp": "②{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002DF8"
+ },
+ {
+  "id": "BTLMOD2_002DFC",
+  "ptr": [],
+  "jp": "③{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002DFC"
+ },
+ {
+  "id": "BTLMOD2_002E00",
+  "ptr": [],
+  "jp": "{clear}{color:0F}{c14}は{narrow}、奥義{wide}を{br}編み出した！{br}ひと呼んで{sj}…{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002E00"
+ },
+ {
+  "id": "BTLMOD2_002E24",
+  "ptr": [],
+  "jp": "{clear} {br}『{c14}』{br} {end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002E24"
+ },
+ {
+  "id": "BTLMOD2_002E30",
+  "ptr": [],
+  "jp": "{clear}{color:0F}{c14}は ついに{br}幻の奥義を{br}自力で 修得∥{wait}{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002E30"
+ },
+ {
+  "id": "BTLMOD2_002E54",
+  "ptr": [],
+  "jp": "{clear} {br}『{c14}』{br}　ここに復活∥{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002E54"
+ },
+ {
+  "id": "BTLMOD2_002E68",
+  "ptr": [],
+  "jp": "{color:0F}{c14}{color:01}{narrow}{c13:03}　{color:07}{narrow}{c13:03}　{color:05}{narrow}{c13:03}　{color:03}{narrow}{c13:03}　{end}",
+  "max": 27,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002E84",
+  "ptr": [],
+  "jp": "{clear}戦勝点 奉納点獲得{br}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002E84"
+ },
+ {
+  "id": "BTLMOD2_002E98",
+  "ptr": [],
+  "jp": "          {narrow}{c13:07}{br}{end}",
+  "max": 14,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002EA8",
+  "ptr": [],
+  "jp": "{y:20}戦勝点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002EA8"
+ },
+ {
+  "id": "BTLMOD2_002EBC",
+  "ptr": [],
+  "jp": "{y:38}奉納点    {narrow}{c13:07}{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002EBC"
+ },
+ {
+  "id": "BTLMOD2_002ED0",
+  "ptr": [],
+  "jp": "{y:50}戦利品{br}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002ED0"
+ },
+ {
+  "id": "BTLMOD2_002EDC",
+  "ptr": [],
+  "jp": "{x:0C}{c06}{c14}{br}{end}",
+  "max": 5,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_002EE4",
+  "ptr": [],
+  "jp": "{y:98}携帯袋空き   {narrow}{c13:02}個{br}{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002EE4"
+ },
+ {
+  "id": "BTLMOD2_002EFC",
+  "ptr": [],
+  "jp": "{y:B0}所持金  {narrow}{c13:07}両{br}{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002EFC"
+ },
+ {
+  "id": "BTLMOD2_002F5C",
+  "ptr": [],
+  "jp": "ＥＬＥＭＥＮＴ　ＥＲＲＯＲ{clear}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002F5C"
+ },
+ {
+  "id": "BTLMOD2_002F6C",
+  "ptr": [],
+  "jp": "{clear}{c14}は、未定義呪文処理をした{wait}{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002F6C"
+ },
+ {
+  "id": "BTLMOD2_002F84",
+  "ptr": [],
+  "jp": "{clear}{c14}は、術を封印されている{wait}{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002F84"
+ },
+ {
+  "id": "BTLMOD2_002F98",
+  "ptr": [],
+  "jp": "{clear}{c14}は、{c14}を使った{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002F98"
+ },
+ {
+  "id": "BTLMOD2_002FA4",
+  "ptr": [],
+  "jp": "{clear}{c14}の術「{c14}」∥{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002FA4"
+ },
+ {
+  "id": "BTLMOD2_002FB0",
+  "ptr": [],
+  "jp": "の {c14}を減少∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002FB0"
+ },
+ {
+  "id": "BTLMOD2_002FBC",
+  "ptr": [],
+  "jp": "の {c14}を増加∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002FBC"
+ },
+ {
+  "id": "BTLMOD2_002FC8",
+  "ptr": [],
+  "jp": "の ？？{wait}{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002FC8"
+ },
+ {
+  "id": "BTLMOD2_002FD0",
+  "ptr": [],
+  "jp": "に {kata}ダメージ∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002FD0"
+ },
+ {
+  "id": "BTLMOD2_002FDC",
+  "ptr": [],
+  "jp": "の 体力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002FDC"
+ },
+ {
+  "id": "BTLMOD2_002FEC",
+  "ptr": [],
+  "jp": "の 技力回復∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002FEC"
+ },
+ {
+  "id": "BTLMOD2_002FFC",
+  "ptr": [],
+  "jp": "の 技力奪取∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_002FFC"
+ },
+ {
+  "id": "BTLMOD2_00300C",
+  "ptr": [],
+  "jp": "に 技力譲渡∥{wait}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00300C"
+ },
+ {
+  "id": "BTLMOD2_00301C",
+  "ptr": [],
+  "jp": "攻撃力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00301C"
+ },
+ {
+  "id": "BTLMOD2_003024",
+  "ptr": [],
+  "jp": "防御力{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003024"
+ },
+ {
+  "id": "BTLMOD2_00302C",
+  "ptr": [],
+  "jp": "敏速性{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00302C"
+ },
+ {
+  "id": "BTLMOD2_003034",
+  "ptr": [],
+  "jp": "命中率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003034"
+ },
+ {
+  "id": "BTLMOD2_00303C",
+  "ptr": [],
+  "jp": "回避率{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00303C"
+ },
+ {
+  "id": "BTLMOD2_003044",
+  "ptr": [],
+  "jp": "技の火{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003044"
+ },
+ {
+  "id": "BTLMOD2_00304C",
+  "ptr": [],
+  "jp": "技の土{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00304C"
+ },
+ {
+  "id": "BTLMOD2_003054",
+  "ptr": [],
+  "jp": "技の風{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003054"
+ },
+ {
+  "id": "BTLMOD2_00305C",
+  "ptr": [],
+  "jp": "技の水{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00305C"
+ },
+ {
+  "id": "BTLMOD2_003064",
+  "ptr": [],
+  "jp": "全部の技{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003064"
+ },
+ {
+  "id": "BTLMOD2_00306C",
+  "ptr": [],
+  "jp": "何？{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00306C"
+ },
+ {
+  "id": "BTLMOD2_003070",
+  "ptr": [],
+  "jp": "に 猛毒∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003070"
+ },
+ {
+  "id": "BTLMOD2_00307C",
+  "ptr": [],
+  "jp": "に 強風∥{wait}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00307C"
+ },
+ {
+  "id": "BTLMOD2_003088",
+  "ptr": [],
+  "jp": "の 術を封印∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003088"
+ },
+ {
+  "id": "BTLMOD2_003098",
+  "ptr": [],
+  "jp": "を 行動不能に∥{wait}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003098"
+ },
+ {
+  "id": "BTLMOD2_0030A8",
+  "ptr": [],
+  "jp": "を 混乱に∥{wait}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0030A8"
+ },
+ {
+  "id": "BTLMOD2_0030B4",
+  "ptr": [],
+  "jp": "を 釘付けに∥{wait}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0030B4"
+ },
+ {
+  "id": "BTLMOD2_0030C0",
+  "ptr": [],
+  "jp": "の 状態は正常に∥{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0030C0"
+ },
+ {
+  "id": "BTLMOD2_0030D0",
+  "ptr": [],
+  "jp": "の 力を転写∥{wait}{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0030D0"
+ },
+ {
+  "id": "BTLMOD2_0030E0",
+  "ptr": [],
+  "jp": "{narrow}？？{wait}{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0030E0"
+ },
+ {
+  "id": "BTLMOD2_0030E8",
+  "ptr": [],
+  "jp": "{clear}{c14}は 当主{kata}ノ指輪{hira}を{br}天に掲げた{wait}{end}",
+  "max": 25,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0030E8"
+ },
+ {
+  "id": "BTLMOD2_003104",
+  "ptr": [],
+  "jp": "OYAJI STR = %d{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003114",
+  "ptr": [],
+  "jp": "oyaji dmg(%d) (%d * %d / %d) = %d{lf}{end}",
+  "max": 34,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003138",
+  "ptr": [],
+  "jp": "{c14}は『{c14}』を使った！{br}『{c14}』降臨∥{wait}{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003138"
+ },
+ {
+  "id": "BTLMOD2_003154",
+  "ptr": [],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003154"
+ },
+ {
+  "id": "BTLMOD2_003188",
+  "ptr": [],
+  "jp": "{clear}「{c14}」は続く{br}敵に炎{kata}ダメージ！{wait}{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003188"
+ },
+ {
+  "id": "BTLMOD2_0031FC",
+  "ptr": [],
+  "jp": "{clear}{c14}は“気”を溜めて{narrow}、{br}奥義『{c14}』{wide}の 準備！{wait}{end}",
+  "max": 34,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0031FC"
+ },
+ {
+  "id": "BTLMOD2_003220",
+  "ptr": [],
+  "jp": "無敵設定{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003220"
+ },
+ {
+  "id": "BTLMOD2_00322C",
+  "ptr": [],
+  "jp": "cover %p{lf}{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003248",
+  "ptr": [],
+  "jp": "%d]{end}",
+  "max": 3,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00324C",
+  "ptr": [],
+  "jp": "{clear}{c14}の 竜巻攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00324C"
+ },
+ {
+  "id": "BTLMOD2_00325C",
+  "ptr": [],
+  "jp": "{clear}{c14}の 落雷攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00325C"
+ },
+ {
+  "id": "BTLMOD2_003280",
+  "ptr": [],
+  "jp": "{clear}{c14}の 大地震∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003280"
+ },
+ {
+  "id": "BTLMOD2_003290",
+  "ptr": [],
+  "jp": "{clear}{c14}の 冷凍攻撃∥{br}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003290"
+ },
+ {
+  "id": "BTLMOD2_0032A0",
+  "ptr": [],
+  "jp": "{clear}{c14}の 色仕掛け∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0032A0"
+ },
+ {
+  "id": "BTLMOD2_0032B0",
+  "ptr": [],
+  "jp": "{clear}{c14}の 手招き！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0032B0"
+ },
+ {
+  "id": "BTLMOD2_0032BC",
+  "ptr": [],
+  "jp": "{clear}{c14}は 傷をなめた{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0032BC"
+ },
+ {
+  "id": "BTLMOD2_0032C8",
+  "ptr": [],
+  "jp": "{clear}{c14}の くさい息！{br}{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0032C8"
+ },
+ {
+  "id": "BTLMOD2_0032D4",
+  "ptr": [],
+  "jp": "{clear}{c14}の{kata}ヒップアタック∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0032D4"
+ },
+ {
+  "id": "BTLMOD2_0032E4",
+  "ptr": [],
+  "jp": "%3d:%3d:%3d:%3d{lf}{end}",
+  "max": 16,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0032F8",
+  "ptr": [],
+  "jp": "{clear}{c14}の 呪い攻撃∥{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0032F8"
+ },
+ {
+  "id": "BTLMOD2_003308",
+  "ptr": [],
+  "jp": "岩{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003308"
+ },
+ {
+  "id": "BTLMOD2_00330C",
+  "ptr": [],
+  "jp": "煙{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00330C"
+ },
+ {
+  "id": "BTLMOD2_003310",
+  "ptr": [],
+  "jp": "氷{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003310"
+ },
+ {
+  "id": "BTLMOD2_003314",
+  "ptr": [],
+  "jp": "炎{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003314"
+ },
+ {
+  "id": "BTLMOD2_003318",
+  "ptr": [],
+  "jp": "{clear}{c14}は {c14}を吐いた∥{br}{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003318"
+ },
+ {
+  "id": "BTLMOD2_003328",
+  "ptr": [],
+  "jp": "{clear}お輪は 自らの命を託した！{br}全員の体力技力を 全回復∥{wait}{end}",
+  "max": 43,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003328"
+ },
+ {
+  "id": "BTLMOD2_003354",
+  "ptr": [],
+  "jp": "{clear}{c14}{narrow}、死{wide}の接吻！{br}{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003354"
+ },
+ {
+  "id": "BTLMOD2_003364",
+  "ptr": [],
+  "jp": "{clear}{c14}は 正体を現した！{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003364"
+ },
+ {
+  "id": "BTLMOD2_00337C",
+  "ptr": [],
+  "jp": "error {lf}{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003384",
+  "ptr": [],
+  "jp": "MoveImage( (%d,%d,%d,%d),%d,%d){end}",
+  "max": 31,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0033A4",
+  "ptr": [],
+  "jp": "..end{lf}{end}",
+  "max": 6,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0033AC",
+  "ptr": [],
+  "jp": "{lf}mons_no (%d){end}",
+  "max": 13,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0033BC",
+  "ptr": [],
+  "jp": "{lf}-----{lf}entry end{lf}-----{lf}{end}",
+  "max": 23,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0033D4",
+  "ptr": [],
+  "jp": "取り敢えず敵リーダー決定{lf}{end}",
+  "max": 25,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0033D4"
+ },
+ {
+  "id": "BTLMOD2_0033F0",
+  "ptr": [],
+  "jp": "{lf}chk (%d,%d){end}",
+  "max": 12,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003400",
+  "ptr": [],
+  "jp": "start entry dump{lf}party no=%d{lf}{end}",
+  "max": 29,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003420",
+  "ptr": [],
+  "jp": "%d type monster{{lf}{end}",
+  "max": 17,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003434",
+  "ptr": [],
+  "jp": "pos(%02d) %2d/%2d: ratio(%2d){lf}{end}",
+  "max": 30,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003454",
+  "ptr": [],
+  "jp": "｝{clear}{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003454"
+ },
+ {
+  "id": "BTLMOD2_003458",
+  "ptr": [],
+  "jp": "{name:80}一族よ 棄権するのか？{br}{color:0D}{x:04}{c06}は　い{x:18}{c06}いいえ{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003458"
+ },
+ {
+  "id": "BTLMOD2_00347C",
+  "ptr": [],
+  "jp": "おりん{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00347C"
+ },
+ {
+  "id": "BTLMOD2_003480",
+  "ptr": [],
+  "jp": "お輪{end}",
+  "max": 4,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003480"
+ },
+ {
+  "id": "BTLMOD2_003488",
+  "ptr": [],
+  "jp": "け゛んそ゛う{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003488"
+ },
+ {
+  "id": "BTLMOD2_003490",
+  "ptr": [],
+  "jp": "源太{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003490"
+ },
+ {
+  "id": "BTLMOD2_003498",
+  "ptr": [],
+  "jp": "{clear}%s　復活{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003498"
+ },
+ {
+  "id": "BTLMOD2_0034A4",
+  "ptr": [],
+  "jp": "{lf}神様復活はdmapで{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0034A4"
+ },
+ {
+  "id": "BTLMOD2_0034B8",
+  "ptr": [],
+  "jp": "復帰済み{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0034B8"
+ },
+ {
+  "id": "BTLMOD2_0034C4",
+  "ptr": [],
+  "jp": "{lf}%s:%d/16{end}",
+  "max": 9,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_0034D0",
+  "ptr": [],
+  "jp": "復活{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0034D0"
+ },
+ {
+  "id": "BTLMOD2_0034D8",
+  "ptr": [],
+  "jp": "%sは欠損神では無い{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0034D8"
+ },
+ {
+  "id": "BTLMOD2_0034EC",
+  "ptr": [],
+  "jp": "技の火比較 %d,%d{lf}{end}",
+  "max": 17,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0034EC"
+ },
+ {
+  "id": "BTLMOD2_003500",
+  "ptr": [],
+  "jp": "{lf}id%3d->%3d{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_00350C",
+  "ptr": [],
+  "jp": "{lf}id=%3d{end}",
+  "max": 7,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003514",
+  "ptr": [],
+  "jp": "{clear}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "BTLMOD2_003518",
+  "ptr": [],
+  "jp": "呪{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003518"
+ },
+ {
+  "id": "BTLMOD2_00351C",
+  "ptr": [],
+  "jp": "%sは装備混乱{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_00351C"
+ },
+ {
+  "id": "BTLMOD2_0035E8",
+  "ptr": [],
+  "jp": "%d両入手{clear}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0035E8"
+ },
+ {
+  "id": "BTLMOD2_0035F4",
+  "ptr": [],
+  "jp": "ガマに効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_0035F4"
+ },
+ {
+  "id": "BTLMOD2_003604",
+  "ptr": [],
+  "jp": "女性に効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003604"
+ },
+ {
+  "id": "BTLMOD2_003614",
+  "ptr": [],
+  "jp": "ヲロチに効果的{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003614"
+ },
+ {
+  "id": "BTLMOD2_003624",
+  "ptr": [],
+  "jp": "ヌエに効果的{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003624"
+ },
+ {
+  "id": "BTLMOD2_003634",
+  "ptr": [],
+  "jp": "毒の追加効果{lf}{end}",
+  "max": 13,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003634"
+ },
+ {
+  "id": "BTLMOD2_003644",
+  "ptr": [],
+  "jp": "混乱の追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003644"
+ },
+ {
+  "id": "BTLMOD2_003654",
+  "ptr": [],
+  "jp": "眠りの追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003654"
+ },
+ {
+  "id": "BTLMOD2_003664",
+  "ptr": [],
+  "jp": "封印の追加効果{lf}{end}",
+  "max": 15,
+  "kind": "sjis",
+  "en": "",
+  "status": "copy",
+  "notes": "",
+  "same": "GOZEN_003664"
+ }
+]

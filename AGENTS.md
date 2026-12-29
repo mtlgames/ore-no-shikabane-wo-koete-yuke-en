@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check: doctor, guard, smoke of the original disc)
 - Build:    `python -X utf8 tools/build.py` -> `build/oreshika_en.bin` + `.cue` (calls `tools/check_rom.py` first). Add `--identity` for an unedited rebuild and byte comparison in `build/identity/`.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Script:   `python -X utf8 tools/extract.py check` (original disc, roundtrip + coverage, see `docs/re/extraction.md`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/oreshika_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu; original disc: `"rom/Ore no Shikabane wo Koete Yuke (Japan).cue"`)
 - Warp:     `python -X utf8 tools/skill.py emu.py build/oreshika_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 6600 --sheet` (scenes and frames: `tools/debug/scenes.tsv`; never ask the user to play to a scene; `docs/re/debug.md`)
 - Scenes:   `python -X utf8 tools/debug/check_debug.py [build/oreshika_en.cue]` (every scene from a cold boot plus a save load; ~5 min)

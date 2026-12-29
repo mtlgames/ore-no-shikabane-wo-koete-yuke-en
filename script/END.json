@@ -1,0 +1,4500 @@
+[
+ {
+  "id": "END_000004",
+  "ptr": [
+   "p48478"
+  ],
+  "jp": "阿朱羅{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00000C",
+  "ptr": [
+   "p48470"
+  ],
+  "jp": "八ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000014",
+  "ptr": [
+   "p48468"
+  ],
+  "jp": "七ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00001C",
+  "ptr": [
+   "p48460"
+  ],
+  "jp": "一ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000024",
+  "ptr": [
+   "p48458"
+  ],
+  "jp": "四ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00002C",
+  "ptr": [
+   "p48450"
+  ],
+  "jp": "五ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000034",
+  "ptr": [
+   "p48448"
+  ],
+  "jp": "三ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00003C",
+  "ptr": [
+   "p48440"
+  ],
+  "jp": "六ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000044",
+  "ptr": [
+   "p48438"
+  ],
+  "jp": "二ツ髪{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00004C",
+  "ptr": [
+   "p48430"
+  ],
+  "jp": "大八手{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000054",
+  "ptr": [
+   "p48428"
+  ],
+  "jp": "大百足{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00005C",
+  "ptr": [
+   "p48420"
+  ],
+  "jp": "崇良親王{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000068",
+  "ptr": [
+   "p48418"
+  ],
+  "jp": "アガラ封印像{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000078",
+  "ptr": [
+   "p48410"
+  ],
+  "jp": "土偶器４体{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000084",
+  "ptr": [
+   "p48408"
+  ],
+  "jp": "赤猫お夏{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000090",
+  "ptr": [
+   "p48400"
+  ],
+  "jp": "鳴神小太郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00009C",
+  "ptr": [
+   "p483F8"
+  ],
+  "jp": "大江ノ捨丸{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0000A8",
+  "ptr": [
+   "p483F0"
+  ],
+  "jp": "左カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0000B4",
+  "ptr": [
+   "p483E8"
+  ],
+  "jp": "右カイナ{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0000C0",
+  "ptr": [
+   "p483E0"
+  ],
+  "jp": "恨み足{end}",
+  "max": 6,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0000C8",
+  "ptr": [
+   "p483D8"
+  ],
+  "jp": "氷ノ皇子{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0000D4",
+  "ptr": [
+   "p483D0"
+  ],
+  "jp": "敦賀ノ真名姫{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0000E4",
+  "ptr": [
+   "p483C8"
+  ],
+  "jp": "九尾吊りお紺{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0000F4",
+  "ptr": [
+   "p483C0"
+  ],
+  "jp": "稲荷ノ狐次郎{end}",
+  "max": 12,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000104",
+  "ptr": [
+   "p483B8"
+  ],
+  "jp": "雷電五郎{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000110",
+  "ptr": [
+   "p483B0"
+  ],
+  "jp": "太刀風五郎{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00011C",
+  "ptr": [
+   "p483A8"
+  ],
+  "jp": "七天斎八起{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000128",
+  "ptr": [
+   "p483A0"
+  ],
+  "jp": "片羽ノお業{end}",
+  "max": 10,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000134",
+  "ptr": [
+   "p48398"
+  ],
+  "jp": "歓喜の舞4体{end}",
+  "max": 11,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000140",
+  "ptr": [
+   "p48390"
+  ],
+  "jp": "朱点童子{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00014C",
+  "ptr": [
+   "p48388"
+  ],
+  "jp": "石猿田衛門{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000158",
+  "ptr": [
+   "p48380"
+  ],
+  "jp": "太り仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000164",
+  "ptr": [
+   "p48378"
+  ],
+  "jp": "痩せ仁王{end}",
+  "max": 8,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000170",
+  "ptr": [
+   "h1FE8+1FEC"
+  ],
+  "jp": "\\HANA.XA;1{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "END_00017C",
+  "ptr": [
+   "h2040+2048"
+  ],
+  "jp": "{lf}eframe %d{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "END_000188",
+  "ptr": [
+   "h21DC+21E8"
+  ],
+  "jp": "{c13:04}年{c13:02}月{c13:02}日{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000198",
+  "ptr": [
+   "h2240+2248"
+  ],
+  "jp": "　　約束は守られ{narrow}、{br}神{wide}と人の 血を引く子が{br} 再び地上に 生まれた{narrow}。{end}",
+  "max": 49,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0001CC",
+  "ptr": [
+   "h2288+2290"
+  ],
+  "jp": "　　しかし {c14} {c14}は{br}　いまだ 自分の真の力を知らず{br}その使命にも 目覚めてはいない{sj}…{end}",
+  "max": 53,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000204",
+  "ptr": [
+   "h23A4+23B0"
+  ],
+  "jp": "{narrow}［源太］　{c14}{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000210",
+  "ptr": [
+   "h23B4+23BC"
+  ],
+  "jp": "{br}？？？～{narrow}１０１７年１２月{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00023C",
+  "ptr": [
+   "h2444+2450"
+  ],
+  "jp": "{narrow}［{wide}お輪{narrow}］　{c14}{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000248",
+  "ptr": [
+   "h2454+245C"
+  ],
+  "jp": "{br}？？？～？？？{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000254",
+  "ptr": [
+   "h24E8+24EC"
+  ],
+  "jp": "{narrow}［{c14}］　{c14}　{c14}{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000260",
+  "ptr": [
+   "h2528+2530"
+  ],
+  "jp": "養子{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000268",
+  "ptr": [
+   "h2568+256C",
+   "h2580+2584"
+  ],
+  "jp": "{br}{narrow}{c13:00}年{wide}？月～{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000274",
+  "ptr": [
+   "h25B4+25B8"
+  ],
+  "jp": "{br}{narrow}{c13:00}年{narrow}{c13:00}月{wide}～{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000284",
+  "ptr": [
+   "h260C+2614"
+  ],
+  "jp": "？？？{end}",
+  "max": 3,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000288",
+  "ptr": [
+   "h264C+2650"
+  ],
+  "jp": "{narrow}{c13:00}年{narrow}{c13:00}月{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000294",
+  "ptr": [
+   "h293C+2944"
+  ],
+  "jp": "{br}初代当主に就任{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0002A4",
+  "ptr": [
+   "h294C+2954"
+  ],
+  "jp": "{br}第{narrow}{c13:00}代　新当主{wide}に就任{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0002BC",
+  "ptr": [
+   "h297C+2988"
+  ],
+  "jp": "{br}奥義{narrow}”{wide}{c14}{narrow}”{wide}を創作{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0002D0",
+  "ptr": [],
+  "jp": "{br}氏神として 天界へ昇る{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0002E4",
+  "ptr": [
+   "h29A4+29B8"
+  ],
+  "jp": "{br}{c14}を打倒{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0002EC",
+  "ptr": [
+   "p48490"
+  ],
+  "jp": "第{sj}３位{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0002F4",
+  "ptr": [
+   "p4848C"
+  ],
+  "jp": "準優勝{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0002FC",
+  "ptr": [
+   "p48488"
+  ],
+  "jp": "優勝{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000304",
+  "ptr": [
+   "h2A04+2A0C"
+  ],
+  "jp": "{br}{narrow}{c13:00}回{c14}{wide}の選考試合で{c14}{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000318",
+  "ptr": [
+   "h2A10+2A18"
+  ],
+  "jp": "春{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00031C",
+  "ptr": [
+   "h2A1C+2A20"
+  ],
+  "jp": "夏{end}",
+  "max": 2,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000320",
+  "ptr": [],
+  "jp": "{br}逐電す{sj}…{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0004C8",
+  "ptr": [
+   "h3194+319C"
+  ],
+  "jp": "{clear}{pause:E0}{kata}クリア{hira}のお祝いに 開発{kata}スタッフ{hira}から{br}ささやかな {kata}プレゼント{hira}があります{br}{kata}メモ{hira}のご用意を！{wait}{end}",
+  "max": 60,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000508",
+  "ptr": [
+   "h31A0+31A8"
+  ],
+  "jp": "{clear}{pause:E0}{kata}タイトル画面{hira}で「Ｒ１ →Ｌ１ →Ｒ２{br} →Ｌ２ →{kata}スタート」{br}{hira}この順番で {kata}ボタン{hira}を押してください{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00054C",
+  "ptr": [
+   "h31AC+31B4"
+  ],
+  "jp": "{clear}{pause:E0}{glyph:22}やった{kata}ネ{glyph:22}{hira}という{kata}コマンド{hira}が{br}増えていたら 入力成功！{br}中身は {kata}ムービー{hira}の再生機能です！{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000590",
+  "ptr": [
+   "h31B8+31C0"
+  ],
+  "jp": "{clear}{pause:E0}（{kata}クリア前{hira}の お友だちには{br}友情を壊さないためにも 当分は{br}内緒にしておいて ください{kata}ネ）{wait}{end}",
+  "max": 61,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0005D0",
+  "ptr": [
+   "h31C4+31CC"
+  ],
+  "jp": "{clear}{pause:E0}ってことで 次は{sj}…{wait}{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0005E0",
+  "ptr": [
+   "h31D0+31D8"
+  ],
+  "jp": "{clear}{pause:E0}姿絵{narrow}２４種　{wide}ぜ～んぶ集めて{br}記念建立物も み～んな建てて{br}もちろん {narrow}３２種{wide}の奥義も究めて！{wait}{end}",
+  "max": 67,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000624",
+  "ptr": [
+   "h31DC+31E4"
+  ],
+  "jp": "{clear}{pause:E0}神様全員 天界に戻してさしあげて{kata}ェ{narrow}、{br}{hira}{wide}ついでに天界最上位の 凄い氏神様も{br}{kata}バーン{hira}と{kata}ォ！ 作{hira}ってみましょうか？{wait}{end}",
+  "max": 83,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000678",
+  "ptr": [
+   "h384C+3854"
+  ],
+  "jp": "オレシカ・体験版{end}",
+  "max": 16,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00068C",
+  "ptr": [
+   "h3858+3860"
+  ],
+  "jp": "俺屍{sj}・体験版{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00069C",
+  "ptr": [],
+  "jp": "俺の屍を越えてゆけ{end}",
+  "max": 18,
+  "kind": "sjis",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0006B0",
+  "ptr": [
+   "h3510+3514"
+  ],
+  "jp": "{lf}mfile_readhead()%d{end}",
+  "max": 19,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "END_0006C4",
+  "ptr": [
+   "h3880+3884"
+  ],
+  "jp": "%s{sj}：%s{sj}　第%D章{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0006D4",
+  "ptr": [
+   "h3E04+3E08"
+  ],
+  "jp": "{lf}McExist(%x):%d rw_after %d{end}",
+  "max": 27,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "END_0006F4",
+  "ptr": [
+   "h40A8+40B0"
+  ],
+  "jp": "exit staff{lf}{end}",
+  "max": 11,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "END_000700",
+  "ptr": [
+   "h40EC+40F0"
+  ],
+  "jp": "\\HANA.XA;1{end}",
+  "max": 10,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "END_00070C",
+  "ptr": [
+   "h4184+418C"
+  ],
+  "jp": "end staff task{lf}{end}",
+  "max": 15,
+  "kind": "ascii",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "END_000768",
+  "ptr": [
+   "p49524"
+  ],
+  "jp": "{pause:E0}{c1C:05}{pause:1D}がんばって{kata}ネ、{c1C:0F}{name:80}{name:81}様ッ！{c1C:1D}{br} {br}{x:06}{c1C:24}{pause:15}{hira}あなたの歴史は{c1C:2D} いつだって{c1C:3D}{br}{x:04}{pause:30}あなたから {c1C:43}始まるんだから！{c1C:4E}{br} {br}{x:0C}{c1C:53}{pause:0C}明日を{c1C:5A}{pause:15}{kata}バーン{pause:15}{hira}と{kata}ォ！{c1C:69}{br}{x:14}{pause:30}信{hira}じましょ！{end}",
+  "max": 123,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0007E4",
+  "ptr": [
+   "p49C08"
+  ],
+  "jp": "{x:10}{narrow}（株）そにー・こんぴゅーたえんたていんめんと{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000800",
+  "ptr": [
+   "p49C04"
+  ],
+  "jp": "{narrow}{x:02}制作著作{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00080C",
+  "ptr": [
+   "p49BFC"
+  ],
+  "jp": "{x:10}{narrow}（株）こんとれいる{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00081C",
+  "ptr": [
+   "p49BF8"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ぷろでゅーす{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000828",
+  "ptr": [
+   "p49BF0"
+  ],
+  "jp": "{x:10}{narrow}（株）あるふぁ・しすてむ{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00083C",
+  "ptr": [
+   "p49BEC"
+  ],
+  "jp": "{narrow}{x:02}開発{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000844",
+  "ptr": [
+   "p49BE4"
+  ],
+  "jp": "{x:10}{narrow}（有）まーず{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000850",
+  "ptr": [
+   "p49BE0"
+  ],
+  "jp": "{narrow}{x:02}企画{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000858",
+  "ptr": [
+   "p49BD4"
+  ],
+  "jp": "{x:17}佐藤 明{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000864",
+  "ptr": [
+   "p49BD0"
+  ],
+  "jp": "{narrow}{x:02}{narrow}えぐぜくてぃぶぷろでゅーさー　{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000878",
+  "ptr": [
+   "p49BC8"
+  ],
+  "jp": "{x:17}金子 孝弘{narrow}（こんとれいる）{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000890",
+  "ptr": [
+   "p49BC4"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ぷろでゅーさー{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00089C",
+  "ptr": [
+   "p49BBC"
+  ],
+  "jp": "{x:17}築比地 聡{narrow}（こんとれいる）{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0008B4",
+  "ptr": [
+   "p49BB8"
+  ],
+  "jp": "{narrow}{x:02}{narrow}あしすたんとぷろでゅーさー{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0008C8",
+  "ptr": [
+   "p49BB0"
+  ],
+  "jp": "{x:17}長崎 行男{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0008D4",
+  "ptr": [
+   "p49BAC"
+  ],
+  "jp": "{x:17}宮田 敏幸{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0008E0",
+  "ptr": [
+   "p49BA8"
+  ],
+  "jp": "{narrow}{x:02}{narrow}すーぱーばいざー{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0008F0",
+  "ptr": [
+   "p49B9C"
+  ],
+  "jp": "{narrow}{x:02}解説書制作{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000900",
+  "ptr": [
+   "p49B8C"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ぱっけーじでざいん{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000910",
+  "ptr": [
+   "p49B84"
+  ],
+  "jp": "{x:17}増山 直史{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00091C",
+  "ptr": [
+   "p49B80"
+  ],
+  "jp": "{narrow}{x:02}{narrow}せーるすぷろもーしょん{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00092C",
+  "ptr": [
+   "p49B70",
+   "p49B74",
+   "p49B78",
+   "p49B90",
+   "p49B94",
+   "p49BA0"
+  ],
+  "jp": "{x:17}○○{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000934",
+  "ptr": [
+   "p49B6C"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ぷろもーしょん{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000940",
+  "ptr": [
+   "p49B64"
+  ],
+  "jp": "{x:17}吉村 圭司{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00094C",
+  "ptr": [
+   "p49B60"
+  ],
+  "jp": "{x:17}古田 由香里{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00095C",
+  "ptr": [
+   "p49B5C"
+  ],
+  "jp": "{x:17}藤 寿美{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000968",
+  "ptr": [
+   "p49B58"
+  ],
+  "jp": "{x:17}広渡 大輔{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000974",
+  "ptr": [
+   "p49B54"
+  ],
+  "jp": "{x:17}晴山 賢太郎{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000984",
+  "ptr": [
+   "p49B50"
+  ],
+  "jp": "{x:17}永井 裕之{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000990",
+  "ptr": [
+   "p49B4C"
+  ],
+  "jp": "{x:17}下茂 敬{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00099C",
+  "ptr": [
+   "p49B48"
+  ],
+  "jp": "{x:17}佐藤 有紀{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0009A8",
+  "ptr": [
+   "p49B44"
+  ],
+  "jp": "{x:17}佐々木 基{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0009B4",
+  "ptr": [
+   "p49B40"
+  ],
+  "jp": "{x:17}坂本 遼早{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0009C0",
+  "ptr": [
+   "p49B3C"
+  ],
+  "jp": "{x:17}酒井 敦史{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0009CC",
+  "ptr": [
+   "p49B38"
+  ],
+  "jp": "{x:17}今野 博和{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0009D8",
+  "ptr": [
+   "p49B34"
+  ],
+  "jp": "{x:17}河野 真紀{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0009E4",
+  "ptr": [
+   "p49B30"
+  ],
+  "jp": "{x:17}小川 永倫子{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0009F4",
+  "ptr": [
+   "p49B2C"
+  ],
+  "jp": "{x:17}大窪 恵美{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A00",
+  "ptr": [
+   "p49B28"
+  ],
+  "jp": "{x:17}遠藤 美香{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A0C",
+  "ptr": [
+   "p49B24"
+  ],
+  "jp": "{x:17}荒井 美樹{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A18",
+  "ptr": [
+   "p49B20"
+  ],
+  "jp": "{x:17}阿部 祥子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A24",
+  "ptr": [
+   "p49B1C"
+  ],
+  "jp": "{x:17}渡辺 勇児{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A30",
+  "ptr": [
+   "p49B18"
+  ],
+  "jp": "{x:17}中村 昭子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A3C",
+  "ptr": [
+   "p49B14"
+  ],
+  "jp": "{x:17}小松 亜衣子{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A4C",
+  "ptr": [
+   "p49B10"
+  ],
+  "jp": "{x:17}沖中 大祐{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A58",
+  "ptr": [
+   "p49B0C"
+  ],
+  "jp": "{x:17}内田 智{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A64",
+  "ptr": [
+   "p49B08"
+  ],
+  "jp": "{x:17}赤塚 順一  {end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A74",
+  "ptr": [
+   "p49B04"
+  ],
+  "jp": "{narrow}{x:02}{narrow}でばっぐ{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A80",
+  "ptr": [
+   "p49AFC"
+  ],
+  "jp": "{narrow}{x:02}{narrow}＜ＳＣＥＩ　ＳＴＡＦＦ＞{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000A94",
+  "ptr": [
+   "p49AF0"
+  ],
+  "jp": "{x:17}藤澤 孝史{narrow}（ＳＣＥＩ）{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000AA8",
+  "ptr": [
+   "p49AEC"
+  ],
+  "jp": "{narrow}{x:02}{narrow}さうんどぷろでゅーさー{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000AB8",
+  "ptr": [
+   "p49AE4"
+  ],
+  "jp": "{x:17}関 正道{narrow}（ＳＣＥＩ）{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000ACC",
+  "ptr": [
+   "p49AE0"
+  ],
+  "jp": "{narrow}{x:02}{narrow}さうんどでぃれくたー{wide}＆{narrow}さうんどえふぇくと{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000AE8",
+  "ptr": [
+   "p49AD8"
+  ],
+  "jp": "{x:17}植田 洋一{narrow}（ＳＣＥＩ）{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000AFC",
+  "ptr": [
+   "p49AD4"
+  ],
+  "jp": "{narrow}{x:02}{narrow}さうんどつーるぷろぐらまー{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000B10",
+  "ptr": [
+   "p49ACC"
+  ],
+  "jp": "{x:17}星 智之{narrow}（ＳＣＥＩ）{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000B24",
+  "ptr": [
+   "p49AC8"
+  ],
+  "jp": "{narrow}{x:02}{narrow}さうんどどらいばーぷろぐらまー{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000B38",
+  "ptr": [
+   "p49AC0"
+  ],
+  "jp": "{x:17}河辺 健宏{narrow}（りばーさいど・みゅーじっく）{end}",
+  "max": 27,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000B54",
+  "ptr": [
+   "p49ABC"
+  ],
+  "jp": "{narrow}{x:02}{narrow}みゅーじっくぷろぐらむ{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000B64",
+  "ptr": [
+   "p49AB0"
+  ],
+  "jp": "{x:17}清水 彰彦{narrow}（{wide}？{narrow}）{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000B78",
+  "ptr": [
+   "p49AAC"
+  ],
+  "jp": "{narrow}{x:02}{narrow}みゅーしっくこーでぃねーと{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000B8C",
+  "ptr": [
+   "p49AA0"
+  ],
+  "jp": "{x:17}{x:08}{narrow}せれぶれーてっど・ぱーてぃー・おーけすとら{wide}のみなさん{end}",
+  "max": 32,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000BB0",
+  "ptr": [
+   "p49A9C"
+  ],
+  "jp": "{narrow}{x:02}その他大勢{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000BBC",
+  "ptr": [
+   "p49A94"
+  ],
+  "jp": "{x:17}石井 真{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000BC8",
+  "ptr": [
+   "p49A90"
+  ],
+  "jp": "{narrow}{x:02}喇叭{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000BD0",
+  "ptr": [
+   "p49A80"
+  ],
+  "jp": "{x:17}矢尾 一樹{narrow}（特別出演）{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000BE8",
+  "ptr": [
+   "p49A7C"
+  ],
+  "jp": "{narrow}{x:02}{narrow}りーど{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000BF0",
+  "ptr": [
+   "p49A74"
+  ],
+  "jp": "{x:17}桝田 省冶{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000BFC",
+  "ptr": [
+   "p49A70"
+  ],
+  "jp": "{narrow}{x:02}作詞{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C04",
+  "ptr": [
+   "p49A6C"
+  ],
+  "jp": "{narrow}{x:02}{narrow}「すたっふ・ろーる」{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C14",
+  "ptr": [
+   "p49A60"
+  ],
+  "jp": "{x:17}海沼 正利{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C20",
+  "ptr": [
+   "p49A5C"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ぱーかっしょん{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C2C",
+  "ptr": [
+   "p49A54"
+  ],
+  "jp": "{x:17}高尾 幸宏{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C38",
+  "ptr": [
+   "p49A50"
+  ],
+  "jp": "{narrow}{x:02}{narrow}あこーすてぃっく・べーす{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C4C",
+  "ptr": [
+   "p49A48"
+  ],
+  "jp": "{x:17}宮野 弘紀{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C58",
+  "ptr": [
+   "p49A44"
+  ],
+  "jp": "{narrow}{x:02}{narrow}あこーすてぃっく・ぎたー{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C6C",
+  "ptr": [
+   "p49A38"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ぴあの・う゛ぉーかる{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C7C",
+  "ptr": [
+   "p49A30"
+  ],
+  "jp": "{x:17}ごきげん{kata}バンド{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C88",
+  "ptr": [
+   "p49A2C"
+  ],
+  "jp": "{narrow}{x:02}編曲{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000C90",
+  "ptr": [
+   "p49A20"
+  ],
+  "jp": "{narrow}{x:02}作詞／作曲{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000CA0",
+  "ptr": [
+   "p49A1C"
+  ],
+  "jp": "{narrow}{x:02}「花」{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000CA8",
+  "ptr": [
+   "p49A10"
+  ],
+  "jp": "{x:17}木原 遼元{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000CB4",
+  "ptr": [
+   "p49A0C"
+  ],
+  "jp": "{narrow}{x:02}音楽{narrow}ぷろでゅーさー{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000CC4",
+  "ptr": [
+   "p49A04"
+  ],
+  "jp": "{x:17}岡部 潔{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000CD0",
+  "ptr": [
+   "p49A00"
+  ],
+  "jp": "{narrow}{x:02}{narrow}れこーでぃんぐ＆みっくす・えんじにあ{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000CE8",
+  "ptr": [
+   "p499F8"
+  ],
+  "jp": "{x:17}外山 和彦{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000CF4",
+  "ptr": [
+   "p499F4"
+  ],
+  "jp": "{narrow}{x:02}編曲{narrow}・さうんどぷろでゅーす{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D08",
+  "ptr": [
+   "p499EC",
+   "p49A24",
+   "p49A3C"
+  ],
+  "jp": "{x:17}樹原 涼子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D14",
+  "ptr": [
+   "p499E8"
+  ],
+  "jp": "{narrow}{x:02}作曲{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D1C",
+  "ptr": [
+   "p499DC"
+  ],
+  "jp": "{narrow}{x:02}{narrow}＜ＭＵＳＩＣ　ＳＴＡＦＦ＞{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D30",
+  "ptr": [
+   "p499CC"
+  ],
+  "jp": "{x:17}{narrow}すたじお・ざいん{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D3C",
+  "ptr": [
+   "p499C8"
+  ],
+  "jp": "{narrow}{x:02}{narrow}あにめーしょん制作{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D4C",
+  "ptr": [
+   "p499BC"
+  ],
+  "jp": "{x:17}尾崎 正喜{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D58",
+  "ptr": [
+   "p499B8"
+  ],
+  "jp": "{narrow}{x:02}総指揮{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D64",
+  "ptr": [
+   "p499AC"
+  ],
+  "jp": "{x:17}大谷 隆幸{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D70",
+  "ptr": [
+   "p499A8"
+  ],
+  "jp": "{narrow}{x:02}制作担当{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D7C",
+  "ptr": [
+   "p499A0"
+  ],
+  "jp": "{x:17}西宮 規子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000D88",
+  "ptr": [
+   "p4999C"
+  ],
+  "jp": "{narrow}{x:02}{narrow}あにめーしょん制作ぷろでゅーさー{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DA0",
+  "ptr": [
+   "p49990"
+  ],
+  "jp": "{x:17}現{end}",
+  "max": 4,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DA8",
+  "ptr": [
+   "p4998C"
+  ],
+  "jp": "{narrow}{x:02}音響制作{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DB4",
+  "ptr": [
+   "p49984"
+  ],
+  "jp": "{x:17}ＧＥＮ{end}",
+  "max": 5,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DBC",
+  "ptr": [
+   "p49980"
+  ],
+  "jp": "{narrow}{x:02}録音{narrow}すたじお{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DCC",
+  "ptr": [
+   "p49978"
+  ],
+  "jp": "{x:17}伊藤 克己{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DD8",
+  "ptr": [
+   "p49974"
+  ],
+  "jp": "{narrow}{x:02}効果{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DE0",
+  "ptr": [
+   "p4996C"
+  ],
+  "jp": "{x:17}丸山 光義{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DEC",
+  "ptr": [
+   "p49968"
+  ],
+  "jp": "{narrow}{x:02}録音{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000DF4",
+  "ptr": [
+   "p49960"
+  ],
+  "jp": "{x:17}松浦 典良{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E00",
+  "ptr": [
+   "p4995C"
+  ],
+  "jp": "{narrow}{x:02}音響監督{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E0C",
+  "ptr": [
+   "p49954"
+  ],
+  "jp": "{x:17}東映化工{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E18",
+  "ptr": [
+   "p49950"
+  ],
+  "jp": "{narrow}{x:02}現像{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E20",
+  "ptr": [
+   "p49948"
+  ],
+  "jp": "{x:17}{narrow}とーびっく{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E2C",
+  "ptr": [
+   "p49944"
+  ],
+  "jp": "{narrow}{x:02}{narrow}びでお編集{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E38",
+  "ptr": [
+   "p4993C"
+  ],
+  "jp": "{x:17}{narrow}ふぁるこん{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E44",
+  "ptr": [
+   "p49938"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ふぃるむ編集{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E54",
+  "ptr": [
+   "p49930"
+  ],
+  "jp": "{x:17}黒木 康之{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E60",
+  "ptr": [
+   "p4992C"
+  ],
+  "jp": "{x:17}鳥越 一志{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E6C",
+  "ptr": [
+   "p49928"
+  ],
+  "jp": "{x:17}{narrow}とらんす・あーつ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E78",
+  "ptr": [
+   "p49924"
+  ],
+  "jp": "{narrow}{x:02}撮影{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E80",
+  "ptr": [
+   "p4991C"
+  ],
+  "jp": "{x:17}阿部 幸次{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E8C",
+  "ptr": [
+   "p49918"
+  ],
+  "jp": "{narrow}{x:02}美術{narrow}・背景{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000E9C",
+  "ptr": [
+   "p49910"
+  ],
+  "jp": "{x:17}樋田 由紀子{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000EAC",
+  "ptr": [
+   "p4990C"
+  ],
+  "jp": "{x:17}山崎 一美{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000EB8",
+  "ptr": [
+   "p49908"
+  ],
+  "jp": "{x:17}渡辺 亜紀{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000EC4",
+  "ptr": [
+   "p49904"
+  ],
+  "jp": "{x:17}長谷川 一美{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000ED4",
+  "ptr": [
+   "p49900"
+  ],
+  "jp": "{narrow}{x:02}仕上{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000EDC",
+  "ptr": [
+   "p498F8"
+  ],
+  "jp": "{x:17}瀧尾 奈都子{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000EEC",
+  "ptr": [
+   "p498F4"
+  ],
+  "jp": "{narrow}{x:02}色指定{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000EF8",
+  "ptr": [
+   "p498EC"
+  ],
+  "jp": "{x:17}佐藤 和子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F04",
+  "ptr": [
+   "p498E8"
+  ],
+  "jp": "{narrow}{x:02}色彩設定{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F10",
+  "ptr": [
+   "p498E0"
+  ],
+  "jp": "{x:17}荻森 啓子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F1C",
+  "ptr": [
+   "p498DC"
+  ],
+  "jp": "{narrow}{x:02}動画{narrow}ちぇっく{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F2C",
+  "ptr": [
+   "p498D4"
+  ],
+  "jp": "{x:17}{narrow}ＨＥＥ　ＷＯＮ　ＣＯＲＰＯＲＡＴＩＯＮ{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F44",
+  "ptr": [
+   "p498D0"
+  ],
+  "jp": "{x:17}{narrow}まーさ{end}",
+  "max": 6,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F4C",
+  "ptr": [
+   "p498CC"
+  ],
+  "jp": "{x:17}{narrow}さんしゃいんこーぽれーしょん{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F60",
+  "ptr": [
+   "p498C8"
+  ],
+  "jp": "{x:17}{narrow}えむあい{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F68",
+  "ptr": [
+   "p498C4"
+  ],
+  "jp": "{x:17}{narrow}いーじーふいるむ{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F74",
+  "ptr": [
+   "p498C0"
+  ],
+  "jp": "{x:17}進藤{narrow}ぷろだくしょん{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F84",
+  "ptr": [
+   "p498BC"
+  ],
+  "jp": "{x:17}川筋 俊江{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000F90",
+  "ptr": [
+   "p498B8"
+  ],
+  "jp": "{x:17}若山 加代子{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FA0",
+  "ptr": [
+   "p498B4"
+  ],
+  "jp": "{x:17}仲田 淳子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FAC",
+  "ptr": [
+   "p498B0"
+  ],
+  "jp": "{x:17}冨田 さおり{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FB8",
+  "ptr": [
+   "p498AC"
+  ],
+  "jp": "{narrow}{x:02}動画{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FC0",
+  "ptr": [
+   "p498A4"
+  ],
+  "jp": "{x:17}清島 裕子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FCC",
+  "ptr": [
+   "p498A0"
+  ],
+  "jp": "{x:17}谷口 嘉浩{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FD8",
+  "ptr": [
+   "p4989C"
+  ],
+  "jp": "{x:17}高木 雅之{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FE4",
+  "ptr": [
+   "p49898"
+  ],
+  "jp": "{x:17}市川 慶一{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FF0",
+  "ptr": [
+   "p49894"
+  ],
+  "jp": "{x:17}朝倉 隆{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_000FFC",
+  "ptr": [
+   "p49890"
+  ],
+  "jp": "{x:17}小泉 謙三{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001008",
+  "ptr": [
+   "p4988C"
+  ],
+  "jp": "{x:17}川筋 豊{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001014",
+  "ptr": [
+   "p49888"
+  ],
+  "jp": "{x:17}金山 明博{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001020",
+  "ptr": [
+   "p49878"
+  ],
+  "jp": "{narrow}{x:02}作画監督{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00102C",
+  "ptr": [
+   "p49870",
+   "p4987C"
+  ],
+  "jp": "{x:17}島袋 美由紀{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00103C",
+  "ptr": [
+   "p4986C"
+  ],
+  "jp": "{narrow}{x:02}{narrow}きゃらくたーでざいん　{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00104C",
+  "ptr": [
+   "p49864"
+  ],
+  "jp": "{x:17}山崎 茂{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001058",
+  "ptr": [
+   "p49860"
+  ],
+  "jp": "{narrow}{x:02}演出{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001060",
+  "ptr": [
+   "p49858"
+  ],
+  "jp": "{x:17}日下部 光雄{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001070",
+  "ptr": [
+   "p49854"
+  ],
+  "jp": "{narrow}{x:02}{narrow}あにめーしょん監督{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001080",
+  "ptr": [
+   "p4984C"
+  ],
+  "jp": "{narrow}{x:02}{narrow}＜ＡＮＩＭＡＴＩＯＮ　ＳＴＡＦＦ＞{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001098",
+  "ptr": [
+   "p49840"
+  ],
+  "jp": "{x:17}熊野 竜二{narrow}（Ｐ・Ｐ・Ｍ）{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0010AC",
+  "ptr": [
+   "p49838"
+  ],
+  "jp": "{x:17}田中 誠輝{narrow}（すたじお影道）{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0010C4",
+  "ptr": [
+   "p49834",
+   "p49884"
+  ],
+  "jp": "{narrow}{x:02}原画{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0010CC",
+  "ptr": [
+   "p49830"
+  ],
+  "jp": "{narrow}{x:02}{narrow}（さぶきゃら（芸者）でざいん）{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0010E4",
+  "ptr": [
+   "p49824"
+  ],
+  "jp": "{x:17}玉 郁夫（すたじお{narrow}がっしゅ）{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0010FC",
+  "ptr": [
+   "p49820"
+  ],
+  "jp": "{x:17}川田 勇誠（すたじお{narrow}がっしゅ）{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001114",
+  "ptr": [
+   "p4981C"
+  ],
+  "jp": "{x:17}新井 達郎（すたじお{narrow}がっしゅ）{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00112C",
+  "ptr": [
+   "p49818"
+  ],
+  "jp": "{x:17}斎藤 裕之（すたじお{narrow}がっしゅ）{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001144",
+  "ptr": [
+   "p49814"
+  ],
+  "jp": "{narrow}{x:02}作画{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00114C",
+  "ptr": [
+   "p4980C"
+  ],
+  "jp": "{x:17}西川 智宏{narrow}（びじゅあるわーくしょっぷ）{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001168",
+  "ptr": [
+   "p49808"
+  ],
+  "jp": "{x:17}安部 貴俊{narrow}（びじゅあるわーくしょっぷ）{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001184",
+  "ptr": [
+   "p49804"
+  ],
+  "jp": "{x:17}桑 良人{narrow}（びじゅあるわーくしょっぷ）{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0011A0",
+  "ptr": [
+   "p49800"
+  ],
+  "jp": "{narrow}{x:02}{narrow}でぃじたる処理{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0011B0",
+  "ptr": [
+   "p497F8"
+  ],
+  "jp": "{x:17}江崎 由美子{narrow}（びじゅあるわーくしょっぷ）{end}",
+  "max": 28,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0011D0",
+  "ptr": [
+   "p497F4"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ぺいんと・色指定{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0011E0",
+  "ptr": [
+   "p497F0"
+  ],
+  "jp": "{narrow}{x:02}{narrow}（ふぇいす・ぐらふぃっく）{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0011F4",
+  "ptr": [
+   "p497E8"
+  ],
+  "jp": "{x:17}柴田 一樹{narrow}（まーず・ふぇろー）{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00120C",
+  "ptr": [
+   "p497E4"
+  ],
+  "jp": "{narrow}{x:02}{narrow}こーでぃねーたー{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00121C",
+  "ptr": [
+   "p497D8"
+  ],
+  "jp": "{narrow}{x:02}制作管理{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001228",
+  "ptr": [
+   "p497CC"
+  ],
+  "jp": "{narrow}{x:02}制作統括{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001234",
+  "ptr": [
+   "p497C8"
+  ],
+  "jp": "{narrow}{x:02}{narrow}（まねーじめんと・ゆにっと）{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001248",
+  "ptr": [
+   "p497BC"
+  ],
+  "jp": "{x:17}堀田 峰隆{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001254",
+  "ptr": [
+   "p497B8"
+  ],
+  "jp": "{x:17}永嶋 仁{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001260",
+  "ptr": [
+   "p497B4"
+  ],
+  "jp": "{x:17}田中 浩人{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00126C",
+  "ptr": [
+   "p497B0"
+  ],
+  "jp": "{x:17}田羅間亜子{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00127C",
+  "ptr": [
+   "p497AC"
+  ],
+  "jp": "{x:17}渡辺 洋己 {end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00128C",
+  "ptr": [
+   "p497A8"
+  ],
+  "jp": "{x:17}佐藤 公明{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001298",
+  "ptr": [
+   "p497A4"
+  ],
+  "jp": "{x:17}金田 美由起{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0012A8",
+  "ptr": [
+   "p497A0"
+  ],
+  "jp": "{x:17}鈴木 真奈{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0012B4",
+  "ptr": [
+   "p4979C"
+  ],
+  "jp": "{x:17}Ｔａｉｃｈｏ{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0012C4",
+  "ptr": [
+   "p49798"
+  ],
+  "jp": "{x:17}藤澤 嘉康{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0012D0",
+  "ptr": [
+   "p49794"
+  ],
+  "jp": "{x:17}近藤 博次{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0012DC",
+  "ptr": [
+   "p49790"
+  ],
+  "jp": "{x:17}江口 隆文{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0012E8",
+  "ptr": [
+   "p4978C"
+  ],
+  "jp": "{x:17}犬神{narrow}（野望荘）{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0012F8",
+  "ptr": [
+   "p49788"
+  ],
+  "jp": "{x:17}石見 哲紀{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001304",
+  "ptr": [
+   "p49780"
+  ],
+  "jp": "{x:17}松尾  宏之{narrow}（ふぇろー）{end}",
+  "max": 19,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001318",
+  "ptr": [
+   "p4977C"
+  ],
+  "jp": "{x:17}井上 尚樹{narrow}（こんとれいる）{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001330",
+  "ptr": [
+   "p49778"
+  ],
+  "jp": "{x:17}塚谷 和規{narrow}（こんとれいる）{end}",
+  "max": 20,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001348",
+  "ptr": [
+   "p49774"
+  ],
+  "jp": "{narrow}{x:02}{narrow}すぺしゃるさんくす{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001358",
+  "ptr": [
+   "p4976C"
+  ],
+  "jp": "{x:17}橋爪俊雄{narrow}（まーず）{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00136C",
+  "ptr": [
+   "p49768"
+  ],
+  "jp": "{narrow}{x:02}{narrow}しすてむでざいんあしすたんと{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001380",
+  "ptr": [
+   "p49760"
+  ],
+  "jp": "{x:17}長野 剛{narrow}（まーず）{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001390",
+  "ptr": [
+   "p4975C"
+  ],
+  "jp": "{narrow}{x:02}神様{narrow}でーた{wide}＆{narrow}もんすたーでーた作成{end}",
+  "max": 26,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0013AC",
+  "ptr": [
+   "p49754"
+  ],
+  "jp": "{x:17}岩田 裕司{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0013B8",
+  "ptr": [
+   "p4974C"
+  ],
+  "jp": "{x:17}長 亨{end}",
+  "max": 7,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0013C0",
+  "ptr": [
+   "p49748",
+   "p497D0"
+  ],
+  "jp": "{x:17}吉良 勝弥{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0013CC",
+  "ptr": [
+   "p49744"
+  ],
+  "jp": "{narrow}{x:02}その他{kata}イロイロ 仕様＆雑用{end}",
+  "max": 22,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0013E4",
+  "ptr": [
+   "p4973C",
+   "p49750"
+  ],
+  "jp": "{x:17}須田 直樹{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0013F0",
+  "ptr": [
+   "p49738",
+   "p497DC"
+  ],
+  "jp": "{x:17}国分 政昭{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0013FC",
+  "ptr": [
+   "p49734"
+  ],
+  "jp": "{narrow}{x:02}{narrow}だんじょんでざいん{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00140C",
+  "ptr": [
+   "p49730"
+  ],
+  "jp": "{narrow}{x:02}{narrow}（ぷらんにんぐ・ぱーと）{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001420",
+  "ptr": [
+   "p49720"
+  ],
+  "jp": "{narrow}{x:02}神様{kata}クリンナップ{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001430",
+  "ptr": [
+   "p49710"
+  ],
+  "jp": "{narrow}{x:02}{kata}ボス{narrow}デザイン{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00143C",
+  "ptr": [
+   "p49708",
+   "p49718",
+   "p49724"
+  ],
+  "jp": "{x:17}木村 淳子{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001448",
+  "ptr": [
+   "p49704"
+  ],
+  "jp": "{narrow}{x:02}{narrow}もんすたーでざいん{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001458",
+  "ptr": [
+   "p49700"
+  ],
+  "jp": "{narrow}{x:02}{narrow}（でざいん・ぱーと）{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001468",
+  "ptr": [
+   "p496F0"
+  ],
+  "jp": "{narrow}{x:02}祭り{narrow}きゃら{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001474",
+  "ptr": [
+   "p496E4"
+  ],
+  "jp": "{narrow}{x:02}{narrow}まっぷ一枚絵加工{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001488",
+  "ptr": [
+   "p496D4"
+  ],
+  "jp": "{narrow}{x:02}街{narrow}まっぷ{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001494",
+  "ptr": [
+   "p496CC"
+  ],
+  "jp": "{x:17}藤川 万美{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0014A0",
+  "ptr": [
+   "p496C0"
+  ],
+  "jp": "{narrow}{x:02}術{narrow}・奥義えふぇくと{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0014B4",
+  "ptr": [
+   "p496B0"
+  ],
+  "jp": "{narrow}{x:02}{narrow}ふぃーるどまっぷ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0014C4",
+  "ptr": [
+   "p496A0"
+  ],
+  "jp": "{narrow}{x:02}戦闘背景{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0014D0",
+  "ptr": [
+   "p49694",
+   "p496A8"
+  ],
+  "jp": "{x:17}大原 知也{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0014DC",
+  "ptr": [
+   "p49690"
+  ],
+  "jp": "{x:17}川元 利華{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0014E8",
+  "ptr": [
+   "p4968C",
+   "p49714"
+  ],
+  "jp": "{x:17}古賀 健一{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0014F4",
+  "ptr": [
+   "p49684"
+  ],
+  "jp": "{narrow}{x:02}戦闘{narrow}もんすたーきゃら{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001508",
+  "ptr": [
+   "p4967C",
+   "p49688"
+  ],
+  "jp": "{x:17}永田 竜也{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001514",
+  "ptr": [
+   "p49674",
+   "p496C8"
+  ],
+  "jp": "{x:17}山田 直也{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001520",
+  "ptr": [
+   "p49670"
+  ],
+  "jp": "{narrow}{x:02}戦闘{narrow}ぷれいやーきゃら{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001534",
+  "ptr": [
+   "p49664"
+  ],
+  "jp": "{x:17}赤星 衣美{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001540",
+  "ptr": [
+   "p49660",
+   "p496B8",
+   "p496D8",
+   "p496F4"
+  ],
+  "jp": "{x:17}宮内 敏成{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00154C",
+  "ptr": [
+   "p4965C",
+   "p49728"
+  ],
+  "jp": "{x:17}久富 公志{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001558",
+  "ptr": [
+   "p49658",
+   "p496A4"
+  ],
+  "jp": "{x:17}月野 真琴{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001564",
+  "ptr": [
+   "p49654",
+   "p496B4",
+   "p496DC",
+   "p496E8"
+  ],
+  "jp": "{x:17}上野 恵{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001570",
+  "ptr": [
+   "p49650"
+  ],
+  "jp": "{narrow}{x:02}{narrow}しすてむでーた{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00157C",
+  "ptr": [
+   "p49648"
+  ],
+  "jp": "{x:17}尾上 恭輔{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001588",
+  "ptr": [
+   "p49644",
+   "p49668"
+  ],
+  "jp": "{x:17}前田 武士{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001594",
+  "ptr": [
+   "p49640",
+   "p49678",
+   "p49698"
+  ],
+  "jp": "{x:17}有吉 陽平{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0015A0",
+  "ptr": [
+   "p4963C"
+  ],
+  "jp": "{x:17}園田 未来{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0015AC",
+  "ptr": [
+   "p49638"
+  ],
+  "jp": "{narrow}{x:02}{narrow}まっぷきゃら{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0015B8",
+  "ptr": [
+   "p49630"
+  ],
+  "jp": "{x:17}桜井 たけし{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0015C4",
+  "ptr": [
+   "p4962C"
+  ],
+  "jp": "{x:17}嶋 丈晴{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0015D0",
+  "ptr": [
+   "p49628",
+   "p496C4"
+  ],
+  "jp": "{x:17}可徳 和隆{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0015DC",
+  "ptr": [
+   "p49624"
+  ],
+  "jp": "{narrow}{x:02}{narrow}だんじょんまっぷ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0015EC",
+  "ptr": [
+   "p49620"
+  ],
+  "jp": "{narrow}{x:02}{narrow}（ぐらふぃっく・ぱーと）{end}",
+  "max": 16,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001600",
+  "ptr": [
+   "p49610"
+  ],
+  "jp": "{narrow}{x:02}{narrow}すたっふろーる・えんでぃんぐ{end}",
+  "max": 18,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001614",
+  "ptr": [
+   "p49604"
+  ],
+  "jp": "{narrow}{x:02}御前試合{narrow}・反魂{wide}の儀{narrow}・氏神{wide}の儀{end}",
+  "max": 31,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001634",
+  "ptr": [
+   "p495FC"
+  ],
+  "jp": "{x:17}中西 敬慈{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001640",
+  "ptr": [
+   "p495F8"
+  ],
+  "jp": "{narrow}{x:02}交神の儀{narrow}・養子・歴史{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001658",
+  "ptr": [
+   "p495F0"
+  ],
+  "jp": "{x:17}長谷川 浩{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001664",
+  "ptr": [
+   "p495EC"
+  ],
+  "jp": "{narrow}{x:02}{narrow}めいんぷろぐらむ{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001674",
+  "ptr": [
+   "p495E4"
+  ],
+  "jp": "{x:17}安田 拓也{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001680",
+  "ptr": [
+   "p495E0"
+  ],
+  "jp": "{narrow}{x:02}{kata}ナレーション同期{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001690",
+  "ptr": [
+   "p495D8",
+   "p49608",
+   "p49614"
+  ],
+  "jp": "{x:17}渡辺 英樹{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00169C",
+  "ptr": [
+   "p495D4"
+  ],
+  "jp": "{x:17}山内 正志{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0016A8",
+  "ptr": [
+   "p495D0"
+  ],
+  "jp": "{narrow}{x:02}{narrow}だんじょん・ぷろぐらむ{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0016B8",
+  "ptr": [
+   "p495C8"
+  ],
+  "jp": "{x:17}赤澤 正雪{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0016C4",
+  "ptr": [
+   "p495C4"
+  ],
+  "jp": "{narrow}{x:02}{narrow}きゃらいべんと{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0016D0",
+  "ptr": [
+   "p495C0"
+  ],
+  "jp": "{narrow}{x:02}{narrow}（ぷろぐらむ・ぱーと）{end}",
+  "max": 15,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0016E0",
+  "ptr": [
+   "p495B8"
+  ],
+  "jp": "{x:17}佐嶋 真実{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0016EC",
+  "ptr": [
+   "p495B4"
+  ],
+  "jp": "{narrow}{x:02}{narrow}きゃらくたーでざいん{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0016FC",
+  "ptr": [
+   "p495AC"
+  ],
+  "jp": "{x:17}佐々木 哲哉{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00170C",
+  "ptr": [
+   "p495A8"
+  ],
+  "jp": "{narrow}{x:02}制作総指揮{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00171C",
+  "ptr": [
+   "p495A0"
+  ],
+  "jp": "{x:17}桝田 省治{narrow}（まーず）{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001730",
+  "ptr": [
+   "p4959C"
+  ],
+  "jp": "{narrow}{x:02}総監督{narrow}・脚本・げーむでざいん{end}",
+  "max": 23,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001748",
+  "ptr": [
+   "p49594"
+  ],
+  "jp": "{narrow}{x:02}{narrow}＜ＳＴＡＦＦ＞{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001754",
+  "ptr": [
+   "p49588"
+  ],
+  "jp": "{x:17}佐久間 紅美{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001764",
+  "ptr": [
+   "p49584"
+  ],
+  "jp": "{x:17}ならはしみき{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001770",
+  "ptr": [
+   "p49580"
+  ],
+  "jp": "{x:17}森川 智之{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00177C",
+  "ptr": [
+   "p4957C"
+  ],
+  "jp": "{x:17}千葉 一伸{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001788",
+  "ptr": [
+   "p49578"
+  ],
+  "jp": "{narrow}{x:02}神様 ＆ 遺言{end}",
+  "max": 14,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001798",
+  "ptr": [
+   "p49570"
+  ],
+  "jp": "{x:17}根谷 美智子{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0017A8",
+  "ptr": [
+   "p4956C"
+  ],
+  "jp": "{narrow}{x:02}天{wide}からのお告げ ＆ 若い娘{end}",
+  "max": 21,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0017C0",
+  "ptr": [
+   "p49564"
+  ],
+  "jp": "{x:17}堀内 賢雄{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0017CC",
+  "ptr": [
+   "p49560"
+  ],
+  "jp": "{narrow}{x:02}鬼{kata}タイプ朱点童子{end}",
+  "max": 17,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0017E0",
+  "ptr": [
+   "p49558"
+  ],
+  "jp": "{x:17}小山 茉美{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0017EC",
+  "ptr": [
+   "p49554"
+  ],
+  "jp": "{narrow}{x:02}輪{narrow}（母親）{end}",
+  "max": 12,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_0017FC",
+  "ptr": [
+   "p4954C"
+  ],
+  "jp": "{x:17}屋良 有作{end}",
+  "max": 11,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001808",
+  "ptr": [
+   "p49548"
+  ],
+  "jp": "{narrow}{x:02}{kata}ナレーション ＆ 源太{narrow}（父親）{end}",
+  "max": 24,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001824",
+  "ptr": [
+   "p49540",
+   "p49A88"
+  ],
+  "jp": "{x:17}吉田 古奈美{end}",
+  "max": 13,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001834",
+  "ptr": [
+   "p4953C"
+  ],
+  "jp": "{narrow}{x:02}{kata}イツ花{end}",
+  "max": 8,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001840",
+  "ptr": [
+   "p49534",
+   "p49A84"
+  ],
+  "jp": "{x:17}高山 みなみ{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_00184C",
+  "ptr": [
+   "p49530"
+  ],
+  "jp": "{narrow}{x:02}黄川人{end}",
+  "max": 9,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001858",
+  "ptr": [
+   "p4952C",
+   "p49538",
+   "p49544",
+   "p49550",
+   "p4955C",
+   "p49568",
+   "p49574",
+   "p4958C",
+   "p49590",
+   "p49598",
+   "p495A4",
+   "p495B0",
+   "p495BC",
+   "p495CC",
+   "p495DC",
+   "p495E8",
+   "p495F4",
+   "p49600",
+   "p4960C",
+   "p49618",
+   "p4961C",
+   "p49634",
+   "p4964C",
+   "p4966C",
+   "p49680",
+   "p4969C",
+   "p496AC",
+   "p496BC",
+   "p496D0",
+   "p496E0",
+   "p496EC",
+   "p496F8",
+   "p496FC",
+   "p4970C",
+   "p4971C",
+   "p4972C",
+   "p49740",
+   "p49758",
+   "p49764",
+   "p49770",
+   "p49784",
+   "p497C0",
+   "p497C4",
+   "p497D4",
+   "p497E0",
+   "p497EC",
+   "p497FC",
+   "p49810",
+   "p49828",
+   "p4982C",
+   "p4983C",
+   "p49844",
+   "p49848",
+   "p49850",
+   "p4985C",
+   "p49868",
+   "p49874",
+   "p49880",
+   "p498A8",
+   "p498D8",
+   "p498E4",
+   "p498F0",
+   "p498FC",
+   "p49914",
+   "p49920",
+   "p49934",
+   "p49940",
+   "p4994C",
+   "p49958",
+   "p49964",
+   "p49970",
+   "p4997C",
+   "p49988",
+   "p49994",
+   "p49998",
+   "p499A4",
+   "p499B0",
+   "p499B4",
+   "p499C0",
+   "p499C4",
+   "p499D0",
+   "p499D4",
+   "p499D8",
+   "p499E0",
+   "p499E4",
+   "p499F0",
+   "p499FC",
+   "p49A08",
+   "p49A14",
+   "p49A18",
+   "p49A28",
+   "p49A34",
+   "p49A40",
+   "p49A4C",
+   "p49A58",
+   "p49A64",
+   "p49A68",
+   "p49A78",
+   "p49A8C",
+   "p49A98",
+   "p49AA4",
+   "p49AA8",
+   "p49AB4",
+   "p49AB8",
+   "p49AC4",
+   "p49AD0",
+   "p49ADC",
+   "p49AE8",
+   "p49AF4",
+   "p49AF8",
+   "p49B00",
+   "p49B68",
+   "p49B7C",
+   "p49B88",
+   "p49B98",
+   "p49BA4",
+   "p49BB4",
+   "p49BC0",
+   "p49BCC",
+   "p49BD8",
+   "p49BDC",
+   "p49BE8",
+   "p49BF4",
+   "p49C00",
+   "p49C0C",
+   "p49C10"
+  ],
+  "jp": "　{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "END_00185C",
+  "ptr": [
+   "p49528"
+  ],
+  "jp": "{narrow}{x:02}{narrow}＜ＣＡＳＴ＞{end}",
+  "max": 10,
+  "kind": "text",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "END_001868",
+  "ptr": [
+   "h4814+4820"
+  ],
+  "jp": "{c14}{end}",
+  "max": 1,
+  "kind": "controls",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]
