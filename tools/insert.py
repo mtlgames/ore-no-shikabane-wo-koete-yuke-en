@@ -401,6 +401,105 @@ def gear_places(data):
 
 # The four slot icons are one sprite frame: a part count, then 16-byte parts that open with x, y. These four modules (and
 # DUEL's data file) carry the screen; KOSIN and YOSHI hold the frame too but have no such screen.
+# The status screen's gear page splits into two, names then arts (bank.asm's gear_print): an equipment name is wider
+# than its column can be. Every copy of the screen: the page count 3 -> 4, pages 1 and 2 take the gear branch with the
+# page in s7, and the branch's print goes through gear_print.
+GEAR_PAGE_MODULES = ("CMDMOD", "CMDMOD2", "KOSIN", "MAIN", "YOSHI")
+
+
+def gear_page_places(data, symbols):
+    """[(offset, new bytes)] of one module's status screen."""
+    words = unpack_from(f"<{len(data) // 4}I", data)
+    start = data.rfind(b"\0", 0, data.index(GEAR_ROW[0] if GEAR_ROW[0] in data else GEAR_ROW[1])) + 1
+    address = textbank.BASE + start
+    ref, = [i for i, w in enumerate(words) if w == 0x24840000 | address & 0xFFFF  # addiu a0, a0, lo
+            and words[i - 1] == 0x3C040000 | (address + 0x8000) >> 16]
+    call = next(i for i in range(ref, ref + 16) if words[i] == jal(0x8001E418))
+    # addiu v0, v0, 1 / sw v0, page(s0) / slti v0, v0, 3
+    cycle, = [i for i in range(2, len(words)) if words[i] == 0x28420003 and words[i - 2] == 0x24420001
+              and words[i - 1] >> 16 == 0xAE02]
+    page = words[cycle - 1] & 0xFFFF
+    # lw v1, page / nop / beqz v1, stats / addiu v0, zero, 1 / beq v1, v0, gear / nop / j ability
+    branch, = [i for i in range(2, len(words) - 5) if words[i] >> 16 == 0x1060 and words[i + 1] == 0x24020001
+               and words[i + 2] >> 16 == 0x1062 and words[i + 4] >> 26 == 2 and words[i - 2] == 0x8C430000 | page]
+    zero, = [i for i in range(ref - 60, ref) if words[i] == 0x0000B821]  # move s7, zero
+    if any((w >> 21 & 31) == 23 or (w >> 16 & 31) == 23 for w in words[zero + 1:call] if w >> 26 not in (2, 3)
+           and w):
+        raise ValueError(f"s7 is used between {zero * 4:#x} and the gear print")
+    new = [(cycle, 0x28420004), (branch + 1, 0x28620003),  # slti v0, v1, 3
+           (branch + 2, 0x14400000 | words[branch + 2] & 0xFFFF),  # bnez v0, gear
+           (zero, 0x0060B821), (call, jal(symbols["gear_print"]))]  # move s7, v1
+    return [(i * 4, word.to_bytes(4, "little")) for i, word in new]
+
+
+def gear_pages(modules, symbols):
+    count = 0
+    for path, data in modules.items():
+        if path.suffix == ".BIN" and path.stem in GEAR_PAGE_MODULES:
+            for at, new in gear_page_places(data, symbols):
+                data[at:at + len(new)] = new
+            count += 1
+    if count != len(GEAR_PAGE_MODULES):
+        raise ValueError(f"gear pages: {count} status screens")
+    print(f"status gear pages split: {count}")
+
+
+# The reward reel's routine: two frame waits around the game's own 60-frame look at the settled slots (bank.asm's
+# reel_full and reel_close). DUEL holds the reel's strings but nothing refers to them.
+FRAME_WAIT = 0x8001F764
+ITEMS_BASE = 0x800E0000
+
+
+def reel_table(words):
+    """The address of the reel's item table: addiu s2, v0|v1, lo before `sll v1, s3, 4` in the routine making a slot."""
+    found = set()
+    for i, word in enumerate(words):
+        if word != 0x00131900:
+            continue
+        for k in range(i - 12, i):
+            if words[k] >> 16 in (0x2452, 0x2472):
+                register = words[k] >> 21 & 31
+                high = next((words[j] & 0xFFFF for j in range(k - 6, k)
+                             if words[j] >> 26 == 15 and words[j] >> 16 & 31 == register), None)
+                if high is not None:
+                    low = words[k] & 0xFFFF
+                    found.add((high << 16) + low - (0x10000 if low & 0x8000 else 0))
+    if len(found) != 1:
+        raise ValueError(f"reel item tables: {[hex(a) for a in found]}")
+    return found.pop()
+
+
+def reel_window_places(data, symbols):
+    """[(offset, new bytes)] in a module that runs the reel; [] elsewhere."""
+    words = unpack_from(f"<{len(data) // 4}I", data)
+    wait = jal(FRAME_WAIT)
+    sites = [i for i in range(len(words) - 9) if words[i] == words[i + 4] == words[i + 8] == wait
+             and words[i + 1] == 0x00008021 and words[i + 3] == 0x02A02021 and words[i + 5] == 0
+             and words[i + 7] == 0x2404003C and words[i + 9] == 0]
+    if not sites:
+        return []
+    i, = sites
+    offset = reel_table(words) - ITEMS_BASE
+    if offset % 8 or not 0 <= offset >> 3 <= 0xFFFF:
+        raise ValueError(f"reel item table at {offset + ITEMS_BASE:#x} does not fit the argument")
+    new = [(i + 4, jal(symbols["reel_full"])), (i + 5, 0x34040000 | offset >> 3),  # ori a0, zero, table
+           (i + 8, jal(symbols["reel_close"]))]
+    return [(k * 4, word.to_bytes(4, "little")) for k, word in new]
+
+
+def reel_window(modules, symbols):
+    done = []
+    for path, data in modules.items():
+        if path.suffix == ".BIN":
+            places = reel_window_places(data, symbols)
+            for at, new in places:
+                data[at:at + len(new)] = new
+            done += [path.stem] if places else []
+    if not {f"DMAP{i}" for i in range(1, 10)} | {"GOZEN"} <= set(done):
+        raise ValueError(f"reward reel: only {sorted(done)}")
+    print(f"reward reels with a full-name window: {len(done)}")
+
+
 GEAR_FILES = ("CMDMOD.BIN", "CMDMOD2.BIN", "MAIN.BIN", "DUEL.DAT")
 ICON_PARTS = ((96, 16), (0, 16), (96, 0), (0, 0))
 
@@ -434,37 +533,59 @@ def gear_screen(modules):
     print(f"Equip Gear screens stacked: {count}")
 
 
-def stage(exe, dat):
+def stage(exe, dat, journal=None):
+    """Edit the disc tree in place. `journal` (journal.Journal) records every step's bytes for tools/writes.py."""
     spots = pilot.pictures()
     count = sum(map(len, spots.values()))
     image = bytearray(exe.read_bytes())
-    vwf.install(image)
-    pilot.place(image, spots.pop(exe.name, []))
     paths = sorted(p for p in dat.glob("*/*") if p.is_file())
-    modules, sources = {}, {}
-    for path in paths:
-        name = f"{path.parent.name}/{path.name}"
-        if path.suffix == ".BIN" or name in spots:
-            sources[path] = path.read_bytes()
-            modules[path] = bytearray(sources[path])
-            pilot.place(modules[path], spots.pop(name, []))
+    sources = {p: p.read_bytes() for p in paths if p.suffix == ".BIN" or f"{p.parent.name}/{p.name}" in spots}
+    modules = {p: bytearray(data) for p, data in sources.items()}
+    if journal:
+        journal.watch(exe.name, image)
+        for path, data in modules.items():
+            journal.watch(f"{path.parent.name}/{path.name}", data)
+
+    def did(writer):
+        if journal:
+            journal.step(writer)
+
+    vwf.install(image)
+    did("font")
+    pilot.place(image, spots.pop(exe.name, []))
+    for path, data in modules.items():
+        pilot.place(data, spots.pop(f"{path.parent.name}/{path.name}", []))
     if spots:
         raise ValueError(f"no such files: {sorted(spots)}")
+    did("pictures")
     sizes = textbank.install(image, modules)
-    widen(modules)
-    relabel(modules)
-    sound_values(modules)
-    patches(modules)
-    reel_names(modules)
+    did("text bank")
+    for writer, step in (("window sizes", widen), ("dungeon labels", relabel), ("sound values", sound_values),
+                         ("patches", patches), ("reel names", reel_names)):
+        step(modules)
+        did(writer)
+    reel_window(modules, textbank.SYMBOLS)
+    did("reel window")
+    gear_pages(modules, textbank.SYMBOLS)
+    did("gear pages")
     gear_screen(modules)
+    did("gear screen")
     item_lists(modules, textbank.SYMBOLS)
+    did("item lists")
     status_header(modules)
+    did("status header")
     name_rows(modules)
+    did("name rows")
     panel_window(modules)
+    did("panel window")
     captions(modules, textbank.SYMBOLS)
+    did("captions")
     fire_title(modules, textbank.SYMBOLS)
+    did("fire title")
     creditroll.place(modules)
+    did("credit roll")
     nameentry.patch(modules, textbank.SYMBOLS)
+    did("name entry")
     faces = exe.parent / "ORECD" / "FACE.STD"  # the courtesan prints' name plates, outside the archives
     faces.write_bytes(gfx_faces.patched(faces.read_bytes()))
     marsmovie.place(faces.parent / "MARS.STR")  # the boot sting's credit

@@ -1,47 +1,14 @@
-id	px	what phase 7 does
-SCPS_100_051FE4	124	techniques on the status screen: 104 px are free between the equipment and the aptitude panel; draw a filled line over that in a narrower cut
-SCPS_100_051FF4	131	same column as SCPS_100_051FE4
-MAIN2_00A58C	133	god list: 114 px are free before a five-digit cost; move cost and element right, and draw a filled line over the cell in a narrower cut
-MAIN2_00A5F4	133	same column as MAIN2_00A58C
-MAIN2_00A6A0	139	same column as MAIN2_00A58C
-MAIN_00DD44	57	four battle names on a 56 px pitch from x52: a pitch of 60 ends at x292; the header window has room
-INFO_0003CC	207	title of the family photo page: the dark inset is drawn by code, so it can be wider than the page frame (x80..238)
-DMAP1_088048	185	the location window sizes itself to its text; check its right edge
-MAIN2_00A5D4	137	same column as MAIN2_00A58C
-MAIN2_00A74C	134	same column as MAIN2_00A58C
-SCPS_100_00689C	124	same column as SCPS_100_051FE4
-SCPS_100_0067EC	112	same column as SCPS_100_051FE4
-SCPS_100_0066F0	132	same column as SCPS_100_051FE4
-SCPS_100_006850	112	same column as SCPS_100_051FE4
-SCPS_100_006650	117	same column as SCPS_100_051FE4
-SCPS_100_006630	117	same column as SCPS_100_051FE4
-SCPS_100_051FDC	118	same column as SCPS_100_051FE4
-SCPS_100_051FD4	113	same column as SCPS_100_051FE4
-SCPS_100_051FCC	112	same column as SCPS_100_051FE4
-SCPS_100_051FEC	121	same column as SCPS_100_051FE4
-SCPS_100_0031A4	98	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_003C00	136	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_0038B8	113	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_003454	114	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_00350C	86	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_00340C	86	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_0054A0	104	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_0053BC	126	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_005200	131	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_005350	117	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_004E14	97	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_004A10	85	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_003C28	91	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_00384C	108	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_004BB8	97	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_0514CC	89	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-GOZEN_0651EC	118	tournament team name: widen the cell or let the name run past its Japanese width
-GOZEN_0650E0	126	tournament team name: widen the cell or let the name run past its Japanese width
-SCPS_100_0033E4	122	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_003978	104	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_003648	110	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_003F04	105	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_005EF4	96	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-SCPS_100_00550C	112	item name cell: widen the column where there is room, else scroll the selected name; the same for every row with this note
-INFO_00020C	67	record value on the clan records page: start it 3 px further left
-DUEL_062834	208	equip report greeting: its window is 208 px (insert.py gives it six rows)
+id	box	px	what phase 7 does
+MAIN2_00A58C	god	133	god list: 114 px are free before a five-digit cost; move cost and element right, and draw a filled line over the cell in a narrower cut
+MAIN2_00A5F4	god	133	same column as MAIN2_00A58C
+MAIN2_00A6A0	god	139	same column as MAIN2_00A58C
+MAIN_00DD44	battle-name	57	four battle names on a 56 px pitch from x52: a pitch of 60 ends at x292; the header window has room
+MAIN_00DD44	member	57	four battle names on a 56 px pitch from x52: a pitch of 60 ends at x292; the header window has room
+INFO_0003CC	album-title	207	title of the family photo page: the dark inset is drawn by code, so it can be wider than the page frame (x80..238)
+DMAP1_088048	location	185	the location window sizes itself to its text; check its right edge
+MAIN2_00A5D4	god	137	same column as MAIN2_00A58C
+MAIN2_00A74C	god	134	same column as MAIN2_00A58C
+GOZEN_0651EC	enemy	118	tournament team name: widen the cell or let the name run past its Japanese width
+GOZEN_0650E0	enemy	126	tournament team name: widen the cell or let the name run past its Japanese width
+INFO_00020C	album-slot	67	record value on the clan records page: start it 3 px further left
+DUEL_062834	status	208	equip report greeting: its window is 208 px (insert.py gives it six rows)

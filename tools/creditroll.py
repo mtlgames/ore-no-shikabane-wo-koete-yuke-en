@@ -12,8 +12,10 @@ from PIL import Image
 
 import gfx
 
-# (start, end) of each pack in the original END.BIN; the second runs to the end of the file (None)
-PACKS = ((0x49D04, 0x779AC), (0x779AC, None))
+# (start, end) of each pack in the original END.BIN; the second runs to the end of the original file. The end is a
+# number, never len(data): the build appends the text bank to the file, and a pack must not reach into it.
+END_SIZE = 0x926C0
+PACKS = ((0x49D04, 0x779AC), (0x779AC, END_SIZE))
 
 
 def packed(row):
@@ -41,8 +43,9 @@ def strips():
 def repack(data, pictures):
     """Replace `pictures` ({offset: bytes}) in the packs of `data` (a bytearray, changed in place, same size)."""
     left = dict(pictures)
+    if len(data) < END_SIZE:
+        raise ValueError(f"END.BIN is {len(data):#x} bytes, the credit packs end at {END_SIZE:#x}")
     for start, end in PACKS:
-        end = len(data) if end is None else end
         count = unpack_from("<H", data, start)[0]
         offsets = list(unpack_from(f"<{count}I", data, start + 4))
         if offsets != sorted(offsets) or offsets[0] != 4 + 4 * count:

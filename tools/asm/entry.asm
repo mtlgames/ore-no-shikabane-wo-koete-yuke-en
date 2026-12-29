@@ -1,11 +1,14 @@
 ; Latin name entry: see tools/nameentry.py and docs/re/english.md §Name entry.
 ; The entry screen has a copy in TITLE (new game) and one in MAIN (births), the same code at a shift. tools/nameentry.py
 ; assembles this once per module with that module's addresses. It lies over the kanji search, which the Latin entry
-; replaces, and keeps the name in the stored form (tools/namecode.py) all the time, so the game's own drawing, random
-; pick, checks and copy work on it unchanged.
+; replaces. The player edits plain letters (`typed`, drawn in place of the name); they are put into the stored form
+; (tools/namecode.py) on Done, so a name may pass through a half-typed syllable that has no stored form. The field is
+; filled from the letters' encoding only there; where the game itself changes the field (open, Auto, Clear) the
+; letters are read back from it.
 ;
 ; MODFILE      the module file
 ; DRAW         address of the module's "draw prompt and name" (the other shared routines lie at fixed offsets from it)
+; RANDOM CLEARED OPENED DONE  the calls after Auto, after Clear, after the screen opens (all of DRAW), and Done's check
 ; MENU_KANJI   the menu's jump into the kanji search; MENU_WINDOW its window width; FULL the "name is full" test
 ; DEST POS     variables: the buffer being edited, the cursor's place from the name's start
 ; NAME_DECODE UNITS_AT UNIT_COUNT   from tools/asm/bank.asm
@@ -29,7 +32,20 @@ DELETE  equ DRAW + 0x398
 KANJI   equ DRAW + 0x41C
 KANJI_END equ DRAW + 0xBDC
 GRID    equ DRAW + 0xBDC
+FIRSTPAIR equ DRAW + 0x2C4      ; a0 = index into the field -> its two bytes (Done: 0 = nothing typed)
 
+.org DRAW + 0x20                ; the name the draw prints: the letters
+    lui a2, hi(typed)
+.org DRAW + 0x28
+    addiu a2, a2, lo(typed)
+.org RANDOM
+    jal reload
+.org CLEARED
+    jal reload
+.org OPENED
+    jal reload
+.org DONE
+    jal confirm
 .org TAIL
     j after_draw
     nop
@@ -256,24 +272,18 @@ store:
     addiu sp, sp, 0x68
 
 type_letter:                    ; a0 = the cell's character; v0 = 0: never "full"
-    addiu sp, sp, -0x30
-    sw ra, 0x28(sp)
-    sw s0, 0x2C(sp)
+    addiu sp, sp, -0x18
+    sw ra, 0x10(sp)
+    sw s0, 0x14(sp)
+    jal length
     andi s0, a0, 0xFF
-    jal read
-    addiu a0, sp, 0x10
     sltiu t0, v0, LETTERS
     beqz t0, @@no
-    addu t0, sp, v0
-    sb s0, 0x10(t0)
-    sb zero, 0x11(t0)
-    addiu a0, sp, 0x10
-    jal store
-    addiu a1, v0, 1
-    beqz v0, @@no
-    nop
+    li t0, typed
+    addu t0, t0, v0
+    sb s0, 0(t0)
     jal TAIL - 0x3C             ; DRAW
-    nop
+    sb zero, 1(t0)
     j @@out
     nop
 @@no:
@@ -281,40 +291,71 @@ type_letter:                    ; a0 = the cell's character; v0 = 0: never "full
     li a0, 9
 @@out:
     move v0, zero
-    lw ra, 0x28(sp)
-    lw s0, 0x2C(sp)
+    lw ra, 0x10(sp)
+    lw s0, 0x14(sp)
     jr ra
-    addiu sp, sp, 0x30
+    addiu sp, sp, 0x18
 
-erase_letter:                   ; the last letter; more where what is left would not fit
-    addiu sp, sp, -0x30
-    sw ra, 0x28(sp)
-    sw s0, 0x2C(sp)
-    jal read
-    addiu a0, sp, 0x10
+erase_letter:                   ; the last letter
+    addiu sp, sp, -0x18
+    sw ra, 0x10(sp)
+    jal length
+    nop
     beqz v0, @@out
-    move s0, v0
-@@shorter:
-    addiu s0, s0, -1
-    addiu a0, sp, 0x10
-    jal store
-    move a1, s0
-    beqz v0, @@shorter
-    nop
+    li t0, typed
+    addu t0, t0, v0
     jal TAIL - 0x3C             ; DRAW
-    nop
+    sb zero, -1(t0)
 @@out:
-    lw ra, 0x28(sp)
-    lw s0, 0x2C(sp)
+    lw ra, 0x10(sp)
+    nop
     jr ra
-    addiu sp, sp, 0x30
+    addiu sp, sp, 0x18
+
+length:                         ; -> v0 = how many letters
+    li t0, typed
+    move v0, zero
+@@next:
+    addu t1, t0, v0
+    lbu t1, 0(t1)
+    nop
+    bnez t1, @@next
+    addiu v0, v0, 1
+    jr ra
+    addiu v0, v0, -1
+
+reload:                         ; the game has just written the field: take its letters, then draw
+    addiu sp, sp, -0x18
+    sw ra, 0x10(sp)
+    li a0, typed
+    jal read
+    nop
+    lw ra, 0x10(sp)
+    nop
+    j TAIL - 0x3C               ; DRAW
+    addiu sp, sp, 0x18
+
+confirm:                        ; Done. v0 = the field's first two bytes, 0 (the error sound) when the name is empty
+    addiu sp, sp, -0x18         ; or its letters have no stored form
+    sw ra, 0x10(sp)
+    jal length
+    nop
+    li a0, typed
+    jal store
+    move a1, v0
+    beqz v0, @@out
+    nop
+    jal FIRSTPAIR
+    move a0, zero
+@@out:
+    lw ra, 0x10(sp)
+    nop
+    jr ra
+    addiu sp, sp, 0x18
 
 after_draw:                     ; POS = the name's width, then the draw's own return
-    addiu sp, sp, -0x28
-    jal read
-    addiu a0, sp, 0x10
     move t1, zero
-    addiu t0, sp, 0x10
+    li t0, typed
 @@next:
     lbu t2, 0(t0)
     addiu t0, t0, 1
@@ -329,10 +370,14 @@ after_draw:                     ; POS = the name's width, then the draw's own re
 @@end:
     lui t0, hi(POS)
     sw t1, lo(POS)(t0)
-    lw ra, 0x38(sp)             ; the draw saved it at 0x10 of its frame, above ours
-    addiu sp, sp, 0x40
-    jr ra
+    lw ra, 0x10(sp)             ; the draw's frame
     nop
+    jr ra
+    addiu sp, sp, 0x18
+
+.align 4
+typed:
+    .fill 16, 0
 
 .include "pages.asm"            ; tables: and grids: (tools/nameentry.py)
 .endarea

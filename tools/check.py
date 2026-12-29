@@ -6,7 +6,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = (["-m", "pytest", "-q", "-m", "not slow", "tests"], ["tools/batches.py", "lint"])
+STEPS = (["-m", "pytest", "-q", "-p", "no:faulthandler", "-m", "not slow", "tests"],  # Unicorn's handled faults
+         ["tools/batches.py", "lint"], ["tools/batches.py", "check"])  # check: English box widths, codes, terms
 
 if __name__ == "__main__":
     running = [subprocess.Popen([sys.executable, "-X", "utf8", *step], cwd=ROOT) for step in STEPS]

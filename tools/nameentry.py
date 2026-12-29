@@ -13,8 +13,10 @@ from textrefs import BASE
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = {
     "TITLE": dict(DRAW=0x800C3464, MENU_KANJI=0x800C30D8, MENU_WINDOW=0x800C2FAC, FULL=0x800C3218,
+                  RANDOM=0x800C30C8, CLEARED=0x800C31D0, OPENED=0x800C3630, DONE=0x800C31E0,
                   DEST=0x80150A98, POS=0x80150AA0),
     "MAIN": dict(DRAW=0x800E977C, MENU_KANJI=0x800E9420, MENU_WINDOW=0x800E92E8, FULL=0x800E9560,
+                 RANDOM=0x800E9410, CLEARED=0x800E9518, OPENED=0x800E9948, DONE=0x800E9528,
                  DEST=0x8016B744, POS=0x8016B74C),
 }
 # The pages, by the grid routine's argument: the menu's かな passes 1, カナ 0, and 漢字 now 2.
@@ -61,7 +63,8 @@ def places(key, data):
     spans = [(draw + 0x3C, 2), (draw + 0xCC, 1), (draw + 0xF4, 1), (draw + 0x58, 5), (draw + 0x198, 1),
              (draw + 0x248, 2), (draw + 0x300, 2), (draw + 0x320, 2), (draw + 0x398, 2), (at["FULL"], 1),
              (at["MENU_KANJI"], 2), (at["MENU_WINDOW"], 1), (draw + 0xBDC + 0x1C, 1), (draw + 0xBDC + 0x24, 2),
-             (draw + 0xBDC + 0x64, 2), (draw + 0x41C, (0xBDC - 0x41C) // 4)]
+             (draw + 0xBDC + 0x64, 2), (draw + 0x41C, (0xBDC - 0x41C) // 4), (draw + 0x20, 1), (draw + 0x28, 1)]
+    spans += [(at[name], 1) for name in ("RANDOM", "CLEARED", "OPENED", "DONE")]
     spans += [(test, 4) for test in SURNAME_TESTS[key][0]]
     return [(a - BASE, 4 * n) for a, n in spans] + [(data.index(PADDED), len(PADDED))]
 
@@ -79,9 +82,15 @@ def patch(modules, symbols):
         if path.suffix != ".BIN" or key not in MODULES:
             continue
         at = MODULES[key]
-        for (name, offset), old in EXPECTED.items():
+        jal = lambda target: 0x0C000000 | (target & 0x0FFFFFFF) >> 2
+        calls = {(name, 0): jal(at["DRAW"]) for name in ("RANDOM", "CLEARED", "OPENED")}
+        calls[("DONE", 0)] = jal(at["DRAW"] + 0x2C4)
+        for (name, offset), old in {**EXPECTED, **calls}.items():
             if word(data, at[name] + offset) != old:
                 raise ValueError(f"{key} {at[name] + offset:#x}: not the expected instruction")
+        # the draw loads the name pointer: lui v1 / lw a2 of DEST
+        if word(data, at["DRAW"] + 0x28) != 0x8C660000 | at["DEST"] & 0xFFFF:
+            raise ValueError(f"{key}: the draw does not load the name there")
         defines = {**at, "NAME_DECODE": symbols["name_decode"], "UNITS_AT": symbols["name_units"],
                    "UNIT_COUNT": len(namecode.UNITS)}
         with tempfile.TemporaryDirectory(dir=ROOT / "work") as tmp:

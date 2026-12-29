@@ -3,7 +3,13 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator, not started. Phases 0-6 passed on 2026-12-29, phase 7 on 2026-12-30.
-- **Latest (2026-12-30, unattended 7):** phase 7 closed: long names on member cards and the sortie pop-up, the
+- **Phase 7 review fixes (2026-12-30):** the codex review's five faults are fixed: the credit repack no longer zeroes
+  `END.BIN`'s bank, names are repointed only through recorded slots, the name entry edits plain letters and encodes on
+  Done, names are whole on every screen (two gear pages, a window over the reward reel; D24), and `tools/writes.py
+  --disc` verifies every step's bytes and the built disc (in `phase7_check.py`). The epilogue and the developers'
+  message were seen on screen (`docs/re/debug.md` §The ending). One credit heading ran off the screen: now smaller.
+  For phase 8: a memorial card wraps "Martial Artist" beside a Japanese developer name.
+- **Earlier (2026-12-30, unattended 7):** phase 7 closed: long names on member cards and the sortie pop-up, the
   storehouse's item names (narrow), room for the pointer before a second choice, the status table's first column
   (a regression), photo page title, the flame sheet. `STRESS_ITEM=1 tools/build.py` puts the longest item name in every
   list (test builds only); `LONG=1 tools/debug/explore.py` plants the widest family names. Walking in the `dungeon1`
@@ -43,9 +49,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `0x80021CA4` (x, y, w, h) or `0x8001E418` (string) under `emu.py --debugger` and log `ra`. For pictures, `emu.py
   --state-in` a warp state with `lua/probes/ppudump.lua`, then match the VRAM bytes against the decompressed images.
   Never `--state-in` a state made by an older build to check a code change: the module in RAM is the old one.
-- **Room in the EXE:** `bank.asm`'s first two areas have about 8 bytes each. `panel_wrap` has its own 448-byte area
-  with room left; 8 more unused glyphs lie at `0x80049B4C` (256 bytes). `vwf.asm` sends every English glyph to the
-  interpreter's `0x8001EB94`, not `0x8001ECA8`: hook there.
+- **Room in the EXE:** all of `bank.asm`'s areas are within a few bytes of full, including `panel_wrap`'s and the one
+  over the glyphs at `0x80049B4C`: a new routine needs room found first.
+  `vwf.asm` sends every English glyph to the interpreter's `0x8001EB94`, not `0x8001ECA8`: hook there.
 - **Polish:** `docs/polish.md` is all ticked. If a later text change makes `review.py verdicts` add lines, tick them
   without changing the line (a suffix on it makes the next run add it again) unless one is a real fault. After changing
   a movie caption run `tools/captions.py pace`.
@@ -64,8 +70,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none.
 - **Not checked:** Keyboard input in the PCSX-Redux window (`tools/pcsx/pcsx-redux.exe`). Its window ignores posted keys
   while unfocused, and an unattended run must not take the desktop's focus. Headless input works.
-- **Waiting on the user:** nothing blocking. Question: the dungeon reward reel shows about 84 px of a name and 22
-  item names are longer in the smallest font (e.g. "Octagonal Side-Sickle Spear"), so their tails are clipped there
-  (whole everywhere else they were seen). Default kept: full names, clipped in the reel only. The status screen's gear
-  page has the same limit for three of them ("Octagonal Side-Sickle Spear", "Two-Inch Machine-Gun Fire",
-  "Thousand-Flame Buckshot"): their last letters lie under the technique's circles. Default kept: full names.
+- **Waiting on the user:** nothing.

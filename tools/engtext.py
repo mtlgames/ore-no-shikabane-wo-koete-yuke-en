@@ -58,24 +58,30 @@ BOXES = {
  "key-grid": (256, 9, True), "key-label": (24, 1, True),
     "name-prompt": (112, 1, True), "surname": (70, 1, True), "member": (54, 1, True), "tree": (70, 1, True),
     "roster": (72, 1, True), "roster-info": (96, 9, True), "god": (128, 1, True), "status": (68, 9, True),
-    "field-status": (240, 9, True), "inventory": (84, 1, True), "equipment": (84, 1, True), "skill": (96, 1, True),
+    "field-status": (240, 9, True), "inventory": (136, 1, True), "equipment": (176, 1, True), "skill": (204, 1, True),
     "bag": (64, 9, True), "bag-tab": (208, 9, True), "sort": (48, 9, True), "transfer": (64, 9, True),
-    "detail-name": (84, 1, True), "reading": (192, 1, True), "effect": (288, 1, True), "album-title": (128, 2, True),
+    "detail-name": (136, 1, True), "reading": (192, 1, True), "effect": (288, 1, True), "album-title": (128, 2, True),
     "album-list": (100, 1, True), "album-slot": (64, 1, True), "location": (132, 1, True), "list": (128, 1, True),
-    "encounter": (240, 9, True), "battle-name": (54, 1, True), "target": (120, 1, True), "loot": (84, 1, True),
+    "encounter": (240, 9, True), "battle-name": (54, 1, True), "target": (120, 1, True), "loot": (184, 1, True),
     "battle-text": (240, 2, True), "battle-command": (72, 9, True), "enemy": (114, 1, True), "spell": (66, 1, True),
 }
+# A name in one of these boxes keeps the regular font only while it fits the Japanese cell, so that lists stay even.
+NAME_CELL = {"detail-name": 84, "inventory": 84, "equipment": 84, "loot": 84, "skill": 96}
+# Item and technique names: docs/boxes.tsv has their Japanese cells (80 and 96 px); the limits above are what the
+# patched screens give them, each the narrowest of its kind: "inventory" and "detail-name" the storehouse's two
+# columns (136), "equipment" Equip Gear's stacked rows (176; the sell list has 152), "skill" the status screen's art page
+# (204), "loot" the window over the reward reel (184; the 96 px slot itself clips, bank.asm's reel_clip).
 
 
 @cache
 def wider():
-    """{Japanese string: px} from docs/wider-cells.tsv: lines whose full wording needs a wider cell than was measured.
-    Phase 7 has to make that room; it is not a place for wordings that could fit."""
+    """{(Japanese string, box): px} from docs/wider-cells.tsv: lines whose full wording needs one display wider than it
+    was measured; the string's other boxes keep their limits. Not a place for wordings that could fit."""
     out = {}
     for line in WIDER.read_text(encoding="utf-8").splitlines()[1:]:
-        rid, px, _ = line.split("\t")
+        rid, box, px, _ = line.split("\t")
         rows = json.loads((ROOT / f"script/{rid.rsplit('_', 1)[0]}.json").read_text(encoding="utf-8"))
-        out[next(r["jp"] for r in rows if r["id"] == rid)] = int(px)
+        out[next(r["jp"] for r in rows if r["id"] == rid), box] = int(px)
     return out
 
 
@@ -186,9 +192,9 @@ def developer(row):
 def layout(row, boxes, en):
     """(narrow, pages of lines, problems) for the English in its tightest box."""
     limits = [BOXES[b] for b in boxes]
-    limit, rows = min(l[0] for l in limits), min(l[1] for l in limits)
-    # a box holds at least its own Japanese
-    limit = max(limit, jp_pixels(row["jp"]), wider().get(row["jp"], 0))
+    limit = min(max(BOXES[b][0], wider().get((row["jp"], b), 0)) for b in boxes)
+    rows = min(l[1] for l in limits)
+    limit = max(limit, jp_pixels(row["jp"]))  # a box holds at least its own Japanese
     may_narrow = all(l[2] for l in limits)
     fixed = structured(row["jp"])
     # A stat panel is a fixed layout: its lines are the source's (a " / " of the view is one), never re-wrapped.
@@ -196,7 +202,9 @@ def layout(row, boxes, en):
     if panel and not fixed:
         en = en.replace(" / ", "\\n")
     best = None
+    cell = max(jp_pixels(row["jp"]), min(NAME_CELL.get(b, limit) for b in boxes))
     for narrow in (False, True) if may_narrow else (False,):
+        room = limit if narrow else min(limit, cell)
         pages, bad = [], []
         for page in en.split("{page}"):
             if fixed or panel:
@@ -204,7 +212,7 @@ def layout(row, boxes, en):
             elif rows == 1 and "{br}" not in row["jp"]:
                 lines = [page]
             else:
-                lines = wrap(page.strip(" "), limit, narrow)
+                lines = wrap(page.strip(" "), room, narrow)
             pages.append(lines)
             jp_rows = max(len(re.split(r"\{(?:br|lf)\}", p)) for p in row["jp"].split("{wait}"))
             most = max(rows, jp_rows)
@@ -215,8 +223,8 @@ def layout(row, boxes, en):
                 columns = re.split(r"\{[xy]:\w\w\}", line) if fixed else [line]
                 if fixed and len(columns) > 1:
                     continue  # absolute columns: checked on screen
-                if w > max(limit, 0):
-                    bad.append(f"{w} px, line has {limit}: {line!r}")
+                if w > max(room, 0):
+                    bad.append(f"{w} px, line has {room}: {line!r}")
         if not bad or developer(row):
             return narrow, pages, []
         best = narrow, pages, bad

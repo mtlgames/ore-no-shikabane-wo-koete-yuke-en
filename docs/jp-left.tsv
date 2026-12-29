@@ -1,0 +1,47 @@
+file	text	why it stays
+SCPS_100.74	プリミティブ	developer diagnostic: the primitive heap overflow message
+SCPS_100.74	しました	developer diagnostic: the primitive heap overflow message
+SCPS_100.74	ぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ	the kana voicing table of the original kana board, data
+SCPS_100.74	がぐごじぜだづどびべぱぷぽ	the kana voicing table of the original kana board, data
+SCPS_100.74	。、ぁぇゅーうかけしそつなねひほむやられん	the kana voicing table of the original kana board, data
+SCPS_100.74	「、をぃぇゃょーいえかくこしせたつとにねはふほみめやよりれわ	the kana voicing table of the original kana board, data
+SCPS_100.74	」をぅゃっいおくさせちとぬはへみもよるわ	the kana voicing table of the original kana board, data
+SCPS_100.74	ぁぅぉゅっあうおきけさすそちてなぬのひへまむもゆらるろん	the kana voicing table of the original kana board, data
+SCPS_100.74	クが足りません	developer diagnostic: VRAM allocation failed
+SCPS_100.74	女弓使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	男弓使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	女壊し屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	男壊し屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	女槍使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	男槍使い	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	女踊り屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	男踊り屋	stale copy of module strings under the modules' load address, never shown (textbank.HI)
+SCPS_100.74	デバッグデ	stale debug menu string under the modules' load address, never shown
+*	が行動した	developer diagnostic in the battle overlay, printed to the console only
+*	に差し替え	developer diagnostic in the battle overlay, printed to the console only
+*	戦利品スロット番号	developer diagnostic in the battle overlay, printed to the console only
+DMAP2.BIN	ひき死んでる	developer diagnostic (kappa bookkeeping), printed to the console only
+DMAP2.BIN	でない河童番号	developer diagnostic (kappa bookkeeping), printed to the console only
+*	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
+MAIN.BIN	漢字かなカナ外戻る進む全消終了委任決定削除	the kana board's command string; the Latin entry's rail reads 123/ABC/abc/Auto/Delete/Clear/Done (seen)
+TITLE.BIN	漢字かなカナ外戻る進む全消終了委任決定削除	the kana board's command string; the Latin entry's rail reads 123/ABC/abc/Auto/Delete/Clear/Done (seen)
+DEVMOD.BIN	瑳晢動ベ	binary data read as Shift-JIS; DEVMOD is the developer module
+FIELD.BIN	瑳晢動ベ	binary data read as Shift-JIS, not text
+DEVMOD.BIN	袋邁逑お	binary data read as Shift-JIS; DEVMOD is the developer module
+GOZEN.BIN	ら檎褐陌	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	仭頑撃ら	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	娚リ嫡じ	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	る月驍企	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	珍走柱レ	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	涛夜し昧	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	膜リ油酎	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	ぱ鄙謖橿	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	ヲ韓窒中	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	じ繁履寨	binary data (picture bytes) read as Shift-JIS
+GOZEN.BIN	窒跳ぱ韜	binary data (picture bytes) read as Shift-JIS
+MAIN.BIN	行霞狎も	binary data read as Shift-JIS, not text
+MAIN2.BIN	ョ訣獄陶	binary data read as Shift-JIS, not text
+MAIN2.BIN	ペ申懽汾	binary data read as Shift-JIS, not text
+INFO.BIN	ペ民碍趨	binary data read as Shift-JIS, not text
+TITLE.BIN	掫が匍梧	binary data read as Shift-JIS, not text
+TITLE.BIN	軽レ椙染	binary data read as Shift-JIS, not text

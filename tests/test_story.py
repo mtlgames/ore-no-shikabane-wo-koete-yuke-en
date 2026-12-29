@@ -141,10 +141,12 @@ def test_staff_have_one_reading_in_the_script_and_the_strips():
 
 def test_wider_cells_are_needed_and_wide_enough():
     for line in engtext.WIDER.read_text(encoding="utf8").splitlines()[1:]:
-        rid, px, plan = line.split("\t")
+        rid, box, px, plan = line.split("\t")
         entry = ENTRIES[rid]
-        limit = min(engtext.BOXES[b][0] for b in entry["boxes"])
-        assert int(px) > limit and plan, f"{rid} fits its {limit} px cell: drop the row"
+        limit = engtext.BOXES[box][0]
+        assert box in entry["boxes"] and plan
+        assert int(px) > limit, f"{rid} fits its {limit} px {box}: drop the row"
+        assert engtext.pixels(entry["en"], True) > limit, f"{rid} no longer needs more than {box}'s {limit} px"
         assert not batches.width_problems(entry, entry["en"])
 
 

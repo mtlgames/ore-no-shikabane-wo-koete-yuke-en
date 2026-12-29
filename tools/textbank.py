@@ -54,6 +54,7 @@ GLYPHS = 0x80048804 - 0x8000F800 + 2 * 61  # the 16x16 font's character list, fr
 VARIANTS = 88
 # entries 11-24 of that list (the variants are 61-148): story kanji under bank.asm's panel_wrap
 STORY_FIRST, STORY = 50, 14
+VARIANT_FIRST = 61  # the list's entries 0-7, story kanji too, lie under bank.asm's reel_full
 
 
 CARD_NAME = 0x8004A2EC  # bank.asm's card_name, and the start of the converter it replaces:
@@ -188,8 +189,9 @@ def hooks(exe):
             address, _, label = line.partition(" ")
             if label.strip():  # the file ends with a lone ^Z
                 SYMBOLS[label.strip().lower()] = int(address, 16)
-    # the kanji variants' and 14 story kanji's glyphs are code now: no character may select them
-    for i in [*range(-STORY_FIRST, -STORY_FIRST + STORY), *range(VARIANTS)]:
+    # the kanji variants' and 22 story kanji's glyphs are code now: no character may select them
+    for i in [*range(-VARIANT_FIRST, -VARIANT_FIRST + 8),
+              *range(-STORY_FIRST, -STORY_FIRST + STORY), *range(VARIANTS)]:
         at = GLYPHS + 2 * i
         if exe[at:at + 2] == b"\0\0":
             raise ValueError("glyph list shorter than expected")
@@ -205,11 +207,12 @@ def names(script, key, data):
     """Write the name pools in their stored form (namecode), packed into the pools' own space."""
     rows = script.banks[key]
     starts = [int(r["id"].rsplit("_", 1)[1], 16) for r in rows]
-    pool, spans = {}, []
+    pool, spans, slots = {}, [], {}
     for i, row in enumerate(rows):
         if not is_name(row):
             continue
         at = starts[i]
+        slots[at] = name_slots(row, data, at)
         end = min(at + row["max"] + 4 & ~3, starts[i + 1] if i + 1 < len(starts) else len(data))
         source = script.by_id[row["same"]] if row.get("same") and not row["en"] else row
         pool[at] = namecode.encode(source["en"])
@@ -227,15 +230,22 @@ def names(script, key, data):
         where[name] = span[0]
         data[span[0]:span[0] + len(name)] = name
         span[0] += len(name) + 1
-    moved = {BASE + at: BASE + where[name] for at, name in pool.items()}
-    seen = set()
-    for i in range(0, len(data) - 3, 4):
-        old = unpack_from("<I", data, i)[0]
-        if old in moved:
-            pack_into("<I", data, i, moved[old])
-            seen.add(old)
-    if len(seen) != len(moved):
-        raise ValueError(f"{key}: {len(moved) - len(seen)} names without a pointer")
+    # Only the pointer slots the extractor recorded: a scan of the whole module also hits pictures whose compressed
+    # bytes happen to spell an address.
+    for at, name in pool.items():
+        for slot in slots[at]:
+            pack_into("<I", data, slot, BASE + where[name])
+
+
+def name_slots(row, data, at):
+    """Offsets of the pointer words to a name, as the extractor recorded them; each must still hold its address."""
+    slots = [int(ref[1:], 16) for ref in row["ptr"] if ref.startswith("p")]
+    if not slots or len(slots) != len(row["ptr"]):
+        raise ValueError(f"{row['id']}: a name is repointed through pointer words only, it has {row['ptr']}")
+    for slot in slots:
+        if unpack_from("<I", data, slot)[0] != BASE + at:
+            raise ValueError(f"{row['id']}: {slot:#x} does not point at it")
+    return slots
 
 
 def card_titles(modules):

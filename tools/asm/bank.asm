@@ -12,6 +12,12 @@ PUSH    equ 0x8001EDD4          ; call a sub-string
 DONE    equ 0x8001EBEC          ; print_line_one's epilogue
 PROG_READ equ 0x80019E18
 MODULE  equ 0x80061C90          ; module index << 4 | entry
+FRAME         equ 0x8001F764    ; give the frame up to the other tasks
+WINDOW_MAKE   equ 0x80021CA4    ; x, y, w, h (x 1000: centred), its style at WINDOW_STYLE
+WINDOW_OPEN   equ 0x80020D60
+WINDOW_CLOSE  equ 0x80020ECC
+WINDOW_STYLE  equ 0x80061C24
+ITEM_NAME     equ 0x8002BC40    ; a0 = item id -> v0 = its name
 
 .org 0x80011994 + 0x1A * 4      ; interpreter dispatch: code 1A was unused
     .word stub_code
@@ -27,7 +33,8 @@ MODULE  equ 0x80061C90          ; module index << 4 | entry
 
 ; The status screen's lower panel (insert.WINDOWS: 210 px) prints two columns a row, equipment from the cursor's space
 ; and techniques at x 96. It never wraps, takes the narrow font, and a name too long for its column is drawn with
-; every letter a pixel closer. This lies over story kanji of the 16x16 font (橙 .. 罠), which the English never prints.
+; every letter a pixel closer. Equipment and techniques have a page each (gear_print), so an equipment name has the
+; whole row. This lies over story kanji of the 16x16 font (橙 .. 罠), which the English never prints.
 PANEL   equ 210
 COLUMN  equ 96
 
@@ -47,8 +54,8 @@ panel_wrap:
     beqz t1, @@clear            ; a line's start: no segment yet
     li t0, 0x20
     beq t3, t0, @@inside        ; a space never wraps here; squeezed like its segment
-    li t7, COLUMN - 6
-    li t0, 3                    ; the equipment column starts after a space: 3 px narrow, 4 normal
+    li t7, PANEL - 6
+    li t0, 3                   ; the equipment column starts after a space: 3 px narrow, 4 normal
     beq t1, t0, @@start
     li t0, 4
     beq t1, t0, @@start
@@ -77,7 +84,7 @@ panel_wrap:
     j 0x8001B2F4
     move a1, zero
 @@other:
-    j space_wrap
+    j reel_clip
     nop
 
 ; The 16x16 routine uploads whole 4 px words from x / 4: after proportional text it overwrote up to 3 px of the last
@@ -93,12 +100,175 @@ wide_align:
     sll v1, v1, 2
     j 0x8001AF24
     sh v1, 0x24(v0)
+
+; Stands in for the status screen's print of its gear rows (insert.gear_pages): a0 the format of four "name, art"
+; rows, a1-a3 and 0x10-0x20(sp) its eight strings, s7 the page. Page 1 prints the names, page 2 the arts, both in the
+; first column with the second empty, so a long one has the row to itself. Leaves s7 0, as the caller had it.
+gear_print:
+    li t0, empty
+    li t1, 1
+    bne s7, t1, @@arts
+    move s7, zero
+    move a2, t0
+    sw t0, 0x10(sp)
+    sw t0, 0x18(sp)
+    j 0x8001E418
+    sw t0, 0x20(sp)
+@@arts:                         ; the arts, each on its gear's row, over the whole row (an unnamed one is wide)
+    move a1, a2
+    lw a3, 0x10(sp)
+    lw t1, 0x18(sp)
+    lw t2, 0x20(sp)
+    move a2, t0
+    sw t1, 0x14(sp)
+    sw t2, 0x1c(sp)
+    sw t0, 0x10(sp)
+    sw t0, 0x18(sp)
+    j 0x8001E418
+    sw t0, 0x20(sp)
+
+; The dungeon reward reel: three 96 px slots showing about 84 px of a name. When a settled reward is longer, a window
+; over the reel lists the three rewards in full (reel_full) until the reel closes (reel_close). Both stand in for a
+; frame wait of the reel's routine (insert.reel_window); a0 = (the reel's item table - 800E0000) >> 3.
+REEL_SLOT equ 84
+reel_close:
+    lui t0, hi(reel_window)
+    lw t0, lo(reel_window)(t0)
+    addiu sp, sp, -0x18
+    sw ra, 0x10(sp)
+    sw s0, 0x14(sp)
+    beqz t0, @@out
+    li s0, 90                   ; frames more to read it by, after the game's own 60
+@@wait:
+    jal FRAME
+    addiu s0, s0, -1
+    bgtz s0, @@wait
+    nop
+    lui t0, hi(reel_window)
+    lw a0, lo(reel_window)(t0)
+    jal WINDOW_CLOSE
+    sw zero, lo(reel_window)(t0)
+@@out:
+    lw ra, 0x10(sp)
+    lw s0, 0x14(sp)
+    j FRAME
+    addiu sp, sp, 0x18
+
+; A reel slot's strip (96 px wide, drawn off screen at x 512) holds one name a row: a name that passed the edge
+; wrapped and moved every row under it off the reel's stops. Stop it at the edge; reel_full shows it whole.
+; From panel_wrap: t2 window, t4 cursor x, t6 the width inside the margins. The widest narrow glyph is 8 px.
+reel_clip:
+    lh t0, 0xC(t2)              ; screen x
+    xori t1, t6, 96
+    xori t0, t0, 0x200
+    or t0, t0, t1
+    bnez t0, space_wrap
+    addiu t4, t4, 8
+    lh t6, 0x1C(t2)             ; right edge
+    nop
+    slt t0, t6, t4
+    bnez t0, @@drop
+    move a1, zero
+    j 0x8001B2F4                ; past space_wrap, which would break the row at a space
+    nop
+@@drop:
+    jr ra                       ; not drawn, and nothing after it on this row
+    sh t6, 0x24(t2)
+
+measure_narrow:                 ; a0 = string -> a2 = its width in the narrow font, px (measure, from the narrow font)
+    move t9, ra
+    move a1, a0
+    move a2, zero
+    li a3, 0x60
+    move v1, zero
+    j measure_next
+    move t8, zero
+
+reel_window:                    ; the window over the reel, 0 without one
+    .word 0
 .endarea
 
 .org 0x8001B5E8                 ; the 16x16 routine's line-fit call
     jal wide_align
 
-.org 0x80017B30                 ; the dispatcher's module load
+; Over the first 8 story kanji of the 16x16 font's list, which the English never prints.
+.org 0x80049B4C
+.area 8 * 32, 0
+reel_full:
+    addiu sp, sp, -0x30
+    sw ra, 0x2C(sp)
+    sw s0, 0x28(sp)
+    sw s1, 0x24(sp)
+    sw s2, 0x20(sp)
+    sw s3, 0x1C(sp)
+    sll a0, a0, 3
+    lui s0, 0x800E
+    jal FRAME                   ; the wait this call stands in for
+    addu s0, s0, a0             ; the table: 3 slots of 8 halfwords, the settled rows at +30
+    move s3, zero               ; 0: is any too long? 1: print them
+@@pass:
+    move s1, zero               ; slot
+@@slot:
+    sll t0, s1, 1
+    addu t0, t0, s0
+    lh t1, 0x30(t0)             ; the settled row
+    sll t0, s1, 4
+    addu t0, t0, s0
+    sll t1, t1, 1
+    addu t0, t0, t1
+    lhu a0, 0(t0)               ; its item; 0 and FFFF are none
+    li t1, 0xFFFF
+    beqz a0, @@next
+    nop
+    beq a0, t1, @@next
+    nop
+    jal ITEM_NAME
+    nop
+    bnez s3, @@print
+    move s2, v0
+    jal measure_narrow
+    move a0, v0
+    sltiu t0, a2, REEL_SLOT + 1
+    bnez t0, @@next
+    nop
+    li t0, 0x20E                ; a framed window over the reel
+    lui t1, hi(WINDOW_STYLE)
+    sw t0, lo(WINDOW_STYLE)(t1)
+    li a0, 0x1000
+    li a1, 0x80
+    li a2, 0xC0
+    jal WINDOW_MAKE
+    li a3, 0x30
+    jal WINDOW_OPEN
+    move a0, v0
+    lui t0, hi(reel_window)
+    sw v0, lo(reel_window)(t0)
+    j @@pass
+    li s3, 1
+@@print:
+    li a0, reel_line
+    jal 0x8001E418
+    move a1, s2
+@@next:
+    addiu s1, s1, 1
+    slti t0, s1, 3
+    bnez t0, @@slot
+    nop
+    lw ra, 0x2C(sp)
+    lw s0, 0x28(sp)
+    lw s1, 0x24(sp)
+    lw s2, 0x20(sp)
+    lw s3, 0x1C(sp)
+    jr ra
+    addiu sp, sp, 0x30
+
+reel_line:
+    .byte 0x04, 0x14, 0x0D      ; narrow, the string, a new line
+empty:
+    .byte 0
+.endarea
+
+.org 0x80017B30                ; the dispatcher's module load
     jal load_hook
 
 .org 0x8001DD34                 ; sprintf: a stubbed format string (the delay slot keeps sw a2,8(sp))
@@ -124,6 +294,7 @@ measure:                        ; a1 pointer, a2 pixels, a3 narrow offset, v1 wh
     move a3, zero
     move v1, zero
     move t8, zero               ; where to resume after a name
+measure_next:
 @@next:
     lbu t0, 0(a1)
     addiu a1, a1, 1

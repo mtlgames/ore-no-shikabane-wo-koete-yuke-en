@@ -29,6 +29,13 @@ from `0x8016A3A8` in `MAIN.BIN`, over 80 of them) to copies of the strings at `0
 A `{wait}` (`09`) ends a message, so strings are split there. One circle press shows the next page; add presses with
 `--var "PRESS='6 circle;250 -;...'"`. `0x801E0000` and up is the game's heap.
 
+## The ending (verified)
+
+Scene `memorial` runs the whole ending: memorial cards, the epilogue words, the staff roll, the closing portrait, then
+the title (about 37,500 frames with `PRESS` of `6 circle;240 -` repeated; shots every 900). The developers' message
+after the roll is gated on story flag 689: add `--debugger --script tools/debug/present.lua` to see it (shots every 200
+from 37400 to 48000).
+
 ## Developer screens left in the game
 
 | What | Where | State |

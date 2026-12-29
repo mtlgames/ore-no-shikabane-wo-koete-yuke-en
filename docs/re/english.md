@@ -35,7 +35,13 @@ Japanese (16 px a character). Reserved for what the game fills in: `<s>` and `%s
 6 a digit, `{c06}` 16 (the cursor). Developer screens (`engtext.developer`) have no width limit.
 
 A few budgets are wider than what was measured on the Japanese screens, because phase 7 widens the cell: month 52,
-album list 100, location 132, and the single lines of `docs/wider-cells.tsv`.
+album list 100, location 132, item and technique names (each the narrowest screen that shows them, `engtext.py`;
+`tests/test_displays.py`), and the rows of `docs/wider-cells.tsv`, each widening one display (id, box, px) only.
+A name keeps the regular font only while it fits the Japanese cell (`engtext.NAME_CELL`).
+
+A name longer than the reward reel's slot is clipped at its edge (`reel_clip`; wrapping shifted the reel's stops) and
+listed in full in a window over the reel (`reel_full`, closed by `reel_close`). The status screen's gear page is two
+pages, names then arts (`gear_print`).
 
 ## Room: stubs and text banks (`tools/textbank.py`, `tools/asm/bank.asm`)
 
@@ -75,9 +81,11 @@ jump to `card_name` now, which writes the title's first word (the family name) i
 The screen is in `TITLE` (family names, entry `800C2F08(dest, random names, prompt)`) and in `MAIN` (births and renames,
 `800E9248`); the routines behind it are the same code `0x26318` apart. Its menu reads 123 / ABC / abc / Auto / Delete /
 Clear / Done: the first three open grids through the kana grid's routine (cells: 2 bytes each, grid string of
-`{c06}letter` and two spaces). Typing keeps `dest` in the stored form all the time (coded when past 6 letters, refused
-with the error sound when 5 units cannot spell it), so drawing, the random pick, the checks and the copy are the game's.
-The code lies over the kanji search (`800C3880-800C4040`), which nothing reaches now.
+`{c06}letter` and two spaces). Typing edits a buffer of plain letters (`typed`, up to 14), drawn as typed, so a
+half-finished unit is never refused and Delete removes one letter; Done encodes it into `dest` in the stored form and
+refuses, with the error sound, a name 5 units cannot spell. The buffer is reloaded from `dest` on opening, Auto and
+Clear (`tests/test_entry.py` types every pool name in both modules). The code lies over the kanji search
+(`800C3880-800C4040`), which nothing reaches now.
 
 Traps: the prompt is compared with "あなたの" to pick the surname's menu (patched to compare addresses); the random
 pick printed `%s` and two full-width blanks cut at 6 bytes (patched to `%s`: after a coded name the blank's `81` read as

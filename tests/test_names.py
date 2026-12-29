@@ -40,11 +40,12 @@ def test_unit_bytes_and_slots():
 
 def test_names_are_packed_and_repointed():
     class Script:
-        banks = {"TITLE": [{"id": f"TITLE_{at:06X}", "max": 4, "en": en, "same": None}
-                           for at, en in ((0, "Saki"), (8, "Yoshitaka"))]}
+        banks = {"TITLE": [{"id": f"TITLE_{at:06X}", "max": 4, "en": en, "same": None, "ptr": [f"p{slot:X}"]}
+                           for at, slot, en in ((0, 16, "Saki"), (8, 20, "Yoshitaka"))]}
         by_id = {}
 
-    data = bytearray(16) + pack("<II", textbank.BASE, textbank.BASE + 8)
+    # the last word spells a name's address too, as compressed picture bytes can: it is not a recorded slot
+    data = bytearray(16) + pack("<III", textbank.BASE, textbank.BASE + 8, textbank.BASE)
     named = textbank.is_name
     textbank.is_name = lambda row: True
     try:
@@ -53,3 +54,4 @@ def test_names_are_packed_and_repointed():
         textbank.is_name = named
     read = [data[at - textbank.BASE:data.index(0, at - textbank.BASE)] for at in unpack_from("<II", data, 16)]
     assert [namecode.decode(bytes(r)) for r in read] == ["Saki", "Yoshitaka"]
+    assert unpack_from("<I", data, 24)[0] == textbank.BASE

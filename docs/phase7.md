@@ -59,14 +59,16 @@
 - [x] Cursor pointer over the entry before it ("Yes" under the pointer on "No"): a blank before a later `{c06}` mark
   now gets its 16 px (`engtext.mark_room`; seen on the new leader's confirmation).
 - [x] Dungeon loot reel (dungeon1 warp, keys `up up`): names take the narrow font (`insert.reel_names`), "Camphor
-  Domaru" seen whole. The slot shows about 84 px and cannot widen (three span the screen): 22 of 626 item names are
-  longer still ("Octagonal Side-Sickle Spear", 131 px) and are clipped there; see status "Waiting on the user".
+  Domaru" seen whole. The slot shows about 84 px and cannot widen (three span the screen): a longer name is clipped
+  at the slot's edge (`bank.asm`'s `reel_clip`; it used to wrap and shift the rows below) and a window over the reel
+  lists the three rewards in full (`reel_full`, seen with `STRESS_ITEM=1`; D24).
 - [x] Wider cells: every row of `wider-cells.tsv`, and the month, album list and location budgets. Done: the god
   list (`KOSIN`, seen; `YOSHI`'s copy, unseen): names in the narrow font, cost column at `x:20`, windows 184 px.
   `MAIN_00DD44` needs nothing more (the battle panel's narrow names fit 56 px).
   Also done: the status screen's equipment and technique page (seen: window 210 px, second column at x 96,
-  `bank.asm`'s `panel_wrap` squeezes what is too wide). Three late-game weapon names still end under the technique's
-  circles there (seen; status "Waiting on the user").
+  `bank.asm`'s `panel_wrap` squeezes what is too wide). It is now two pages, names then arts, each with the whole
+  row (`insert.gear_pages`, both seen with `STRESS_ITEM=1`; D24). Each screen has its own measured limit
+  (`engtext.BOXES`, `tests/test_displays.py`).
   Item name cells: every list seen with the longest name in every row (`STRESS_ITEM=1 tools/build.py`, never ship it):
   the storehouse's two columns now take the narrow font (`bank.asm`'s `wide_row`); shop buy, sell and gear fit.
   Family photo title: window 160 -> 224 px, narrow (not seen: no warp's records hold a photo). Location box: it is
@@ -83,7 +85,11 @@
   into those cells, `gfx_banners.title_card`; seen), title-menu labels (seen, legible; thin at this size), button glyph
   space on Status and Switch (seen, fine).
 - [x] Writes outside the allowed ranges: `tools/writes.py` (in the phase check). It found text written into
-  `DUEL.DAT`, `GOZEN.DAT` and `OPEN.DAT`, which had also pointed those modules' banks at the wrong place.
+  `DUEL.DAT`, `GOZEN.DAT` and `OPEN.DAT`, which had also pointed those modules' banks at the wrong place. Since the
+  phase review it holds every build step to its own places (`journal.py`), fails on two steps changing one byte, and
+  checks the built disc: files, pictures against the redraws, every string through its stub and bank, name pointers,
+  leftover Japanese (`jp-left.tsv`), measured boxes (the review's faults: the credit repack zeroed `END.BIN`'s bank,
+  name repointing wrote into a picture).
 - [x] Remaining kana in the compact alphabet on screen (rows with no `en`): none reachable. The shown rows without
   `en` are 271 of `TITLE`'s kanji search (the Latin keyboard's code lies over it, as for `MAIN`'s rows in
   `keep_jp.txt`) and one stale EXE copy (`SCPS_100_0BDC30`).
