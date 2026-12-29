@@ -341,6 +341,80 @@ def reel_names(modules):
     print(f"reward reel formats set narrow: {count}")
 
 
+# The Equip Gear screen showed the four worn items in a 2 x 2 grid and the candidates in two columns, both of 96 px
+# cells; English names need the whole 192 px. The grid becomes four lines in a window twice as tall (the cursor follows
+# the {c06} marks in the text), the candidate list one column of 5 rows under it, the small box between them moved too.
+GEAR_FIRST, GEAR_SECOND = b"\x0a\x07\x04\x06\x14\x07\x1c\x06\x14\0\0\0", b"\x0d\x07\x04\x06\x14\x07\x1c\x06\x14\0\0\0"
+GEAR_STACKED = (b"\x0a\x07\x04\x06\x14\x0d\x07\x04\x06\x14\0\0", b"\x0d\x07\x04\x06\x14\x0d\x07\x04\x06\x14\0\0")
+X = 0x24043FFC  # li a0: the right-hand column of windows
+GRID = (X, 0x24050030, 0x240600C0, 0x24070020)  # y 48, 192 x 32
+
+
+def gear_places(data):
+    """[(offset, new bytes)] that stack the Equip Gear screen's slots, in a module that has the screen."""
+    first = data.find(GEAR_FIRST)
+    if first < 0:
+        return []
+    if data[first + 12:first + 24] != GEAR_SECOND:
+        raise ValueError(f"gear formats at {first:#x}: not as expected")
+    words = unpack_from(f"<{len(data) // 4}I", data)
+    grids = [i for i in range(len(words) - 4) if words[i:i + 4] == GRID]
+    if len(grids) != 1:
+        raise ValueError(f"{len(grids)} gear windows")
+    grid = grids[0]
+
+    def only(*match):
+        hits = [i for i in range(grid, grid + 64) if all(w is None or words[i + k] == w for k, w in enumerate(match))]
+        if len(hits) != 1:
+            raise ValueError(f"gear screen: {len(hits)} places for {[w and hex(w) for w in match]}")
+        return hits[0]
+
+    candidates = only(X, None, 0x240600C0, None, 0x24070060)  # y 120 (DUEL 128), 192 x 96
+    columns = only(0x24050002, 0x24060006)  # 2 columns, 6 rows
+    box = only(X, None, 0x24060040)  # y 96 (DUEL 108), 64 x 16
+    changes = [(grid + 1, 0x24050028), (grid + 3, 0x24070040),  # y 40, height 64
+               (box + 1, words[box + 1] + 20),  # both move down 20 px
+               (candidates + 1, words[candidates + 1] + 20), (candidates + 4, 0x24070050),  # height 80
+               (columns, 0x24050001), (columns + 1, 0x24060005)]
+    return [(first, GEAR_STACKED[0]), (first + 12, GEAR_STACKED[1])] + [
+        (i * 4, word.to_bytes(4, "little")) for i, word in changes]
+
+
+# The four slot icons are one sprite frame: a part count, then 16-byte parts that open with x, y. These four modules (and
+# DUEL's data file) carry the screen; KOSIN and YOSHI hold the frame too but have no such screen.
+GEAR_FILES = ("CMDMOD.BIN", "CMDMOD2.BIN", "MAIN.BIN", "DUEL.DAT")
+ICON_PARTS = ((96, 16), (0, 16), (96, 0), (0, 0))
+
+
+def icon_places(data):
+    """[(offset, new x and y)] that stack the icon frame's parts, 16 px a line."""
+    out, at = [], data.find(b"\x04\0\x60\0\x10\0")
+    while at >= 0:
+        parts = [at + 2 + 16 * i for i in range(4)]
+        if tuple(unpack_from("<2h", data, p) for p in parts) == ICON_PARTS:
+            for p, (x, y) in zip(parts, ICON_PARTS):
+                line = y // 16 * 2 + x // 96
+                out.append((p, b"\0\0" + (16 * line).to_bytes(2, "little")))
+        at = data.find(b"\x04\0\x60\0\x10\0", at + 1)
+    return out
+
+
+def gear_screen(modules):
+    count = icons = 0
+    for path, data in modules.items():
+        places = gear_places(data) if path.suffix == ".BIN" else []
+        count += bool(places)
+        if path.name in GEAR_FILES:
+            frames = icon_places(data)
+            icons += len(frames) // 4
+            places = places + frames
+        for at, new in places:
+            data[at:at + len(new)] = new
+    if not count or icons != len(GEAR_FILES):
+        raise ValueError(f"Equip Gear: {count} screens, {icons} icon frames")
+    print(f"Equip Gear screens stacked: {count}")
+
+
 def stage(exe, dat):
     spots = pilot.pictures()
     count = sum(map(len, spots.values()))
@@ -363,6 +437,7 @@ def stage(exe, dat):
     sound_values(modules)
     patches(modules)
     reel_names(modules)
+    gear_screen(modules)
     item_lists(modules, textbank.SYMBOLS)
     status_header(modules)
     name_rows(modules)

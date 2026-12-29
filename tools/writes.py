@@ -75,6 +75,8 @@ def main():
                 out += [(m.start(), len(old)) for old, _ in insert.SOUND for m in re.finditer(re.escape(old), data)]
             if key:
                 out += [(m.start(), 8) for m in re.finditer(re.escape(textbank.CARD_COPY), data)]
+            if name.rsplit("/", 1)[-1] in insert.GEAR_FILES:
+                out += [(at, 4) for at, _ in insert.icon_places(data)]
             at = data.find(insert.HEADER[0]) if key else -1
             if at >= 0:
                 out.append((at, len(insert.HEADER[0])))
@@ -97,7 +99,7 @@ def main():
                 out += [(m.start(), 5) for m in re.finditer(re.escape(insert.GEAR_ROW[0]), data)]
             if key:
                 out += [(at, 4) for places in insert.item_list_places(data) for at in places]
-                out += [(at, len(new)) for at, new in insert.reel_places(data)]
+                out += [(at, len(new)) for at, new in insert.reel_places(data) + insert.gear_places(data)]
             if key == "TITLE":  # the fire screen's title: its window and the glyph loop's start
                 out += [(at, 4) for at, *_ in insert.FIRE_WINDOW] + [(insert.FIRE_LOOP[0], 16)]
             return out + [(at, 4) for module, at, *_ in insert.WINDOWS if module == key]
