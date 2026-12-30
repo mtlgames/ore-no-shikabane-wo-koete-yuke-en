@@ -4243,7 +4243,7 @@
   "jp": "{clear}{pause:08}そりゃも{kata}ォ{narrow}、{c1C:10}{pause:10}{hira}{wide}びっくりの{br}猫の{kata}ウンチ{hira}に効く {c1C:24}{pause:0A}便利な奥義か巻物{narrow}、{br}{c1C:39}{pause:10}{wide}ありませんでしたっけ？{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "I mean, |for monster cat poops like those, |there's got to be some handy Secret Art or scroll |that'll do the trick, right?",
+  "en": "Now, |for cat poops that big, |didn't we have some handy Secret Art or scroll |that'd do the trick?",
   "status": "done",
   "notes": ""
  },

@@ -73,3 +73,9 @@ One line each: the reference file it belongs in, then the fact.
 - `scripts/emu.py`: a `--var` named `A` or `B` never reaches the Lua script under that name, and `io.open` in a script needs an absolute path.
 - `references/emulator-qa.md` §Stress saves: a save made by an older build carries its faults (names in an old encoding). Make the test saves again after each change of what is saved.
 - `references/emulator-qa.md` §Debug tool: a warp to a dungeon shows one floor. The game's own "go to map" function, called from a hook, reaches every map, painted card, door and sign.
+- `references/pipeline.md` §Width gate: a static check pairs a window with the prints of the function that opens it. Log window and print calls in the running game too (window, return address, string) and list the windows no route opened: those held most of the late faults.
+- `references/pipeline.md` §Width gate: an overlap declared as known hides a real one of the same size. Declare the pair and its reason, and look at it again when the text changes.
+- `references/pipeline.md` §Width gate: icon room can be any kind of blank (`20`, a half-width blank code, a full-width one), and a run-time wrap must count the blank of the font in use: one pixel too many broke a one-row menu.
+- `references/emulator-qa.md` §Text coverage: tour every sub-menu with entries in it. An empty list passes every check; poke the save's records or look for the game's own debug bit that fills them.
+- `references/pipeline.md` §Extract: a module can repeat another's strings with one word changed. Rows without a link to their twin miss every per-id layout table: sweep for equal Japanese with different English or layout.
+- `references/emulator-qa.md` §Visual QA: when reviewers keep reporting the same "missing options" on a screen, compare it with the original before ruling it a tour artefact: here it was a real bug.

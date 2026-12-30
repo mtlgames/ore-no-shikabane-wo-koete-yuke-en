@@ -165,7 +165,18 @@ English columns in `insert.py`: `GAINS` (after a battle), `APTITUDE` (a ring's e
 broker's prices, one format a half), `GEAR_LIST`. Text rows get theirs from `STOPS` and `NUMBERS` in `engtext.py`.
 The item list has one format per number of columns, and the one for a single column prints a price. Equip Gear's list has
 one column in English, so it needs a row of its own: with the shop's, each price wrapped and every icon slipped down a line.
-No width check sees such rows, nor a window filled by another function than the one that opens it: walk the screen.
+No width check sees such rows, nor a window filled by another function than the one that opens it: walk the screen, or
+read `tools/windowseen.py report` (each print with the window it went to, and the windows no walk opened).
+
+- **Battle lists:** items, gear and spells stand in as many columns as the English allows, with the icon at a fixed x and
+  the name after a blank `A0`; the page arrows' place follows the number of columns (404 - 64 per column).
+- **Battle status and prizes:** `PANEL_CALL`, `PANEL_GEAR` and `PRIZE_ROW` (two columns of 144 px instead of three of 80).
+- **Camp menu:** `CMDMOD` in a dungeon, `CMDMOD2` between tournament matches. Many of the second's rows have no `same`
+  link, so a table of ids in `engtext.py` needs both.
+- **World map** (`FIELD`): the menu of a place, its beaten oni (formats at `0x490` and `0x4D0`, headings are sprites at
+  `0x20FE2`) and its treasures. A font code holds from one print to the next within these pages.
+- **Wrap:** the blank before a word is 4 px in the wide font and 3 in the narrow one; counting 4 broke rows that just fit,
+  and a one-row window then showed only its last word.
 
 ## Movies
 

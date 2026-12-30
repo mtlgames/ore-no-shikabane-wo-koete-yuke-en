@@ -35,6 +35,8 @@ Flag `0x675` = the ogre is dead and Kitsuto is free. `0x8002B158` tests that a f
 - **Bosses who speak differently after the release:** Ogo (`DEVMOD A710`, `A7DC`), the two Goros (`ABA8`: two tables of four
   talks), Sutemaru (`C020`; it plays `C200` before `C1A0`, the reverse of the recording). The others only count visits.
 - **Ending** (`END 1880`): the memorials, the staff roll with Itsuka's last words, then the developers' present.
+- **World map:** flags 1653 (= `675`), 1676 and 1677 open the later places (all nine with the three set; seen). The month
+  count at the save's `0x16` picks the season's picture: 0 winter, 3 spring, 6 summer, 9 autumn.
 - Not called by any code found: `OPEN` records 16, 17 and 27 (the challenge and "It's not me"). They stand where they were
   recorded, between Orin's "Damn right we are" and the chase, and after "Behind you".
 

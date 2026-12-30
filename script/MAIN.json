@@ -13736,7 +13736,7 @@
   "jp": "{clear}{pause:E0}{c13:00}∥{br}{narrow}{c13:00}枚{wide}で 濡れ手で{c14}の{narrow}{c13:00}両{wide}！{br}万歳∥ 万歳∥ ばんざ～{kata}イ∥{wait}{end}",
   "max": 55,
   "kind": "text",
-  "en": "<n:0>!! On that <n:0>-lot trade, we just dipped a wet hand in the <s> and <n:0> ryo stuck to it! Hooray!! Hooray!! Hooraaay!!",
+  "en": "<n:0>!! That <n:0>-lot trade was easy money! We barely touched the <s> and <n:0> ryo stuck to our fingers! Hooray!! Hooray!! Hooraaay!!",
   "status": "done",
   "notes": ""
  },
@@ -35195,7 +35195,7 @@
   "jp": "{clear}{pause:08}そりゃも{kata}ォ{narrow}、{c1C:10}{pause:10}{hira}{wide}びっくりの{br}猫の{kata}ウンチ{hira}に効く {c1C:24}{pause:0A}便利な奥義か巻物{narrow}、{br}{c1C:39}{pause:10}{wide}ありませんでしたっけ？{wait}{end}",
   "max": 74,
   "kind": "text",
-  "en": "I mean, |for monster cat poops like those, |there's got to be some handy Secret Art or scroll |that'll do the trick, right?",
+  "en": "Now, |for cat poops that big, |didn't we have some handy Secret Art or scroll |that'd do the trick?",
   "status": "done",
   "notes": ""
  },

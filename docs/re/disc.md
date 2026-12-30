@@ -43,6 +43,9 @@ The `.BIN` archive members are code+data modules.
   the most 32-bit words point at string starts, 50-285 hits each).
 - `DUEL.BIN`'s best base is `0x800B5908`, `INFO`/`YOSHI`/`TOWN`/`KOSIN`/`DINTER`/`CMDMOD*` have too few hits: check in RAM
   before moving their strings.
+- `DUEL.BIN` is in the EXE's list of modules, but it is linked for another base than the one all modules load at, so it
+  should crash if started. **guess**: a leftover of the developers; no walk shows its screens, its text is translated all
+  the same.
 - `DMAP1-9.BIN` each begin with what looks like `BTLMOD.BIN` (same first words): **guess** that it is a shared second
   overlay linked at another address.
 - The EXE's own image continues past `0x800B79F0` (it starts with a developer `DEBUG MENU`); modules load over it.

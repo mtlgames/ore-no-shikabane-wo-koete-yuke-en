@@ -393,3 +393,23 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] CMDMOD_0004D0 - Vigor stat - “Vig” breaks the glossary’s full-name rule and differs from the other panels - suggested EN: <s>{x:0F}Vigor <s><n:3>{pop}
 - [x] CMDMOD_0004DC - Loyalty stat - “Loy” breaks the glossary’s full-name rule and differs from the other panels - suggested EN: <s>{x:0F}Loyalty <n:3>
 - [x] BTL_01CF28 - Enemy front row - Same inconsistent shortening of the target label - suggested EN: {c06}Enemy Front Row
+- [x] MAIN_00A650 - Devotion has fallen, but only a little - The stacked conversational tags sound forced even for Itsuka. - suggested EN: The Devotion the gods ask for has gone down! Just a teensy bit, though!
+- [x] MAIN_00C070 - Official tournament number and result - “No.” conflicts with the glossary's rule against abbreviations. - suggested EN: The <s> Official Shuten Doji Raiding Party Selection Tournament Number <n:0> - <s>.
+- [x] MAIN_00C798 - Easy money, playing on the wet-hand proverb - The literal wet hand obscures the joke for English readers unfamiliar with the proverb. - suggested EN: <n:0>!! That <n:0>-lot trade was easy money! We barely touched the <s> and <n:0> ryo stuck to our fingers! Hooray!! Hooray!! Hooraaay!!
+- [x] MAIN_01583C - Itsuka tries to remember a Secret Art or scroll for spectacular cat droppings - "there's got to be" loses the joke that she half remembers such a technique actually existing - suggested EN: Now, |for cat poops that big, |didn't we have some handy Secret Art or scroll |that'd do the trick?
+- [x] MAIN_011220 - Check Hot Deals within Reports before trading in bulk - The English leaves the menu hierarchy slightly ambiguous - suggested EN: When you're buying or selling in bulk, |open "Reports" |and check "Hot Deals" first, okay?
+- [x] DEVMOD_001540 - The host eagerly awaits their arrival, stretching their neck - The repeated references to waiting for them make the setup for the neck joke unnecessarily long - suggested EN: At the top, |your host |is waiting |for you to arrive, |already stretching their neck |to catch a glimpse |of you.
+- [x] DEVMOD_00794C - Kitsuto cries out for his mother in terror - "Mooother" risks a comic reading at the moment his bravado collapses - suggested EN: No... |Don't leave me all alone! |Mother!!
+- [x] DUEL_0624B4 - Vigor stat - "Vig" violates the glossary's full-name ruling and differs from the established stat label - suggested EN: <s>{x:0F}Vigor <n:3>
+- [x] CMDMOD_0004D0 - Vigor stat - "Vig" breaks the glossary's full-term rule and differs from the other status panels - suggested EN: `<s>{x:0F}Vigor <s><n:3>{pop}`
+- [x] CMDMOD_0004DC - Loyalty stat - "Loy" likewise abbreviates a stat spelled out elsewhere - suggested EN: `<s>{x:0F}Loyalty <n:3>`
+- [x] TITLE_000B60 - Love and the hero's war chronicle - “Love War” makes the war sound like a romantic rivalry - suggested EN: %s: %s's Tale of Love and War
+- [x] TITLE_000B50 - The hero strikes back - “Revenge” loses the sense of a counterattack and overlaps with the earlier vengeance title - suggested EN: %s: %s Strikes Back
+- [x] MAIN_00AFD4 - The herbalist's dubiously named 蛇鞭毒 - “Snake Whip” loses the medicinal double entendre of 鞭 in this running joke about suggestive remedies - suggested EN: This one's called "Snake Rod Poison". The name alone sounds a bit dangerous... But maybe it works...
+- [x] MAIN_00C1C0 - 蛇鞭毒 - Keep the medicine list consistent with the suggested announcement - suggested EN: Snake Rod Poison
+- [x] MAIN_015E84 - A cat has had kittens under the house - The inverted word order makes Itsuka's excited outburst sound awkward - suggested EN: <name:81>-sama! |What do we do!? |A cat's gone and had |a whole bunch of kittens under our floorboards...
+- [x] MAIN_015CC0 - The neighbors gave us the season's first tea - "The new tea" sounds like a new variety and weakens the seasonal reference - suggested EN: <name:81>-sama, |the neighbors |gave us some tea from the first harvest! |Later on, |I'll make you a cup!
+- [x] MAIN_014AA4 - Having the whole family together for a meal once in a while would be nice - The opening exclamation and dangling fragment make the invitation sound disjointed - suggested EN: Well, |wouldn't it be nice once in a while? |The whole family |gathered around the table for a good meal!
+- [x] BTL_01CF1C - Enemy front row - "Enemy Front" shortens the target name used in BTL_01D874. - suggested EN: {c06}Enemy Front Row
+- [x] BTL_01CF28 - Enemy front row - Same inconsistency with BTL_01D874. - suggested EN: {c06}Enemy Front Row
+- [x] BTL_01CF34 - Enemy back row - "Enemy Back" shortens the target name used in BTL_01D87C. - suggested EN: {c06}Enemy Back Row

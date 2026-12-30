@@ -5880,7 +5880,7 @@
   "jp": "{c14}に ３連発{end}",
   "max": 8,
   "kind": "text",
-  "en": "Three shots in a row at <s>",
+  "en": "Three hits in a row at <s>",
   "status": "done",
   "notes": "",
   "same": "DMAP1_000EBC"
