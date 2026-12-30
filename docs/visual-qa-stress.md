@@ -24,5 +24,7 @@ These are `ok`:
   item's reading there; the widest real pair is 264 px in a row of 288;
 - "Matsubahiko" touching the name after it in the battle panel: it alone of 955 names is that wide;
 - a window that covers part of another: the game stacks its windows.
+- the gear page of the party's panel (four portraits, icons of a sword, armor, helm and ring), where the names push each
+  other a row up: helm and ring share a row there, and the longest real pair fits it exactly.
 
 Say for an issue: which screen (its number in the yellow line above it), which text, what is wrong.

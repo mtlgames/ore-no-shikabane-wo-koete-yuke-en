@@ -60,6 +60,8 @@ A walk's scene can carry more than the warp:
   `0xF8` + `0x258` a member, 24 bytes of abilities (35 in each wins the tournament);
 - `world_map+oni` (the game's debug bit 0x1000 at `0x80061C94`), `world_map+treasures` (the records of all nine places
   filled: `0xA048`, 0x21C bytes a place): the oni list and the treasure pages with entries, not question marks and blanks;
+- `dungeon4+month_end`: the month's clock (`0x80061BAA`, frames, over at `0x3840`) runs out right after the warp: "Month 4 is
+  over", its health page and both ways on;
 - `save+...`: the real save, with the same flags. A menu entry's first use brings its talk (about 27 circles for Trade);
 - `dungeon3@AEF8`: a dungeon event (below);
 - `dungeon3#17:27`: on to map 17 by entrance 27; `dungeon2#maiden`: that map and its painted area card.

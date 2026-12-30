@@ -4,6 +4,7 @@
 -- `oni`: every oni in the lists of beaten ones, by the game's own debug bit. `treasures`: everything obtained in every
 -- place, 14 of each kind. The nine places' records are 0x21C bytes each from the save's 0xA048: 100 pairs of oni and
 -- count, counts of treasures from 0x190, a bit per treasure from 0x1AC, money from 0x210.
+-- `month_end` (dungeons): at frame 6500 the month's clock (0x80061BAA, over at 0x3840) runs out: "Month N is over".
 local ffi = require("ffi")
 local ram = PCSX.getMemPtr()
 local function word(at) return tonumber(ffi.cast("uint32_t*", ram + at % 0x200000)[0]) end
@@ -25,7 +26,9 @@ L.on_frame(function(n)
   if n < 4500 or save < 0x80000000 or save >= 0x80200000 then return end
   for item in FLAGS:gmatch("[^,]+") do
     local first, last, value = item:match("^(%x+)%-(%x+)=(%d+)$")
-    if records[item] then
+    if item == "month_end" then
+      if n == 6500 then half(0x80061BAA, 0x3830) end
+    elseif records[item] then
       for place = 0, 8 do records[item](save + 0xA048 + 0x21C * place, place) end
     elseif first then
       for at = tonumber(first, 16), tonumber(last, 16) do ram[(save + at) % 0x200000] = tonumber(value) end

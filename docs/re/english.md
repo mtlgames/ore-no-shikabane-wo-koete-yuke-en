@@ -168,6 +168,10 @@ one column in English, so it needs a row of its own: with the shop's, each price
 No width check sees such rows, nor a window filled by another function than the one that opens it: walk the screen, or
 read `tools/windowseen.py report` (each print with the window it went to, and the windows no walk opened).
 
+- **Party panel** (camp, tournament, month's end; left and right turn its pages): rows of 208 px. Its gear page is one print
+  for weapon and armor and one for helm and accessory; in English the first two have a row each (`insert.PATCHES`, "The gear
+  page of the party panel"). Its four icons are sprite frame 0x13 of the module: four records of 16 bytes that start with
+  x and y, found by searching for their places (104, 16). It holds a helm of 84 px and an accessory of 92.
 - **Battle lists:** items, gear and spells stand in as many columns as the English allows, with the icon at a fixed x and
   the name after a blank `A0`; the page arrows' place follows the number of columns (404 - 64 per column).
 - **Battle status and prizes:** `PANEL_CALL`, `PANEL_GEAR` and `PRIZE_ROW` (two columns of 144 px instead of three of 80).

@@ -55,7 +55,7 @@ earlier or later than the English ones: compare layout, not order. Here these ar
   Cannot Cut" in the weapon shop, "Itsuka" on her banner, "Human Body" and "Medicine is the Art of Compassion" at the
   apothecary, the sale banner behind the prices. Zoom in and turn it before you call it Japanese;
 - a place on the world map: the brush name down the side is the whole name with the Japanese reading under the picture
-  ("Oblivion Waterway", Bogaryusuido), or its first part with the rest there ("Soyokuin", Temple);
+  ("Oblivion Waterway", Bogaryusuido), or its first part with the rest there ("Soyokuin", Temple), ("Crimson Lotus", Shrine);
 - menus, choices and Yes/No that start at the left of their window, and the photo studio's frame name at the left of its
   strip; the green highlight running on under the next word or ending inside a long one; the helper's head that points at
   a row touching the line above it, and the gold frame round a portrait touching the name under it;
@@ -71,6 +71,10 @@ earlier or later than the English ones: compare layout, not order. Here these ar
 - the name plate of the bag or storehouse empty while an item is being moved; a window or a name plate that covers part
   of another ("Retreat", the first letters of the battle panel): the Japanese does the same;
 - the element labels close to the left edge of the Aptitude panel, the bars that start under them;
+- the status screen's third page: the arts stand over the whole row, each beside the icon of the gear it belongs to, under
+  the headings "Gear" and "Arts" of both pages (a long art does not fit beside its gear);
+- the battlefield breaking up into tiles, coloured or black, as a fight or a match begins: the game's own transition;
+- arrows and shoulder-button marks touching a card or a list's last column (L1, R1, R2, the blue arrow): the original does too;
 - the developers' battle set-up menu (`battle_setup`): no player can open it;
 - a full-name window over the reward reel, whose own slots show the start of a long name; the "(Back)" row in a list;
 - a one-word last line in a sentence with a name or number the game fills in: the break depends on it.

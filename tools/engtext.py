@@ -399,7 +399,7 @@ STOPS = {
 WHOLE = {"MAIN_00914C",
          "FIELD_0007A4", "FIELD_0007AC", "FIELD_000808", "FIELD_000810", "FIELD_000818", "FIELD_000820"}  # " 2nd " and on
 NUMBERS = {  # the same, for the blanks before a number only
-    "CMDMOD_00010C": (41,), "CMDMOD_000128": (9, 41), "CMDMOD_000148": (9, 41),
+    "CMDMOD_00010C": (38,), "CMDMOD_000128": (9, 38), "CMDMOD_000148": (9, 38),  # now and next month: 208 px
     "CMDMOD_001058": (30,), "CMDMOD2_00107C": (30,), "MAIN_017814": (30,),  # the formation's Speed
     "CMDMOD_000104": (47,), "MAIN_016980": (47,),  # Speed, under Attack and Defense
     "CMDMOD_000254": ((20,), (26,), (20,)),  # a tuple a line: 8 digits, 4 and 8 that end at the same place
@@ -464,6 +464,8 @@ def centre(text, narrow, width=0):
 
 # The tournament results' scrolls: indented by the Japanese 32 px, a long team name wrapped and pushed the title out.
 FLUSH = {"GOZEN_065864", "GOZEN_065AB4", "MAIN_0095AC",
+         *(f"DMAP{i}_0672BC" for i in range(1, 10)),  # the month is over: its answers were centred with blanks
+         "CMDMOD_00010C", "CMDMOD2_00010C",  # "Now→Continued" has the first 108 px of its row
          "DEVMOD_000000",  # Life, Treasure, No Way: the Japanese centres the first with a blank
          "FIELD_0008B0"}  # a place's totals: a wide blank before some labels, a narrow one before the others
 STRESS = "Octagonal Side-Sickle Spear"  # the widest item name, in the narrow font

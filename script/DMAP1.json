@@ -3565,7 +3565,7 @@
   "jp": "{c14}に ３連発{end}",
   "max": 8,
   "kind": "text",
-  "en": "Three hits in a row at <s>",
+  "en": "Hits <s> three times in a row",
   "status": "done",
   "notes": ""
  },
@@ -9419,7 +9419,7 @@
   "jp": "{y:08}{c14}{color:03}「{c13:00}月終了{narrow}、{wide}ご指示を！」{pop}{br}{color:0D}{y:20}{x:05}{c06}討伐続行時の体調変化{br}{x:05}{c06}　　　京へ帰還{br}{x:05}{c06}　　 討伐を続行{end}",
   "max": 83,
   "kind": "text",
-  "en": "{y:08}<s>{color:03} \"Month <n:0> is over. Orders?\"{pop}\\n{color:0D}{y:20}{x:05}{c06}Health Changes if Raid Continues\\n{x:05}{c06} Return to the Capital\\n{x:05}{c06} Continue the Raid",
+  "en": "{y:08}<s>{color:03} \"Month <n:0> is over. Orders?\"{pop}\\n{color:0D}{y:20}{x:05}{c06}Health Changes if Raid Continues\\n{x:05}{c06}Return to the Capital\\n{x:05}{c06}Continue the Raid",
   "status": "done",
   "notes": ""
  },

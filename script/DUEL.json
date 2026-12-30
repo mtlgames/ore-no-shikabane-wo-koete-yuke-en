@@ -3323,7 +3323,7 @@
   "jp": "{c14}に ３連発{end}",
   "max": 8,
   "kind": "text",
-  "en": "Three hits in a row at <s>",
+  "en": "Hits <s> three times in a row",
   "status": "done",
   "notes": ""
  },
@@ -4319,7 +4319,7 @@
   "jp": "{c14}は{narrow}、{br}『{c14}』{wide}を持ち逃げした！{wait}{end}",
   "max": 22,
   "kind": "text",
-  "en": "<s> runs off with '<s>'!",
+  "en": "<s> grabs '<s>' and runs away!",
   "status": "done",
   "notes": ""
  },
@@ -4331,7 +4331,7 @@
   "jp": "{c14}は{narrow}、{br}敵{wide}の宝全部を 持ち逃げした！{wait}{end}",
   "max": 27,
   "kind": "text",
-  "en": "<s> runs off with all the enemy's treasure!",
+  "en": "<s> grabs all the enemy treasure and runs away!",
   "status": "done",
   "notes": ""
  },

@@ -413,3 +413,15 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] BTL_01CF1C - Enemy front row - "Enemy Front" shortens the target name used in BTL_01D874. - suggested EN: {c06}Enemy Front Row
 - [x] BTL_01CF28 - Enemy front row - Same inconsistency with BTL_01D874. - suggested EN: {c06}Enemy Front Row
 - [x] BTL_01CF34 - Enemy back row - "Enemy Back" shortens the target name used in BTL_01D87C. - suggested EN: {c06}Enemy Back Row
+- [x] BTL_01CF1C - Enemy front row - "Enemy Front" shortens the same target called "Enemy Front Row" in BTL_01D874. - suggested EN: {c06}Enemy Front Row
+- [x] BTL_01CF28 - Enemy front row - Same inconsistent target label as BTL_01CF1C. - suggested EN: {c06}Enemy Front Row
+- [x] BTL_01CF34 - Enemy back row - "Enemy Back" shortens the same target called "Enemy Back Row" in BTL_01D87C. - suggested EN: {c06}Enemy Back Row
+- [x] BTL_01D2AC - Three consecutive hits - "Three hits in a row at" is awkward English for an attack description. - suggested EN: Hits <s> three times in a row
+- [x] DUEL_001514 - Grabs an item and flees - The identical battle message in BTL_01DA78 uses different wording, obscuring the connection to the Grab and Run action. - suggested EN: <s> grabs '<s>' and runs away!
+- [x] DUEL_00152C - Grabs all enemy treasure and flees - The identical battle message in BTL_01DA94 uses different wording for the same action. - suggested EN: <s> grabs all the enemy treasure and runs away!
+- [x] CMDMOD_0004D0 - Vigor stat - “Vig” breaks the glossary’s full-name rule and differs from the other status panels - suggested EN: <s>{x:0F}Vigor <s><n:3>{pop}
+- [x] CMDMOD_0004DC - Loyalty stat - “Loy” breaks the glossary’s full-name rule and differs from the other status panels - suggested EN: <s>{x:0F}Loyalty <n:3>
+- [x] BTL_01CF1C - Enemy front row - Inconsistent with the full target label at BTL_01D874. - suggested EN: {c06}Enemy Front Row
+- [x] BTL_01CF28 - Enemy front row - Same abbreviated label as BTL_01CF1C. - suggested EN: {c06}Enemy Front Row
+- [x] BTL_01CF34 - Enemy back row - Inconsistent with the full target label at BTL_01D87C. - suggested EN: {c06}Enemy Back Row
+- [x] BTL_01E3AC - Ability copying wears off - The possessive construction leaves it unclear whose copied abilities expire. - suggested EN: <s> loses the copied abilities

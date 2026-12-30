@@ -129,3 +129,7 @@ camp_withdraw	tournament+F8-10F=35,350-367=35,5A8-5BF=35,800-817=35	circle*45 - 
 map_summer2	world_map+1653,1676,1677,16-16=6	up right circle cross right circle cross down circle cross
 map_autumn	world_map+1653,1676,1677,16-16=9	right circle cross up circle cross up circle cross
 map_winter	world_map+1653,1676,1677,16-16=0	right circle cross up circle cross up circle cross
+camp_pages	dungeon4	circle square circle right circle right right right left
+month_end	dungeon4+month_end	circle - circle right right right circle cross cross down down circle - circle circle
+month_return	dungeon4+month_end	circle - down circle - - circle circle
+clinic_switch	menu_facility	circle circle triangle triangle down triangle circle

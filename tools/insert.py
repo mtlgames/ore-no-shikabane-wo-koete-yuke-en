@@ -169,6 +169,24 @@ PATCHES += [("GOZEN", 0x65C88, b"\x0a\x0e" + b"\x0d\x07\x04\x06\x14\x07\x1c\x06\
             ("GOZEN", 0x69460, b"\x03\0\x05\x24", b"\x02\0\x05\x24"),  # i % 3
             ("GOZEN", 0x69470, b"\x03\0\x05\x24\x40\x80\x02\0", b"\x02\0\x05\x24\xc0\x80\x02\0"),  # i / 3; v0 * 2 -> v0 * 8
             ("GOZEN", 0x6947C, b"\x40\x81\x10\0", b"\0\x81\x10\0")]  # (+ v0) * 32 -> * 16
+# The gear page of the party panel (camp and tournament; left and right turn its pages): weapon and armor, helm and
+# accessory, two a row of 208 px, 104 px apart. English names are up to 131, 97, 84 and 92 px in the narrow font (code 04):
+# weapon and armor get a row each and the last two share the third, which the Japanese leaves empty, 100 px apart. The first
+# format takes the place of a debug message and the second the room of both: each must open with its own font code. The
+# icons are four records of one sprite frame: x, y, ...
+PATCHES += [patch for name, message, old, call, lui, addiu, debug, first, icons in (
+                ("CMDMOD", 0x48, b"cm_menu()\n", 0x2AB4, 0x3C04800B, 0x24847BDC, (0x3C04800B, 0x24847A38), 0x1EC, 0x1EB4C),
+                ("CMDMOD2", 0x48, b"cm_menu()\n", 0x2AD8, 0x3C04800B, 0x24847BDC, (0x3C04800B, 0x24847A38), 0x1EC, 0x1EBE8),
+                ("MAIN", 0x9848, b"gm_setup(%", 0x35A20, 0x3C04800D, 0x2484E3FC, (0x3C04800C, 0x24841238), 0x16A0C, 0x717EC))
+            for patch in (
+                (name, message, old, b"\x04\x0a\x07\x04\x14\x0d\x07\x04\x14\0"),
+                (name, call, pack("<2I", lui, addiu), pack("<2I", *debug)),
+                (name, call + 0x2C, pack("<2I", lui, addiu + 8), pack("<2I", lui, addiu)),
+                (name, first, b"\x0a\x07\x04\x14\x07\x1e\x14\0\x0d\x07\x04\x14\x07\x1e\x14\0",
+                 b"\x04\x0d\x07\x04\x14\x07\x1d\x14".ljust(16, b"\0")),
+                (name, icons, pack("<2h", 104, 16), pack("<2h", 100, 32)),
+                (name, icons + 16, pack("<2h", 0, 16), pack("<2h", 0, 32)),
+                (name, icons + 32, pack("<2h", 104, 0), pack("<2h", 0, 16)))]
 # The member cards (96 px): name, or name and age. The row takes the narrow font (code 04) and the age moves from x 48 to
 # x 60, past the widest names (the cards' Vigor and Loyalty rows are text: "{narrow}<s>{x:0F}Vig ...").
 PATCHES += [(name, at, old, new) for name, base in

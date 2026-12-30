@@ -3145,7 +3145,7 @@
   "jp": "{c14}に ３連発{end}",
   "max": 8,
   "kind": "text",
-  "en": "Three hits in a row at <s>",
+  "en": "Hits <s> three times in a row",
   "status": "done",
   "notes": ""
  },
