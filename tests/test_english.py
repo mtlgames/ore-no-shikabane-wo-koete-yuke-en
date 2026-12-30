@@ -64,6 +64,8 @@ def test_compose_keeps_every_control_code():
         # the composer places every cell of these itself, and pins the columns of a cursor menu (engtext.columns)
         if row["jp"].startswith(tuple(engtext.PLACED)) or "{c06}" in row["jp"] and "{x:" not in row["jp"]:
             got = [c for c in got if c != "{x:}"]
+        if engtext.centred(row):  # placed by engtext.centre
+            got, want = ([c for c in codes if c[:3] not in ("{x:", "{y:")] for codes in (got, want))
         if sorted(got) != sorted(want):
             wrong.append(row["id"])
     assert not wrong, f"{len(wrong)} of {len(ROWS)}: {wrong[:20]}"

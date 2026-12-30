@@ -2719,7 +2719,7 @@
   "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
   "max": 43,
   "kind": "text",
-  "en": "{color:0D}\\n{c06}Attack <s>{c06} Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
+  "en": "{color:0D}\\n{c06}Attack <s>{c06}Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0009AC"
@@ -10549,7 +10549,7 @@
   "jp": " 冷泉の間{br}{color:01} 氷{kata}ノ皇子{end}",
   "max": 20,
   "kind": "text",
-  "en": " Hall of Cold Springs {color:01} Kori no Oji",
+  "en": " Hall of Cold Springs\\n{color:01} Kori no Oji",
   "status": "done",
   "notes": ""
  },
@@ -10585,7 +10585,7 @@
   "jp": " 　逸の印{br}{color:01}　五 {kata}ツ 髪{end}",
   "max": 19,
   "kind": "text",
-  "en": " Seal of Itsu {color:01} Itsugami",
+  "en": " Seal of Itsu\\n{color:01} Itsugami",
   "status": "done",
   "notes": ""
  },

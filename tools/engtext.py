@@ -40,11 +40,13 @@ NARROW = {"MAIN_0198EC",  # sortie party: class and Vigor under four portraits, 
           # the 96 px member cards: a name, then Vigor or Loyalty (D23; insert.PATCHES does the name and age rows)
           "MAIN_017334", "MAIN_017340", "CMDMOD_0004D0", "CMDMOD_0004DC", "CMDMOD2_0004D0", "CMDMOD2_0004DC",
           "DUEL_0624B4", "DUEL_0624C0",
+          "CMDMOD_0014D8", "DMAP1_06721C",  # party panel in a dungeon: "Vigor" lost its last letter to the first column
           "SCPS_100_0522EC",  # "Charcoal" in the market prices' 56 px cells
           "INFO_0003CC"}  # family photo page title: 230 px for the longest names, 197 narrow, in a 224 px window
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
 DIALOGUE = (272, 3, False)
+WINDOW = 288  # the dialogue window inside: a letter past it goes to the next line
 BOXES = {
     "panel": (36, 9, True),  # stat labels: a lone kanji's 16 px become a word, so phase 7 moves the value after it
     "portrait": DIALOGUE, "message": DIALOGUE, "question": DIALOGUE, "help-body": DIALOGUE,
@@ -203,8 +205,12 @@ def layout(row, boxes, en):
         en = en.replace(" / ", "\\n")
     best = None
     cell = max(jp_pixels(row["jp"]), min(NAME_CELL.get(b, limit) for b in boxes))
-    for narrow in (False, True) if may_narrow else (False,):
-        room = limit if narrow else min(limit, cell)
+    tries = [(narrow, limit if narrow else min(limit, cell)) for narrow in ((False, True) if may_narrow else (False,))]
+    if all(BOXES[b] == DIALOGUE for b in boxes) and not fixed:
+        # A long Japanese line breaks at the window's edge, after any character. An English one must end before it:
+        # clear of the wait cursor where the lines allow it, else at the edge.
+        tries = [(False, DIALOGUE[0]), (False, WINDOW)]
+    for narrow, room in tries:
         pages, bad = [], []
         for page in en.split("{page}"):
             if fixed or panel:
@@ -331,6 +337,52 @@ def mark_room(text, jp, narrow):
     return "\0".join(lines)
 
 
+# Menus whose cursor marks get their column here, in {x:NN} units of 4 px: the pointer is drawn in the 16 px left of a
+# mark, and up and down move between marks at the same x, also across the rows of one window printed one by one.
+MARKS = {
+    "MAIN_009908": (4,), "MAIN_009928": (4,), "MAIN_009974": (4,),  # shops, armor
+    "MAIN_009934": (4, 19), "MAIN_009944": (4, 19), "MAIN_009954": (4, 19), "MAIN_009964": (4, 19),  # weapons
+    "MAIN_00999C": (8, 27),  # Travel Bag, Storehouse
+    "TITLE_000004": (4, 25, 43),  # the three pickles
+    # battle commands: Attack, Spell / Item, Defend / Retreat, Other (and the 12 modules that repeat them)
+    "DMAP1_0009AC": (0, 10), "GOZEN_000730": (0, 10), "DUEL_0007E4": (0, 10),
+}
+
+
+def marks_of(row):
+    return MARKS.get(row["id"]) or MARKS.get(row.get("same"))
+
+
+def place_marks(text, places):
+    """Each line's cursor marks at the given columns, in place of the blanks before them."""
+    def line(source):
+        column = iter(places)
+        return re.sub(r" *\{c06\}", lambda m: "{x:%02X}{c06}" % next(column), source)
+    return "\0".join(map(line, text.split("\0")))
+
+
+# Two centred lines: a boss's title card in the dungeons (place, then name in red) and the curse after Shuten Doji, which
+# stood in two vertical lines of a window that is horizontal now (insert.WINDOWS).
+TITLE_CARD = re.compile(r"(?:\{x:\w\w\})?[ 　]*[^{}]*(?:\{(?:kata|hira)\}[^{}]*)*\{br\}\{color:01\}[ 　][^{}]*(?:\{(?:kata|hira)\}[^{}]*)*\{end\}")
+CURSE = "DMAP1_087FF4"
+
+
+def centred(row):
+    return row["id"] == CURSE or row["id"].startswith("DMAP") and TITLE_CARD.fullmatch(row["jp"])
+
+
+def centre(text, narrow):
+    """The lines of a composed text centred on the widest, by {x:NN} (4 px units) instead of leading blanks."""
+    found = [re.match(r"((?:\{(?!x:|y:)[^}]*\}|\|)*)(?:\{[xy]:\w\w\}|[ 　])*(.*)$", line, re.S).groups()
+             for line in text.split("\0")]
+    wide = [pixels(CODE.sub("", body), narrow) for _, body in found]
+    lines = []
+    for (codes, body), px in zip(found, wide):
+        x = round((max(wide) - px) / 8)
+        lines.append(codes + ("{x:%02X}" % x if x and body else "") + body)
+    return "\0".join(lines)
+
+
 STRESS = "Octagonal Side-Sickle Spear"  # the widest item name
 
 
@@ -344,7 +396,7 @@ def compose(row, boxes, en):
         en = STRESS
     prefix, body, suffix = split(jp)
     narrow, pages, _ = layout(row, boxes, en)
-    narrow = narrow or row["id"] in NARROW
+    narrow = narrow or row["id"] in NARROW or row.get("same") in NARROW
     br = "{lf}" if row["kind"] == "sjis" else "{br}"
     turns = re.findall(r"\{wait\}(?:\{clear\})?", FONT_CODES.sub("", body))
     text = "\0".join(pages[0])
@@ -361,12 +413,19 @@ def compose(row, boxes, en):
     jp_lines, lines = re.split(r"\{(?:br|lf)\}", clean), text.split("\0")
     if "{wait}" not in jp and len(jp_lines) == len(lines) and not jp.startswith(tuple(PLACED)):
         for i, (source, line) in enumerate(zip(jp_lines, lines)):
-            room = re.match(r"(?:\{[^}]*\})*(　+)", source)
+            room = re.match(r"((?:\{[^}]*\})*)(　+)", source)
             if room:
-                blanks = " " * -(-16 * len(room[1]) // vwf.width(" ", narrow))
-                lines[i] = re.sub(r"^((?:\{[^}]*\})*)[ 　]*", lambda m: m[1] + blanks, line)
+                blanks = " " * -(-16 * len(room[2]) // vwf.width(" ", narrow))
+                codes = r"\{[^}]*\}" if "{c06}" in room[1] else r"\{(?!c06)[^}]*\}"  # room before the mark stays there
+                lines[i] = re.sub(rf"^((?:{codes})*)[ 　]*", lambda m: m[1] + blanks, line)
         text = "\0".join(lines)
-    if "{c06}" in text and "{wait}" not in jp:
+    if centred(row):
+        if row["id"] == CURSE:
+            text = text.replace("|\0", "|", 1)  # the first line held only the colour: two rows are enough
+        text = centre(text, narrow)
+    elif marks_of(row):
+        text = place_marks(text, marks_of(row))
+    elif "{c06}" in text and "{wait}" not in jp:
         text = columns(mark_room(text, clean, narrow), clean, narrow)
     marks = list(syncs(body))
     pieces_jp = re.split("|".join(map(re.escape, sorted(set(marks), key=len, reverse=True))), clean) if marks else [clean]

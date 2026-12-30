@@ -6,7 +6,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = (["-m", "pytest", "-q", "-p", "no:faulthandler", "-m", "not slow", "tests"],  # Unicorn's handled faults
+PYTEST = ["-m", "pytest", "-q", "-p", "no:faulthandler", "-m", "not slow"]  # Unicorn's handled faults
+STEPS = ([*PYTEST, "tests", "--ignore=tests/test_disc.py"], [*PYTEST, "tests/test_disc.py"],  # a build, the longest
          ["tools/batches.py", "lint"], ["tools/batches.py", "check"])  # check: English box widths, codes, terms
 
 if __name__ == "__main__":

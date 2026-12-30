@@ -50,6 +50,7 @@ DISC, DAT = ROOT / "work/disc", ROOT / "work/dat"
 DUMP = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe"
 # code and tables the hooks replace, as addresses: tools/asm/vwf.asm and tools/asm/bank.asm
 EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB94, 8), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x8001B5E8, 4),
+            (0x80028FC0, 16), (0x80018284, 4), (0x800291FC, 8), (0x80021E80, 144), (0x800283A8, 124),  # menu highlight
             (0x80017B30, 4), (0x8001DD34, 4), (0x8002ACF0, 8), (0x8002CFCC, 4), (0x80049E6C, 35 * 32), (0x80011994 + 4 * 0x1D, 4),
             (textbank.CARD_NAME, textbank.VARIANTS * 32), (textbank.GLYPHS + vwf.BASE, textbank.VARIANTS * 2),
             (0x80049B4C, 0x80049E6C - 0x80049B4C),  # reel_full, panel_wrap and their neighbours, over kanji glyphs
@@ -90,11 +91,11 @@ def places(script, pictures, name, data):
     out["gear screen"] = [(at, len(new)) for at, new in screen]
     if not key:
         return out
-    jal =lambda target: insert.jal(target).to_bytes(4, "little")
     out["window sizes"] = [(at, 4) for module, at, *_ in insert.WINDOWS if module == key] + [
         (at - BASE, 4) for module, at in insert.MEASURED if module == key]
     if key.startswith("DMAP"):
-        out["dungeon labels"] = [(at, 4) for at in range(0, len(data), 4) if data[at:at + 4] == jal(insert.LABEL_SIZED)]
+        words = np.frombuffer(data[:len(data) & ~3], "<u4")
+        out["dungeon labels"] = [(4 * int(i), 4) for i in np.flatnonzero(words == insert.jal(insert.LABEL_SIZED))]
     out["sound values"] = [(m.start(), len(old)) for old, _ in insert.SOUND for m in re.finditer(re.escape(old), data)]
     out["patches"] = [(at, len(new)) for module, at, _, new in insert.PATCHES if module == key]
     out["reel names"] = [(at, len(new)) for at, new in insert.reel_places(data)]
@@ -122,7 +123,8 @@ def places(script, pictures, name, data):
 def check_journal(log, originals, script, sizes):
     pictures, bad = pilot.pictures(), []
     allowed = {name: places(script, pictures, name, data) for name, data in originals.items()}
-    owner = {name: {} for name in originals}  # byte -> the writer that last changed it
+    writers = [None]  # byte -> number of the writer that last changed it, 0 none
+    owner = {name: np.zeros(max(len(data), len(log.files[name])), np.uint16) for name, data in originals.items()}
     for writer, name, start, end, _, new in log.writes:
         before = len(originals[name])
         if start >= before:  # growth: only a module's text, once, exactly the bank and its alignment
@@ -142,14 +144,13 @@ def check_journal(log, originals, script, sizes):
                                             np.frombuffer(originals[name][start:end], np.uint8)) & changed)
         if len(outside):
             bad.append(f"{name}: {writer} wrote {len(outside)} bytes outside its places, first {start + outside[0]:#x}")
-        clash = {}
-        for at in range(start, end):
-            first = owner[name].setdefault(at, writer)
-            if first != writer:
-                owner[name][at] = writer
-                if (first, writer) not in SHARED:
-                    clash.setdefault(first, at)
-        bad += [f"{name}: {writer} overwrote {first} at {at:#x}" for first, at in clash.items()]
+        if writer not in writers:
+            writers.append(writer)
+        span = owner[name][start:end]
+        for first in np.unique(span):
+            if first and writers[first] != writer and (writers[first], writer) not in SHARED:
+                bad.append(f"{name}: {writer} overwrote {writers[first]} at {start + int(np.argmax(span == first)):#x}")
+        span[:] = writers.index(writer)
     return bad
 
 

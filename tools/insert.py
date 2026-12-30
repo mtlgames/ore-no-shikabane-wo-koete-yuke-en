@@ -1,5 +1,6 @@
 """The English build's edits to a fresh disc tree: proportional font, script, redrawn pictures, window sizes."""
-from struct import pack_into, unpack_from
+from pathlib import Path
+from struct import pack, pack_into, unpack_from
 
 import creditroll
 import eventtext
@@ -19,6 +20,9 @@ WINDOWS = [
     ("MAIN", 0x24E10, 0x240600A0, 0x24060108),  # shop's buy list: 160 -> 264 px (the price column moved)
     ("MAIN", 0x382C4, 0x24070040, 0x24070060),  # equip report, one item a line: 4 -> 6 rows
     ("MAIN", 0x43558, 0x240600D8, 0x240600E8),  # sortie party to confirm, four 56 px columns: "Vigor 100" wrapped
+    ("MAIN", 0x24A3C, 0x24060050, 0x24060060),  # shops: 80 -> 96 px, the pointer's room and "General Store"
+    ("MAIN", 0x24C50, 0x24060060, 0x24060080),  # weapons, two columns: 96 -> 128 px ("Halberd", "Hammer")
+    ("MAIN", 0x24D38, 0x24060040, 0x24060060),  # armor: 64 -> 96 px ("Head Armor" wrapped)
     ("MAIN", 0x255E4, 0x24060040, 0x24060060),  # sell categories: 64 -> 96 px ("Accessories" wrapped)
     # sell list: 160 px centred -> 208 px at x 8, so names fit and the count beside it ("In storehouse: 13", its box
     # 64 -> 96 px) stays on the screen; the price column moved (PATCHES). a1 was copied from a0: it keeps "centred".
@@ -55,7 +59,40 @@ WINDOWS = [
     ("GOZEN", 0x67854, 0x24060060, 0x24060068),
     ("GOZEN", 0x67910, 0x240420D1, 0x240420D0),
     ("GOZEN", 0x6791C, 0x24060060, 0x24060070),
+    # "Male" and "Female" on the new game's silhouettes: 16x16 windows (their height was a copy of the width), still
+    # centred at x 104 and 216
+    ("TITLE", 0x6F7C, 0x2404005C, 0x24040058),
+    ("TITLE", 0x6F84, 0x24060010, 0x24060018),
+    ("TITLE", 0x6FC4, 0x00C03821, 0x24070010),
+    ("TITLE", 0x6FE4, 0x240400CC, 0x240400C2),
+    ("TITLE", 0x6FEC, 0x24060010, 0x24060028),
+    ("TITLE", 0x6FF0, 0x00C03821, 0x24070010),
+    ("TITLE", 0xA0D0, 0x24060090, 0x240600A8),  # god list: name and "<element> God", 144 -> 168 px
+    ("TITLE", 0x55FC, 0x24041FD8, 0x24041FD0),  # music test: "Select Track" is wider, so its centre moves left
+    # Shuten Doji's curse stood in two vertical lines: now two centred rows (style flag 10 off, 176 -> 32 px high)
+    ("DMAP1", 0x8A580, 0x2403021B, 0x2403020B),
+    ("DMAP1", 0x8A598, 0x240700B0, 0x24070020),
+    # giving medicine: "for X-sama, one dose before bed" sets its width in a branch's delay slot (176 -> 240 px), and
+    # "while X-sama's asleep" the same way (192 -> 240 px)
+    ("MAIN", 0x2CD2C, 0x240600B0, 0x240600F0),
+    ("MAIN", 0x2CD44, 0x240600C0, 0x240600F0),
+    # square windows whose height was a copy of the width: the town's menu, Sell / Bestow, an event's choice
+    ("MAIN", 0x22230, 0x24060030, 0x24060050),
+    ("MAIN", 0x22238, 0x00C03821, 0x24070030),
+    ("MAIN", 0x3F070, 0x24060020, 0x24060028),
+    ("MAIN", 0x3F074, 0x00C03821, 0x24070020),
+    ("DEVMOD", 0xD5E0, 0x24060030, 0x24060038),
+    ("DEVMOD", 0xD5E8, 0x00C03821, 0x24070030),
+    # the developers' battle set-up: 48 -> 56 and 64 -> 72 px (height and width were copies of another register)
+    ("BTL", 0x31B8, 0x24060030, 0x24060038),
+    ("BTL", 0x31DC, 0x00C03821, 0x24070030),
+    ("BTL", 0x3684, 0x00803021, 0x24060048),
 ]
+WINDOWS_BY_HAND = tuple(WINDOWS)
+# Every other window whose English is wider than its Japanese, measured from the code by tools/windows.py --fit
+FITTED = Path(__file__).with_name("windows.tsv")
+WINDOWS += [(name, int(at, 16), int(old, 16), int(new, 16)) for name, at, old, new, *_ in
+            (line.split("\t") for line in FITTED.read_text(encoding="utf8").splitlines()[1:])]
 # The battle panel prints a column a member (56 px apart): its name row, {y:20}<s><s>{c06}<s>, takes the narrow font
 # (code 04, in the string's padding) before the name, so that given names fit.
 NAME_ROW = (b"\x08\x20\x14\x14\x06\x14\0\0", b"\x08\x20\x14\x14\x06\x04\x14\0")
@@ -92,6 +129,17 @@ PATCHES += [(name, at, old, new) for name, base in
             for at, old, new in (
                 (base, b"\x0a\x14\0\0", b"\x0a\x04\x14\0"),
                 (base + 4, b"\x0a\x14\x07\x0c\x14\0\0\0", b"\x0a\x04\x14\x07\x0f\x14\0\0"))]
+# Enemies of a kind are told apart by a letter the code writes behind the copied name: "Benikobe CaptainA". The ten
+# instructions become ten that write a space first. The copy has 20 bytes: a name longer than its Japanese is a stub there.
+LETTERS = {**{name: (0x80C0, 0x8012, 0xD6F8) for name in ("BTLMOD", *(f"DMAP{i}" for i in range(1, 10)))},
+           "BTLMOD2": (0x75C8, 0x8012, 0xBCF8), "GOZEN": (0x75C8, 0x8012, 0xBCF8), "BTL": (0x244B0, 0x8014, 0x9AE8),
+           "DUEL": (0x71B4, 0x8011, 0x6B28), "OPEN": (0x29AD0, 0x8014, 0xF108)}
+PATCHES += [(name, at,
+             pack("<10I", 0x3C040000 | hi, 0x24840000 | lo, 0x00101880, 0x00641821, 0x02222021, 0x90630002,
+                  0x00511021, 0x24630041, 0xA0830020, 0xA0400021),
+             pack("<10I", 0x3C040000 | hi, 0x00101880, 0x00641821, 0x90630000 | lo + 2, 0x00511021, 0x24630041,
+                  0x24040020, 0xA0440020, 0xA0430021, 0xA0400022))
+            for name, (at, hi, lo) in LETTERS.items()]
 # The same header's format, a data row: name, column 16, gender. "Male" does not fit after column 16: the row takes the
 # narrow font (code 04, one byte of the padding after it) and column 15, past the longest names.
 HEADER = (b"\x0a\x14\x07\x10\x14\x0d\x20\x14\0\0", b"\x0a\x04\x14\x07\x0f\x14\x0d\x20\x14\0")

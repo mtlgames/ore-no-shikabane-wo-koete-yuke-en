@@ -39,6 +39,18 @@ album list 100, location 132, item and technique names (each the narrowest scree
 `tests/test_displays.py`), and the rows of `docs/wider-cells.tsv`, each widening one display (id, box, px) only.
 A name keeps the regular font only while it fits the Japanese cell (`engtext.NAME_CELL`).
 
+Dialogue is wrapped at 272 px, clear of the wait cursor, or at the window's 288 px where a line would not fit
+otherwise. **Window widths:** most windows get theirs from a constant in the code (`li a2` before `0x80021CA4`).
+`tools/windows.py` pairs each with the strings printed in it and fails when a line is wider; after a text change run it
+with `--fit`, which rewrites `tools/windows.tsv` (the build applies it; windows with other instructions are in
+`insert.WINDOWS`). `docs/windows-ok.tsv` lists the pairs that only look too wide. It cannot see widths or strings that
+come from tables (293 windows of 1,052): the scene tour shows those.
+
+**Menus:** the pointer stands in the 16 px left of a cursor mark (`{c06}`), and up and down move between marks at the
+same x, so `engtext.MARKS` places the marks of menus whose rows are printed one by one. The highlight copies the
+entry's pixels in whole 4 px words over the width the code gives for the Japanese; `vwf.asm`'s `mark_width` measures the
+English instead. Boss title cards are centred by `engtext.centre`.
+
 A name longer than the reward reel's slot is clipped at its edge (`reel_clip`; wrapping shifted the reel's stops) and
 listed in full in a window over the reel (`reel_full`, closed by `reel_close`). The status screen's gear page is two
 pages, names then arts (`gear_print`).

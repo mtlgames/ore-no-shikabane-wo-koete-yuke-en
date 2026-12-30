@@ -1,0 +1,69 @@
+# walk	scene (warp.lua; save = the real save at the home menu)	keys (tools/tour.py)
+title_menu	title_menu	circle down circle
+new_game	new_game	circle circle circle right down circle start circle
+load_menu	load_menu	circle circle
+game_over	game_over	circle*4
+trial_end	trial_end	circle*4
+home_first	home_first	circle*17
+home	home	circle*11
+town	town	circle*3 down circle*3 down circle*3
+menu_family	menu_family	triangle triangle triangle circle triangle right down circle circle cross cross
+menu_sortie	menu_sortie	circle circle down circle*8
+menu_union	menu_union	circle*11
+menu_items	menu_items	down circle circle down circle circle cross right circle cross
+menu_restore	menu_restore	circle down circle circle right circle
+menu_facility	menu_facility	circle down circle*6
+menu_shop	menu_shop	circle circle circle circle cross cross cross down circle circle down circle cross down circle circle
+menu_sell	menu_shop	down circle circle down circle down circle cross cross cross down circle
+menu_chronicle	menu_chronicle	circle down circle circle cross down circle circle cross
+menu_help	menu_help	circle down circle circle circle cross down down circle circle circle
+menu_rest	menu_rest	circle*17
+menu_config	menu_config	down right down right down right down right down right circle
+menu_save	menu_save	circle*3
+family_list	family_list	down circle triangle triangle cross down circle triangle
+god_list	god_list	down circle circle cross right down circle triangle
+family_tree	family_tree	down right circle circle cross down
+photo_shop	photo_shop	circle*11
+portrait_shop	portrait_shop	circle*11
+albums	albums	circle circle cross down circle circle cross down circle
+album_records	album_records	circle circle circle cross cross down circle circle cross cross down circle circle
+album_photos	album_photos	circle circle right circle cross
+album_portraits	album_portraits	circle circle right circle down circle
+prologue	prologue	circle*17
+adoption	adoption	circle*11
+branch_shrine	branch_shrine	circle*11
+tournament	tournament	circle*26
+memorial	memorial	circle*17
+credits	credits	-*44
+movie_ogre	movie_ogre	-*26
+movie_fight	movie_fight	-*26
+movie_birth	movie_birth	-*26
+world_map	world_map	right circle right right cross up up circle down down circle circle*6
+dungeon1	dungeon1	circle up up up triangle circle circle cross down circle circle cross cross right right
+dungeon1_shuten	dungeon1_shuten	circle*17
+dungeon2	dungeon2	circle up up right right down triangle circle
+dungeon3	dungeon3	circle up up right right down triangle circle
+dungeon4	dungeon4	circle up up right right down triangle circle
+dungeon5	dungeon5	circle up up right right down triangle circle
+dungeon6	dungeon6	circle up up right right down triangle circle
+dungeon7	dungeon7	circle up up right right down triangle circle
+dungeon8	dungeon8	circle up up right right down triangle circle
+dungeon9	dungeon9	circle up up right right down triangle circle
+battle_setup	battle_setup	down down right circle down circle
+battle_list	battle_list	down down right down down
+battle_demo	battle_demo	circle*17
+battle_zako	battle_zako	circle circle cross left up circle cross right circle cross down circle circle cross left down circle cross right circle down circle circle
+battle_boss	battle_boss	circle*26
+battle_gozen	battle_gozen	circle*26
+battle_fight	battle_zako	circle*26
+save_clan	save	circle down circle cross down circle cross down circle circle cross
+save_status	save	circle circle circle circle r1 triangle triangle triangle cross down circle down down cross
+save_sortie	save	right circle circle circle circle circle
+save_union	save	right right circle circle circle circle down circle circle circle
+save_items	save	down circle circle circle down circle cross cross right circle circle cross cross cross
+save_restore	save	down right circle circle circle down circle
+save_places	save	down right right circle down down circle circle circle
+save_train	save	down down circle circle circle down circle circle circle
+save_chronicle	save	down down right circle down circle cross down circle circle
+save_shop	save	down down right right circle circle circle circle down circle circle circle circle
+save_rest	save	up circle circle circle circle circle circle

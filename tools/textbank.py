@@ -30,9 +30,10 @@ TOPS = {"END": 0x801D0000}  # END keeps a second heap at 801D0000
 TABLE = 0x80049E70 - 0x8000F800
 HI = 0xA81F0  # EXE offsets from here on lie under the modules: stale copies of module strings, never shown
 FIXED = ("spell", "deity", "adoption", "keyboard")
-# Rows that are variables, not text: a two-byte word the modules load with lh (nothing takes its address). Writing
-# English over it crashed the home module. It was the only row referenced by loads alone.
-NOT_TEXT = {"SCPS_100_051D50"}
+# Rows that are variables, not text, which code reads with lh/lhu instead of printing. Writing English over the first
+# crashed the home module; the second holds the x positions of the new game's two silhouettes (male, female).
+# work/scan/notext.py looked at every row's first use on 2026-12-30: no others.
+NOT_TEXT = {"SCPS_100_051D50", "TITLE_00065C"}
 # The memory card header's title and the game name in it: code copies these byte for byte into the save, which the
 # console's card manager shows (Shift-JIS only) and the load screen compares. A stub or ASCII there breaks both.
 CARD = {"TITLE_004D60", "TITLE_004D88", "DUEL_06246C", "MAIN_0193DC", "MAIN_019404", "END_00069C", "END_0006C4",

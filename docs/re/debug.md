@@ -29,6 +29,25 @@ from `0x8016A3A8` in `MAIN.BIN`, over 80 of them) to copies of the strings at `0
 A `{wait}` (`09`) ends a message, so strings are split there. One circle press shows the next page; add presses with
 `--var "PRESS='6 circle;250 -;...'"`. `0x801E0000` and up is the game's heap.
 
+## Text wall (`tools/textwall.py`; verified: 20,026 strings, about 2 minutes)
+
+`run` prints every translated string of the built disc from its own address, in the game's windows. The dispatcher loads
+a module as usual, with its text bank; `0x80023CD0` (system setup, called by every module's entry) then returns into
+`tools/debug/textwall.asm` at `0x801BA000`, which starts `main_loop` with one task that opens a window, prints and
+closes. `textwall.lua` queues the screens and takes the pictures. Useful addresses: `0x8001F904` make a task,
+`0x800261CC` `main_loop`, `0x8001F764` yield, `0x80021CA4` window rectangle, `0x80020D60` open, `0x80020ECC` close,
+`0x8001E44C` print (string, arguments: codes 13 and 14 read them from the second word on), `0x80019B38` fade in.
+`sheets` crops the pictures to `work/qa/tour/wall_*`, `cover` runs `textcover.py`; `docs/text_unshown.tsv` has the
+strings that cannot be printed. `DUEL` cannot run at all: it is linked for another EXE and nothing starts it.
+
+## Scene tour (`tools/tour.py`)
+
+Walks every scene, menu and dungeon event of `tools/debug/tour.tsv` and `events.tsv` with a shot after each press, and
+makes the sheets the visual reviewers read (`work/qa/tour/scene_*`; `--jp` makes the original's twins). A walk is kept
+until the disc or its keys change. The `save` walks load `work/saves/en_newgame.mcd`, which only the English disc opens.
+Then `tools/skill.py qa_gate.py init|todo|check` and `vqa.py` with `docs/visual-qa-brief.md`; `tools/phase8_check.py`
+reads the result.
+
 ## Dungeon events (verified in dungeons 1-5)
 
 `--var "EVENT=0x9E24"` with a `dungeonN` scene plays one story event of `DEVMOD.BIN` 700 frames after the floor loads

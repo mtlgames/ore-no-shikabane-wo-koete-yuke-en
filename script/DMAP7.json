@@ -2719,7 +2719,7 @@
   "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
   "max": 43,
   "kind": "text",
-  "en": "{color:0D}\\n{c06}Attack <s>{c06} Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
+  "en": "{color:0D}\\n{c06}Attack <s>{c06}Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0009AC"
@@ -10695,7 +10695,7 @@
   "jp": " 　炎舞廊{br}{color:01} 鳴神小太郎{end}",
   "max": 22,
   "kind": "text",
-  "en": " Flame Dance Corridor {color:01} Narugami Kotaro",
+  "en": " Flame Dance Corridor\\n{color:01} Narugami Kotaro",
   "status": "done",
   "notes": ""
  },
@@ -10719,7 +10719,7 @@
   "jp": " 赤年の間{br}{color:01} 赤猫お夏{end}",
   "max": 19,
   "kind": "text",
-  "en": " Hall of Red Years {color:01} Akaneko Onatsu",
+  "en": " Hall of Red Years\\n{color:01} Akaneko Onatsu",
   "status": "done",
   "notes": ""
  },
@@ -10743,7 +10743,7 @@
   "jp": " 　非の印{br}{color:01}　一 {kata}ツ 髪{end}",
   "max": 19,
   "kind": "text",
-  "en": " Seal of Hi {color:01} Hitsugami",
+  "en": " Seal of Hi\\n{color:01} Hitsugami",
   "status": "done",
   "notes": ""
  },

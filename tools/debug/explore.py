@@ -6,7 +6,8 @@
 A job line: name<TAB>scene<TAB>keys. Keys are space-separated button names, one press each (cross circle triangle
 square up down left right l1 r1 start select), "-" just waits. Every press is followed by a wait and a shot.
 Scene "save" loads a memory card (env SAV, default work/saves/en_newgame.mcd) from the title and starts at the home
-menu (tools/routes/save_home.txt): real stock and a real family, which the warps' first month lacks.
+menu (tools/routes/save_home.txt): real stock and a real family, which the warps' first month lacks. `dungeon3@AEF8`
+plays that dungeon event (tools/debug/events.tsv; `@D75C:0x20` with its argument) once a key dismisses the floor's name.
 Writes OUTDIR/<name>/ and OUTDIR/<name>.png (a sheet of the shots, the scene's own last screen first).
 """
 import os
@@ -35,6 +36,7 @@ def save_route():
 
 def run(job, out, frames):
     name, scene, keys = job
+    scene, _, event = scene.partition("@")
     lead = save_route() if scene == "save" else []
     start = sum(int(step.split()[0]) for step in lead) if lead else frames[scene]
     at, shots, press = start, [start - 1], []
@@ -52,6 +54,9 @@ def run(job, out, frames):
     how = ["--sav", os.environ.get("SAV", "work/saves/en_newgame.mcd"), "--route-str", ";".join(lead + press)] if lead \
         else ["--script", "tools/debug/warp.lua", "--var", f"SCENE='{scene}'", "--var", f"PRESS_AT={start}", "--var",
               f"PRESS='{';'.join(press)}'"]
+    if event:
+        at_, _, arg = event.partition(":")
+        how += ["--var", f"EVENT=0x{at_}", *(["--var", f"EVENT_ARG={arg}"] if arg else [])]
     if os.environ.get("LONG") and not lead:  # the widest names the game can give (longnames.py)
         how += ["--var", f"POKE='{poke()}'"]
     with (folder / "run.txt").open("w", encoding="utf8") as log:
@@ -71,7 +76,7 @@ def run(job, out, frames):
         sheet.paste(shot, (x, y + 14))
         draw.text((x + 2, y + 2), f"{i} {keys.split()[i - 1] if i else ''}", fill="#ffff00")
     sheet.save(out / f"{name}.png")
-    print(name, "exit", code, len(images), "shots")
+    return code, images
 
 
 def main(jobs_file, out="work/qa/explore"):
@@ -79,7 +84,8 @@ def main(jobs_file, out="work/qa/explore"):
     jobs = [line.split("\t") for line in Path(jobs_file).read_text(encoding="utf8").splitlines() if line.strip()]
     frames = scene_frames()
     with ThreadPoolExecutor(4) as pool:
-        list(pool.map(lambda job: run(job, out, frames), jobs))
+        for job, (code, images) in zip(jobs, pool.map(lambda job: run(job, out, frames), jobs)):
+            print(job[0], "exit", code, len(images), "shots")
 
 
 if __name__ == "__main__":

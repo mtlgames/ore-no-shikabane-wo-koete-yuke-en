@@ -2719,7 +2719,7 @@
   "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
   "max": 43,
   "kind": "text",
-  "en": "{color:0D}\\n{c06}Attack <s>{c06} Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
+  "en": "{color:0D}\\n{c06}Attack <s>{c06}Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0009AC"
@@ -10573,7 +10573,7 @@
   "jp": " 四面の階段{br}{color:01} 土偶器４体{end}",
   "max": 23,
   "kind": "text",
-  "en": " Four-Sided Stairs {color:01} Four Clay Dolls",
+  "en": " Four-Sided Stairs\\n{color:01} Four Clay Dolls",
   "status": "done",
   "notes": ""
  },
@@ -10946,7 +10946,7 @@
   "jp": " 鎮魂の間{br}{color:01} 崇良親王{end}",
   "max": 20,
   "kind": "text",
-  "en": " Hall of Requiem {color:01} Agara Shinno",
+  "en": " Hall of Requiem\\n{color:01} Agara Shinno",
   "status": "done",
   "notes": ""
  },
@@ -10970,7 +10970,7 @@
   "jp": " 　奈の印{br}{color:01}　七 {kata}ツ 髪{end}",
   "max": 19,
   "kind": "text",
-  "en": " Seal of Na {color:01} Nanatsugami",
+  "en": " Seal of Na\\n{color:01} Nanatsugami",
   "status": "done",
   "notes": ""
  },

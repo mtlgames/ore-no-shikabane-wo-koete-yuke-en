@@ -1,0 +1,16 @@
+text	reason
+DMAP1_0009AC	battle commands: the strings filled in are colour codes, so the row is 72 px at most (seen in battle)
+GOZEN_000730	battle commands, the tournament's copy
+TITLE_000B30	god list: the last string filled in is an element ("Water God" at most), 168 px (insert.WINDOWS)
+KOSIN_0005EC	the last string filled in is one symbol (the sex), not a name
+KOSIN_000604	the last string filled in is one symbol (the element), not a name
+MAIN_00C250	second column's heading, printed only when the list has two columns and the 312 px window
+MAIN_00CA70	second column's heading, printed only when the table has two columns and the wide window
+MAIN_017D94	the developers' family editor, which no menu opens
+MAIN_00F3D4	the name entry's commands: entry.asm replaces this window
+TITLE_002F28	the name entry's commands: entry.asm replaces this window
+TITLE_0002A8	the music test's song title, printed in its 192 px window, not in the small one before it
+MAIN_00F4C4	the kanji search, whose code the name entry (entry.asm) replaces
+MAIN_00F4D0	the kanji search, whose code the name entry (entry.asm) replaces
+TITLE_003018	the kanji search, whose code the name entry (entry.asm) replaces
+TITLE_003024	the kanji search, whose code the name entry (entry.asm) replaces

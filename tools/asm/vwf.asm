@@ -170,12 +170,97 @@ moji816_put:
     move  a0, s1
     jal   0x8001AFC4            ; advance the cursor
     addiu a1, zero, 0x10
+    jal   mark_end
+    nop
     lw    ra, 0x24(sp)
     lw    s2, 0x20(sp)
     lw    s1, 0x1C(sp)
     lw    s0, 0x18(sp)
     jr    ra
     addiu sp, sp, 0x28
+.endarea
+
+; The highlight of a menu entry: a green bar, and the entry's text once more in white. The game takes the text from the
+; window's VRAM in whole words of 4 pixels, and its width from the caller, counted for the Japanese. English entries
+; start at any pixel (the white copy stood up to 3 px beside the grey text) and are longer (their end stayed grey).
+; So the copy is placed at the word it is taken from, and every cursor mark ({c06}: x, y, 0, and a halfword the game
+; leaves unused) notes where its entry's text ends, for the highlight to reach.
+.org 0x80028FC0                 ; s1 = x of the text in the window
+    addiu v1, zero, -4
+    and   s1, s1, v1
+    subu  s2, s2, a0
+    move  v1, s1
+
+.org 0x80018284                 ; a new mark: no end yet
+    sw    v1, 0xC(v0)
+
+.org 0x800291FC                 ; the highlight's width is in s0
+    jal   mark_width
+    nop
+
+.org 0x80021E80                 ; over dump_win, a developer's function nothing calls
+.area 144, 0
+mark_end:                       ; s0 = glyph + 16, s1 = its advance, the cursor already behind it
+    li    t0, FONT + 16
+    subu  t0, s0, t0
+    andi  t0, t0, 0x9FF
+    beqz  t0, @@out             ; a space, normal or narrow
+    lw    t9, 0x11B0(gp)
+    nop
+    lw    t1, 0x20(t9)          ; the window's marks
+    lh    t2, 0x24(t9)          ; cursor x
+    beqz  t1, @@out
+    lh    t3, 0x26(t9)          ; cursor y
+    lh    t4, 2(t1)             ; how many
+    nop
+    beqz  t4, @@out
+    sll   t4, t4, 3
+    addu  t1, t1, t4            ; the last one
+    lh    t5, 2(t1)
+    lh    t6, 6(t1)
+    bne   t5, t3, @@out
+    lh    t5, 0(t1)
+    bnez  t6, @@gap
+    subu  t7, t2, t6
+    subu  t7, t2, t5
+@@gap:
+    subu  t7, t7, s1            ; pixels between the entry so far and this letter
+    sltiu t7, t7, 9             ; more is the next column
+    beqz  t7, @@out
+    nop
+    sh    t2, 6(t1)
+@@out:
+    jr    ra
+    nop
+.endarea
+
+.org 0x800283A8                 ; over sgroup_dump, likewise
+.area 124, 0
+mark_width:                     ; s0 = the caller's width, s1 = mark, s2 = the marks, v1 = height
+    sll   t0, s1, 3
+    addu  t0, t0, s2
+    lh    t1, 0xE(t0)           ; end
+    lh    t2, 0x8(t0)           ; x
+    beqz  t1, @@keep
+    addiu t3, zero, 8
+    beq   v1, t3, @@keep        ; the small marker
+    addiu t3, zero, -4
+    addiu t1, t1, 3
+    and   t1, t1, t3
+    and   t2, t2, t3
+    subu  t1, t1, t2
+    slt   t2, s0, t1
+    beqz  t2, @@keep
+    nop
+    move  s0, t1
+@@keep:
+    andi  v0, s4, 0x4000        ; the instructions the call replaced: another style of highlight, 0x20 further on
+    beqz  v0, @@back
+    nop
+    addiu ra, ra, 0x20
+@@back:
+    jr    ra
+    move  a0, s3
 .endarea
 
 ; In the last 136 bytes of the name decoder's room (bank.asm): the carry, and glyphs 80-85 of code 16

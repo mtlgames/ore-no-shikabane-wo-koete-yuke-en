@@ -20059,7 +20059,7 @@
   "jp": "{clear}{pause:7A}「{pause:10}時間は{c1C:05}{pause:11}ないけど{pause:7A} {c1C:0A}{pause:15}{kata}ゲーム{hira}が{c1C:0F}{pause:15}し{c1C:10}{pause:0C}た～い{pause:7A}」{br}{c1C:17}{pause:15}という{c1C:1D}{pause:12}{kata}サラリーマン{pause:7A}{narrow}、{c1C:26}{pause:0A}{wide}ＯＬ{pause:7A}{narrow}、{c1C:2C}{pause:10}子育{hira}{wide}て{c1C:31}{pause:0E}主婦{pause:7A}{narrow}、{br}{c1C:37}{pause:0C}受験生{c1C:3C}{pause:15}{wide}など{pause:7A}{narrow}、{c1C:42}{pause:0E}{wide}お忙しい{c1C:48}{pause:10}皆さん{pause:7A}！{wait}{end}",
   "max": 148,
   "kind": "text",
-  "en": "\"I've got |no time, |but I |wanna |plaaay!\" |Sound familiar, |you working men |and women, |moms |raising kids, |students |cramming for exams, |and all you |other busy folks?",
+  "en": "\"I've got |no time, |but I |wanna |plaaay!\" |Sound familiar, |working men |and women, |moms |raising kids, |students |facing exams, |and all you |busy folks?",
   "status": "done",
   "notes": ""
  },

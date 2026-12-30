@@ -2719,7 +2719,7 @@
   "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
   "max": 43,
   "kind": "text",
-  "en": "{color:0D}\\n{c06}Attack <s>{c06} Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
+  "en": "{color:0D}\\n{c06}Attack <s>{c06}Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0009AC"
@@ -10669,7 +10669,7 @@
   "jp": " 銀の穴{br}{color:01} 大百足{end}",
   "max": 16,
   "kind": "text",
-  "en": " Silver Pit {color:01} Giant Centipede",
+  "en": " Silver Pit\\n{color:01} Giant Centipede",
   "status": "done",
   "notes": ""
  },
@@ -10801,7 +10801,7 @@
   "jp": " 墨の壷{br}{color:01} 大八手{end}",
   "max": 16,
   "kind": "text",
-  "en": " Ink Pot {color:01} Giant Octopus",
+  "en": " Ink Pot\\n{color:01} Giant Octopus",
   "status": "done",
   "notes": ""
  },
@@ -10969,7 +10969,7 @@
   "jp": " 　胎の間{br}{color:01}　阿 朱 羅{end}",
   "max": 19,
   "kind": "text",
-  "en": " Womb Chamber {color:01} Ashura",
+  "en": " Womb Chamber\\n{color:01} Ashura",
   "status": "done",
   "notes": ""
  },
@@ -10981,7 +10981,7 @@
   "jp": " 　胎の間{br}{color:01}　八 {kata}ツ 髪{end}",
   "max": 19,
   "kind": "text",
-  "en": " Womb Chamber {color:01} Yatsugami",
+  "en": " Womb Chamber\\n{color:01} Yatsugami",
   "status": "done",
   "notes": ""
  },

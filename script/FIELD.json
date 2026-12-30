@@ -55,7 +55,7 @@
   "jp": "{c14}{br}討伐強化月間{end}",
   "max": 14,
   "kind": "text",
-  "en": "<s> Raid Campaign Month",
+  "en": "<s>\\nRaid Campaign Month",
   "status": "done",
   "notes": ""
  },

@@ -10,10 +10,14 @@ It answers "do the script format, the font and the pictures work in the game", n
   font      tools/vwf.py install.
 Not a base for the real build: donor lines are destroyed. What the shots showed: docs/re/pilot.md.
 """
+import hashlib
 import json
+import os
 import subprocess
 import sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from functools import cache
+from pathlib import Path
 from struct import pack_into, unpack_from
 
 from PIL import Image
@@ -92,17 +96,38 @@ def packed(row):
     return gfx.pack(row, Image.open(gfx.english(row)))
 
 
+PACKED = ROOT / "work/cache/pictures"  # packing takes half of a build: kept by picture, manifest row and packer
+
+
+@cache
+def packer():
+    return b"".join((ROOT / "tools" / name).read_bytes() for name in ("gfx.py", "lzx.py", "pilot.py"))
+
+
+def kept(row):
+    return PACKED / hashlib.sha1(packer() + repr(sorted(row.items())).encode() + Path(gfx.english(row)).read_bytes()).hexdigest()
+
+
 def pictures():
     """{file: [(offset, packed picture)]} of every redrawn picture and its copies."""
     waived, places = gfx.keep(), {}
     rows = [r for r in gfx.manifest() if r["group"] != "credits" and r["name"] not in waived]
-    with ProcessPoolExecutor(6) as pool:
-        for row, raw in zip(rows, pool.map(packed, rows, chunksize=4)):
-            places.setdefault(row["file"], []).append((row["offset"], raw))
-            for copy in row["copies"].split(";"):
-                if copy not in ("", "-"):
-                    name, offset = copy.split(":")
-                    places.setdefault(name, []).append((int(offset, 16), raw))
+    files = [kept(row) for row in rows]
+    todo = [(row, file) for row, file in zip(rows, files) if not file.exists()]
+    if todo:
+        PACKED.mkdir(parents=True, exist_ok=True)
+        with ProcessPoolExecutor(6) as pool:
+            for (_, file), raw in zip(todo, pool.map(packed, [row for row, _ in todo], chunksize=4)):
+                part = file.with_suffix(f".{os.getpid()}")  # another build may write the same one now
+                part.write_bytes(raw)
+                part.replace(file)
+    for row, file in zip(rows, files):
+        raw = file.read_bytes()
+        places.setdefault(row["file"], []).append((row["offset"], raw))
+        for copy in row["copies"].split(";"):
+            if copy not in ("", "-"):
+                name, offset = copy.split(":")
+                places.setdefault(name, []).append((int(offset, 16), raw))
     return places
 
 

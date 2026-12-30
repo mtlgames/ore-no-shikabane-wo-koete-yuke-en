@@ -12,3 +12,4 @@ GOZEN_0651EC	enemy	118	tournament team name: widen the cell or let the name run 
 GOZEN_0650E0	enemy	126	tournament team name: widen the cell or let the name run past its Japanese width
 INFO_00020C	album-slot	67	record value on the clan records page: start it 3 px further left
 DUEL_062834	status	208	equip report greeting: its window is 208 px (insert.py gives it six rows)
+MAIN_009908	shop-type	96	shop list: its window is 96 px (insert.py), with the pointer in the first 16

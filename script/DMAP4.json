@@ -2719,7 +2719,7 @@
   "jp": "{color:0D}{br}{c06}攻撃 {c14}{c06} 術{color:0D}{br}{c06}道具 {c06}防御{br}{c14}{c06}退却 {color:0D}{c06} 他{br}{end}",
   "max": 43,
   "kind": "text",
-  "en": "{color:0D}\\n{c06}Attack <s>{c06} Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
+  "en": "{color:0D}\\n{c06}Attack <s>{c06}Spell{color:0D}\\n{c06}Item {c06}Defend\\n<s>{c06}Retreat {color:0D}{c06}Other",
   "status": "done",
   "notes": "",
   "same": "DMAP1_0009AC"
@@ -10574,7 +10574,7 @@
   "jp": " 　未の印{br}{color:01}　三 {kata}ツ 髪{end}",
   "max": 19,
   "kind": "text",
-  "en": " Seal of Mi {color:01} Mitsugami",
+  "en": " Seal of Mi\\n{color:01} Mitsugami",
   "status": "done",
   "notes": ""
  },

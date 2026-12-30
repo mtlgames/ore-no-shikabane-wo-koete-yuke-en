@@ -16,9 +16,22 @@ ROM = ROOT / "rom/Ore no Shikabane wo Koete Yuke (Japan).bin"
 
 
 def run(*args):
-    done = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, capture_output=True, text=True,
-                          encoding="utf8", errors="replace", stdin=subprocess.DEVNULL)
-    assert done.returncode == 0, done.stdout[-4000:] + done.stderr[-4000:]
+    # Output to a file, not a pipe: a process left over by a step kept a pipe open and the test waiting for 40 minutes.
+    with tempfile.TemporaryFile() as out:
+        code = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, stdout=out, stderr=subprocess.STDOUT,
+                              stdin=subprocess.DEVNULL, timeout=1200).returncode
+        out.seek(0)
+        assert code == 0, out.read().decode("utf8", "replace")[-4000:]
+
+
+def test_a_writer_over_anothers_bytes_is_reported(monkeypatch):
+    class Log:
+        files = {"X.BIN": bytes([0, 1, 2, 3, 4, 5, 0, 0])}
+        writes = [("font", "X.BIN", 1, 4, None, bytes([1, 2, 3])), ("text bank", "X.BIN", 3, 6, None, bytes([3, 4, 5])),
+                  ("patches", "X.BIN", 5, 7, None, bytes([5, 9]))]
+    monkeypatch.setattr(writes.pilot, "pictures", dict)
+    monkeypatch.setattr(writes, "places", lambda *_: {w: [(0, 8)] for w in ("font", "text bank", "patches")})
+    assert writes.check_journal(Log, {"X.BIN": bytes(8)}, None, {}) == ["X.BIN: patches overwrote text bank at 0x5"]
 
 
 @pytest.mark.skipif(not ROM.exists(), reason="needs the original disc (rom/) and work/")
