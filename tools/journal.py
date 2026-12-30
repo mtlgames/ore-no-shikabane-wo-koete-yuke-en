@@ -1,4 +1,5 @@
 """Which step of the build changed which bytes (insert.stage, read by tools/writes.py)."""
+import blas  # noqa: F401  before numpy
 import numpy as np
 
 

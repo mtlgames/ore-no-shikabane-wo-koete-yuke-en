@@ -23,6 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from struct import unpack_from
 
+import blas  # noqa: F401  before numpy
 import numpy as np
 
 import creditroll
@@ -49,7 +50,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DISC, DAT = ROOT / "work/disc", ROOT / "work/dat"
 DUMP = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe"
 # code and tables the hooks replace, as addresses: tools/asm/vwf.asm and tools/asm/bank.asm
-EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB94, 8), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x8001B5E8, 4),
+EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB84, 4), (0x8001EB94, 8), (0x8001B2F4, 0x8001B5B4 - 0x8001B2F4), (0x8001B5E8, 4),
             (0x8001EEA0, 4), (0x80028FC0, 16), (0x80018284, 4), (0x800291FC, 8), (0x80021E80, 144), (0x800283A8, 124),  # menu highlight
             (0x80017B30, 4), (0x8001DD34, 4), (0x8002ACF0, 8), (0x8002CFCC, 4), (0x80049E6C, 35 * 32), (0x80011994 + 4 * 0x1D, 4),
             (textbank.CARD_NAME, textbank.VARIANTS * 32), (textbank.GLYPHS + vwf.BASE, textbank.VARIANTS * 2),

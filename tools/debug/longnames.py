@@ -19,6 +19,7 @@ from skill import SKILL  # noqa: E402
 SURNAME, HEAD, MEMBERS, STRIDE = 0x80062144, 0x8006214C, 0x8006218E, 0x258  # the warps' family in RAM
 TREE, TREE_STRIDE = 0x80064700, 0x18
 COUNT = 9  # members of the warps' family
+MONEY, RICH = 0x80065F0C, (9999999).to_bytes(4, "little") * 3  # money, Devotion and its total: seven digits each
 
 
 def widest(group, count):
@@ -42,7 +43,7 @@ def poke(custom=False):
     places += [(MEMBERS + i * STRIDE, name) for i, name in enumerate(members)]
     # the table the family tree builds its labels from
     places += [(TREE + i * TREE_STRIDE, name) for i, name in enumerate(members)]
-    return ",".join(f"{at:08X}:{namecode.encode(name).hex()}" for at, name in places)
+    return ",".join([f"{at:08X}:{namecode.encode(name).hex()}" for at, name in places] + [f"{MONEY:08X}:{RICH.hex()}"])
 
 
 def main(scenes):

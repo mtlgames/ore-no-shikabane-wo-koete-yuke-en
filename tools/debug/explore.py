@@ -4,13 +4,14 @@
                                                               env LONG=1: warps with the widest family names
 
 A job line: name<TAB>scene<TAB>keys. Keys are space-separated button names, one press each (cross circle triangle
-square up down left right l1 r1 start select), "-" just waits. Every press is followed by a wait and a shot.
+square up down left right l1 r1 start select), "-" just waits, circle*8 is eight presses. Every press is followed by a wait and a shot.
 Scene "save" loads a memory card (env SAV, default work/saves/en_newgame.mcd) from the title and starts at the home
 menu (tools/routes/save_home.txt): real stock and a real family, which the warps' first month lacks. `dungeon3@AEF8`
 plays that dungeon event (tools/debug/events.tsv; `@D75C:0x20` with its argument) once a key dismisses the floor's name.
 Writes OUTDIR/<name>/ and OUTDIR/<name>.png (a sheet of the shots, the scene's own last screen first).
 """
 import os
+import re
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -34,8 +35,15 @@ def save_route():
     return [line for line in lines if line and not line.startswith("#")]
 
 
+def repeat(keys):
+    """`circle*8` written out."""
+    return re.sub(r"(\S+)\*(\d+)", lambda m: " ".join([m[1]] * int(m[2])), keys)
+
+
 def run(job, out, frames):
     name, scene, keys = job
+    keys = repeat(keys)
+    scene, _, flags = scene.partition("+")  # world_map+1676,1677: these story flags set (flags.lua)
     scene, _, event = scene.partition("@")
     lead = save_route() if scene == "save" else []
     start = sum(int(step.split()[0]) for step in lead) if lead else frames[scene]
@@ -57,6 +65,8 @@ def run(job, out, frames):
     if event:
         at_, _, arg = event.partition(":")
         how += ["--var", f"EVENT=0x{at_}", *(["--var", f"EVENT_ARG={arg}"] if arg else [])]
+    if flags:
+        how += ["--script", "tools/debug/flags.lua", "--var", f"FLAGS='{flags}'"]
     if os.environ.get("LONG") and not lead:  # the widest names the game can give (longnames.py)
         how += ["--var", f"POKE='{poke()}'"]
     with (folder / "run.txt").open("w", encoding="utf8") as log:

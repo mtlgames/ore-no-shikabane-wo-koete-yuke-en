@@ -53,10 +53,10 @@ WINDOWS = [
     # god list (header and list), 176 -> 184 px: the cost and element columns moved right (PATCHES)
     *(("KOSIN", at, 0x240600B0, 0x240600B8) for at in (0x3AA0, 0x3ADC)),
     *(("YOSHI", at, 0x240600B0, 0x240600B8) for at in (0x3700, 0x3734)),
-    # tournament bracket's team names, one sprite window each: left at x 8, 96 -> 104 px up to the lines; right at
+    # tournament bracket's team names, one sprite window each: left at x 12, 96 -> 100 px up to the lines; right at
     # x 208, 112 px to the screen's edge (narrow font, closer letters when too long: bank.asm's labels)
-    ("GOZEN", 0x67848, 0x2404200F, 0x24042008),
-    ("GOZEN", 0x67854, 0x24060060, 0x24060068),
+    ("GOZEN", 0x67848, 0x2404200F, 0x2404200C),
+    ("GOZEN", 0x67854, 0x24060060, 0x24060064),
     ("GOZEN", 0x67910, 0x240420D1, 0x240420D0),
     ("GOZEN", 0x6791C, 0x24060060, 0x24060070),
     # "Male" and "Female" on the new game's silhouettes: 16x16 windows (their height was a copy of the width), still
@@ -87,6 +87,10 @@ WINDOWS = [
     ("BTL", 0x31B8, 0x24060030, 0x24060038),
     ("BTL", 0x31DC, 0x00C03821, 0x24070030),
     ("BTL", 0x3684, 0x00803021, 0x24060048),
+    # battle: the plate over the commands with the name of the member giving them, 48 -> 72 px ("Matsubahiko": 65)
+    *((name, at, 0x24060030, 0x24060048) for name, at in
+      (*((f"DMAP{i}", 0x86D4) for i in range(1, 10)), ("BTLMOD", 0x86D4), ("BTLMOD2", 0x7BDC), ("GOZEN", 0x7BDC),
+       ("BTL", 0x24AC4), ("DUEL", 0x7884), ("OPEN", 0x2A0E4))),
 ]
 WINDOWS_BY_HAND = tuple(WINDOWS)
 # Every other window whose English is wider than its Japanese, measured from the code by tools/windows.py --fit
@@ -96,19 +100,34 @@ WINDOWS += [(name, int(at, 16), int(old, 16), int(new, 16)) for name, at, old, n
 # The battle panel prints a column a member (56 px apart): its name row, {y:20}<s><s>{c06}<s>, takes the narrow font
 # (code 04, in the string's padding) before the name, so that given names fit.
 NAME_ROW = (b"\x08\x20\x14\x14\x06\x14\0\0", b"\x08\x20\x14\x14\x06\x04\x14\0")
-# The status screen's gear rows, equipment and technique: the second column x 100 -> 96 ({x:NN} in 4 px units,
-# bank.asm's COLUMN), so that the longest art name fits behind the three circles of one not yet named.
-GEAR_ROW = (b"\x06\x14\x07\x19\x14", b"\x06\x14\x07\x18\x14")
+# The status screen's four gear rows, "equipment, art": one column, as each has a page to itself (bank.asm's
+# gear_print), at x 16 ({x:04}) for the 16 px blank an icon stands in, which is 4 px in the English font. The blank
+# stays before it: a line with no glyph has no height, and an empty row would lie on the next.
+GEAR_ROW = (b"\x0a\x20" + b"\x0d\x20\x06\x14\x07\x19\x14" * 4 + b"\0",
+            (b"\x0a\x20" + b"\x0d\x20\x07\x04\x06\x14" * 4).ljust(31, b"\0"))
 # Format strings and column jumps the code holds as data (rows with no text): (module, file offset, old, new).
 # {x:NN} is code 07, in 4 px units.
 PATCHES = [
+    # "Oni Defeated" headings, sprites of x, y (from the screen's middle), u, v, width, height: the narrow ones were cut
+    # at 32 px. Reading: x 32 -> 30, 41 px wide; HP, Attack, Defense: x 48 -> 40, 42 px, up to their values at 83
+    *(("FIELD", at, x + y + bytes((0, v, 32, 16)), new + y + bytes((0, v, wide, 16))) for at, x, y, v, new, wide in (
+        (0x21062, b"\x80\xff", b"\xe1\xff", 0x00, b"\x7e\xff", 41),
+        (0x21052, b"\x90\xff", b"\xf1\xff", 0x10, b"\x88\xff", 42),
+        (0x21042, b"\x90\xff", b"\x01\x00", 0x20, b"\x88\xff", 42),
+        (0x21032, b"\x90\xff", b"\x11\x00", 0x30, b"\x88\xff", 42))),
     # medicine row: the name in the narrow font (code 04 moved before it), so both columns hold the longest names
     ("MAIN", 0xC264, b"\x14\x14\x06\x14\x14\x04\x13\x06", b"\x14\x14\x06\x04\x14\x14\x13\x06"),
     ("MAIN", 0xC274, b"\x0d\x07\x26\0", b"\x0d\x07\x27\0"),  # second column: x 152 -> 156
     ("MAIN", 0xC278, b"\x07\x16\0", b"\x07\x20\0"),  # first column's price: x 88 -> 128
     ("MAIN", 0xC27C, b"\x07\x3c\0", b"\x07\x46\0"),  # second column's price: x 240 -> 280
     # sell list row: the name in the narrow font (code 04 moved before it), the price x 112 -> 168
-    ("MAIN", 0xCD04, b"\x0e\x0d\x20\x06\x14\x07\x1c\x04\x13\x06", b"\x0e\x0d\x20\x06\x04\x14\x07\x2a\x13\x06"),
+    # an item's icon stands 16 px left of the cursor mark, in a blank (20) that is 4 px in the English font: x 16 instead
+    ("MAIN", 0xCD04, b"\x0e\x0d\x20\x06\x14\x07\x1c\x04\x13\x06\0", b"\x0e\x0d\x07\x04\x06\x04\x14\x07\x2a\x13\x06"),
+    *((name, 0x424, b"\x0e\x0d\x20\x06\x14\x07\x1c\x04\x13\x06\0", b"\x0e\x0d\x07\x04\x06\x14\x07\x1c\x04\x13\x06")
+      for name in ("CMDMOD", "CMDMOD2")),
+    *((name, at, b"\x0e\x0d\x20\x06\x14\x07\x18\x20\x06\x14\x07\x30\x20\x06\x14",
+       b"\x0e\x0d\x20\x07\x04\x06\x14\x07\x1c\x06\x14\x07\x34\x06\x14")
+      for name, at in (("MAIN", 0xCD20), ("CMDMOD", 0x440), ("CMDMOD2", 0x440))),
     # equip report: the second item of a pair starts a line ({br}) instead of at x 104, which English names pass
     ("MAIN", 0x17200, b"\x07\x1a\x14\0", b"\x0d\x14\0\0"),
     # family tree portrait labels, {name} and {colour}{name}: the narrow font (code 04), as the label is 48 px of the
@@ -282,7 +301,7 @@ def status_header(modules):
 
 
 def name_rows(modules):
-    for (old, new), what in ((NAME_ROW, "battle name rows set narrow"), (GEAR_ROW, "gear rows' second column moved")):
+    for (old, new), what in ((NAME_ROW, "battle name rows set narrow"), (GEAR_ROW, "gear rows set to one column")):
         count = 0
         for path, data in modules.items():
             if path.suffix == ".BIN":

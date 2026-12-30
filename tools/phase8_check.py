@@ -15,6 +15,9 @@ CHECKS = [
     ("tools/skill.py", "emu.py", CUE, "--out", "work/qa/smoke", "--route", "tools/routes/boot.txt", "--smoke"),
     ("tools/textwall.py", "cover"),  # each string printed by the game on this text, or waived with a reason
     ("tools/skill.py", "qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts"),
+    # the longest item name in every row, the widest family names, seven-digit money (tools/tour.py --stress)
+    ("tools/skill.py", "qa_gate.py", "check", "work/qa/stress/manifest.tsv", "work/qa/stress/verdicts"),
+    ("tools/gfxseen.py", "check"),  # each redrawn picture was on a screen of the walks, or listed with a reason
 ]
 
 

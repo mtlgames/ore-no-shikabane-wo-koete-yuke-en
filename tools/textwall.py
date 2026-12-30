@@ -103,7 +103,7 @@ def extent(raw):
         elif c == 0x07:
             x = arg * 4
         elif c == 0x08:
-            line = arg // 16 + 1
+            line = (arg + 15) // 16 + 1  # a row between two lines reaches into the next
         elif c in (0x11, 0x13):
             x += 8 * max(2, arg & 15)
         elif c in (0x12, 0x14, 0x15, 0x16, 0x17, 0x18):
@@ -160,7 +160,8 @@ def screens(entries, seen):
     new, repeats, here = [], [], set()
     for e in entries:
         text = (e[2], e[3])
-        (repeats if text in seen or text in here else new).append(e)
+        console = e[2].rstrip(b"\0").endswith(b"\n")  # a developer's console line: its newline clears a game window
+        (repeats if console or text in seen or text in here else new).append(e)
         here.add(text)
     seen |= here
     out, x, y, row, area = [], LEFT, TOP, 0, AREA

@@ -92,11 +92,14 @@ def widest(text):
     """Pixels of the widest line, with {x:NN} columns."""
     best = 0
     narrow = text.startswith("{narrow}")
+    # what the game fills in, as the tokens engtext reserves room for
+    text = re.sub(r"\{c13:(\w\w)\}", lambda m: f"<n:{int(m[1], 16) & 15}>", text).replace("{c14}", "<s>")
+    text = re.sub(r"\{name:(\w\w)\}", r"<name:\1>", text.replace("{name:80}", "<clan>"))
     for line in re.split(r"\{(?:br|lf|wait|clear)\}", text):
         x = 0
         for part in re.split(r"(\{x:\w\w\})", line):
             m = re.fullmatch(r"\{x:(\w\w)\}", part)
-            x = 4 * int(m[1], 16) if m else x + engtext.pixels(part.replace("{c06}", "").replace("{c14}", "<s>"), narrow)
+            x = 4 * int(m[1], 16) if m else x + engtext.pixels(part.replace("{c06}", ""), narrow)
             best = max(best, x)
     return best
 

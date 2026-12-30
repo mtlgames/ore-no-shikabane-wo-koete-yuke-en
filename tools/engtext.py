@@ -158,10 +158,10 @@ def pixels(text, narrow=False):
 
 
 def wrap(text, limit, narrow=False):
-    """Lines of running text; a break never falls inside a token."""
+    """Lines of running text; a break never falls inside a token, and a last line of one word gets a second one."""
     lines = []
     for paragraph in text.split("\\n"):
-        line = ""
+        line, first = "", len(lines)
         for word in paragraph.split(" "):
             trial = f"{line} {word}" if line else word
             if line and pixels(trial, narrow) > limit:
@@ -169,6 +169,10 @@ def wrap(text, limit, narrow=False):
                 line = word
             else:
                 line = trial
+        if len(lines) > first and " " not in line and lines[-1].count(" ") > 1:
+            rest, _, word = lines[-1].rpartition(" ")
+            if pixels(f"{word} {line}", narrow) <= limit:
+                lines[-1], line = rest, f"{word} {line}"
         lines.append(line)
     return lines
 
@@ -203,6 +207,8 @@ def layout(row, boxes, en):
     panel = "panel" in boxes
     if panel and not fixed:
         en = en.replace(" / ", "\\n")
+    if row["id"] in WHOLE:
+        return False, [[en]], []
     best = None
     cell = max(jp_pixels(row["jp"]), min(NAME_CELL.get(b, limit) for b in boxes))
     tries = [(narrow, limit if narrow else min(limit, cell)) for narrow in ((False, True) if may_narrow else (False,))]
@@ -360,10 +366,14 @@ STOPS = {
     # "Heart Fire 41 Water 46 ...": what follows the first word is as wide in each row
     "CMDMOD_000168": (8,), "CMDMOD_000194": (8,), "CMDMOD_0001C0": (8,),
     "MAIN_016988": (8,), "MAIN_0169B4": (8,), "MAIN_0169E0": (8,),
+    "MAIN_00914C": (9,),
 }
+# One line whatever the allowance for its insert says: "Heart", "Mind" or "Body" and four growths, 258 px in all
+WHOLE = {"MAIN_00914C"}
 NUMBERS = {  # the same, for the blanks before a number only
     "CMDMOD_00010C": (41,), "CMDMOD_000128": (9, 41), "CMDMOD_000148": (9, 41),
     "CMDMOD_000610": (9,), "MAIN_017474": (9,), "CMDMOD_001058": (29,), "MAIN_017814": (29,),
+    "MAIN_00C0D4": (16, 52),  # the town's overview: people and shares of each trade
 }
 
 

@@ -17,8 +17,9 @@ ROM = ROOT / "rom/Ore no Shikabane wo Koete Yuke (Japan).bin"
 
 def run(*args):
     # Output to a file, not a pipe: a process left over by a step kept a pipe open and the test waiting for 40 minutes.
+    # -u: a step that dies without a traceback (tools/blas.py) still shows how far it came.
     with tempfile.TemporaryFile() as out:
-        code = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, stdout=out, stderr=subprocess.STDOUT,
+        code = subprocess.run([sys.executable, "-u", "-X", "utf8", *args], cwd=ROOT, stdout=out, stderr=subprocess.STDOUT,
                               stdin=subprocess.DEVNULL, timeout=1200).returncode
         out.seek(0)
         assert code == 0, out.read().decode("utf8", "replace")[-4000:]

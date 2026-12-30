@@ -7,6 +7,7 @@ far below the room.
 """
 from struct import pack, unpack_from
 
+import blas  # noqa: F401  before numpy
 import numpy as np
 from PIL import Image
 

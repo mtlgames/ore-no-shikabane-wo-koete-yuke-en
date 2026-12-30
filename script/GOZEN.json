@@ -8332,7 +8332,7 @@
   "jp": "{clear}{pause:E0}ではこれより 決勝戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 51,
   "kind": "text",
-  "en": "We shall now hold the final, <s> versus <s>! Both sides, come forth!",
+  "en": "We shall now hold the final,\\n<s> versus\\n<s>! Both sides, come forth!",
   "status": "done",
   "notes": ""
  },
@@ -8344,7 +8344,7 @@
   "jp": "{clear}{pause:E0}ではこれより ３位決定戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 54,
   "kind": "text",
-  "en": "We shall now hold the match for third place, <s> versus <s>! Both sides, come forth!",
+  "en": "We shall now hold the match for third place,\\n<s> versus\\n<s>! Both sides, come forth!",
   "status": "done",
   "notes": ""
  },
@@ -8356,7 +8356,7 @@
   "jp": "{clear}{pause:E0}ではこれより １回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "We shall now hold the first-round match, <s> versus <s>! Both sides, come forth!",
+  "en": "We shall now hold the first-round match,\\n<s> versus\\n<s>! Both sides, come forth!",
   "status": "done",
   "notes": ""
  },
@@ -8368,7 +8368,7 @@
   "jp": "{clear}{pause:E0}ではこれより ２回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "We shall now hold the second-round match, <s> versus <s>! Both sides, come forth!",
+  "en": "We shall now hold the second-round match,\\n<s> versus\\n<s>! Both sides, come forth!",
   "status": "done",
   "notes": ""
  },
@@ -8380,7 +8380,7 @@
   "jp": "{clear}{pause:E0}ではこれより ３回戦{br}{c14} 対 {c14}の{br}試合を執り行う！両者{narrow}、参{wide}られい！{wait}{end}",
   "max": 50,
   "kind": "text",
-  "en": "We shall now hold the third-round match, <s> versus <s>! Both sides, come forth!",
+  "en": "We shall now hold the third-round match,\\n<s> versus\\n<s>! Both sides, come forth!",
   "status": "done",
   "notes": ""
  },

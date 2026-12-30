@@ -12,7 +12,6 @@ work/qa/tour_stress/. A walk already made on the same disc with the same keys is
 import argparse
 import hashlib
 import os
-import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -37,7 +36,7 @@ def walks():
         if not line.startswith("#"):
             event, dungeons, arg = line.split("\t")
             out.append((f"event_{event}", f"dungeon{dungeons[0]}@{event}" + (f":{arg}" if arg != "-" else ""), EVENT_KEYS))
-    return [(name, scene, re.sub(r"(\S+)\*(\d+)", lambda m: " ".join([m[1]] * int(m[2])), keys)) for name, scene, keys in out]
+    return [(name, scene, explore.repeat(keys)) for name, scene, keys in out]
 
 
 def sheets(name, images, keys, out):

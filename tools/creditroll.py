@@ -5,12 +5,10 @@ takes every strip's size from its own header and places it by that width (roles 
 a wider strip needs no code change: each pack is laid out again in the room it had. The script of the roll is at file
 offset 0x489d0 (722 rows of image number, command, palette; image number = pack * 256 + entry).
 """
-from concurrent.futures import ProcessPoolExecutor
 from struct import pack_into, unpack_from
 
-from PIL import Image
-
 import gfx
+import pilot
 
 # (start, end) of each pack in the original END.BIN; the second runs to the end of the original file. The end is a
 # number, never len(data): the build appends the text bank to the file, and a pack must not reach into it.
@@ -18,18 +16,12 @@ END_SIZE = 0x926C0
 PACKS = ((0x49D04, 0x779AC), (0x779AC, END_SIZE))
 
 
-def packed(row):
-    return gfx.pack(row, Image.open(gfx.english(row)))
-
-
 def strips():
     """{offset in the original END.BIN: the English picture, packed}."""
     waived = gfx.keep()
     rows = [r for r in gfx.manifest(["credits"]) if r["name"] not in waived]
-    with ProcessPoolExecutor(6) as pool:
-        raws = list(pool.map(packed, rows, chunksize=4))
     out = {}
-    for row, raw in zip(rows, raws):
+    for row, raw in zip(rows, pilot.packs(rows)):
         out[row["offset"]] = raw
         for copy in row["copies"].split(";"):
             if copy not in ("", "-"):

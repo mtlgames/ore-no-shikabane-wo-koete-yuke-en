@@ -13070,7 +13070,7 @@
   "jp": "{narrow}{c13:04}年{narrow}{c13:03}月{wide}　復興概況{end}",
   "max": 20,
   "kind": "text",
-  "en": "Year <n:4>, Month <n:3> Restoration Overview",
+  "en": "Year<n:4>, Month<n:3> Restoration Overview",
   "status": "done",
   "notes": ""
  },

@@ -108,10 +108,8 @@ def kept(row):
     return PACKED / hashlib.sha1(packer() + repr(sorted(row.items())).encode() + Path(gfx.english(row)).read_bytes()).hexdigest()
 
 
-def pictures():
-    """{file: [(offset, packed picture)]} of every redrawn picture and its copies."""
-    waived, places = gfx.keep(), {}
-    rows = [r for r in gfx.manifest() if r["group"] != "credits" and r["name"] not in waived]
+def packs(rows):
+    """The packed pictures of these manifest rows, from the cache where they have not changed."""
     files = [kept(row) for row in rows]
     todo = [(row, file) for row, file in zip(rows, files) if not file.exists()]
     if todo:
@@ -121,8 +119,14 @@ def pictures():
                 part = file.with_suffix(f".{os.getpid()}")  # another build may write the same one now
                 part.write_bytes(raw)
                 part.replace(file)
-    for row, file in zip(rows, files):
-        raw = file.read_bytes()
+    return [file.read_bytes() for file in files]
+
+
+def pictures():
+    """{file: [(offset, packed picture)]} of every redrawn picture and its copies."""
+    waived, places = gfx.keep(), {}
+    rows = [r for r in gfx.manifest() if r["group"] != "credits" and r["name"] not in waived]
+    for row, raw in zip(rows, packs(rows)):
         places.setdefault(row["file"], []).append((row["offset"], raw))
         for copy in row["copies"].split(";"):
             if copy not in ("", "-"):

@@ -30,6 +30,8 @@ ITEM_NAME     equ 0x8002BC40    ; a0 = item id -> v0 = its name
 
 .org 0x8001EB94                 ; the interpreter's English glyph (vwf.asm sends 20-7E here): wrap at spaces
     jal panel_wrap
+.org 0x8001EB84                 ; its half-width blank, byte A0: the blank of nearly all text (a0 = 20 in the delay slot)
+    jal panel_wrap
 
 ; The status screen's lower panel (insert.WINDOWS: 210 px) prints two columns a row, equipment from the cursor's space
 ; and techniques at x 96. It never wraps, takes the narrow font, and a name too long for its column is drawn with
@@ -54,10 +56,8 @@ panel_wrap:
     beqz t1, @@clear            ; a line's start: no segment yet
     li t0, 0x20
     beq t3, t0, @@inside        ; a space never wraps here; squeezed like its segment
-    li t7, PANEL - 6
-    li t0, 3                   ; the equipment column starts after a space: 3 px narrow, 4 normal
-    beq t1, t0, @@start
-    li t0, 4
+    li t7, PANEL - 18
+    li t0, 16                   ; the equipment column starts after a blank of 16 px, the icon's place
     beq t1, t0, @@start
     slti t0, t1, COLUMN
     bnez t0, @@inside
@@ -101,31 +101,33 @@ wide_align:
     j 0x8001AF24
     sh v1, 0x24(v0)
 
-; Stands in for the status screen's print of its gear rows (insert.gear_pages): a0 the format of four "name, art"
-; rows, a1-a3 and 0x10-0x20(sp) its eight strings, s7 the page. Page 1 prints the names, page 2 the arts, both in the
-; first column with the second empty, so a long one has the row to itself. Leaves s7 0, as the caller had it.
+; Stands in for the status screen's print of its gear rows (insert.gear_pages): a0 the format of four rows
+; (insert.GEAR_ROW), a1-a3 and 0x10-0x20(sp) eight strings "name, art", s7 the page. Page 1 prints the names, page 2 the
+; arts, so a long one has the row to itself. Leaves s7 0, as the caller had it.
 gear_print:
-    li t0, empty
     li t1, 1
     bne s7, t1, @@arts
     move s7, zero
-    move a2, t0
-    sw t0, 0x10(sp)
-    sw t0, 0x18(sp)
+    move a2, a3
+    lw a3, 0x14(sp)
+    lw t0, 0x1C(sp)
     j 0x8001E418
-    sw t0, 0x20(sp)
+    sw t0, 0x10(sp)
 @@arts:                         ; the arts, each on its gear's row, over the whole row (an unnamed one is wide)
     move a1, a2
-    lw a3, 0x10(sp)
-    lw t1, 0x18(sp)
-    lw t2, 0x20(sp)
-    move a2, t0
-    sw t1, 0x14(sp)
-    sw t2, 0x1c(sp)
-    sw t0, 0x10(sp)
-    sw t0, 0x18(sp)
+    lw a2, 0x10(sp)
+    lw a3, 0x18(sp)
+    lw t0, 0x20(sp)
     j 0x8001E418
-    sw t0, 0x20(sp)
+    sw t0, 0x10(sp)
+
+; list_print2's rows. An item's icon stands 16 px left of its cursor mark (06), in a blank (20) that is 4 px in the
+; English font: x 16 and 112 instead. One blank stays, as an empty line has no height.
+cell_row:
+    .byte 0x0E, 0x0D, 0x20, 0x07, 0x04, 0x06, 0x14, 0x07, 0x1C, 0x06, 0x14, 0
+wide_row:                       ; the narrow font (04), cells at x 12 and 156
+    .byte 0x0E, 0x0D, 0x20, 0x07, 0x03, 0x06, 0x04, 0x14, 0x07, 0x27, 0x06, 0x14, 0
+.align 4
 
 ; The dungeon reward reel: three 96 px slots showing about 84 px of a name. When a settled reward is longer, a window
 ; over the reel lists the three rewards in full (reel_full) until the reel closes (reel_close). Both stand in for a
@@ -726,19 +728,16 @@ title_centre:
 ; 131 px in it). a0 = format, a1, a2 = the two cells.
 list_print2:
     lw t0, 0x11B0(gp)           ; the window
-    nop
+    li a0, wide_row
     lh t0, 0x1C(t0)             ; its width
     nop
     slti t0, t0, 272
-    bnez t0, @@go
+    beqz t0, @@go
     nop
-    li a0, wide_row
+    li a0, cell_row
 @@go:
     j 0x8001E418
     nop
-wide_row:                       ; the game's two-column row, narrow (04), with the second cell at x 152
-    .byte 0x0E, 0x0D, 0x20, 0x06, 0x04, 0x14, 0x07, 0x26, 0x20, 0x06, 0x14, 0
-.align 4
 
 ; Word wrap at run time: the printer breaks a line between glyphs, and a value the game fills in can be longer than the
 ; room the composer kept. At each space, measure the word after it (into what 14, 13, 18 and the stubs insert) and
@@ -764,7 +763,7 @@ space_wrap:
     nop
     j @sw_enter
     li t7, 0
-@@label:                        ; a one-line label: KOSIN's 48 px, or the tournament bracket's (GOZEN) 104 and 112
+@@label:                        ; a one-line label: KOSIN's 48 px, or the tournament bracket's (GOZEN) 100 and 112
     lui t0, hi(MODULE)
     lw t0, lo(MODULE)(t0)
     nop
@@ -775,7 +774,7 @@ space_wrap:
     beq t0, t1, @@ours
     li t1, 3 << 12 | 48         ; MAIN's name labels over the portraits (the sortie pop-up)
     beq t0, t1, @@ours
-    li t1, 2 << 12 | 104
+    li t1, 2 << 12 | 100
     beq t0, t1, @@ours
     li t1, 2 << 12 | 112
     bne t0, t1, @@plain
@@ -828,24 +827,27 @@ space_wrap:
     bnez t2, @@control
     sltiu t2, t0, 0x7F
     beqz t2, @@wide
-    nop
+    li t2, 0xA0
 @@glyph:
     addiu t0, t0, -0x20
     addu t0, t0, s2
     sll t0, t0, 4
-    li t2, 0x80048F48 + 15      ; the glyph's advance
+    lui t2, hi(0x80048F48 + 15) ; the glyph's advance
     addu t2, t2, t0
-    lbu t2, 0(t2)
+    lbu t2, lo(0x80048F48 + 15)(t2)
     nop
     j @@next
     addu s1, s1, t2
 @@wide:
+    beq t0, t2, @@blank
     addiu t2, t0, -0x80
     sltiu t2, t2, 0x40
     bnez t2, @@next
     addiu s1, s1, 16
     j @@next
     addiu s0, s0, 1
+@@blank:                        ; A0 is the text's usual space
+    li t0, 0x20
 @@control:
     li t2, 0x20                 ; the next space ends the word; a label is measured whole
     bne t0, t2, @@not_space
@@ -883,13 +885,6 @@ space_wrap:
     andi t2, t2, 1
     j @@next
     addu s0, s0, t2
-@@value:                        ; 14: the next of the call's strings
-    lw t0, 4(s3)
-    addiu s3, s3, 4
-    beqz t0, @@next
-    nop
-    j @@push
-    move t1, t0
 @@number:                       ; 13 xx: xx & 15 digits of 6 px, 3 when it says none
     lbu t0, 0(s0)
     addiu s0, s0, 1
@@ -899,8 +894,9 @@ space_wrap:
     li t0, 3
 @@digits:
     sll t2, t0, 2
-    sll t0, t0, 1
-    addu t0, t0, t2
+    addu t2, t2, t0
+    bnez s2, @@next             ; 5 px a digit in the narrow font
+    addu s1, s1, t2
     j @@next
     addu s1, s1, t0
 @@member:                       ; 18 xx: a name from the save, measured where the game reads it (8001F1E8)
@@ -953,7 +949,12 @@ space_wrap:
     move t1, a0
     j @@next
     addu s1, s1, v0
-@@push:                         ; go on in t1, then come back to s0
+@@value:                        ; 14: the next of the call's strings
+    lw t1, 4(s3)
+    addiu s3, s3, 4
+    beqz t1, @@next
+    nop
+@@push:                        ; go on in t1, then come back to s0
     sltiu t2, s4, 4
     beqz t2, @@next
     sll t2, s4, 2
@@ -990,8 +991,8 @@ space_wrap:
     lh t5, 0x1C(t2)             ; right edge
     beqz s1, @@done             ; no word follows
     addu t4, t4, s1
-    li t0, 0x80048F48 + 15      ; plus the space itself
-    lbu t0, 0(t0)
+    lui t0, hi(0x80048F48 + 15) ; plus the space itself
+    lbu t0, lo(0x80048F48 + 15)(t0)
     nop
     addu t4, t4, t0
     slt t0, t5, t4

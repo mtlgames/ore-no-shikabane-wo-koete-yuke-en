@@ -6,6 +6,7 @@
                  from what surrounds them
   band[:#rrggbb] the box becomes one flat colour, by default the most common colour of its middle columns
 """
+import blas  # noqa: F401  before numpy
 import numpy as np
 
 import gfx

@@ -51,7 +51,16 @@ earlier or later than the English ones: compare layout, not order. Here these ar
   developers' own family, whose names are not text of the game. Any other Japanese is an issue;
 - the Sanskrit seed letters on battle banners, seals and the game-over screen; the "Alfa System" watermark; the game's own logo;
 - a sentence still appearing letter by letter when the shot was taken; a black or half-faded shot; a screen that stays
-  the same after a press.
+  the same after a press;
+- headings and plates that start at the left of their window (April, Settings, place names, House and Clan plates): the
+  Japanese ones do too. A label the Japanese centres is an issue when ours is not;
+- "Vig" and "Loy" on the member cards, "Atk", "Def" and "Spd" in narrow tables (docs/decisions.md D22, D23);
+- the name plate of the bag or storehouse empty while an item is being moved; a window or a name plate that covers part
+  of another ("Retreat", the first letters of the battle panel): the Japanese does the same;
+- the element labels close to the left edge of the Aptitude panel, the bars that start under them;
+- the developers' battle set-up menu (`battle_setup`): no player can open it;
+- a full-name window over the reward reel, whose own slots show the start of a long name; the "(Back)" row in a list;
+- a one-word last line in a sentence with a name or number the game fills in: the break depends on it.
 
 **`wall_*`**: every string of the game printed alone by a test program, each under its yellow id, in a plain window made
 to fit it (the game's own windows are on the `scene_*` sheets and in a separate width check). No Japanese twin. Judge the

@@ -9,15 +9,15 @@ doors	81,6,30,54	inpaint		bold	13	#282410		cm	1	0
 doors	22,8,20,50	none	CURSE	bold	15	#282410		cm	1	90
 doors	86,8,20,50	none	SEAL	bold	15	#282410		cm	1	90
 records	0,0,48,144	#000000		bold	13	#70280c		lm	1	0
-records	0,0,48,16	none	Reading	bold	13	#70280c		lm	0.9	0
-records	0,16,48,16	none	HP	bold	13	#70280c		lm	1	0
-records	0,32,48,16	none	Attack	bold	13	#70280c		lm	0.9	0
-records	0,48,48,16	none	Defense	bold	13	#70280c		lm	0.9	0
-records	0,64,48,16	none	MP	bold	13	#70280c		lm	1	0
-records	0,80,48,16	none	Speed	bold	13	#70280c		lm	0.9	0
-records	0,96,48,16	none	Glory	bold	13	#70280c		lm	0.9	0
-records	0,112,48,16	none	Defeated	bold	13	#70280c		lm	0.9	0
-records	0,128,48,16	none	Best Art	bold	13	#70280c		lm	0.9	0
+records	0,0,48,16	none	Reading	ark12		#390800		lm	1	0
+records	0,16,48,16	none	HP	ark12		#390800		lm	1	0
+records	0,32,48,16	none	Attack	ark12		#390800		lm	1	0
+records	0,48,48,16	none	Defense	ark12		#390800		lm	1	0
+records	0,64,48,16	none	MP	ark12		#390800		lm	1	0
+records	0,80,48,16	none	Speed	ark12		#390800		lm	1	0
+records	0,96,48,16	none	Glory	ark12		#390800		lm	1	0
+records	0,112,48,16	none	Defeated	ark12		#390800		lm	1	0
+records	0,128,48,16	none	Best Art	ark12		#390800		lm	1	0
 contest	0,0,272,32	#000000	Shuten Doji Raiding Party Selection	brush	18	#d89040	#601808	cm	0.95	0
 win1	0,0,136,144	#000000	TOP	brush		#902010	3:#f0b040	cm	0.85	0
 win2	0,0,144,152	#000000	PRIZE	brush		#902010	3:#f0b040	cm	0.75	0
