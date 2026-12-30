@@ -1473,7 +1473,7 @@
   "jp": "あなたの苗字：{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "Your surname: ",
+  "en": "Surname: ",
   "status": "done",
   "notes": ""
  },
@@ -1486,7 +1486,7 @@
   "jp": "あなたの名前：{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "Your given name: ",
+  "en": "Given name: ",
   "status": "done",
   "notes": ""
  },

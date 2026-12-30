@@ -62,6 +62,9 @@ VARIANT_FIRST = 61  # the list's entries 0-7, story kanji too, lie under bank.as
 CARD_NAME = 0x8004A2EC  # bank.asm's card_name, and the start of the converter it replaces:
 CARD_COPY = bytes.fromhex("0000a2900000000018004010213880003f8109349e980834")
 OVERLAY = 180224# bytes of the swappable region at the start of a DMAP or GOZEN module
+# OPEN and BTL embed the battle overlay after their resident prologue/menu code; packing resident strings into its
+# tails let OPEN_00077C ("Behind you!!") be overwritten when the prologue left battle for Shuten Palace (crash 800E2EA4).
+OVERLAY_CUTS = {**{k: OVERLAY for k in OVERLAYS}, "OPEN": 0x21A10, "BTL": 0x1C3F0}
 
 
 SYMBOLS = {}  # bank.asm's labels, filled by hooks()
@@ -150,7 +153,7 @@ class Script:
         """(writes in place, strings left for the bank, strings moved into tails) of one file."""
         strings = self.strings(key)
         base = 0x8000F800 if key == EXE else BASE
-        cut = OVERLAY if key in OVERLAYS else 0
+        cut = OVERLAY_CUTS.get(key, 0)
         parts = [pack([s for s in strings if s[0] < cut], base), pack([s for s in strings if s[0] >= cut], base)]
         return [sum((p[i] for p in parts), []) for i in range(3)]
 

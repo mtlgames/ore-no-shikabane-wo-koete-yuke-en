@@ -30,7 +30,7 @@ These are `ok`:
 - the original does these too: the navigation arrow over a card's last digit, a map's brush name over a signpost, "FUJIY"
   on a photo frame, the pretend handwriting beside the mountain in the weapon shop's print and on the courtesan prints,
   a gap in "I'll settle for ... just for today" (the sum is only known in a real game);
-- a window that covers part of another: the game stacks its windows.
+- a window that covers part of another: the game stacks its windows; the background sale banner (`BIG SALE` / `ALL ITEMS` / `20% OFF`) behind the semi-transparent widened shop list is intentional (as in `docs/visual-qa-brief.md`).
 - the gear page of the party's panel (four portraits, icons of a sword, armor, helm and ring), where the names push each
   other a row up: helm and ring share a row there, and the longest real pair fits it exactly.
 

@@ -197,7 +197,7 @@
   "jp": "{color:0D}　{c06}　実行{br}　{c06}神様一覧{br}　{c06} 家系図{end}",
   "max": 30,
   "kind": "text",
-  "en": "{color:0D} {c06} Proceed\\n {c06}List of Gods\\n {c06} Family Tree",
+  "en": "{color:0D} {c06} Go Ahead\\n {c06}List of Gods\\n {c06} Family Tree",
   "status": "done",
   "notes": ""
  },

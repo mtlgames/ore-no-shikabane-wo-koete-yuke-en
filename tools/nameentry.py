@@ -43,9 +43,11 @@ def pages():
         if len(cells) > CELLS:
             raise ValueError("page too big")
         tables.append(b"".join(bytes([0, ord(c)]) for c in cells).ljust(2 * CELLS, b"\0"))
-        # {color:0F}, then per cell {c06}letter and two spaces (the printer here takes no column codes)
+        # {color:0F}, then per cell {x:4*i}{c06}letter (16 px columns so up/down stays aligned between rows; skip x=0
+        # so sprintf never sees a NUL byte, and multiples of 4 never hit 0x25 '%')
         strings.append(b"\x0e\x0f" + b"\x0d".join(
-            b"".join(b"\x06" + c.encode() + b"  " for c in row) for row in rows) + b"\0")
+            b"".join((bytes([0x07, 4 * i]) if i else b"") + b"\x06" + c.encode() for i, c in enumerate(row))
+            for row in rows) + b"\0")
     def data(raw):
         return ".byte " + ",".join(str(b) for b in raw)
 

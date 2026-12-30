@@ -76,6 +76,8 @@ WINDOWS = [
     ("TITLE", 0x6FF0, 0x00C03821, 0x24070010),
     ("TITLE", 0xA0D0, 0x24060090, 0x240600A8),  # god list: name and "<element> God", 144 -> 168 px
     ("TITLE", 0x55FC, 0x24041FD8, 0x24041FD0),  # music test: "Select Track" is wider, so its centre moves left
+    # name entry: "[L1]" icon overlaps "B" of "Back" at x 24; move "Back" to x 30 (ends at 54, clear of prompt at 64)
+    ("TITLE", 0xD2A0, 0x24042018, 0x2404201E),
     # Shuten Doji's curse stood in two vertical lines: now two centred rows (style flag 10 off, 176 -> 32 px high)
     ("DMAP1", 0x8A580, 0x2403021B, 0x2403020B),
     ("DMAP1", 0x8A598, 0x240700B0, 0x24070020),

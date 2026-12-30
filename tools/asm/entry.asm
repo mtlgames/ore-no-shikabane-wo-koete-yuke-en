@@ -63,7 +63,7 @@ FIRSTPAIR equ DRAW + 0x2C4      ; a0 = index into the field -> its two bytes (Do
     jr ra
     swr zero, 4(a0)
 .org WIDTH
-    addiu v0, v0, 8             ; 25 letters in the narrow font beside the prompt
+    addiu v0, zero, 12          ; 192 px (x 64..256), clear of [L1] Back and Next [R1], fits 25 narrow letters
 .org APPEND
     j type_letter
     nop

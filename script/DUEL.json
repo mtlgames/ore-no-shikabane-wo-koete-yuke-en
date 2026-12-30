@@ -2727,7 +2727,7 @@
   "jp": "{c14}は術を修得していない{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "<s> hasn't learned any spells",
+  "en": "<s> hasn't learned any spells.",
   "status": "done",
   "notes": ""
  },
@@ -4476,7 +4476,7 @@
   "jp": "{c14}の術『{c14}』の併せ{narrow}、{br}{wide}{c13:00}人目∥{wait}{end}",
   "max": 26,
   "kind": "text",
-  "en": "<s> joins the unison casting of '<s>' as caster No. <n:0>!!",
+  "en": "Joining <s>'s '<s>' in unison! Caster No. <n:0>!!",
   "status": "done",
   "notes": ""
  },

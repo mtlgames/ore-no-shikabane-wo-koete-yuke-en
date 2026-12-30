@@ -42,3 +42,5 @@ DUEL_062BF0	declined	the English spells the kana reading the Japanese data holds
 END_0002BC	declined	an art is named after its maker ("Genta Cleaver"), so a life's entry with the art's name already tells who created it; a wrapped second line would push the person's name out of the entry
 MAIN_00781C	wrong	the glossary gives both names, Hakkotsu Castle and Hakkotsu alone; the same words stand in every list of the four old labyrinths
 CMDMOD_00010C	declined	the page opens from "Health Changes if Raid Continues", which says what the second column predicts; the Japanese heading is as terse (now, continued) and stands over every member's row
+TITLE_000B50	declined	TITLE_000DD8 already uses "Avenger", so "%s: %s's Revenge" stays distinct from it and keeps the punchy clan-chronicle title tone
+TITLE_000B60	declined	"愛、%s%s戦記" is a terse, stylized chronicle title; "%s: %s's Love War" preserves the laconic juxtaposition of the other chapter titles in TITLE

@@ -428,3 +428,10 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] CMDMOD_0004D0 - Vigor - “Vig” breaks the full-name ruling and differs from the other stat panels - suggested EN: <s>{x:0F}Vigor <s><n:3>{pop}
 - [x] CMDMOD_0004DC - Loyalty - “Loy” breaks the full-name ruling and differs from the other stat panels - suggested EN: <s>{x:0F}Loyalty <n:3>
 - [x] CMDMOD_001058 - Front and back formation rows - The shortened labels differ from the formation instructions in CMDMOD_0010B4 - suggested EN: <s>{x:12}Speed <n:3> Front Row Back Row
+- [x] INFO_000A50 - Every bout of crying produces another 泣きボクロ (tear mole) - "Beauty mark" obscures the wordplay connecting the moles to her tears - suggested EN: I hate the teardrop moles on my right cheek. Every time I cry, I get another one. Now I always turn my face to the right.
+- [x] BTL_01CF1C - Enemy front row - Shortened inconsistently with BTL_01D874 - suggested EN: {c06}Enemy Front Row
+- [x] BTL_01CF28 - Enemy front row - Shortened inconsistently with BTL_01D874 - suggested EN: {c06}Enemy Front Row
+- [x] BTL_01CF34 - Enemy back row - Shortened inconsistently with BTL_01D87C - suggested EN: {c06}Enemy Back Row
+- [x] BTL_01DBC0 - Another caster joins the unison casting - The opening participle leaves the action without a clear subject - suggested EN: Unison casting of <s>'s '<s>'! Caster No. <n:0> joins in!!
+- [x] BTL_01DCDC - The caster's shikigami attacks - The possessive construction sounds unnecessarily formal for a battle message - suggested EN: <s>'s shikigami attacks <s>
+- [ ] TITLE_004E04 - The game has halted because the console may have been modified - "Modded console?" turns a formal system warning into a casual question - suggested EN: Game halted.\nThe console may have\nbeen modified.
