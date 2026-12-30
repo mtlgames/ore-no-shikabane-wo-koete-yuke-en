@@ -5,7 +5,9 @@
 The walks are tools/debug/tour.tsv (name, scene, keys; the scenes of tools/debug/explore.py, `dungeon3@AEF8` plays that
 event of tools/debug/events.tsv, `*8` repeats a key). Every event gets a walk of its own. English sheets go to
 work/qa/tour/scene_NAME_NN_sheet.png; --jp walks the original disc into work/qa/tour_jp/ under the same names, so that
-the skill's vqa.py pairs them. A walk already made on the same disc with the same keys is kept unless --again.
+the skill's vqa.py pairs them. --stress walks the disc of `STRESS_ITEM=1 tools/build.py --out build/stress` (every item
+has the longest name) with the widest names and the largest numbers a family can have (longnames.py) into
+work/qa/tour_stress/. A walk already made on the same disc with the same keys is kept unless --again.
 """
 import argparse
 import hashlib
@@ -20,6 +22,7 @@ sys.path.insert(0, str(ROOT / "tools/debug"))
 import explore  # noqa: E402
 
 DISCS = {False: "build/oreshika_en.cue", True: "rom/Ore no Shikabane wo Koete Yuke (Japan).cue"}
+STRESS = "build/stress/oreshika_en.cue"
 COLS, ROWS, ZOOM = 3, 3, 2
 EVENT_KEYS = "circle*13"
 
@@ -66,12 +69,17 @@ def main():
     args = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     args.add_argument("names", nargs="*")
     args.add_argument("--jp", action="store_true")
+    args.add_argument("--stress", action="store_true")
+    args.add_argument("--draft", action="store_true", help="sheets into work/qa/tour_try/, beside a review that is running")
     args.add_argument("--jobs", type=int, default=4)
     args.add_argument("--again", action="store_true")
     a = args.parse_args()
-    os.environ["DISC"] = DISCS[a.jp]
-    disc = hashlib.sha1((ROOT / DISCS[a.jp]).with_suffix(".bin").read_bytes()).hexdigest()
-    out, runs = ROOT / f"work/qa/tour{'_jp' * a.jp}", ROOT / f"work/qa/walks{'_jp' * a.jp}"
+    os.environ["DISC"] = image = STRESS if a.stress else DISCS[a.jp]
+    if a.stress:
+        os.environ["LONG"] = "1"
+    disc = hashlib.sha1((ROOT / image).with_suffix(".bin").read_bytes()).hexdigest()
+    kind = "_try" if a.draft else "_stress" if a.stress else "_jp" * a.jp
+    out, runs = ROOT / f"work/qa/tour{kind}", ROOT / f"work/qa/walks{kind}"
     out.mkdir(parents=True, exist_ok=True)
     frames, failed = explore.scene_frames(), []
     warp = (ROOT / "tools/debug/warp.lua").read_text(encoding="utf8")

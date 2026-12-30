@@ -349,6 +349,38 @@ MARKS = {
 }
 
 
+# Status tables, "label number label number": each blank between two words is a stop at the next of these columns.
+STOPS = {
+    "CMDMOD_00050C": (11, 25, 36), "MAIN_017370": (11, 25, 36), "KOSIN_000C34": (11, 25, 36), "YOSHI_0014AC": (11, 25, 36),
+    "DMAP1_001A84": (12, 25, 36), "DMAP1_001AA0": (12, 25, 36), "DMAP1_001AB4": (12, 25, 36), "DMAP1_001AC8": (12, 25, 36),
+    "CMDMOD_0000A8": (5, 17, 29, 35, 47), "CMDMOD_0000C4": (5, 17, 29, 35, 47),
+    "MAIN_016928": (5, 17, 29, 35, 47), "MAIN_016944": (5, 17, 29, 35, 47),
+    "GOZEN_001808": (12, 25, 36), "GOZEN_001824": (12, 25, 36), "GOZEN_001838": (12, 25, 36), "GOZEN_00184C": (12, 25, 36),
+    "CMDMOD_001030": (4, 18, 29), "CMDMOD_001044": (4, 18, 29), "MAIN_0177EC": (4, 18, 29), "MAIN_017800": (4, 18, 29),
+    # "Heart Fire 41 Water 46 ...": what follows the first word is as wide in each row
+    "CMDMOD_000168": (8,), "CMDMOD_000194": (8,), "CMDMOD_0001C0": (8,),
+    "MAIN_016988": (8,), "MAIN_0169B4": (8,), "MAIN_0169E0": (8,),
+}
+NUMBERS = {  # the same, for the blanks before a number only
+    "CMDMOD_00010C": (41,), "CMDMOD_000128": (9, 41), "CMDMOD_000148": (9, 41),
+    "CMDMOD_000610": (9,), "MAIN_017474": (9,), "CMDMOD_001058": (29,), "MAIN_017814": (29,),
+}
+
+
+def stops_of(row, table):
+    return table.get(row["id"]) or table.get(row.get("same"))
+
+
+def place_stops(text, stops, numbers=False):
+    """Each line's blanks become the next stops; past the last one they stay."""
+    blank = r"(?<=[^ ]) +(?=(?:<s>)?<n:)" if numbers else r"(?<=[^ ]) +(?=[^ ])"
+
+    def line(source):
+        column = iter(stops)
+        return re.sub(blank, lambda m: next(("{x:%02X}" % x for x in column), m[0]), source)
+    return "\0".join(map(line, text.split("\0")))
+
+
 def marks_of(row):
     return MARKS.get(row["id"]) or MARKS.get(row.get("same"))
 
@@ -397,6 +429,8 @@ def compose(row, boxes, en):
     prefix, body, suffix = split(jp)
     narrow, pages, _ = layout(row, boxes, en)
     narrow = narrow or row["id"] in NARROW or row.get("same") in NARROW
+    if stops_of(row, {"DMAP1_001AB4": 1, "GOZEN_001838": 1}):
+        narrow = False  # "Defense ... Loyalty ...": fits with its stops, and its neighbours are in the wide font
     br = "{lf}" if row["kind"] == "sjis" else "{br}"
     turns = re.findall(r"\{wait\}(?:\{clear\})?", FONT_CODES.sub("", body))
     text = "\0".join(pages[0])
@@ -425,6 +459,10 @@ def compose(row, boxes, en):
         text = centre(text, narrow)
     elif marks_of(row):
         text = place_marks(text, marks_of(row))
+    elif stops_of(row, STOPS):
+        text = place_stops(text, stops_of(row, STOPS))
+    elif stops_of(row, NUMBERS):
+        text = place_stops(text, stops_of(row, NUMBERS), numbers=True)
     elif "{c06}" in text and "{wait}" not in jp:
         text = columns(mark_room(text, clean, narrow), clean, narrow)
     marks = list(syncs(body))

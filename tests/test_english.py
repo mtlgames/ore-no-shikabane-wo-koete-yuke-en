@@ -41,6 +41,17 @@ def test_fonts_cover_ascii_within_the_glyph_slot():
     assert vwf.width("Clan", True) < vwf.width("Clan")
 
 
+def test_numbers_stand_in_columns():
+    for narrow in (False, True):
+        assert len({vwf.width(c, narrow) for c in "0123456789" + vwf.PAD}) == 1
+    assert not [row["id"] for row, _ in ROWS if vwf.PAD in row["en"]]
+    assert engtext.place_stops(" Attack <n:7> Vigor <n:7>", (12, 25, 36)) == " Attack{x:0C}<n:7>{x:19}Vigor{x:24}<n:7>"
+    assert engtext.place_stops("Now or then Speed <n:3>", (9,), numbers=True) == "Now or then Speed{x:09}<n:3>"
+    composed = {row["id"]: engtext.compose(row, boxes, row["en"]) for row, boxes in ROWS
+                if engtext.stops_of(row, {**engtext.STOPS, **engtext.NUMBERS})}
+    assert len(composed) > 40 and all("{x:" in text for text in composed.values())
+
+
 def controls(source):
     """Codes that act on the game. Fonts and breaks belong to the layout; text speed changes between two voice sync
     points are dropped on purpose, because the next sync point brings the text back in time."""
@@ -64,6 +75,8 @@ def test_compose_keeps_every_control_code():
         # the composer places every cell of these itself, and pins the columns of a cursor menu (engtext.columns)
         if row["jp"].startswith(tuple(engtext.PLACED)) or "{c06}" in row["jp"] and "{x:" not in row["jp"]:
             got = [c for c in got if c != "{x:}"]
+        if engtext.stops_of(row, {**engtext.STOPS, **engtext.NUMBERS}):  # and the stops of a status table
+            got, want = ([c for c in codes if c != "{x:}"] for codes in (got, want))
         if engtext.centred(row):  # placed by engtext.centre
             got, want = ([c for c in codes if c[:3] not in ("{x:", "{y:")] for codes in (got, want))
         if sorted(got) != sorted(want):

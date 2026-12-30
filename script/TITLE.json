@@ -20251,7 +20251,7 @@
   "jp": "{clear}「{wide}{c14}{hira}」第{narrow}{c13:00}章{br}{narrow}{c13:00}年{narrow}{c13:00}月、{narrow}{c13:00}代目{c14}様{wide}の{br}{narrow}げーむでーた{wide}を {narrow}ろーど{wide}しま～す！{wait}{end}",
   "max": 59,
   "kind": "text",
-  "en": "\"<s>\", Chapter <n:0>. Year <n:0>, Month <n:0>, Generation <n:0>: loading <s>-sama's game data nooow!",
+  "en": "\"<s>\", Chapter <n:0>.\\nYear <n:0>, Month <n:0>, Generation <n:0>: loading\\n<s>-sama's game data nooow!",
   "status": "done",
   "notes": ""
  },

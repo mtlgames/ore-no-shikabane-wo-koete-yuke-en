@@ -191,6 +191,9 @@ moji816_put:
     subu  s2, s2, a0
     move  v1, s1
 
+.org 0x8001EEA0                 ; code 13 pads a number on the left: with a blank as wide as a digit (vwf.py PAD), not 20
+    addiu a3, zero, 0x60
+
 .org 0x80018284                 ; a new mark: no end yet
     sw    v1, 0xC(v0)
 

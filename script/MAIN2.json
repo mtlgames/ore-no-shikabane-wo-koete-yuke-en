@@ -7243,7 +7243,7 @@
   "jp": "{clear}{pause:0C}死んだこと忘れて{br}{c1C:15}{pause:10}私を捜すことも あるかもしれないけど{narrow}、{br}{c1C:37}{pause:0C}{wide}それもじきに {c1C:44}{pause:0C}慣れるよ{wait}{end}",
   "max": 63,
   "kind": "text",
-  "en": "You might forget I'm dead |and go looking for me sometimes, |but before long |you'll get used to that, too.",
+  "en": "You might forget I'm dead |and go looking for me sometimes, |but before long |you'll get used to me being gone.",
   "status": "done",
   "notes": ""
  },
@@ -11669,7 +11669,7 @@
   "jp": "{br}{x:06}{c14}の 朱点童子公式討伐隊選考会{end}",
   "max": 30,
   "kind": "text",
-  "en": "{x:06}<s> Trials for the Official Raiding Party",
+  "en": "{x:06}<s> Trials for the Official Raid on Shuten Doji",
   "status": "done",
   "notes": ""
  },

@@ -21,6 +21,7 @@ FONT = 0x80048F48 - BASE
 DISPATCH = 0x80011994 - BASE
 BASELINE = 13  # rows above the baseline, as the game's own capitals
 SPACE = {False: 4, True: 3}
+PAD = "`"  # code 13 pads its numbers with it (vwf.asm); no English line uses the character (tests/test_english.py)
 
 # Drawings that replace a glyph wider than the 7 ink columns a slot has: first row, MSB-left scanlines.
 OVERRIDE = {
@@ -70,6 +71,12 @@ def font(narrow=False):
         result[char] = (width + 1, cells.ljust(15, b"\0"))
     if len(result) != 95:
         raise ValueError(f"{FONTS[narrow]}: {len(result)} glyphs")
+    # Numbers stand in columns: every digit as wide as a 0, and so is PAD, the blank before a right-aligned number
+    digit = result["0"][0]
+    for char in "123456789":
+        advance, cells = result[char]
+        result[char] = (digit, bytes(b >> (digit - advance) // 2 for b in cells))
+    result[PAD] = (digit, bytes(15))
     return result
 
 

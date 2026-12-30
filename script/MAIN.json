@@ -10640,7 +10640,7 @@
   "jp": "{clear}「{wide}{c14}{hira}」第{narrow}{c13:00}章{br}{wide}この{narrow}げーむでーた{wide}を消して {narrow}せーぶ{wide}します{kata}ネ？{br}{c14}{end}",
   "max": 44,
   "kind": "text",
-  "en": "\"<s>\", Chapter <n:0>. I'll erase this game data and save over it, okay? <s>",
+  "en": "\"<s>\", Chapter <n:0>.\\nI'll erase this game data and save over it.\\nIs that okay? <s>",
   "status": "done",
   "notes": ""
  },
