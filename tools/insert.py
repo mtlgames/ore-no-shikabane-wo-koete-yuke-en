@@ -54,11 +54,14 @@ WINDOWS = [
     *(("KOSIN", at, 0x240600B0, 0x240600B8) for at in (0x3AA0, 0x3ADC)),
     *(("YOSHI", at, 0x240600B0, 0x240600B8) for at in (0x3700, 0x3734)),
     # tournament bracket's team names, one sprite window each: left at x 12, 96 -> 100 px up to the lines; right at
-    # x 208, 112 px to the screen's edge (narrow font, closer letters when too long: bank.asm's labels)
+    # x 208, 104 px to the paper's edge (narrow font, closer letters when too long: bank.asm's labels)
     ("GOZEN", 0x67848, 0x2404200F, 0x2404200C),
     ("GOZEN", 0x67854, 0x24060060, 0x24060064),
     ("GOZEN", 0x67910, 0x240420D1, 0x240420D0),
-    ("GOZEN", 0x6791C, 0x24060060, 0x24060070),
+    ("GOZEN", 0x6791C, 0x24060060, 0x24060068),
+    # the results' two scrolls: "Main Ikeda House Delegates" wrapped and pushed "Runner-Up" out (128 -> 136 px)
+    ("GOZEN", 0x68EB8, 0x24060080, 0x24060088),
+    ("GOZEN", 0x69044, 0x24060080, 0x24060088),
     # "Male" and "Female" on the new game's silhouettes: 16x16 windows (their height was a copy of the width), still
     # centred at x 104 and 216
     ("TITLE", 0x6F7C, 0x2404005C, 0x24040058),
@@ -120,11 +123,18 @@ PATCHES = [
     ("MAIN", 0xC274, b"\x0d\x07\x26\0", b"\x0d\x07\x27\0"),  # second column: x 152 -> 156
     ("MAIN", 0xC278, b"\x07\x16\0", b"\x07\x20\0"),  # first column's price: x 88 -> 128
     ("MAIN", 0xC27C, b"\x07\x3c\0", b"\x07\x46\0"),  # second column's price: x 240 -> 280
+    # price chart: the legend's lines (32 px, 16 px into a name) become 12 px behind the names; Charcoal needs a wider box
+    ("MAIN", 0xAA9CC, b"\x06\x0d\x14\x1b\x14\x4c\x84\xbc", b"\x06\x0d\x14\x1d\x29\x61\x99\xdc"),  # widths / 8, x
+    ("MAIN", 0x2EB0C, b"\x20\x00\x42\x24", b"\x0c\x00\x42\x24"),
     # sell list row: the name in the narrow font (code 04 moved before it), the price x 112 -> 168
     # an item's icon stands 16 px left of the cursor mark, in a blank (20) that is 4 px in the English font: x 16 instead
     ("MAIN", 0xCD04, b"\x0e\x0d\x20\x06\x14\x07\x1c\x04\x13\x06\0", b"\x0e\x0d\x07\x04\x06\x04\x14\x07\x2a\x13\x06"),
-    *((name, 0x424, b"\x0e\x0d\x20\x06\x14\x07\x1c\x04\x13\x06\0", b"\x0e\x0d\x07\x04\x06\x14\x07\x1c\x04\x13\x06")
-      for name in ("CMDMOD", "CMDMOD2")),
+    # Equip Gear's candidates take the same row once they stand in one column (gear_places), and no price belongs there:
+    # its number wrapped and pushed each icon a line down. The other modules use the row for nothing else; MAIN's comes
+    # from GEAR_LIST and takes the place of a debug message, "im_max %d".
+    *((name, at, b"\x0e\x0d\x20\x06\x14\x07\x1c\x04\x13\x06\0", b"\x0e\x0d\x07\x04\x06\x04\x14\0")
+      for name, at in (("CMDMOD", 0x424), ("CMDMOD2", 0x424), ("DUEL", 0x624E0))),
+    ("MAIN", 0xCD30, b"im_max %", b"\x0e\x0d\x07\x04\x06\x04\x14\0"),
     *((name, at, b"\x0e\x0d\x20\x06\x14\x07\x18\x20\x06\x14\x07\x30\x20\x06\x14",
        b"\x0e\x0d\x20\x07\x04\x06\x14\x07\x1c\x06\x14\x07\x34\x06\x14")
       for name, at in (("MAIN", 0xCD20), ("CMDMOD", 0x440), ("CMDMOD2", 0x440))),
@@ -159,10 +169,36 @@ PATCHES += [(name, at,
              pack("<10I", 0x3C040000 | hi, 0x00101880, 0x00641821, 0x90630000 | lo + 2, 0x00511021, 0x24630041,
                   0x24040020, 0xA0440020, 0xA0430021, 0xA0400022))
             for name, (at, hi, lo) in LETTERS.items()]
+# MAIN's list of items in one column: the shop's (six rows) and, with English names, Equip Gear's (five). The same code
+# without its spare words, and with a second format for a list of five rows (0xCD04 + 0x2C, see PATCHES).
+GEAR_LIST = (0x2F0D8, (
+    0x8EA21B64, 0x00000000, 0x0082102A, 0x1040001A, 0x00041080, 0x8E8323C8, 0x00000000, 0x00431021,
+    0x8C510000, 0x00000000, 0x96240000, 0x0C00AFA0, 0x00000000, 0x3C038016, 0x8C6423C4, 0x00000000,
+    0x00440018, 0x00002012, 0x0C009995, 0x24050064, 0x02202021, 0x0C039C99, 0x00408021, 0x3C04800C,
+    0x248446F4, 0x00402821, 0x0C007906, 0x02003021), (
+    0x8EA21B64, 0x00048080, 0x0082102A, 0x1040001A,  # lw v0, count / sll s0, a0, 2 / slt v0, a0, v0 / beqz v0, empty
+    0x8E8323C8, 0x00000000, 0x02031021, 0x8C510000, 0x00000000,  # s1 = items[a0]
+    0x96240000, 0x0C00AFA0, 0x8E9023C4, 0x00500018, 0x00002012,  # its price * the shop's rate
+    0x0C009995, 0x24050064, 0x00408021,  # s0 = that / 100
+    0x0C039C99, 0x02202021, 0x8EA31B54, 0x00402821,  # a1 = its name, v1 = the list's rows
+    0x2463FFFB, 0x3C04800C, 0x14600002, 0x248446F4, 0x2484002C,  # a0 = the format, or five rows' own
+    0x0C007906, 0x02003021))  # print
+PATCHES += [("MAIN", GEAR_LIST[0], *(pack("<28I", *words) for words in GEAR_LIST[1:]))]
 # The same header's format, a data row: name, column 16, gender. "Male" does not fit after column 16: the row takes the
 # narrow font (code 04, one byte of the padding after it) and column 15, past the longest names.
 HEADER = (b"\x0a\x14\x07\x10\x14\x0d\x20\x14\0\0", b"\x0a\x04\x14\x07\x0f\x14\x0d\x20\x14\0")
 HEADERS = 5
+# What a fighter gained, after a battle: a label and four numbers in front of arrows 32 px apart. The Japanese lines are as
+# wide as the window and wrap by themselves. The English has columns; engtext.GAINS brings the font and the line breaks.
+GAINS = (b"\x0e\x0f\x14\x0e\x01\x04\x13\x03 \x0e\x07\x04\x13\x03 \x0e\x05\x04\x13\x03 \x0e\x03\x04\x13\x03 \0",
+         b"\x0e\x0f\x14\x07\x06\x0e\x01\x13\x03\x07\x0e\x0e\x07\x13\x03\x07\x16\x0e\x05\x13\x03\x07\x1e\x0e\x03\x13\x03\0")
+GAINS_PANELS = 15
+# Equip Gear's line for an aptitude that a ring changes: Heart or Mind, the element, its value, an arrow, the difference,
+# in 96 px. "MindWater 24" pushed the difference onto the next line. Now a blank, three digits, the arrow at x 68 and the
+# difference at 80; engtext.GAINS brings the font and the line break.
+APTITUDE = (b"\x0d\x14\x14\x04\x13\x04\x14\x04\x13\x03\x0e\x0f\0\0\0\0",
+            b"\x14 \x14\x13\x03\x07\x11\x14\x07\x14\x13\x03\x0e\x0f\0\0")
+FORMATS = ((HEADER, HEADERS, "status headers"), (GAINS, GAINS_PANELS, "growth panels"), (APTITUDE, 3, "aptitude lines"))
 
 
 STRLEN, MEASURE = 0x800418EC, 0x80049F90  # bank.asm's measure
@@ -291,13 +327,13 @@ def item_lists(modules, symbols):
 
 
 def status_header(modules):
-    old, new = HEADER
-    hits = [data for path, data in modules.items() if path.suffix == ".BIN" and old in data]
-    if len(hits) != HEADERS or any(data.count(old) != 1 for data in hits):
-        raise ValueError(f"{len(hits)} status headers instead of {HEADERS}")
-    for data in hits:
-        at = data.find(old)
-        data[at:at + len(new)] = new
+    for (old, new), count, what in FORMATS:
+        hits = [data for path, data in modules.items() if path.suffix == ".BIN" and old in data]
+        if len(old) != len(new) or len(hits) != count or any(data.count(old) != 1 for data in hits):
+            raise ValueError(f"{len(hits)} {what} instead of {count}")
+        for data in hits:
+            at = data.find(old)
+            data[at:at + len(new)] = new
 
 
 def name_rows(modules):
@@ -461,6 +497,7 @@ def gear_places(data):
     box = only(X, None, 0x24060040)  # y 96 (DUEL 108), 64 x 16
     changes = [(grid + 1, 0x24050028), (grid + 3, 0x24070040),  # y 40, height 64
                (box + 1, words[box + 1] + 20),  # both move down 20 px
+               (box + 2, 0x24060070),  # 64 -> 112 px: "In storehouse: 12"
                (candidates + 1, words[candidates + 1] + 20), (candidates + 4, 0x24070050),  # height 80
                (columns, 0x24050001), (columns + 1, 0x24060005)]
     return [(first, GEAR_STACKED[0]), (first + 12, GEAR_STACKED[1])] + [
@@ -510,6 +547,36 @@ def gear_pages(modules, symbols):
     if count != len(GEAR_PAGE_MODULES):
         raise ValueError(f"gear pages: {count} status screens")
     print(f"status gear pages split: {count}")
+
+
+# The market broker's list in MAIN. Its row printer took the line's start as its first argument and one format for both
+# halves, which can't hold columns of its own; now it takes the half's formats: a row of goods, and at 24 the row of
+# goods not dealt in yet. Byte 23 is a NUL, the empty string for a row's first {c14}. The left half's lie where the old
+# formats were, the right half's behind the stub of the order's question.
+MARKET_ROWS = (
+    (0xCA84, b"\x14\x0d\x0e\x0d\x06\x14\x04\x07\x0c\x13\x04\x07\x14\x13\x04\x07\x1c\x13\x04\x0f\0\0\0\0"
+             b"\x0d\x0e\x0d\x06?\x04\x07\x0d---\x07\x15---\x07\x1d---\x0f\0\0"),
+    (0xCAB9, b"\x14\x0d\x07\x26\x0e\x0d\x06\x14\x04\x07\x32\x13\x04\x07\x3a\x13\x04\x07\x42\x13\x04\x0f\0\0"
+             b"\x0d\x07\x26\x0e\x0d\x06?\x04\x07\x33---\x07\x3b---\x07\x43---\x0f\0\0\0"))
+MARKET_CODE = (
+    (0x2DE10, (0x3C10800C, 0x2610445C), (0x3C10800C, 0x26104474)),  # s0 = the left half's
+    (0x2DE64, (0x3C10800C, 0x26104474), (0x3C10800C, 0x261044A9)),  # s0 = the right half's
+    (0x2DF28, (0x3C04800C, 0x24844478, 0x02602821), (0x02602021, 0x26650017, 0)),  # move a0, s3 / addiu a1, s3, 23
+    (0x2DF60, (0x3C04800C, 0x2484448C), (0x26640018, 0)))  # addiu a0, s3, 24
+
+
+def market(modules):
+    data, = [data for path, data in modules.items() if path.name == "MAIN.BIN"]
+    question, (at, rows) = 0xCAB4, MARKET_ROWS[1]
+    stub = bytes(data[question:at])  # 1A and two digits or 1B and three, and the NUL
+    if stub[0] not in (0x1A, 0x1B) or stub[-1] or any(data[at:at + len(rows)]):
+        raise ValueError("market list: the order's question is no stub, or something lies behind it")
+    for at, old, new in MARKET_CODE:
+        if unpack_from(f"<{len(old)}I", data, at) != old:
+            raise ValueError(f"market list: {at:#x} is not the original code")
+        data[at:at + 4 * len(new)] = pack(f"<{len(new)}I", *new)
+    for at, new in MARKET_ROWS:
+        data[at:at + len(new)] = new
 
 
 # The reward reel's routine: two frame waits around the game's own 60-frame look at the settled slots (bank.asm's
@@ -643,6 +710,8 @@ def stage(exe, dat, journal=None):
     did("gear screen")
     item_lists(modules, textbank.SYMBOLS)
     did("item lists")
+    market(modules)
+    did("market list")
     status_header(modules)
     did("status header")
     name_rows(modules)

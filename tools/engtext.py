@@ -33,14 +33,26 @@ SYMBOL = re.compile("[→←↑↓★☆○●◎△▲▽▼□■◇◆∞♪]
 KANJI = dict(zip("①②③④⑤⑥⑦─│┌┐┘└├┬┤┴┼━┃┏┓┛┗┣┳┫┻┠┯┨┷┿┝┰", "心技体火水風土力攻撃防御敏速健康忠戦勝現在修得前後全単発散弾会回復呪福", strict=True))
 NUMBER = {"0": 3}  # {c13:00} prints as many digits as it needs
 DEVELOPER = {"CMDMOD_000BC4", "CMDMOD_000CD8", "DMAP1_066A90", "SCPS_100_0BE5CC", "SCPS_100_0BE7E4"}
+# A fighter's status in battle: Heart, Mind, Body and four numbers each, under the elements' names
+ABILITIES = ("DMAP1_001B04", "DMAP1_001B24", "DMAP1_001B44", "GOZEN_001888", "GOZEN_0018A8", "GOZEN_0018C8")
+# What a fighter gained, after a battle: the labels the code hands to insert.GAINS, which has no room for the small font
+# (the first label sets it) nor for the line breaks (the other two bring theirs)
+GAINS = {"DMAP1_003070": "", "DMAP1_003074": "{br}", "DMAP1_003078": "{br}",
+         "GOZEN_002DF4": "", "GOZEN_002DF8": "{br}", "GOZEN_002DFC": "{br}",
+         "DUEL_002DD8": "", "DUEL_002DDC": "{br}", "DUEL_002DE0": "{br}",
+         # the same for the aptitudes a ring changes, under the three numbers of Equip Gear (insert.APTITUDE)
+         **dict.fromkeys(("MAIN_017530", "MAIN_017534", "CMDMOD_0006CC", "CMDMOD_0006D0", "CMDMOD2_0006CC",
+                          "CMDMOD2_0006D0"), "{br}")}
 # Fixed layouts whose columns are too close for the regular font, which no width check sees (seen on screen):
-NARROW = {"MAIN_0198EC",  # sortie party: class and Vigor under four portraits, "Halberdier" ran into "Dancer"
+NARROW = {*ABILITIES, *GAINS,
+          "MAIN_0198EC",  # sortie party: class and Vigor under four portraits, "Halberdier" ran into "Dancer"
           "MAIN_009704", "KOSIN_000330",  # the union's popup: "List of Gods" wrapped after "God"
           "MAIN_0098C4", "MAIN_0098C8", "MAIN_0098CC",  # the shop's compare strip: 16 px past the L1 arrow (D22)
           # the 96 px member cards: a name, then Vigor or Loyalty (D23; insert.PATCHES does the name and age rows)
           "MAIN_017334", "MAIN_017340", "CMDMOD_0004D0", "CMDMOD_0004DC", "CMDMOD2_0004D0", "CMDMOD2_0004DC",
           "DUEL_0624B4", "DUEL_0624C0",
           "CMDMOD_0014D8", "DMAP1_06721C",  # party panel in a dungeon: "Vigor" lost its last letter to the first column
+          "MAIN_017560", "CMDMOD_0006FC", "CMDMOD2_0006FC",  # Equip Gear, 96 px: "Mind Water    +25"
           "SCPS_100_0522EC",  # "Charcoal" in the market prices' 56 px cells
           "INFO_0003CC"}  # family photo page title: 230 px for the longest names, 197 narrow, in a 224 px window
 
@@ -368,6 +380,8 @@ STOPS = {
     "CMDMOD_000168": (8,), "CMDMOD_000194": (8,), "CMDMOD_0001C0": (8,),
     "MAIN_016988": (8,), "MAIN_0169B4": (8,), "MAIN_0169E0": (8,),
     "MAIN_00914C": (9,),
+    "MAIN_00CA58": (0x13, 0x1C), "MAIN_00CA70": (0x39, 0x42),  # the market's prices (insert.MARKET_ROWS)
+    "DMAP1_001AE0": (12, 19, 31, 37), "GOZEN_001864": (12, 19, 31, 37),  # "Fire Water Air Earth" end over ABILITIES' numbers
 }
 # One line whatever the allowance for its insert says: "Heart", "Mind" or "Body" and four growths, 258 px in all
 WHOLE = {"MAIN_00914C"}
@@ -375,6 +389,8 @@ NUMBERS = {  # the same, for the blanks before a number only
     "CMDMOD_00010C": (41,), "CMDMOD_000128": (9, 41), "CMDMOD_000148": (9, 41),
     "CMDMOD_000610": (9,), "MAIN_017474": (9,), "CMDMOD_001058": (29,), "MAIN_017814": (29,),
     "MAIN_00C0D4": (16, 52),  # the town's overview: people and shares of each trade
+    "MAIN_00CCB4": tuple(range(10, 70, 6)),  # the months under the market's price chart, 24 px apart
+    **dict.fromkeys(ABILITIES,(12, 21, 30, 39)),
 }
 
 
@@ -384,7 +400,7 @@ def stops_of(row, table):
 
 def place_stops(text, stops, numbers=False):
     """Each line's blanks become the next stops; past the last one they stay."""
-    blank = r"(?<=[^ ]) +(?=(?:<s>)?<n:)" if numbers else r"(?<=[^ ]) +(?=[^ ])"
+    blank = r"(?<=[^ ]) +(?=(?:<s>|\{color:\w\w\})*<n:)" if numbers else r"(?<=[^ ]) +(?=[^ ])"
 
     def line(source):
         column = iter(stops)
@@ -429,6 +445,8 @@ def centre(text, narrow, width=0):
     return "\0".join(lines)
 
 
+# The tournament results' scrolls: indented by the Japanese 32 px, a long team name wrapped and pushed the title out.
+FLUSH = {"GOZEN_065864", "GOZEN_065AB4", "MAIN_0095AC"}
 STRESS = "Octagonal Side-Sickle Spear"  # the widest item name
 
 
@@ -462,7 +480,7 @@ def compose(row, boxes, en):
     if "{wait}" not in jp and len(jp_lines) == len(lines) and not jp.startswith(tuple(PLACED)):
         for i, (source, line) in enumerate(zip(jp_lines, lines)):
             room = re.match(r"((?:\{[^}]*\})*)(　+)", source)
-            if room:
+            if room and row["id"] not in FLUSH:
                 blanks = " " * -(-16 * len(room[2]) // vwf.width(" ", narrow))
                 codes = r"\{[^}]*\}" if "{c06}" in room[1] else r"\{(?!c06)[^}]*\}"  # room before the mark stays there
                 lines[i] = re.sub(rf"^((?:{codes})*)[ 　]*", lambda m: m[1] + blanks, line)
@@ -494,7 +512,7 @@ def compose(row, boxes, en):
         if i:
             out += speed(marks[i - 1], i) if i <= len(marks) else ""
         out += piece
-    out = out.replace("\0", br)
+    out = (GAINS.get(row["id"]) or GAINS.get(row.get("same")) or "") + out.replace("\0", br)
     out = re.sub(r"<n:(\d+)>", lambda m: "{c13:%02X}" % int(m[1]), out)
     out = out.replace("<s>", "{c14}").replace("<clan>", "{name:80}")
     out = re.sub(r"<name:(\w\w)>", r"{name:\1}", out)

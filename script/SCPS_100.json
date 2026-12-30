@@ -39495,7 +39495,7 @@
   "jp": "{clear}{pause:0E}次に 生まれてくるときも{br}{c1C:1C}{pause:08}俺は{c1C:28}{pause:12}{name:80}の家に {c1C:35}{pause:0F}生まれたい{wait}{end}",
   "max": 47,
   "kind": "text",
-  "en": "Next time I'm born, |I want it |to be in the <clan> house |again.",
+  "en": "Next time around, |I want |to be born into the <clan> house |again.",
   "status": "done",
   "notes": ""
  },

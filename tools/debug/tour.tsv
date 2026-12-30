@@ -67,3 +67,48 @@ save_train	save	down down circle circle circle down circle circle circle
 save_chronicle	save	down down right circle down circle cross down circle circle
 save_shop	save	down down right right circle circle circle circle down circle circle circle circle
 save_rest	save	up circle circle circle circle circle circle
+card_palace	dungeon1#palace	circle - - circle - - - circle*3
+card_maiden	dungeon2#maiden	circle - - circle - - - circle*3
+card_kujuro	dungeon3#kujuro	circle - - circle - - - circle*3
+card_inari	dungeon4#inari	circle - - circle - - - circle*3
+card_ice	dungeon5#ice	circle - - circle - - - circle*3
+card_hakkotsu	dungeon6#hakkotsu	circle - - circle - - - circle*3
+card_redyears	dungeon7#redyears	circle - - circle - - - circle*3
+card_golden	dungeon8#golden	circle - - circle - - - circle*3
+card_sai	dungeon9#sai	circle - - circle - - - circle*3
+card_shura	dungeon9#shura	circle - - circle - - - circle*3
+boat_needles	dungeon9#5	circle - - - - - - circle - - circle*4
+boat_blood	dungeon9#5	circle - - - - - - down circle - - circle*4
+door_curse	dungeon3#17:27	circle - - circle
+monument	dungeon1#12	circle - -
+map_oni	world_map	right circle right circle circle circle down circle cross cross cross
+opening	opening	-*20
+shop_weapons	save	down*2 circle*36
+shop_armor	save	down*2 circle*27 down circle*4
+shop_general	save	down*2 circle*27 down*2 circle*4
+overview	save	right down circle*18 down*2 circle*4
+townscape	save	right down circle*18 down circle*2 right down left up
+help_pages	menu_help	circle*12
+map_left	world_map+1653,1676,1677	left circle cross down circle cross down circle cross left circle cross
+map_all	world_map+1653,1676,1677	up up left circle cross left circle cross down circle cross right circle cross
+map_right	world_map+1653,1676,1677	down circle cross right circle cross right down circle cross right circle cross
+battle_status	battle_zako	circle circle right down down circle circle circle down circle right circle
+tournament_summer	tournament+16-16=7	circle*26
+tournament_win	tournament+F8-10F=35,350-367=35,5A8-5BF=35,800-817=35	circle*44 right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle right circle circle*86
+photo_frames	photo_shop+56A1-56AB=7	circle right*8 circle
+town_spring	town+A004-A044=255	-*6
+town_summer	town+A004-A044=255,16-16=6	-*6
+town_autumn	town+A004-A044=255,16-16=9	-*6
+shop_accessory	save+56A1-56AB=5	down*2 circle*27 down*3 circle*3
+shop_sale	menu_shop+5680-5683=2	circle circle circle -
+shop_sale_list	save+5680-5683=2	down*2 circle*27 down circle*3
+gear_list	menu_family	cross - circle right circle - circle down down circle - circle
+gear_save	save	circle*2 right circle - right circle - circle down circle - down*3 circle down
+market	menu_facility+56AC-56B8=9	cross circle down circle triangle - right down circle
+market_all	menu_facility+56AC-56B8=99	cross circle down circle triangle - right right right
+market_order	save+56AC-56B8=9	down right right circle*12 down circle down circle circle circle circle circle
+save_over	save	left up - circle circle circle circle left circle left circle - - - circle circle
+map_summer	world_map+1653,1676,1677,16-16=6	right circle cross up circle cross up circle cross
+map_summer2	world_map+1653,1676,1677,16-16=6	up right circle cross right circle cross down circle cross
+map_autumn	world_map+1653,1676,1677,16-16=9	right circle cross up circle cross up circle cross
+map_winter	world_map+1653,1676,1677,16-16=0	right circle cross up circle cross up circle cross

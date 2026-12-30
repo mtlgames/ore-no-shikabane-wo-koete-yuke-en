@@ -1001,7 +1001,7 @@
   "jp": "{br}②{c14}    {c14}{narrow}{c13:03}{color:0F}{end}",
   "max": 14,
   "kind": "text",
-  "en": "Mind<s>    <s><n:3>{color:0F}",
+  "en": "Mind <s>    <s><n:3>{color:0F}",
   "status": "done",
   "notes": ""
  },

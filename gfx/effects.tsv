@@ -42,8 +42,7 @@ stones	146,168,28,16	none	JIN			#ffffff	#000000		0.8
 stones	146,200,28,16	none	RETSU			#ffffff	#000000		0.6	
 stones	2,232,28,16	none	ZAI			#ffffff	#000000		0.8	
 stones	34,232,28,16	none	ZEN			#ffffff	#000000		0.8	
-rock	192,8,16,160	none	Until the day of vengeance,			#eeeeee	#333333		0.9	90
-rock	176,8,16,160	none	you shall not rest in peace.			#eeeeee	#333333		0.9	90
+rock	172,8,78,158	none	Until the\nday of\nvengeance,\nyou shall\nnot rest\nin peace.		16	#eeeeee			1	0
 sign	194,148,27,18	#cccccc								
 sign	193,147,29,10	none	<Blood	ark10		#111111				
 sign	193,157,29,10	none	Spike>	ark10		#111111				

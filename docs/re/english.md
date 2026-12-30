@@ -137,33 +137,34 @@ printer's epilogue calls `cap_advance`. The printer uploads 24-bit pixels, which
 advances are rounded up to even (the widest line is 306 px). Not yet seen on screen: `OPEN`'s own movie, which plays
 after the name entry. Its code is the same.
 
-## To do in phase 7
+## Layout (`tools/engtext.py`, `tools/windows.py`; seen in the scene and stress tours)
 
-1. (done, see above)
-2. (stored: §Names) **Name widths:** family names are up to 14 letters (`Shichihonmatsu`, 70 px), members 11; the
-   surname window and the family tree were measured at 48 and 40 px: widen them.
-3. (done: §Name entry) The kana page へ is "to" in the script, because the adoption and branch-shrine ceremonies print
-   the same string.
-4. **Values longer than their reserve** (a long item name in a sentence) can push a line past the window: wrap at run
-   time, or check every filled combination.
-5. (done) **Credits** (`tools/creditroll.py`; watched on the `credits` warp): the roll is a script at `END.BIN` file
-   offset `0x489d0`, 722 rows of (u16 image, s8 command, palette), image = pack * 256 + entry, over two offset-table
-   packs at `0x49d04` and `0x779ac`. The game draws every strip at twice its width and places it by that (roles from
-   x 12 or 24, names right-aligned at 304), so the redraws are half width and wider ones need no code change.
-6. **Pictures** go back with `gfx.pack` at every offset in `gfx/manifest.tsv` (`copies` too), the prints with
-   `gfx_faces.patched`. `tools/pilot.py` (`pictures`, `place`) does it for all but the credits and prints: in place, the
-   palette stays where it was.
-7. **Stat panels** (window `panel`, 130 or so rows): each label was one or two 16 px kanji and is now a word (Heart,
-   Mind, Body, Fire, Attack, Vigor ...), so the values after it must move: change the `{x:NN}` columns and blanks, and
-   the grids where a header row stands over number columns. The width check lets rows with `{x:}`/`{y:}` pass.
-8. **Wider cells:** every row of `docs/wider-cells.tsv` (line, pixels, what to do) and the three budgets above. The
-   wording is final: make the room, don't shorten. `tests/test_story.py` fails on a row that is not needed.
-9. **Borders of the redraws:** `gfx.py check` tests palette, size and packing, not whether a redraw left Japanese strokes
-   behind or painted outside its text. Have every renderer hand over the regions it clears and draws, run the skill's
-   `rectcover.py --new` against them, and write down each exception for adjoining art (37 same-size redraws change pixels
-   outside the boxes of their table today, some on purpose, such as the subtitle halves in `gfx_dungeons.py`).
-10. Look at these on screen: the button glyph space on the Status and Switch buttons, the tournament title (its five
-   lines may be separate sprites), the title-menu labels (columns 16 px wide, darker in the game than in the PNG).
+- **Windows:** the code opens each window with its own constant width. `tools/windows.py` reads every call and the
+  strings printed after it (`tools/windows.tsv`), and `insert.WINDOWS` widens those narrower than their English.
+- **Run-time wrap** (`space_wrap`): a line past the window breaks at the last blank. The script's blank is `A0`, names
+  and game formats hold `20`: both count. A line that wraps in a one-row window scrolls and ruins textures, so a list
+  row must never wrap.
+- **Columns:** values after a label stand at `{x:NN}` stops (4 px units): `STOPS`, `NUMBERS` (only before a number),
+  `MARKS` (cursor marks), `WHOLE` (rows laid out as one table). Up and down in a menu move between marks at the same x.
+- **Numbers:** the proportional digits are equally wide, and the padding blank before a number is as wide as a digit.
+- **Room for icons:** full-width blanks at the start of a Japanese label are room for a button or the cursor; the
+  English gets blanks of the same width. The list formats keep a full-width blank for the line height.
+- **Centred texts:** boss title cards, the curse after Shuten Doji and the notice after the logos (`centred`).
+- **Names in narrow cells:** `NAME_CELL` gives the widest a spell or item name may be per kind of list.
+- **Credits** (`tools/creditroll.py`, `tools/gfx_credits.py`): the roll is a script at `END.BIN` file offset `0x489d0`,
+  722 rows of (u16 image, s8 command, palette), image = pack * 256 + entry, over two offset-table packs at `0x49d04` and
+  `0x779ac`. The game draws every strip at twice its width, so letters are fitted to whole columns of the half width.
+- **Pictures** go back with `gfx.pack` at every offset in `gfx/manifest.tsv` (`copies` too), the prints with
+  `gfx_faces.patched`.
+
+## Columns the code prints (verified on screen)
+
+Rows of numbers are formats in the module's data, not text. Theirs follow the widths of the Japanese words, so each has
+English columns in `insert.py`: `GAINS` (after a battle), `APTITUDE` (a ring's effect in Equip Gear), `MARKET_ROWS` (the
+broker's prices, one format a half), `GEAR_LIST`. Text rows get theirs from `STOPS` and `NUMBERS` in `engtext.py`.
+The item list has one format per number of columns, and the one for a single column prints a price. Equip Gear's list has
+one column in English, so it needs a row of its own: with the shop's, each price wrapped and every icon slipped down a line.
+No width check sees such rows, nor a window filled by another function than the one that opens it: walk the screen.
 
 ## Movies
 

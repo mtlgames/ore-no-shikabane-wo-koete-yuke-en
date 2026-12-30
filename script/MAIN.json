@@ -8110,7 +8110,7 @@
   "jp": "{clear}{pause:E0}今月は {c14}の「朱点童子公式討伐隊{br}選考試合」が 開催されます{br}賞金{narrow}、{kata}{wide}バーン{hira}と{kata}ォ！ 期待{hira}してま～す{wait}{end}",
   "max": 79,
   "kind": "text",
-  "en": "This month, it's the <s> \"Official Shuten Doji Raiding Party Selection Tournament\". Bring home that prize money with a BANG! I'm counting on yooou!",
+  "en": "This month, it's the <s> \"Official Shuten Doji Raiding Party Selection Tournament\". Win that prize money with a BANG! I'm counting on yooou!",
   "status": "done",
   "notes": ""
  },
@@ -8510,7 +8510,7 @@
   "jp": "{clear}{pause:E0}{c14}様は 意外と面食いですから{narrow}、{br}交神{wide}の儀の お相手の選択には{br}そのへんの{kata}コト 少{hira}しご配慮ください{wait}{end}",
   "max": 71,
   "kind": "text",
-  "en": "<s>-sama has quite a weakness for a pretty face, surprisingly enough. Keep that in mind when you choose a partner for the Rite of Divine Union, okay?",
+  "en": "<s>-sama has quite a weakness for a pretty face, surprisingly enough. Do keep that in mind when you choose a partner for the Rite of Divine Union!",
   "status": "done",
   "notes": ""
  },
@@ -9786,7 +9786,7 @@
   "jp": "　　ここまでの 記録を{br}{kata}バーン{hira}と{kata}ォ！ セーブ{hira}です{kata}ネ{br}　　 {hira}お任せください{br}{x:06}{c14}{end}",
   "max": 49,
   "kind": "text",
-  "en": " Save everything so far\\nwith a BANG! Right?\\n  Leave it to me!\\n{x:06}<s>",
+  "en": " Save everything so far\\n with a BANG! Right?\\n Leave it to me!\\n{x:06}<s>",
   "status": "done",
   "notes": ""
  },
@@ -10183,7 +10183,7 @@
   "jp": "{color:01}装備不可{end}",
   "max": 10,
   "kind": "text",
-  "en": "{color:01}Can't Equip",
+  "en": "{color:01} Can't Equip",
   "status": "done",
   "notes": ""
  },
@@ -13902,7 +13902,7 @@
   "jp": "{x:06}現在 最高 最低{end}",
   "max": 16,
   "kind": "text",
-  "en": "{x:06}Now  High  Low",
+  "en": "{x:0C}Now High Low",
   "status": "done",
   "notes": ""
  },
@@ -13926,7 +13926,7 @@
   "jp": "{y:00}{x:2C}現在 最高 最低{end}",
   "max": 18,
   "kind": "text",
-  "en": "{y:00}{x:2C}Now  High  Low",
+  "en": "{y:00}{x:32}Now High Low",
   "status": "done",
   "notes": ""
  },
@@ -14191,7 +14191,7 @@
   "jp": "{narrow}（両）{br}{y:10}４００{br}{y:30}３００{br}{y:50}２００{br}{y:70}１００{br}{y:9A}（月）{narrow}{c13:03}{c13:03}{c13:03}{c13:03}{c13:03}{c13:03}{c13:03}{c13:03}{c13:03}{c13:03}{end}",
   "max": 57,
   "kind": "text",
-  "en": "(ryo)\\n{y:10}400\\n{y:30}300\\n{y:50}200\\n{y:70}100\\n{y:9A}(mo)<n:3><n:3><n:3><n:3><n:3><n:3><n:3><n:3><n:3><n:3>",
+  "en": "(ryo)\\n{y:10}400\\n{y:30}300\\n{y:50}200\\n{y:70}100\\n{y:9A}(mo) <n:3> <n:3> <n:3> <n:3> <n:3> <n:3> <n:3> <n:3> <n:3> <n:3>",
   "status": "done",
   "notes": ""
  },
@@ -37483,7 +37483,7 @@
   "jp": "{br}②{c14}    {c14}{narrow}{c13:03}{color:0F}{end}",
   "max": 14,
   "kind": "text",
-  "en": "Mind<s>    <s><n:3>{color:0F}",
+  "en": "Mind <s>    <s><n:3>{color:0F}",
   "status": "done",
   "notes": ""
  },

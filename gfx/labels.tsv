@@ -36,9 +36,9 @@ sale	56,0,56,22	none	ALL ITEMS	bold		#ffffff		cm	0.85	0
 sale	58,48,50,82	none	OFF	bold		#ffffff		cm	1	90
 sale	0,134,56,114	#000000		bold	13	#ffffff		cm	1	0
 sale	0,135,46,18	none	10%	bold	19	#ffffff	#b42808	cm	1	0
-sale	0,154,46,28	none	20%	bold	24	#ffffff	#b42808	cm	1	0
-sale	0,184,46,30	none	30%	bold	24	#ffffff	#b42808	cm	1	0
-sale	0,216,46,31	none	40%	bold	24	#ffffff	#b42808	cm	1	0
+sale	0,154,46,28	none	20%	bold	20	#ffffff	#b42808	lm	1	0
+sale	0,184,46,30	none	30%	bold	20	#ffffff	#b42808	lm	1	0
+sale	0,216,46,31	none	40%	bold	20	#ffffff	#b42808	lm	1	0
 month	0,0,16,168	#000000		bold	13	#ffffff		cm	1	0
 month	0,0,16,8	none	I	bold	9	#ffffff		cm	1	0
 month	0,8,16,16	none	II	bold	14	#ffffff		cm	1	0

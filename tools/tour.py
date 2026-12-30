@@ -96,7 +96,7 @@ def main():
         done.write_text(key)
         return f"{name}: {len(images)} shots, {pages} sheets"
 
-    jobs = [w for w in walks() if (not a.names or w[0] in a.names) and not (a.jp and w[1] == "save")]
+    jobs = [w for w in walks() if (not a.names or w[0] in a.names) and not (a.jp and w[1].split("+")[0] == "save")]
     with ThreadPoolExecutor(a.jobs) as pool:
         for line in pool.map(walk, jobs):
             print(line, flush=True)

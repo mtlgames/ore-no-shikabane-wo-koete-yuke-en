@@ -7567,7 +7567,7 @@
   "jp": "{clear}{pause:0E}次に 生まれてくるときも{br}{c1C:1C}{pause:08}俺は{c1C:28}{pause:12}{name:80}の家に {c1C:35}{pause:0F}生まれたい{wait}{end}",
   "max": 47,
   "kind": "text",
-  "en": "Next time I'm born, |I want it |to be in the <clan> house |again.",
+  "en": "Next time around, |I want |to be born into the <clan> house |again.",
   "status": "done",
   "notes": ""
  },
@@ -9775,7 +9775,7 @@
   "jp": "振り向いた{br}この角度なら{br}女っぽく肩幅が{br}狭く見えるの{narrow}、{br}{wide}それに{kata}ノド仏{hira}も{br}目立たないし{narrow}。{end}",
   "max": 61,
   "kind": "text",
-  "en": "When I look back like this, my shoulders look dainty. You hardly notice my Adam's apple, either.",
+  "en": "When I look back like this, my shoulders look dainty. And you can hardly see my Adam's apple.",
   "status": "done",
   "notes": ""
  },

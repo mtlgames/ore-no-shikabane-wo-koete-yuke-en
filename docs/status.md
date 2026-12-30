@@ -2,34 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, not started. Phases 0-6 passed on 2026-12-29, phase 7 on 2026-12-30.
-- **Phase 7 third review (2026-12-30):** its finding is fixed: the Japanese scan reads only the built files, pointers
-  included (`tools/leftover.py`, `writes.check_japanese`), and each run left has its own reason in `docs/jp-left.tsv`.
-  It found real gaps, all fixed: `DEVMOD`, the dungeon story events (525 lines), was still Japanese and is now packed
-  English (`docs/re/english.md` §Dungeon events); one courtesan line had been missed (INFO 0x3BDDC, MAIN2 0x65484); the
-  voiced-line player broke three stubs and asked for the button too early in about 1,900 lines (`speak_text`).
-  Dungeon events play with `EVENT=` (`docs/re/debug.md`). For phase 8: events of dungeons 6-9 and the choices in events
-  are unseen, and so is that courtesan line.
-- **Phase 7 second review (2026-12-30):** its four findings are fixed: names up to 25 letters are typed, stored and
-  shown whole (tiny two-row letters past a cell's width, D25; `docs/re/english.md` §Names), `tools/check.py` builds and
-  verifies a fresh disc (~5 min), Japanese exceptions are per run, one divergent line made American. For phase 8: member
-  cards with a 25-letter name are unseen (same rule as the status header); the memory card title still takes 11
-  letters of a surname (D20).
-- **Phase 7 review fixes (2026-12-30):** the first codex review's five faults are fixed: the credit repack no longer zeroes
-  `END.BIN`'s bank, names are repointed only through recorded slots, the name entry edits plain letters and encodes on
-  Done, names are whole on every screen (two gear pages, a window over the reward reel; D24), and `tools/writes.py
-  --disc` verifies every step's bytes and the built disc (in `phase7_check.py`). The epilogue and the developers'
-  message were seen on screen (`docs/re/debug.md` §The ending). One credit heading ran off the screen: now smaller.
-  For phase 8: a memorial card wraps "Martial Artist" beside a Japanese developer name.
-- **Earlier (2026-12-30, unattended 7):** phase 7 closed: long names on member cards and the sortie pop-up, the
-  storehouse's item names (narrow), room for the pointer before a second choice, the status table's first column
-  (a regression), photo page title, the flame sheet. `STRESS_ITEM=1 tools/build.py` puts the longest item name in every
-  list (test builds only); `LONG=1 tools/debug/explore.py` plants the widest family names. Walking in the `dungeon1`
-  warp (`PRESS` of `120 left;120 right;6 circle`, repeated) gets through a month: battle, a death, the new leader and
-  the death scroll, all first seen there.
-- **For phase 8 to cover (not yet seen in play):** dungeon doors, records headings, winner stamps, art and teacher
-  labels, spell lettering, battle status words and effect kanji, the member cards' Vigor/Loyalty pages, the dungeon
-  camp's "Health Changes" screen (measured only), family photos, `OPEN`'s movie after name entry.
+- **Phase:** 8. QA in the emulator, in progress. Phases 0-6 passed on 2026-12-29, phase 7 on 2026-12-30.
+- **Phase 8, done:** windows as wide as their English, menus and number tables in columns, run-time wrap, spell lettering,
+  painted area cards, credits, the notice after the logos (all in git, Phase 8 commits). Every string was printed on a
+  text wall; the scene tour, its Japanese twin and the stress tour (longest item names, widest family names, seven-digit
+  money) are walked by `tools/tour.py`.
+- **Phase 8, to finish:** on the build being checked: `tools/tour.py` (`--jp`, `--stress`), `tools/textwall.py run|sheets|
+  cover`, `tools/visual.py wall|scene|stress`, `tools/gfxseen.py`; fix what they find; then `tools/phase8_check.py` must
+  exit 0. Any change to the disc makes all of them stale. A walk that ends with exit 124 was starved by other projects on
+  the machine: run the tour again, it repeats only the missing walks.
+- **Seen by hand, not by a gate:** the pictures of `docs/gfx-seen.tsv`.
 - **Build:** `tools/build.py` makes the English disc in `build/` (smoke passes; all 56 warps boot). The whole script
   goes in through stubs and per-module text banks (`docs/re/english.md` §Room, `tools/textbank.py`,
   `tools/asm/bank.asm`), with the font, the pictures and the credit roll (`tools/insert.py`).
@@ -40,12 +22,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   the developers' hard-coded family (桝田, 省治 ...): test names with a real new game (title, new game, up then circle
   picks "Done" on the entry screen). Latin name entry in `TITLE` and `MAIN` (§Name entry); to test `MAIN`'s copy make a
   `home` warp state, then `emu.py --debugger --state-in` with `tools/debug/entry.lua`.
-- **Next:** phase 8 (`references/emulator-qa.md`): smoke, routes and contact sheets, `qa_gate.py` with read-only codex
-  verdicts (`work/qa/manifest.tsv`), every graphics row in a cold-boot shot, stress saves, `textcover.py`.
-  `docs/status.json` holds phase 8's check. A passing warp only says the scene was reached: look at the proof shots. To
-  see deeper screens add `--var "PRESS='6 circle;150 -;...'"` to a warp and look at `--shot-every` frames. `work/qa/p7/jp/`
-  holds the Japanese disc's shots of the family, items, shop and restore menus. For a Japanese comparison of a real
-  save use `SAV=work/qa/p7/jp.mcd DISC=...`: the English save never finishes loading on the Japanese disc.
 - **Driving the real save in one run (use this):** `tools/debug/explore.py JOBS.tsv OUT` with scene `save` loads
   `work/saves/en_newgame.mcd` and starts at the home menu (about 30 `circle`s get past a first-time talk); the d-pad
   works there. A new menu entry must be tried with `down`, not only seen. `tools/debug/whomakes.lua` logs who makes

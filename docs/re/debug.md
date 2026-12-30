@@ -45,8 +45,30 @@ strings that cannot be printed. `DUEL` cannot run at all: it is linked for anoth
 Walks every scene, menu and dungeon event of `tools/debug/tour.tsv` and `events.tsv` with a shot after each press, and
 makes the sheets the visual reviewers read (`work/qa/tour/scene_*`; `--jp` makes the original's twins). A walk is kept
 until the disc or its keys change. The `save` walks load `work/saves/en_newgame.mcd`, which only the English disc opens.
-Then `tools/skill.py qa_gate.py init|todo|check` and `vqa.py` with `docs/visual-qa-brief.md`; `tools/phase8_check.py`
-reads the result.
+`--stress` walks a disc whose items all have the longest name, with the widest family names and seven-digit money.
+`tools/visual.py wall|scene|stress` has codex review the sheets no verdict covers yet (`docs/visual-qa-brief.md`,
+`docs/visual-qa-stress.md`) and prints the issues; `tools/gfxseen.py` finds which redrawn pictures the walks showed
+(`docs/gfx-seen.tsv`: those seen by eye). `tools/phase8_check.py` reads all of it.
+
+A walk's scene can carry more than the warp:
+
+- `world_map+1653,1676`: story flags kept set (`tools/debug/flags.lua`, numbers in `scenes.md`); `56A1-56AB=5` keeps save
+  bytes at a value (offsets from the save struct, whose address is at `0x80061C18`). All seen on screen: `0x16` the
+  month count (0 winter, 3 spring, 6 summer, 9 autumn; 7 is the summer tournament); `0x56A1`-`0x56AB` the investment
+  levels of the town (`0x56AB` the photo studio's; 5 opens the jeweler, 7 all photo frames); `0x5680` + shop a sale (1 to 4
+  = 10 to 40% off); `0x56AC`-`0x56B8` the market broker's goods; `0xA004`-`0xA044` = 255 the restored town;
+  `0xF8` + `0x258` a member, 24 bytes of abilities (35 in each wins the tournament);
+- `save+...`: the real save, with the same flags. A menu entry's first use brings its talk (about 27 circles for Trade);
+- `dungeon3@AEF8`: a dungeon event (below);
+- `dungeon3#17:27`: on to map 17 by entrance 27; `dungeon2#maiden`: that map and its painted area card.
+
+## Maps, area cards and spells (verified)
+
+- `0x80128C28(map, entrance)` goes to a map, at the same address in all nine `DMAP` files. `warp.lua` calls it with
+  `MAP=` and `ENTRY=`; `CARD=` queues an area card (`0x80128EF0(picture, cleanup)`), shown by the next map change.
+  `tools/debug/maps.py` shoots any maps or all twelve cards. A floor's name card holds the field until a circle press.
+- `tools/debug/spells.py "Fire Rite" ...` casts spells in the developers' test battle and shoots the effect. The battle
+  set-up's `up right circle` is Learn All, `up right right circle` is Grow 50.
 
 ## Dungeon events (verified in dungeons 1-5)
 

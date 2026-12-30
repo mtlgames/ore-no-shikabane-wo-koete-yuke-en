@@ -8,6 +8,7 @@ square up down left right l1 r1 start select), "-" just waits, circle*8 is eight
 Scene "save" loads a memory card (env SAV, default work/saves/en_newgame.mcd) from the title and starts at the home
 menu (tools/routes/save_home.txt): real stock and a real family, which the warps' first month lacks. `dungeon3@AEF8`
 plays that dungeon event (tools/debug/events.tsv; `@D75C:0x20` with its argument) once a key dismisses the floor's name.
+`dungeon3#17:27` goes on to that map and entrance, `dungeon3#kujuro` to its painted area card (tools/debug/maps.py).
 Writes OUTDIR/<name>/ and OUTDIR/<name>.png (a sheet of the shots, the scene's own last screen first).
 """
 import os
@@ -20,6 +21,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 from longnames import poke
+from maps import CARDS
 
 ROOT = Path(__file__).resolve().parents[2]
 WAIT = 120
@@ -45,6 +47,7 @@ def run(job, out, frames):
     keys = repeat(keys)
     scene, _, flags = scene.partition("+")  # world_map+1676,1677: these story flags set (flags.lua)
     scene, _, event = scene.partition("@")
+    scene, _, place = scene.partition("#")  # dungeon3#17:27, a map (and its entrance); dungeon3#kujuro, its painted card
     lead = save_route() if scene == "save" else []
     start = sum(int(step.split()[0]) for step in lead) if lead else frames[scene]
     at, shots, press = start, [start - 1], []
@@ -65,6 +68,11 @@ def run(job, out, frames):
     if event:
         at_, _, arg = event.partition(":")
         how += ["--var", f"EVENT=0x{at_}", *(["--var", f"EVENT_ARG={arg}"] if arg else [])]
+    if place in CARDS:
+        how += ["--var", f"MAP={CARDS[place][1]}", "--var", f"CARD='{CARDS[place][2]}'", "--var", "CARD_AFTER=1150"]
+    elif place:
+        number, _, entry = place.partition(":")
+        how += ["--var", f"MAP={number}", "--var", f"ENTRY={entry or 20}"]
     if flags:
         how += ["--script", "tools/debug/flags.lua", "--var", f"FLAGS='{flags}'"]
     if os.environ.get("LONG") and not lead:  # the widest names the game can give (longnames.py)

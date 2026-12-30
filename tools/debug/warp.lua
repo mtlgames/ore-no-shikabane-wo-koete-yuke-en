@@ -68,6 +68,7 @@ local SCENES = {
   adoption = { 0x130 },
   branch_shrine = { 0x131 },
   tournament = { 0x20 },
+  opening = { 0x70 },
   game_over = { 0x01 },
   trial_end = { 0x03 }, -- the trial disc's "that's all" notice
   memorial = { 0x160 },
@@ -218,7 +219,7 @@ L.on_frame(function(n)
     event_set = true
     L.log(string.format(EVENT and "EVENT %x frame %d" or "MAP %x frame %d", EVENT or MAP, n))
   end
-  if CARD and event_at and n == event_at + 500 then
+  if CARD and event_at and n == event_at + (CARD_AFTER or 500) then
     local map, entry, picture, done = CARD:match("(%d+),(%d+),(%x+),(%x+)")
     word(CARD_PICTURE)[0], word(CARD_DONE)[0] = tonumber(picture, 16), tonumber(done, 16)
     go_to_map(tonumber(map), tonumber(entry))

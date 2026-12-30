@@ -58,7 +58,8 @@ EXE_CODE = [(0x80011994 + 4 * 0x1A, 8), (0x8001EB84, 4), (0x8001EB94, 8), (0x800
             (textbank.GLYPHS + vwf.BASE - 2 * textbank.STORY_FIRST, 2 * textbank.STORY),
             (textbank.GLYPHS + vwf.BASE - 2 * textbank.VARIANT_FIRST, 2 * 8)]  # reel_full's glyphs
 # (first writer, second writer): why both may change the same bytes
-SHARED = {("font", "text bank"): "bank.asm replaces vwf.asm's hooks with ones that follow stubs"}
+SHARED = {("font", "text bank"): "bank.asm replaces vwf.asm's hooks with ones that follow stubs",
+          ("text bank", "market list"): "the right half's rows lie behind a stub, in the room its string left"}
 
 
 def exe_spans():
@@ -104,8 +105,10 @@ def places(script, pictures, name, data):
     if key in insert.GEAR_PAGE_MODULES:
         out["gear pages"] = [(at, len(new)) for at, new in insert.gear_page_places(data, textbank.SYMBOLS)]
     out["item lists"] = [(at, 4) for found in insert.item_list_places(data) for at in found]
-    header = data.find(insert.HEADER[0])
-    out["status header"] = [(header, len(insert.HEADER[0]))] if header >= 0 else []
+    if key == "MAIN":
+        out["market list"] = [(at, len(new)) for at, new in insert.MARKET_ROWS] + [
+            (at, 4 * len(new)) for at, _, new in insert.MARKET_CODE]
+    out["status header"] = [(data.find(old), len(old)) for (old, _), *_ in insert.FORMATS if old in data]
     out["name rows"] = [(m.start(), len(old)) for old, _ in (insert.NAME_ROW, insert.GEAR_ROW)
                         for m in re.finditer(re.escape(old), data)]
     out["panel window"] = [(at, 4) for at in insert.panel_places(data)]

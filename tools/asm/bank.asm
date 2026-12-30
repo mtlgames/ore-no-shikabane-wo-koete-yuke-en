@@ -763,7 +763,7 @@ space_wrap:
     nop
     j @sw_enter
     li t7, 0
-@@label:                        ; a one-line label: KOSIN's 48 px, or the tournament bracket's (GOZEN) 100 and 112
+@@label:                        ; a one-line label: KOSIN's 48 px, or the tournament bracket's (GOZEN) 100 and 104
     lui t0, hi(MODULE)
     lw t0, lo(MODULE)(t0)
     nop
@@ -776,7 +776,7 @@ space_wrap:
     beq t0, t1, @@ours
     li t1, 2 << 12 | 100
     beq t0, t1, @@ours
-    li t1, 2 << 12 | 112
+    li t1, 2 << 12 | 104
     bne t0, t1, @@plain
     nop
 @@ours:

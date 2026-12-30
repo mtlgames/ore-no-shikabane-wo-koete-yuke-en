@@ -1,0 +1,84 @@
+picture	how	note
+areas/palace	debug/maps.py palace	seen: the painted card with name, side label and dungeon, no ghosts of the Japanese
+areas/maiden	tour card_maiden	seen on the way out of the map
+areas/kujuro	tour card_kujuro	seen on the way out of the map
+areas/inari	tour card_inari	seen on the way out of the map
+areas/ice	tour card_ice	seen on the way out of the map
+areas/hakkotsu	tour card_hakkotsu	seen on the way out of the map
+areas/redyears	tour card_redyears	seen on the way out of the map
+areas/golden	tour card_golden	seen on the way out of the map
+areas/sai	tour card_sai	seen on the way out of the map
+areas/needles	tour boat_needles	seen after the boatman's question, with Izaya's lines over it
+areas/blood	tour boat_blood	seen after the boatman's question, second choice
+areas/shura	tour card_shura	seen on the way out of the map
+effects/words	debug/spells.py Warrior Guardian Hayase "Heat Haze" "Rust Spear" "Shave Shield"	seen: ATK, DEF, SPD, EVA in the ring, whole and centred (scaled and see-through, so not matched)
+effects/frames	debug/spells.py "Kurara Sleep" "Lightless Seal" "Tokoyomi Daze"	seen: the word in its frame (scaled)
+effects/stones	debug/spells.py Gozumaru	seen on the falling stones (rotated)
+labels/flame	debug/spells.py "Mad Summer"	seen in the flames (scaled)
+labels/wind1	debug/spells.py Taishoten	seen: Air in the ring (scaled)
+labels/earth1	debug/spells.py Taishoten	seen: Earth in the ring (scaled)
+labels/water1	debug/spells.py Taishoten	seen: Water in the ring (scaled)
+labels/fire1	debug/spells.py Taishoten	seen: Fire in the ring (scaled)
+labels/doors	tour door_curse	seen: CURSE on the open leaf, mirrored on its back as in the original (skewed)
+labels/month	any dungeon walk	seen: "IV mo" in the dial
+labels/contest	tour tournament	seen on the title of the tournament
+labels/headings	tour save_status, menu_family	seen: Status, Ability, Aptitude
+labels/familytree	tour menu_chronicle, save_chronicle	seen over the family tree
+labels/new	tour save_items	seen beside new items
+banners/spring	tour tournament	seen at the start of the spring tournament
+banners/tournament	tour tournament	seen: the title card, its lines whole
+banners/calls	tour tournament	seen: the calls before and after a match
+records/oni	tour map_oni	seen: headings of the list
+records/defeated	tour map_oni	seen: the stamp (turned)
+title/mars	boot	seen: the design credit on the card
+title/story1	tour opening	seen
+title/story2	tour opening	seen
+title/story3	tour opening	seen
+title/story4	tour opening	seen
+title/story5	tour opening	seen
+title/date	tour opening	seen
+title/scroll2	tour title_menu	seen: Start, Prologue, History, Adoption, Shrine, Continue, New
+screens/lesson	tour help_pages	seen: the mascot at the blackboard, ABC
+frames/christmas	tour photo_frames	seen
+frames/grave	tour photo_frames	seen
+frames/japan	tour photo_frames	seen
+labels/win1	tour tournament_win	seen: TOP PRIZE
+labels/win2	tour tournament_win	seen: TOP PRIZE
+labels/glow1	tour tournament_win	seen: the glow behind TOP PRIZE
+labels/glow2	tour tournament_win	seen: the glow behind TOP PRIZE
+command/growth	tour tournament_win	seen on the results page
+town/weapons0	tour town_spring	seen: the shop's hanging sign
+town/armor0	tour town_spring	seen: the shop's hanging sign
+town/general0	tour town_spring	seen: the shop's hanging sign
+town/weapons1	tour town_summer	seen: the shop's hanging sign
+town/armor1	tour town_summer	seen: the shop's hanging sign
+town/general1	tour town_summer	seen: the shop's hanging sign
+town/weapons2	tour town_autumn	seen: the shop's hanging sign
+town/armor2	tour town_autumn	seen: the shop's hanging sign
+town/general2	tour town_autumn	seen: the shop's hanging sign
+effects/rock	dungeon9 map 1, held d-pad (debug/maps.py)	seen: the carving on the rock, upright, all six lines legible
+banners/summer	tour tournament_summer	seen at the start of the summer tournament
+shops/accessory	tour shop_accessory	seen behind the jeweler's list
+shops/market	tour market	seen behind the price list
+labels/sale	tour shop_sale, shop_sale_list	seen: BIG SALE, ALL ITEMS, 10% to 40% OFF beside the list
+dungeons/hakkotsu	tour map_summer2	seen: Hakkotsu Castle on the world map
+dungeons/hell	tour map_summer	seen: Hell Tour on the world map
+maps/crimson2	tour map_summer	seen: the label on the summer map
+maps/crimson3	tour map_autumn	seen: the label on the autumn map
+maps/crimson4	tour map_winter	seen: the label on the winter map
+maps/prince3	tour map_autumn	seen: the label on the autumn map
+maps/prince4	tour map_winter	seen: the label on the winter map
+screens/saving	tour save_over	seen: Now Saving
+screens/loading	the scene save, while the save loads	seen: Now Loading
+screens/card	tour save_over	seen: the memory card beside Save in the home menu
+labels/records	tour map_oni	seen: Reading to Best Art under the oni list (letters too thin to match)
+command/badges	not reached	NOT SEEN on a screen: star, New and E are 16 px, too small to match, and no list walked shows them; the disc holds the approved redraw (writes.py)
+title/scroll	not reached	NOT SEEN: INFO's copy of the title menu's labels; the title menu shows title/scroll2, which was seen
+labels/arts	not reached	NOT SEEN: needs a family member who can pass on a secret art; redraw checked in gfx.py compare
+labels/teachers	not reached	NOT SEEN: needs a teacher and a trainee at home; redraw checked in gfx.py compare
+labels/fire2	not reached	NOT SEEN: the blue set; every spell walked by debug/spells.py takes the gold one (fire1), which was seen
+labels/wind2	not reached	NOT SEEN: the blue set, as fire2
+labels/water2	not reached	NOT SEEN: the blue set, as fire2
+labels/earth2	not reached	NOT SEEN: the blue set, as fire2
+effects/warnings	not reached	NOT SEEN: Caution, Warning, Danger; no dungeon walk raised them; redraw checked in gfx.py compare
+effects/sign	not reached	NOT SEEN: a signpost of 29 px on a rock texture; maps 1 to 5 of dungeon9 were walked without finding it

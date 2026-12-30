@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import engtext
 import insert
 import textbank
+import vwf
 import windows
 
 ROWS = {r["id"]: r for p in sorted((ROOT / "script").glob("*.json")) for r in json.loads(p.read_text(encoding="utf8"))}
@@ -64,6 +65,69 @@ def test_battle_commands_stand_in_columns_in_every_module():
     found = [rid for rid, row in ROWS.items() if "{c06}攻撃 " in row["jp"]]
     assert len(found) == 15
     assert {tuple(re.findall(r"\{x:(\w\w)\}", composed(rid))) for rid in found} == {("00", "0A") * 3}
+
+
+def test_a_fighters_abilities_stand_in_columns():
+    columns = {rid: re.findall(r"\{x:(\w\w)\}", composed(rid)) for rid in engtext.ABILITIES}
+    assert all(found == ["06", "0C", "15", "1E", "27"] for found in columns.values()), columns
+    ends = [(12 + 9 * i) * 4 + 20 for i in range(4)]  # four digits, 5 px each
+    for rid in ("DMAP1_001AE0", "GOZEN_001864"):
+        words = re.findall(r"\{x:(\w\w)\}\{color:\w\w\}(\w+)", composed(rid))
+        for (at, word), end in zip(words, ends, strict=True):
+            assert abs(4 * int(at, 16) + engtext.pixels(word) - end) <= 3, word
+
+
+def test_what_a_fighter_gained_fits_before_its_arrows():
+    old, new = insert.GAINS
+    assert len(new) == len(old) and new.count(b"\x13\x03") == 4
+    aptitude = insert.APTITUDE[1]
+    assert len(aptitude) == len(insert.APTITUDE[0])
+    assert max(vwf.width(f"{a} {b}", True) for a in ("Heart", "Mind") for b in ("Fire", "Water", "Air", "Earth")
+               ) + 15 <= 4 * aptitude[aptitude.index(b"\x07") + 1] + 4  # the arrow's strokes start 5 px into it
+    for rid, start in engtext.GAINS.items():
+        text = composed(rid)
+        assert text.startswith("{narrow}" + start) and text.count("{br}") == bool(start)
+        label = re.sub(r"\{[^}]*\}", "", text)
+        assert vwf.width(label, True) <= 4 * new[new.index(b"\x07") + 1] + 5, rid  # numbers have two digits of three
+
+
+def test_the_markets_prices_stand_under_their_headings():
+    goods = [vwf.width(ROWS[f"SCPS_100_{0x522EC + 4 * i:06X}"]["en"]) for i in range(8)
+             if ROWS.get(f"SCPS_100_{0x522EC + 4 * i:06X}", {}).get("en")]
+    assert goods and max(goods) <= 48
+    for rid, (_, rows) in zip(("MAIN_00CA58", "MAIN_00CA70"), insert.MARKET_ROWS, strict=True):
+        columns = [int(x, 16) * 4 for x in re.findall(r"\{x:(\w\w)\}", composed(rid))]
+        goods_row, none_yet = rows[:23], rows[24:]
+        assert rows[23] == 0 and [goods_row[i + 1] * 4 for i in range(len(goods_row) - 2)
+                                  if goods_row[i] == 7 and goods_row[i + 2] == 0x13] == [columns[0], columns[0] + 32,
+                                                                                         columns[0] + 64]
+        assert none_yet.count(b"---") == 3
+        for at, word, i in zip(columns, ("Now", "High", "Low"), range(3), strict=True):
+            assert abs(at + vwf.width(word) - (columns[0] + 32 * i + 20)) <= 4, word
+
+
+def test_the_price_charts_months_stand_24_pixels_apart():
+    columns = [int(x, 16) for x in re.findall(r"\{x:(\w\w)\}", composed("MAIN_00CCB4"))]
+    assert columns == list(range(10, 70, 6))
+
+
+def test_equip_gears_list_has_rows_without_a_price():
+    rows = {(name, at): new for name, at, _, new in insert.PATCHES}
+    plain = rows["CMDMOD", 0x424]
+    assert plain.endswith(b"\x14\0") and b"\x13" not in plain
+    assert {rows["CMDMOD2", 0x424], rows["DUEL", 0x624E0], rows["MAIN", 0xCD30]} == {plain}
+    new = insert.GEAR_LIST[2]
+    assert len(new) == len(insert.GEAR_LIST[1]) and 0xCD04 + (new[25] & 0xFFFF) == 0xCD30
+    for text in ("In storehouse: ", "In travel bag: "):
+        assert vwf.width(text) + 2 * vwf.width("0") <= 112
+
+
+def test_the_last_line_of_a_page_ends_before_the_advance_icon():
+    for rid, row in ROWS.items():
+        if row["en"] and "{wait}" in row["jp"]:
+            for lines in engtext.layout(row, engtext.row_boxes(row), row["en"])[1]:
+                if len(lines) >= 3:
+                    assert engtext.pixels(re.sub(r"\{[^}]*\}|\|", "", lines[-1])) <= 272, rid
 
 
 def test_the_silhouettes_positions_stay_numbers():

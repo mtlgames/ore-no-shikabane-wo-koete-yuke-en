@@ -99,6 +99,14 @@ groups looked through by eye in `gfx.py compare`). The findings are exceptions, 
   `borders.py` sees ink outside its rects.
 - `frames/japan`: two half-hidden kana of the patterned paper at the lower left stay; they are background art.
 
+## What the console does with a redraw (seen in play)
+
+- A palette word `0000` is see-through, `8000` is opaque black. A redraw that picked `0000` for black showed the erased
+  Japanese behind the area cards; `gfx.quantize` leaves such entries out where the original does, and `gfx.py check`
+  refuses see-through pixels.
+- Lettering is cut into sprite cells by the code: spell rings, labels, the tournament title. A word wider than its cell
+  loses letters on screen though the picture looks whole. `tools/debug/spells.py` shows the cut.
+
 ## Movies and voice
 
 - `ORECD/ORE1.STR`..`ORE5.STR`: voiced anime (1.7-3.4 min each), no burned-in text in one frame per 3 s (ORE1, ORE3,
@@ -106,5 +114,6 @@ groups looked through by eye in `gfx.py compare`). The findings are exceptions, 
 - `ORE.XA`, `HANA.XA`: voice and music streams (guess: the lines timed by the `0C`/`1C` control codes).
 - `HI/KAZE/MIZU/TUCHI/HONOO.STR`: silent effect clips. `ALOGO.STR`, `MARS.STR`: logo stings (`ALOGO` holds only the kept Alfa System watermark; the build redraws `MARS`'s
   credit, `tools/marsmovie.py`). The original `MARS.STR` draws the Japanese design credit of the `title/mars` card in its
-  video (seen on a cold boot of the English build): open in `phase7.md`.
+  video (seen on a cold boot of the English build); the build's movie has the English card.
+- The rock carving (`effects/rock`) lies upright in its texture, so its redraw is upright too: rotated rows came out sideways.
 - `tools/rawcut.py OUTDIR NAME.STR` copies raw sectors so `ffmpeg` can read them (the dumped files have no headers).
