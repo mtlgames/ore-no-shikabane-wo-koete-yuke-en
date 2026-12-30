@@ -106,7 +106,7 @@ def tour(scripts):
             return f"qa_gate.py check fails on {rel}"
         if rec.exists():
             sc = subprocess.run(PY + [f"{scripts}/qa_gate.py", "scope", m], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
-            if sc.returncode or not sc.stdout.strip().startswith("0 scenes"):
+            if sc.returncode or sc.stdout.strip():
                 return f"qa_gate.py scope on {rel}: {sc.stdout.strip() or sc.stderr.strip()}"
 
 

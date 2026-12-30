@@ -2,10 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, not started. Phases 0-6 passed on 2026-12-29, phases 7 and 8 on 2026-12-30.
-- **Next:** agent playtest of every chapter on the release candidate, `tools/release.py` (from the skill's
-  `assets/release.py`), four screenshots in `docs/screenshots/`, the README, then the zip. Never publish it. A playtest
-  fix that changes the disc makes phase 8's reports stale: see below.
+- **Phase:** 9. Release, done. All phases 0-9 passed on 2026-12-30.
+- **Next:** ready for user playtest and publishing (`gh release create` is left to the owner). Playable disc:
+  `build/oreshika_en.bin` + `.cue` (SHA-1 `7117b751746e7e90f96d5a367dddec6a7ef9264a`). Verified release archive:
+  `release/Oreshika_EN_v1.0.zip` (`Oreshika_EN_v1.0.xdelta` 2.7 MB, SHA-1 `4782fd3b1b97b8f5a7159318e8d13e5ffd6f0bd2`, +
+  `README.md`; re-applied to clean original and byte-compared; `patchaudit.py` clean).
+- **Phase 9, done:** six agent playtester sessions covered the whole game (`pt_newgame` cold-boot new game + Latin name
+  entry + Clan/Status, `pt_prologue` Prologue on Mt. Oe, `pt_home_town` Home menus/shops/Union/Settings, `pt_dungeon`
+  World Map/Soyokuin/battle/reward reel/camp menu, `pt_tournament` Emperor's Tournament, `pt_ending` Memorial
+  cards/epilogue/staff credits/title return); all 15 lines in `docs/bugs.md` fixed or ruled. Real bugs caught and fixed:
+  Prologue crash (`pc 800E2EA4`, fixed by splitting `OPEN` and `BTL` resident strings from their swappable battle
+  overlays in `textbank.py OVERLAY_CUTS`), Name Entry 2D grid vertical navigation (`nameentry.py` 16 px `{x:4*i}`
+  columns), Name Entry `[L1] Back` / `Your given name:` overlap (`entry.asm` 192 px prompt box + `insert.WINDOWS` Back
+  at x 30 + shorter `Surname: `/`Given name: ` prompts), unison-casting originator wording (`BTL_01DBC0` and copies),
+  Union `Go Ahead` consistency (`KOSIN_000330`), and empty spell list period (`BTL_01D024` and copies). All stale
+  Phase 8 gates (`textwall`, `tour`, `tour --stress`, `visual`, `gfxseen`, `story` pass, `phase8_check.py`) were
+  re-run and passed cleanly (`qa_gate.py scope`: 0 scenes to re-tour); 4 final-build screenshots committed in
+  `docs/screenshots/`; `README.md`, `docs/release/README.md`, and `tools/release.py --version 1.0 --force` passed.
 - **Phase 8, done:** windows as wide as their English, menus and number tables in columns, run-time wrap, spell lettering,
   painted area cards, credits, the notice after the logos (all in git, Phase 8 commits). Every string was printed on a
   text wall; the scene tour, its Japanese twin and the stress tour (longest item names, widest family names, seven-digit
