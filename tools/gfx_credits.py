@@ -10,17 +10,33 @@ from PIL import Image, ImageDraw, ImageFont
 
 import gfx
 
-SIZE, BASELINE, MIN_SQUEEZE, LEVELS, STRETCH = 17, 14, 1, 5, 2
+SIZE, BASELINE, MIN_SQUEEZE, LEVELS, STRETCH, SPACE = 17, 14, 1, 5, 2, 2
 GAMMA = 0.6  # brightens the thin strokes that halving the width leaves grey
+
+
+def letter(face, size, char):
+    """The letter's ink in whole columns of the strip, so both its edges fall on column edges. Halving a whole line left
+    strokes across two columns, both grey: "Kawamoto" ended in a c."""
+    mask = Image.new("L", (size * 3, size * 2))
+    ImageDraw.Draw(mask).text((size, size), char, font=face, fill=255, anchor="ls")
+    solid = np.asarray(mask).max(axis=0) / 255
+    ink = np.flatnonzero(solid > 0.1)
+    left, right = ink[0] + 1 - solid[ink[0]], ink[-1] + solid[ink[-1]]
+    columns = max(1, round((right - left) / STRETCH))
+    return mask.resize((columns, mask.height), Image.BOX, box=(left, 0, right, mask.height))
 
 
 def line(text, size):
     face = ImageFont.truetype(str(gfx.ROOT / "fonts" / gfx.FONTS["bold"]), size)
-    mask = Image.new("L", (int(face.getlength(text)) + 4, size * 2))
-    ImageDraw.Draw(mask).text((2, size), text, font=face, fill=255, anchor="ls")
-    box = mask.getbbox()
-    mask = mask.crop((box[0], 0, box[2], mask.height))  # baseline stays at y = size
-    return mask.resize(((mask.width + 1) // STRETCH, mask.height), Image.BOX)
+    out, x = Image.new("L", (int(face.getlength(text)) + 8, size * 2)), 0
+    for char in text:
+        if char == " ":
+            x += SPACE
+            continue
+        ink = letter(face, size, char)
+        out.paste(ink, (x, 0))
+        x += ink.width + 1  # rounding the font's own spacing to columns came out uneven: always one
+    return out.crop((0, 0, x - 1, out.height))  # baseline at y = size
 
 
 def draw(name, image, rows):

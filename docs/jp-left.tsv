@@ -187,9 +187,10 @@ ORE3/DUEL.BIN	2C31	18B	戦利品スロット番号	developer diagnostic in the b
 ORE3/DUEL.BIN	6246C	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
 ORE3/DUEL.BIN	6B4F0	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
 ORE3/END.BIN	69C	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
-ORE3/END.BIN	44A10	4B	天迭	image or packed data read as text
 ORE3/END.BIN	484F4	18B	俺の屍を越えてゆけ	the memory card title and game name: copied into the save and compared on load, so kept (textbank.CARD)
 ORE3/END.BIN	486D5	4B	邑荘	image or packed data read as text
+ORE3/END.BIN	7A611	8B	縄鉦ろ醜	image data read as text (inside the packed credit strips, creditroll.PACKS)
+ORE3/END.BIN	7BD0D	8B	縄鉦ろ醜	image data read as text (inside the packed credit strips, creditroll.PACKS)
 ORE3/INFO.BIN	44EB	8B	ペ民碍趨	binary data read as Shift-JIS, not text
 ORE3/OPEN.BIN	21A53	10B	が行動した	developer diagnostic in the battle overlay, printed to the console only
 ORE3/OPEN.BIN	21AF8	4B	行動	developer diagnostic, printed to the console only (each caller checked)

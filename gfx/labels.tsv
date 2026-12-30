@@ -53,11 +53,11 @@ month	0,136,16,16	none	X	bold	14	#ffffff		cm	1	0
 month	0,152,16,16	none	mo	bold	13	#ffffff		cm	1	0
 flame	190,0,50,228	#000000	Heaven-and-Hell Flame	brush		#fff0e0	#802808	cm	0.85	90
 wind1	0,0,40,200	#000000		bold	13	#f8a028		cm	1	0
-wind1	0,0,40,40	none	Wind	brush		#f8a028	#701800	cm	0.8	0
-wind1	0,40,40,40	none	Wind	brush		#f8a028	#701800	cm	0.8	0
-wind1	0,80,40,40	none	Wind	brush		#f8a028	#701800	cm	0.8	0
-wind1	0,120,40,40	none	Wind	brush		#f8a028	#701800	cm	0.8	0
-wind1	0,160,40,40	none	Wind	brush		#f8a028	#701800	cm	0.8	0
+wind1	0,0,40,40	none	Air	brush		#f8a028	#701800	cm	0.8	0
+wind1	0,40,40,40	none	Air	brush		#f8a028	#701800	cm	0.8	0
+wind1	0,80,40,40	none	Air	brush		#f8a028	#701800	cm	0.8	0
+wind1	0,120,40,40	none	Air	brush		#f8a028	#701800	cm	0.8	0
+wind1	0,160,40,40	none	Air	brush		#f8a028	#701800	cm	0.8	0
 earth1	0,0,40,200	#000000		bold	13	#f8a028		cm	1	0
 earth1	0,0,40,40	none	Earth	brush		#f8a028	#701800	cm	0.8	0
 earth1	0,40,40,40	none	Earth	brush		#f8a028	#701800	cm	0.8	0
@@ -83,11 +83,11 @@ fire2	0,80,40,40	none	Fire	brush		#4878f8	#001868	cm	0.9	0
 fire2	0,120,40,40	none	Fire	brush		#4878f8	#001868	cm	0.9	0
 fire2	0,160,40,40	none	Fire	brush		#4878f8	#001868	cm	0.9	0
 wind2	0,0,40,200	#000000		bold	13	#4878f8		cm	1	0
-wind2	0,0,40,40	none	Wind	brush		#4878f8	#001868	cm	0.8	0
-wind2	0,40,40,40	none	Wind	brush		#4878f8	#001868	cm	0.8	0
-wind2	0,80,40,40	none	Wind	brush		#4878f8	#001868	cm	0.8	0
-wind2	0,120,40,40	none	Wind	brush		#4878f8	#001868	cm	0.8	0
-wind2	0,160,40,40	none	Wind	brush		#4878f8	#001868	cm	0.8	0
+wind2	0,0,40,40	none	Air	brush		#4878f8	#001868	cm	0.8	0
+wind2	0,40,40,40	none	Air	brush		#4878f8	#001868	cm	0.8	0
+wind2	0,80,40,40	none	Air	brush		#4878f8	#001868	cm	0.8	0
+wind2	0,120,40,40	none	Air	brush		#4878f8	#001868	cm	0.8	0
+wind2	0,160,40,40	none	Air	brush		#4878f8	#001868	cm	0.8	0
 water2	0,0,40,200	#000000		bold	13	#4878f8		cm	1	0
 water2	0,0,40,40	none	Water	brush		#4878f8	#001868	cm	0.8	0
 water2	0,40,40,40	none	Water	brush		#4878f8	#001868	cm	0.8	0

@@ -46,18 +46,18 @@ def test_windows_follow_registers_through_a_jump():
     assert windows.setter(words, 2) == 0
 
 
-def test_title_cards_are_two_centred_lines():
+def test_title_cards_and_the_opening_notice_are_centred():
     cards = [rid for rid, row in ROWS.items() if row["en"] and engtext.centred(row)]
-    assert len(cards) == 31
+    assert len(cards) == 32
     for rid in cards:
         lines = composed(rid).replace("{end}", "").split("{br}")
-        assert len(lines) == 2, rid
+        assert len(lines) == (3 if rid == engtext.DISCLAIMER else 2), rid
         spans = []
         for line in lines:
             at = re.search(r"\{x:(\w\w)\}", line)
             left = 4 * int(at[1], 16) if at else 0
             spans.append(2 * left + engtext.pixels(re.sub(r"\{[^}]*\}", "", line)))
-        assert abs(spans[0] - spans[1]) <= 4, rid
+        assert max(spans) - min(spans) <= 4, rid
 
 
 def test_battle_commands_stand_in_columns_in_every_module():

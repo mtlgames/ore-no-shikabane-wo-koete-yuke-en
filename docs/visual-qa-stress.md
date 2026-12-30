@@ -20,6 +20,9 @@ These are `ok`:
 - line breaks at odd places in dialogue, one-word last lines: the wrap follows the longest names here;
 - "Vig" and "Loy" on the member cards (docs/decisions.md D23); the blue rectangle on the "Restoration Fund" banner, the
   gauges that start under Fire, Water, Air and Earth, and anything else the original does with short names too;
+- the one-line header over an item's description ("name(reading)") cut to its end: the test name stands beside another
+  item's reading there; the widest real pair is 264 px in a row of 288;
+- "Matsubahiko" touching the name after it in the battle panel: it alone of 955 names is that wide;
 - a window that covers part of another: the game stacks its windows.
 
 Say for an issue: which screen (its number in the yellow line above it), which text, what is wrong.

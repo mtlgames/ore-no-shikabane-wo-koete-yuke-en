@@ -10,6 +10,10 @@
 --                            long names for width checks (tools/debug/longnames.py)
 --   --var "EVENT=0xA7DC"     with a dungeon scene: plays this event once the floor has faded in (the file
 --                            offset of its function in DEVMOD.BIN; which dungeon starts which: tools/debug/events.tsv)
+--   --var MAP=19             with a dungeon scene: goes to this map of the dungeon instead (from 0; ENTRY=0x14 is the
+--                            entrance the developers' own map menu uses). MAP and EVENT exclude each other
+--   --var "CARD='21,22,8013FC18,801477B0'"  after MAP: 500 frames later goes on to map 21, entrance 22, with the painted
+--                            area card between them (its picture and its clean-up; all twelve: tools/debug/maps.py)
 --   scene_states.py also passes SCENE_FLAG/SCENE_VAL: the dispatcher byte the scene must end in.
 local ffi = require("ffi")
 
@@ -179,18 +183,26 @@ local VIEW_BUF = 0x801BA000 -- above the home heap's peak and below the English 
 -- code here goes over the menu opener's and plays the event as the game's own callers do: stop the field, load DEVMOD
 -- and call the function (RUN_EVENT), start the field again.
 local OPEN_MENU, OPEN_WORD, TOUCHED, MODULE = 0x8012AFD8, 0x27BDFFE0, 0x8013F354, 0x800B79F0
-local function play_event(offset, arg)
-  local fn = MODULE + offset
-  local function jal(a) return 0x0C000000 + (a % 0x10000000) / 4 end
-  local code = { 0x27BDFFE8, 0xAFBF0010, jal(0x80130FE4), 0, jal(0x8002D174), 0,
-                 0x3C040000 + math.floor(fn / 0x10000), 0x34840000 + fn % 0x10000, 0x34050000 + (arg or 0),
-                 jal(0x8012DD64), 0x34060001, jal(0x8002D1A8), 0, jal(0x80019A84), 0x24040002, jal(0x80131010), 0,
-                 jal(0x8011F364), 0 }
+local GO_TO_MAP = 0x80128C28 -- (map, entrance), what an exit tile calls
+local CARD_PICTURE, CARD_DONE = 0x80136CC8, 0x80136CC0 -- shown by the next change of map (set by 0x80128EF0)
+local function jal(a) return 0x0C000000 + (a % 0x10000000) / 4 end
+local function run_in_field(code)
   for i, w in ipairs(code) do word(OPEN_MENU + 4 * (i - 1))[0] = w end
   local slot = OPEN_MENU + 4 * #code
   word(slot)[0] = OPEN_MENU
   word(TOUCHED)[0] = slot - 0x50
   PCSX.invalidateCache()
+end
+local function go_to_map(map, entry)
+  run_in_field({ 0x27BDFFE8, 0xAFBF0010, 0x34040000 + map, jal(GO_TO_MAP), 0x34050000 + entry,
+                 0x8FBF0010, 0, 0x03E00008, 0x27BD0018 })
+end
+local function play_event(offset, arg)
+  local fn = MODULE + offset
+  run_in_field({ 0x27BDFFE8, 0xAFBF0010, jal(0x80130FE4), 0, jal(0x8002D174), 0,
+                 0x3C040000 + math.floor(fn / 0x10000), 0x34840000 + fn % 0x10000, 0x34050000 + (arg or 0),
+                 jal(0x8012DD64), 0x34060001, jal(0x8002D1A8), 0, jal(0x80019A84), 0x24040002, jal(0x80131010), 0,
+                 jal(0x8011F364), 0 })
 end
 
 if driving then press("4500 -;6 start") end
@@ -198,13 +210,19 @@ if driving then press("4500 -;6 start") end
 local patched, warped, viewing, last, ok_last = false, not driving, false, nil, nil
 local event_set, event_at = false, nil
 L.on_frame(function(n)
-  if EVENT and warped and not event_set and word(OPEN_MENU)[0] == OPEN_WORD and word(OPEN_MENU + 4)[0] == 0x24040001 then
+  if (EVENT or MAP) and warped and not event_set and word(OPEN_MENU)[0] == OPEN_WORD and word(OPEN_MENU + 4)[0] == 0x24040001 then
     event_at = event_at or n + 700 -- the floor has faded in
   end
   if event_at and n == event_at then
-    play_event(EVENT, EVENT_ARG)
+    if EVENT then play_event(EVENT, EVENT_ARG) else go_to_map(MAP, ENTRY or 0x14) end
     event_set = true
-    L.log(string.format("EVENT %x frame %d", EVENT, n))
+    L.log(string.format(EVENT and "EVENT %x frame %d" or "MAP %x frame %d", EVENT or MAP, n))
+  end
+  if CARD and event_at and n == event_at + 500 then
+    local map, entry, picture, done = CARD:match("(%d+),(%d+),(%x+),(%x+)")
+    word(CARD_PICTURE)[0], word(CARD_DONE)[0] = tonumber(picture, 16), tonumber(done, 16)
+    go_to_map(tonumber(map), tonumber(entry))
+    L.log("CARD frame " .. n)
   end
   if want and not patched and word(MENU_CALL)[0] == MENU_JAL and word(MODE_LI)[0] == MODE_LI_OLD then
     word(MENU_CALL)[0] = QUICK_JUMP

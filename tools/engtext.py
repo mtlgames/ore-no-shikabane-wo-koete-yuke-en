@@ -68,7 +68,8 @@ BOXES = {
     "battle-text": (240, 2, True), "battle-command": (72, 9, True), "enemy": (114, 1, True), "spell": (66, 1, True),
 }
 # A name in one of these boxes keeps the regular font only while it fits the Japanese cell, so that lists stay even.
-NAME_CELL = {"detail-name": 84, "inventory": 84, "equipment": 84, "loot": 84, "skill": 96}
+NAME_CELL = {"detail-name": 84, "inventory": 84, "equipment": 84, "loot": 84, "skill": 96,
+             "spell": 60}  # the battle's spell list, four columns 64 px apart
 # Item and technique names: docs/boxes.tsv has their Japanese cells (80 and 96 px); the limits above are what the
 # patched screens give them, each the narrowest of its kind: "inventory" and "detail-name" the storehouse's two
 # columns (136), "equipment" Equip Gear's stacked rows (176; the sell list has 152), "skill" the status screen's art page
@@ -407,21 +408,24 @@ def place_marks(text, places):
 # stood in two vertical lines of a window that is horizontal now (insert.WINDOWS).
 TITLE_CARD = re.compile(r"(?:\{x:\w\w\})?[ 　]*[^{}]*(?:\{(?:kata|hira)\}[^{}]*)*\{br\}\{color:01\}[ 　][^{}]*(?:\{(?:kata|hira)\}[^{}]*)*\{end\}")
 CURSE = "DMAP1_087FF4"
+DISCLAIMER = "TITLE_004E60"  # the notice after the logos, alone on a black screen: centred on the screen
 
 
 def centred(row):
-    return row["id"] == CURSE or row["id"].startswith("DMAP") and TITLE_CARD.fullmatch(row["jp"])
+    return row["id"] in (CURSE, DISCLAIMER) or row["id"].startswith("DMAP") and TITLE_CARD.fullmatch(row["jp"])
 
 
-def centre(text, narrow):
-    """The lines of a composed text centred on the widest, by {x:NN} (4 px units) instead of leading blanks."""
-    found = [re.match(r"((?:\{(?!x:|y:)[^}]*\}|\|)*)(?:\{[xy]:\w\w\}|[ 　])*(.*)$", line, re.S).groups()
+def centre(text, narrow, width=0):
+    """The lines of a composed text centred on the widest (or in `width` pixels, each keeping its own height on the
+    screen), by {x:NN} (4 px units) instead of leading blanks."""
+    found = [re.match(r"((?:\{(?!x:|y:)[^}]*\}|\|)*)((?:\{[xy]:\w\w\}|[ 　])*)(.*)$", line, re.S).groups()
              for line in text.split("\0")]
-    wide = [pixels(CODE.sub("", body), narrow) for _, body in found]
+    wide = [pixels(CODE.sub("", body), narrow) for _, _, body in found]
     lines = []
-    for (codes, body), px in zip(found, wide):
-        x = round((max(wide) - px) / 8)
-        lines.append(codes + ("{x:%02X}" % x if x and body else "") + body)
+    for (codes, place, body), px in zip(found, wide):
+        x = round(((width or max(wide)) - px) / 8)
+        down = "".join(re.findall(r"\{y:\w\w\}", place)) if width else ""
+        lines.append(codes + down + ("{x:%02X}" % x if x and body else "") + body)
     return "\0".join(lines)
 
 
@@ -466,7 +470,7 @@ def compose(row, boxes, en):
     if centred(row):
         if row["id"] == CURSE:
             text = text.replace("|\0", "|", 1)  # the first line held only the colour: two rows are enough
-        text = centre(text, narrow)
+        text = centre(text, narrow, 312 if row["id"] == DISCLAIMER else 0)
     elif marks_of(row):
         text = place_marks(text, marks_of(row))
     elif stops_of(row, STOPS):

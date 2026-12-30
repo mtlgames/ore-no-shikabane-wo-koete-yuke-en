@@ -95,11 +95,8 @@ def encode(words, height, raw, flag):
     return out + b"".join(lzx.compress(raw[i:i + CHUNK]) for i in range(0, len(raw), CHUNK))
 
 
-def colours(row, data, end):
-    """[(r, g, b)] of the image's palette, or a gray ramp."""
-    if row["palette"] == "gray":
-        n = 1 << row["bpp"]
-        return [(i * 255 // (n - 1),) * 3 for i in range(n)]
+def colour_words(row, data, end):
+    """The console's own 16-bit colours of the image's palette."""
     at = end + (-end % 4)
     if row["palette"] != "next":
         name, pos = row["palette"].split(":")
@@ -107,8 +104,16 @@ def colours(row, data, end):
     count, zero = struct.unpack_from("<HH", data, at)
     if zero or not 0 < count <= 256:
         raise ValueError(f"{row['name']}: no palette at {at:#x}")
+    return struct.unpack_from(f"<{count}H", data, at + 4)
+
+
+def colours(row, data, end):
+    """[(r, g, b)] of the image's palette, or a gray ramp."""
+    if row["palette"] == "gray":
+        n = 1 << row["bpp"]
+        return [(i * 255 // (n - 1),) * 3 for i in range(n)]
     return [((v & 31) << 3 | (v & 31) >> 2, (v >> 5 & 31) << 3 | (v >> 5 & 31) >> 2, (v >> 10 & 31) << 3 | (v >> 10 & 31) >> 2)
-            for v in struct.unpack_from(f"<{count}H", data, at + 4)]
+            for v in colour_words(row, data, end)]
 
 
 def original(row):
@@ -123,7 +128,16 @@ def original(row):
     pal = colours(row, data, end)[:1 << row["bpp"]]
     image.putpalette([v for c in pal for v in c])
     image.info["colours"] = len(pal)
+    image.info["clear"] = [] if row["palette"] == "gray" else [
+        i for i, v in enumerate(colour_words(row, data, end)[:len(pal)]) if v == 0]
     return image
+
+
+def see_through(image, pixels):
+    """How many pixels are see-through on screen in a picture whose original is solid everywhere. The console leaves out
+    a pixel whose colour word is 0000, so a black taken from there shows what stood on the screen before."""
+    clear = image.info["clear"]
+    return 0 if np.isin(np.asarray(image), clear).any() else int(np.isin(pixels, clear).sum())
 
 
 def pack(row, image):
@@ -268,6 +282,8 @@ def quantize(image, canvas):
     changed = np.abs(old - new).max(axis=2) > 0.5
     if changed.any():
         dist = ((new[changed][:, None] - pal[None]) ** 2 * (3, 4, 2)).sum(axis=2)
+        if not np.isin(before, image.info["clear"]).any():
+            dist[:, image.info["clear"]] = np.inf
         result[changed] = dist.argmin(axis=1)
     out = Image.fromarray(result, "P")
     out.putpalette(image.getpalette())
@@ -364,6 +380,8 @@ def check(groups=()):
         n = before.info["colours"]
         if image.getpalette()[:3 * n] != before.getpalette()[:3 * n] or np.asarray(image).max() >= max(n, 1 << row["bpp"]):
             bad.append(f"{label}: palette differs from the original")
+        if see_through(before, np.asarray(image)):
+            bad.append(f"{label}: {see_through(before, np.asarray(image))} see-through pixels, the original has none")
         if image.size == before.size and np.array_equal(np.asarray(image), np.asarray(before)):
             bad.append(f"{label}: same pixels as the Japanese")
             continue
