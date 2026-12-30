@@ -118,6 +118,15 @@ PATCHES = [
         (0x21052, b"\x90\xff", b"\xf1\xff", 0x10, b"\x88\xff", 42),
         (0x21042, b"\x90\xff", b"\x01\x00", 0x20, b"\x88\xff", 42),
         (0x21032, b"\x90\xff", b"\x11\x00", 0x30, b"\x88\xff", 42))),
+    # its best arts: "Spirit Sword Sweep" is 104 px and x 192 leaves 96, so the narrow font (code 04) at x 172, the
+    # heading as far left (+56 -> +36); the name's reading x 48 -> 52, off its heading. Known oni, then unknown ones
+    ("FIELD", 0x20FE2, b"\x38\0\xf1\xff\0\x80", b"\x24\0\xf1\xff\0\x80"),
+    *(("FIELD", at, b"\x0a\x07\x0c\x04\x14", b"\x0a\x07\x0d\x04\x14") for at in (0x490, 0x4D0)),
+    *(("FIELD", at, b"\x05\x07\x30", b"\x04\x07\x2b") for at in (0x4B0, 0x4BF, 0x4F4, 0x508)),
+    # the list's rows start in the wide font again (code 05) after a name in the narrow one
+    ("FIELD", 0x518, b"\x0e\x0d\x0d\x06\x14\0\0\0", b"\x0e\x0d\x0d\x05\x06\x14\0\0"),
+    # HP, Attack, Defense: x 56 -> 60, "Defense" touched three digits
+    *(("FIELD", at, b"\x0d\x07\x0e", b"\x0d\x07\x0f") for at in (0x49A, 0x4A5, 0x4B4, 0x4DA, 0x4E7, 0x4FA)),
     # medicine row: the name in the narrow font (code 04 moved before it), so both columns hold the longest names
     ("MAIN", 0xC264, b"\x14\x14\x06\x14\x14\x04\x13\x06", b"\x14\x14\x06\x04\x14\x14\x13\x06"),
     ("MAIN", 0xC274, b"\x0d\x07\x26\0", b"\x0d\x07\x28\0"),  # second column: x 152 -> 160

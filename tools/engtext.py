@@ -54,7 +54,13 @@ NARROW = {*ABILITIES, *GAINS,
           "CMDMOD_0014D8", "DMAP1_06721C",  # party panel in a dungeon: "Vigor" lost its last letter to the first column
           "MAIN_017560", "CMDMOD_0006FC", "CMDMOD2_0006FC",  # Equip Gear, 96 px: "Mind Water    +25"
           "SCPS_100_0522EC",  # "Charcoal" in the market prices' 56 px cells
-          "INFO_0003CC"}  # family photo page title: 230 px for the longest names, 197 narrow, in a 224 px window
+          "INFO_0003CC",  # family photo page title: 230 px for the longest names, 197 narrow, in a 224 px window
+          # a place's treasures (world map): "Body Armor" before "Total Obtained", the longest gear before its Attack,
+          # and four scroll names a row, 68 px apart; the font holds from one print to the next, so all of a page has it
+          "FIELD_000774", "FIELD_00078C", "FIELD_000798", "FIELD_0007A4", "FIELD_0007AC", "FIELD_0007D8", "FIELD_0007F0",
+          "FIELD_0007FC", "FIELD_000808", "FIELD_000810", "FIELD_000818", "FIELD_000820", "FIELD_00083C",
+          "FIELD_0001F0", "FIELD_00022C", "FIELD_0003AC",  # the longest oni in the 112 px list of beaten ones
+          "FIELD_00089C", "FIELD_0008A4"}  # its masterpieces: some names bring the small font, the rest looked larger
 
 # box group -> (pixels per line, lines, narrow font allowed). From docs/boxes.tsv (8 px cells), see docs/re/english.md.
 DIALOGUE = (272, 3, False)
@@ -363,6 +369,9 @@ MARKS = {
     "MAIN_009934": (4, 19), "MAIN_009944": (4, 19), "MAIN_009954": (4, 19), "MAIN_009964": (4, 19),  # weapons
     "MAIN_00999C": (8, 27),  # Travel Bag, Storehouse
     "FIELD_000054": (1, 10, 24, 37),  # a place on the world map: Charge, Oni Records, Treasures, Back
+    "FIELD_0006CC": (1, 13, 22, 33, 51),  # its treasures: Weapons, Armor, Scrolls, Masterpieces, Other
+    "FIELD_000700": (0, 15, 30, 43),  # Swords, Halberds, Bows, Spears / Claws, Hammers, Guns, Fans
+    "FIELD_0007B4": (0, 14),  # Body Armor, Head Armor
     "TITLE_000004": (4, 25, 43),  # the three pickles
     # battle commands: Attack, Spell / Item, Defend / Retreat, Other (and the 12 modules that repeat them)
     "DMAP1_0009AC": (0, 10), "GOZEN_000730": (0, 10), "DUEL_0007E4": (0, 10),
@@ -387,7 +396,8 @@ STOPS = {
     "DMAP1_001AE0": (14, 24, 39, 48), "GOZEN_001864": (14, 24, 39, 48),  # "Fire Water Air Earth" end over ABILITIES' numbers
 }
 # One line whatever the allowance for its insert says: "Heart", "Mind" or "Body" and four growths, 258 px in all
-WHOLE = {"MAIN_00914C"}
+WHOLE = {"MAIN_00914C",
+         "FIELD_0007A4", "FIELD_0007AC", "FIELD_000808", "FIELD_000810", "FIELD_000818", "FIELD_000820"}  # " 2nd " and on
 NUMBERS = {  # the same, for the blanks before a number only
     "CMDMOD_00010C": (41,), "CMDMOD_000128": (9, 41), "CMDMOD_000148": (9, 41),
     "CMDMOD_001058": (30,), "CMDMOD2_00107C": (30,), "MAIN_017814": (30,),  # the formation's Speed
@@ -454,7 +464,8 @@ def centre(text, narrow, width=0):
 
 # The tournament results' scrolls: indented by the Japanese 32 px, a long team name wrapped and pushed the title out.
 FLUSH = {"GOZEN_065864", "GOZEN_065AB4", "MAIN_0095AC",
-         "DEVMOD_000000"}  # Life, Treasure, No Way: the Japanese centres the first with a blank
+         "DEVMOD_000000",  # Life, Treasure, No Way: the Japanese centres the first with a blank
+         "FIELD_0008B0"}  # a place's totals: a wide blank before some labels, a narrow one before the others
 STRESS = "Octagonal Side-Sickle Spear"  # the widest item name, in the narrow font
 STRESS_WIDE = "Mountain God Water Jar"  # the widest of the Shift-JIS rows, which keep the wide font
 
@@ -528,7 +539,8 @@ def compose(row, boxes, en):
     # {c13} arguments keep the source's flag nibble (sign, zero fill), which the view leaves out
     flags = iter(re.findall(r"\{c13:(\w\w)\}", jp))
     out = re.sub(r"\{c13:\w\w\}", lambda m: "{c13:%s}" % next(flags, m[0][5:7]), out)
-    return ("{narrow}" if narrow and row["kind"] not in ("sjis", "keyboard") else "") + out + suffix
+    small = narrow and (row["kind"] not in ("sjis", "keyboard") or row["id"] in NARROW)
+    return ("{narrow}" if small else "") + out + suffix
 
 
 def row_boxes(row):

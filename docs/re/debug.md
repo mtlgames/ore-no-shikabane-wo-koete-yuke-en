@@ -58,6 +58,8 @@ A walk's scene can carry more than the warp:
   levels of the town (`0x56AB` the photo studio's; 5 opens the jeweler, 7 all photo frames); `0x5680` + shop a sale (1 to 4
   = 10 to 40% off); `0x56AC`-`0x56B8` the market broker's goods; `0xA004`-`0xA044` = 255 the restored town;
   `0xF8` + `0x258` a member, 24 bytes of abilities (35 in each wins the tournament);
+- `world_map+oni` (the game's debug bit 0x1000 at `0x80061C94`), `world_map+treasures` (the records of all nine places
+  filled: `0xA048`, 0x21C bytes a place): the oni list and the treasure pages with entries, not question marks and blanks;
 - `save+...`: the real save, with the same flags. A menu entry's first use brings its talk (about 27 circles for Trade);
 - `dungeon3@AEF8`: a dungeon event (below);
 - `dungeon3#17:27`: on to map 17 by entrance 27; `dungeon2#maiden`: that map and its painted area card.

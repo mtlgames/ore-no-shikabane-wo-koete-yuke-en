@@ -40,7 +40,8 @@ class Codec:
     def __init__(self, exe):
         chars = gametext.tables(exe)
         self.tables = [Table(alphabet(chars, mode)) for mode in (False, True)]
-        self.ascii = Table(["00={end}", "0A={lf}", "09={tab}", "0D={cr}", "A4=､"] +
+        # 04 stands in no original literal: the longest English names take it
+        self.ascii = Table(["00={end}", "04={narrow}", "0A={lf}", "09={tab}", "0D={cr}", "A4=､"] +
                            [f"{i:02X}={chr(i)}" for i in range(32, 127)])
 
     def decode(self, data, start=0, limit=None, literal=False):

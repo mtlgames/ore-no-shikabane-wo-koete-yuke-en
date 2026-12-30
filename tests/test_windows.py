@@ -152,6 +152,36 @@ def test_repeats_of_a_row_in_another_module_get_the_same_columns():
     assert len(by_text) > 15 and not ragged
 
 
+def spans(rid):
+    """(column, x, end) of each piece of the text after a jump, in pixels."""
+    narrow = composed(rid).startswith(("{narrow}", "{clear}{narrow}")) or "{narrow}" in composed(rid)
+    return [(4 * int(x, 16), 4 * int(x, 16) + vwf.width(re.sub(r"\{[^}]*\}", "", text), narrow))
+            for x, text in re.findall(r"\{x:(\w\w)\}((?:(?!\{x:|\{br\}).)*)", composed(rid))]
+
+
+def test_a_places_treasures_stand_apart():
+    menus = {"FIELD_0006CC": 240, "FIELD_0007B4": 112, "FIELD_000700": 216}
+    for rid, width in menus.items():
+        found = spans(rid)
+        assert all(b[0] - a[1] >= 5 for a, b in zip(found, found[1:]) if b[0] > a[0]), rid
+        assert max(end for _, end in found) <= width, rid
+    # "Body Armor" at 24, "Total Obtained" at 80
+    for rid in ("FIELD_000774", "FIELD_0007D8"):
+        assert 24 + vwf.width("Head Armor", True) < spans(rid)[1][0] and spans(rid)[1][1] < spans(rid)[2][0]
+    for rank in ("FIELD_0007A4", "FIELD_0007AC", "FIELD_000808", "FIELD_000810", "FIELD_000818", "FIELD_000820"):
+        assert re.fullmatch(r"\{narrow\}\{br\} \w+ \{end\}|\{br\}\{narrow\} \w+ \{end\}", composed(rank)), rank
+    assert vwf.width(" 5th " + engtext.STRESS, True) < spans("FIELD_0007FC")[0][0]
+
+
+def test_beaten_oni_fit_the_list_and_their_arts_the_page():
+    listed = [composed(rid) for rid, r in ROWS.items() if "FIELD_0000E4" <= rid < "FIELD_000490" and r["en"]]
+    assert len(listed) > 80 and max(map(windows.widest, listed)) <= 122
+    for rid in ("FIELD_00022C", "FIELD_0001F0", "FIELD_0003AC"):
+        assert windows.widest(composed(rid)) <= 112
+    arts = [vwf.width(ROWS[rid]["en"], True) for rid in ROWS if "FIELD_000538" <= rid <= "FIELD_0006C0"]
+    assert 4 * 0x2B + max(arts) <= 288
+
+
 def test_the_camps_purse_ends_its_numbers_at_one_column():
     ends = [4 * int(x, 16) + 6 * int(n, 16) for x, n in re.findall(r"\{x:(\w\w)\}\{c13:(\w\w)\}", composed("CMDMOD_000254"))]
     assert ends == [128] * 3

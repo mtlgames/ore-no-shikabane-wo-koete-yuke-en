@@ -82,6 +82,10 @@ boat_blood	dungeon9#5	circle - - - - - - down circle - - circle*4
 door_curse	dungeon3#17:27	circle - - circle
 monument	dungeon1#12	circle - -
 map_oni	world_map	right circle right circle circle circle down circle cross cross cross
+map_oni_full	world_map+oni	down circle right circle - down*21
+map_oni_oe	world_map+oni,1653,1676,1677	up up left circle right circle - down*21
+map_gear	world_map+treasures	left circle right right circle circle down right right right cross right circle right
+map_treasures	world_map+treasures	left circle right right circle right right circle cross right circle - down down cross right circle -
 opening	opening	-*20
 shop_weapons	save	down*2 circle*36
 shop_armor	save	down*2 circle*27 down circle*4

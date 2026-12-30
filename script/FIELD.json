@@ -2126,7 +2126,7 @@
   "jp": "{y:08}{x:18}入手巻物{br}{y:20}{x:02}{c14}{x:12}{c14}{x:22}{c14}{x:32}{c14}{br}{x:02}{c14}{x:12}{c14}{x:22}{c14}{x:32}{c14}{br}{x:02}{c14}{x:12}{c14}{x:22}{c14}{x:32}{c14}{br}{x:02}{c14}{x:12}{c14}{x:22}{c14}{x:32}{c14}{end}",
   "max": 66,
   "kind": "text",
-  "en": "{y:08}{x:18}Scrolls Obtained\\n{y:20}{x:02}<s>{x:12}<s>{x:22}<s>{x:32}<s>\\n{x:02}<s>{x:12}<s>{x:22}<s>{x:32}<s>\\n{x:02}<s>{x:12}<s>{x:22}<s>{x:32}<s>\\n{x:02}<s>{x:12}<s>{x:22}<s>{x:32}<s>",
+  "en": "{y:08}{x:18}Scrolls Obtained\\n{y:20}{x:01}<s>{x:12}<s>{x:23}<s>{x:34}<s>\\n{x:01}<s>{x:12}<s>{x:23}<s>{x:34}<s>\\n{x:01}<s>{x:12}<s>{x:23}<s>{x:34}<s>\\n{x:01}<s>{x:12}<s>{x:23}<s>{x:34}<s>",
   "status": "done",
   "notes": ""
  },
@@ -2174,7 +2174,7 @@
   "jp": "{y:03} 入手金総額{x:2B}{narrow}{c13:08}両{br}　装飾品総数{x:19}{narrow}{c13:03}個{br}　指南書{x:19}{wide}{c14}{br} 持ち逃げ{x:19}{narrow}{c13:03}個　総額{narrow}{c13:07}両{br}　盗{wide}み逃げ{x:19}{narrow}{c13:03}個　総額{narrow}{c13:07}両{br}　宝物収集率{x:37}{c06}{end}",
   "max": 117,
   "kind": "text",
-  "en": "{y:03} Total Money Obtained{x:2B}<n:8> ryo\\n Total Accessories{x:19}<n:3>\\n Manuals{x:19}<s>\\n Carried Off{x:19}<n:3>  Worth <n:7> ryo\\n Stolen{x:19}<n:3>  Worth <n:7> ryo\\n Treasure Collection Rate{x:37}{c06}",
+  "en": "{y:03} Total Money Obtained{x:2B}<n:8> ryo\\n Total Accessories{x:19}<n:3>\\n Manuals{x:19}<s>\\n Carried Off{x:19}<n:3>  Worth <n:7> ryo\\n Stolen{x:19}<n:3>  Worth <n:7> ryo\\n Collection Rate{x:37}{c06}",
   "status": "done",
   "notes": ""
  },
