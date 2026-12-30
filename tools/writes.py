@@ -109,6 +109,7 @@ def places(script, pictures, name, data):
         out["market list"] = [(at, len(new)) for at, new in insert.MARKET_ROWS] + [
             (at, 4 * len(new)) for at, _, new in insert.MARKET_CODE]
     out["status header"] = [(data.find(old), len(old)) for (old, _), *_ in insert.FORMATS if old in data]
+    out["page marks"] = [(at, len(new)) for at, new in insert.page_mark_places(data)]
     out["name rows"] = [(m.start(), len(old)) for old, _ in (insert.NAME_ROW, insert.GEAR_ROW)
                         for m in re.finditer(re.escape(old), data)]
     out["panel window"] = [(at, 4) for at in insert.panel_places(data)]

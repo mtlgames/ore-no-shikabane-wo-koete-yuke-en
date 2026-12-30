@@ -107,7 +107,8 @@ cell. `tiny_fit` compares the name's narrow width with the window it prints in (
 rows of 3x7 letters (`tools/tinyfont.py`), at most 45 px wide, as 8 px glyphs of the unused slot `7F`. `space_wrap`
 measures the same way, including code `18` names read from the save (`82`, worked out by the game, stays an estimate of
 54 px). `tests/test_tiny.py`; on screen: `tools/debug/longnames.py --custom SCENE..` (tree, sortie pop-up, family list,
-status header, battle panel and message, clan headers seen; member cards share the 96 px rule, unseen).
+status header, battle panel and message, clan headers seen; `LONG=custom` with `explore.py`: member cards, Equip Gear and
+a line of dialogue seen).
 
 The memory card title is built by a converter copied in `MAIN`, `TITLE`, `END`, `YOSHI`, which wants Shift-JIS; all
 jump to `card_name` now, which writes the title's first word (the family name) in full-width, 11 characters at most.

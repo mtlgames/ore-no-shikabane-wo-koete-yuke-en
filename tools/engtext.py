@@ -371,17 +371,18 @@ MARKS = {
 # Status tables, "label number label number": each blank between two words is a stop at the next of these columns.
 STOPS = {
     "CMDMOD_00050C": (11, 25, 36), "MAIN_017370": (11, 25, 36), "KOSIN_000C34": (11, 25, 36), "YOSHI_0014AC": (11, 25, 36),
-    "DMAP1_001A84": (12, 25, 36), "DMAP1_001AA0": (12, 25, 36), "DMAP1_001AB4": (12, 25, 36), "DMAP1_001AC8": (12, 25, 36),
+    # the status panel in battle, 288 px (insert.PANEL_CALL)
+    "DMAP1_001A84": (16, 36, 52), "DMAP1_001AA0": (16, 36, 52), "DMAP1_001AB4": (16, 36, 52), "DMAP1_001AC8": (16, 36, 52),
     "CMDMOD_0000A8": (5, 17, 29, 35, 47), "CMDMOD_0000C4": (5, 17, 29, 35, 47),
     "MAIN_016928": (5, 17, 29, 35, 47), "MAIN_016944": (5, 17, 29, 35, 47),
-    "GOZEN_001808": (12, 25, 36), "GOZEN_001824": (12, 25, 36), "GOZEN_001838": (12, 25, 36), "GOZEN_00184C": (12, 25, 36),
+    "GOZEN_001808": (16, 36, 52), "GOZEN_001824": (16, 36, 52), "GOZEN_001838": (16, 36, 52), "GOZEN_00184C": (16, 36, 52),
     "CMDMOD_001030": (4, 18, 29), "CMDMOD_001044": (4, 18, 29), "MAIN_0177EC": (4, 18, 29), "MAIN_017800": (4, 18, 29),
     # "Heart Fire 41 Water 46 ...": what follows the first word is as wide in each row
     "CMDMOD_000168": (8,), "CMDMOD_000194": (8,), "CMDMOD_0001C0": (8,),
     "MAIN_016988": (8,), "MAIN_0169B4": (8,), "MAIN_0169E0": (8,),
     "MAIN_00914C": (9,),
     "MAIN_00CA58": (0x13, 0x1C), "MAIN_00CA70": (0x39, 0x42),  # the market's prices (insert.MARKET_ROWS)
-    "DMAP1_001AE0": (12, 19, 31, 37), "GOZEN_001864": (12, 19, 31, 37),  # "Fire Water Air Earth" end over ABILITIES' numbers
+    "DMAP1_001AE0": (14, 24, 39, 48), "GOZEN_001864": (14, 24, 39, 48),  # "Fire Water Air Earth" end over ABILITIES' numbers
 }
 # One line whatever the allowance for its insert says: "Heart", "Mind" or "Body" and four growths, 258 px in all
 WHOLE = {"MAIN_00914C"}
@@ -390,7 +391,7 @@ NUMBERS = {  # the same, for the blanks before a number only
     "CMDMOD_000610": (9,), "MAIN_017474": (9,), "CMDMOD_001058": (29,), "MAIN_017814": (29,),
     "MAIN_00C0D4": (16, 52),  # the town's overview: people and shares of each trade
     "MAIN_00CCB4": tuple(range(10, 70, 6)),  # the months under the market's price chart, 24 px apart
-    **dict.fromkeys(ABILITIES,(12, 21, 30, 39)),
+    **dict.fromkeys(ABILITIES, (14, 26, 38, 50)),
 }
 
 
@@ -447,7 +448,8 @@ def centre(text, narrow, width=0):
 
 # The tournament results' scrolls: indented by the Japanese 32 px, a long team name wrapped and pushed the title out.
 FLUSH = {"GOZEN_065864", "GOZEN_065AB4", "MAIN_0095AC"}
-STRESS = "Octagonal Side-Sickle Spear"  # the widest item name
+STRESS = "Octagonal Side-Sickle Spear"  # the widest item name, in the narrow font
+STRESS_WIDE = "Mountain God Water Jar"  # the widest of the Shift-JIS rows, which keep the wide font
 
 
 def compose(row, boxes, en):
@@ -457,7 +459,7 @@ def compose(row, boxes, en):
     # Width test: STRESS_ITEM=1 builds every item name as the longest one, to see each list with it. Never ship it.
     if (os.environ.get("STRESS_ITEM") and "SCPS_100_003" <= row["id"] < "SCPS_100_006" and len(en) <= len(STRESS)
             and not set(en) & set("<{.!?")):
-        en = STRESS
+        en = STRESS_WIDE if row["kind"] == "sjis" else STRESS
     prefix, body, suffix = split(jp)
     narrow, pages, _ = layout(row, boxes, en)
     narrow = narrow or row["id"] in NARROW or row.get("same") in NARROW

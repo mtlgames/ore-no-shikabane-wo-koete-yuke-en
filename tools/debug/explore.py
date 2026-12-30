@@ -75,8 +75,8 @@ def run(job, out, frames):
         how += ["--var", f"MAP={number}", "--var", f"ENTRY={entry or 20}"]
     if flags:
         how += ["--script", "tools/debug/flags.lua", "--var", f"FLAGS='{flags}'"]
-    if os.environ.get("LONG") and not lead:  # the widest names the game can give (longnames.py)
-        how += ["--var", f"POKE='{poke()}'"]
+    if os.environ.get("LONG") and not lead:  # the widest names the game can give, LONG=custom: that a player can type
+        how += ["--var", f"POKE='{poke(os.environ['LONG'] == 'custom')}'"]
     with (folder / "run.txt").open("w", encoding="utf8") as log:
         code = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "emu.py",
                                os.environ.get("DISC", "build/oreshika_en.cue"), "--out", str(folder), *how, "--frames",

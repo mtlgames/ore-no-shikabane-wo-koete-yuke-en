@@ -109,6 +109,9 @@ market_all	menu_facility+56AC-56B8=99	cross circle down circle triangle - right 
 market_order	save+56AC-56B8=9	down right right circle*12 down circle down circle circle circle circle circle
 save_over	save	left up - circle circle circle circle left circle left circle - - - circle circle
 map_summer	world_map+1653,1676,1677,16-16=6	right circle cross up circle cross up circle cross
+battle_items	battle_zako	circle circle down circle circle right down down down down circle cross
+battle_gear	battle_zako	circle circle down circle down circle right down left cross
+battle_spells	battle_setup	up right circle down circle up right right circle circle cross right circle circle -*4 circle cross circle cross circle down down right down circle cross
 map_summer2	world_map+1653,1676,1677,16-16=6	up right circle cross right circle cross down circle cross
 map_autumn	world_map+1653,1676,1677,16-16=9	right circle cross up circle cross up circle cross
 map_winter	world_map+1653,1676,1677,16-16=0	right circle cross up circle cross up circle cross

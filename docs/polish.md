@@ -374,3 +374,22 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] CMDMOD_0004DC - Loyalty stat - “Loy” breaks the full-name ruling and differs from the other status panels - suggested EN: `<s>{x:0F}Loyalty <n:3>` -> turned down: D23
 - [x] CMDMOD_0006FC - Elemental Mind bonus - The element runs into “Mind,” unlike the corresponding elemental stat labels - suggested EN: `Mind <s>    <s><n:3>{color:0F}` -> turned down: the bonus stands in its own column
 - [x] BTL_01CF28 - Enemy front row - Same inconsistent shortening of the target label - suggested EN: {c06}Enemy Front Row -> turned down: the target menu has 72 px, and it is no abbreviation
+- [x] SCPS_100_0A9644 - Suguki's distinctive sourness and smell put people off - The switch from “them” to “it” makes the description stumble. - suggested EN: Lots of people steer clear of it because of that sour taste and that smell, you know, but once you're used to it, it's heaven, pure heaven!
+- [x] TITLE_004E04 - The game has halted because the console may have been modified - “Modded console?” sounds flippant for a formal system warning. - suggested EN: Game halted.\nYour console may have\nbeen modified.
+- [x] MAIN_008CBC - Itsuka reports finding manuals among the spoils - “Manuals for new classes found” slips into system-message language - suggested EN: I've sorted through the spoils and found manuals for new classes! <n:0> in all!
+- [x] MAIN_008CF8 - Itsuka reports finding spell scrolls among the spoils - “Scrolls for new spells found” has the same mechanical delivery - suggested EN: I've sorted through the spoils and found scrolls for new spells! <n:0> in all!
+- [x] MAIN_0098C4 - Attack - Abbreviation conflicts with the glossary's full-name ruling - suggested EN: Attack
+- [x] MAIN_0098C8 - Defense - Abbreviation conflicts with the glossary's full-name ruling - suggested EN: Defense
+- [x] MAIN_0098CC - Speed - Abbreviation conflicts with the glossary's full-name ruling - suggested EN: Speed
+- [x] MAIN_00A754 - If only they would - The added sarcasm makes Itsuka sound more scornful than the Japanese's wistful, drawn-out complaint. - suggested EN: ...I really wish they wooould.
+- [x] MAIN_015CC0 - The neighbors gave us the season's first tea - "The new tea" loses the seasonal significance of 新茶 in this sequence of spring greetings - suggested EN: <name:81>-sama, |the neighbors |gave us some of the season's first tea. |Later on, |I'll make you a cup!
+- [x] MAIN_014D1C - Restoration is an investment in the ravaged capital - The comma after "investment" belongs inside the quotation marks in American English - suggested EN: "Restoration" |means |taking the capital Shuten Doji ravaged |and restoring |its beauty |and bustle. |It's what you'd call |an "investment," |you see.
+- [x] MAIN2_00A7F0 - Welcoming the next clan god - "No." sounds bureaucratic in Itsuka's ceremonial confirmation and conflicts with the abbreviation ruling - suggested EN: You'll welcome <s>-sama\n as clan god number <n:0>, right?
+- [x] MAIN2_00BC74 - Entered the numbered tournament - Expand "No." consistently with the glossary - suggested EN: {x:06}Entered tournament number <n:0><s>.
+- [x] MAIN2_00BC98 - Birth of the numbered child - Expand "No." consistently with the glossary - suggested EN: {x:06}Child number <n:0>, <s>-sama, was born.\n{x:06}Class: <s>.
+- [x] KOSIN_0004FC - Itsuka tells the trainee to work away alone, with a suggestive シコシコ - “Plug away at your studies” makes the double entendre harder to catch in the context of a Divine Union - suggested EN: ...So that's how it is, <s>-sama! Keep those hands busy with a little solo practice, okay?
+- [x] INFO_000374 - A summer test of courage to beat the heat - “Test of Courage” loses the seasonal joke about getting chills - suggested EN: Summer Scare Challenge
+- [x] DUEL_0624B4 - Vigor stat - “Vig” violates the glossary’s full-name rule. - suggested EN: <s>{x:0F}Vigor <n:3>
+- [x] CMDMOD_0004D0 - Vigor stat - “Vig” breaks the glossary’s full-name rule and differs from the other panels - suggested EN: <s>{x:0F}Vigor <s><n:3>{pop}
+- [x] CMDMOD_0004DC - Loyalty stat - “Loy” breaks the glossary’s full-name rule and differs from the other panels - suggested EN: <s>{x:0F}Loyalty <n:3>
+- [x] BTL_01CF28 - Enemy front row - Same inconsistent shortening of the target label - suggested EN: {c06}Enemy Front Row

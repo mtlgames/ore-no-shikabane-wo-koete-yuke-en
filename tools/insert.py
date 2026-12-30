@@ -151,6 +151,15 @@ PATCHES = [
     ("KOSIN", 0x78C, b"\x20\x14\x06\x14\x07\x1c\x04\x13\x05", b"\x20\x14\x06\x04\x14\x07\x20\x13\x05"),
     ("YOSHI", 0x13F0, b"\x0e\x0d\x06\x14\x07\x1c\x04\x13\x05", b"\x0e\x0d\x06\x04\x14\x07\x20\x13\x05"),
 ]
+# The tournament's prizes: nine items in three columns of 80 px, where names have up to 131. Two columns of 144 px and five
+# rows, in a window of 304 x 80 (288 x 48); the icon of prize i stands at (i % 2 * 144 + 4, i / 2 * 16).
+PRIZE_ROW = b"\x07\x04\x06\x14\x07\x28\x06\x14\x0d"
+PATCHES += [("GOZEN", 0x65C88, b"\x0a\x0e" + b"\x0d\x07\x04\x06\x14\x07\x1c\x06\x14\x07\x34\x06\x14" * 3 + b"\0\0\0",
+             b"\x0a\x0e\x0d" + PRIZE_ROW * 4 + PRIZE_ROW[:4] + b"\0"),
+            ("GOZEN", 0x693FC, b"\x20\x01\x06\x24\x30\0\x07\x24", b"\x30\x01\x06\x24\x50\0\x07\x24"),
+            ("GOZEN", 0x69460, b"\x03\0\x05\x24", b"\x02\0\x05\x24"),  # i % 3
+            ("GOZEN", 0x69470, b"\x03\0\x05\x24\x40\x80\x02\0", b"\x02\0\x05\x24\xc0\x80\x02\0"),  # i / 3; v0 * 2 -> v0 * 8
+            ("GOZEN", 0x6947C, b"\x40\x81\x10\0", b"\0\x81\x10\0")]  # (+ v0) * 32 -> * 16
 # The member cards (96 px): name, or name and age. The row takes the narrow font (code 04) and the age moves from x 48 to
 # x 60, past the widest names (the cards' Vigor and Loyalty rows are text: "{narrow}<s>{x:0F}Vig ...").
 PATCHES += [(name, at, old, new) for name, base in
@@ -198,7 +207,29 @@ GAINS_PANELS = 15
 # difference at 80; engtext.GAINS brings the font and the line break.
 APTITUDE = (b"\x0d\x14\x14\x04\x13\x04\x14\x04\x13\x03\x0e\x0f\0\0\0\0",
             b"\x14 \x14\x13\x03\x07\x11\x14\x07\x14\x13\x03\x0e\x0f\0\0")
-FORMATS = ((HEADER, HEADERS, "status headers"), (GAINS, GAINS_PANELS, "growth panels"), (APTITUDE, 3, "aptitude lines"))
+# The gear and the travel bag in battle, two names a row. An icon stands on each cursor mark, in two half-width blanks (A0)
+# that are 8 px in the English font and not 16, so it hid the first letter. Now each name starts 16 px after its mark, and
+# the marks are at x 0 and 144 (gear) or 140 (bag): 131 px, the longest name, fits on both sides. One blank stays, for the
+# height of an empty row. The bag's L1 and R1 stood beside the first row; they go up to the window's border (y 10 -> 1 and
+# 3, as R1 stands under the end of a long description). page_marks moves its down arrow off the second column's icon.
+FIGHT_GEAR = (b"\x07\x08\x06\xa0\xa0\x14\0\0\x07\x28\x06\xa0\xa0\x14\x0d\0", b"\x06\xa0\x07\x04\x14\0\0\0\x07\x24\x06\x07\x28\x14\x0d\0")
+FIGHT_BAG = (b"\x07\x08\x06\xa0\xa0\x14\x14\0\x07\x28\x06\xa0\xa0\x14\x14\x0d\0",
+             b"\x06\xa0\x07\x04\x14\x14\0\0\x07\x23\x06\x07\x27\x14\x14\x0d\0")
+FIGHT_L1 = (b"\x0e\0\x06\x24\x0a\0\x07\x24", b"\x0e\0\x06\x24\x01\0\x07\x24")  # addiu a2, zero, 14 / addiu a3, zero, 10
+FIGHT_R1 = (b"\x10\0\xa6\x84\x0a\0\x07\x24", b"\x10\0\xa6\x84\x03\0\x07\x24")  # lh a2, 0x10(a1) / addiu a3, zero, 10
+# The line over that gear list, "name(reading)": the reading stood at x 96, on the end of longer names. It follows the name.
+FIGHT_TITLE = (b"\xa0\x14\xa0\x07\x18\x04\x28\x14\x29\x0d\0", b"\x14\xa0\x04\x28\x14\x29\x0d\0\0\0\0")
+# The status panel in battle: 224 -> 288 px, so its last two rows hold two gear names of 131 px (x 24, 120 -> 8, 144); the
+# first row's sex and class go from x 128 and 160 to 168 and 200, behind the family and given name. engtext.STOPS and
+# NUMBERS spread the rows of numbers between them.
+PANEL_CALL = (b"\x18\0\x05\x24\xe0\0\x06\x24\xc0\0\x07\x24\x28\0\x04\x24", b"\x18\0\x05\x24\x20\x01\x06\x24\xc0\0\x07\x24\x10\0\x04\x24")
+PANEL_NAME = (b"\x07\x04\x14\xa0\x14\xa0\x07\x20\x14\xa0\x07\x28\x05\x14\x0d\0", b"\x07\x04\x14\xa0\x14\xa0\x07\x2a\x14\xa0\x07\x32\x05\x14\x0d\0")
+PANEL_GEAR = (b"\x07\x06\x14\x07\x1e\x14\x0d\0", b"\x07\x02\x14\x07\x24\x14\x0d\0")
+FORMATS = ((HEADER, HEADERS, "status headers"), (GAINS, GAINS_PANELS, "growth panels"), (APTITUDE, 3, "aptitude lines"),
+           (FIGHT_TITLE, 15, "gear titles in battle"), (PANEL_CALL, 15, "status panels in battle"),
+           (PANEL_NAME, 14, "names in the status panel"), (PANEL_GEAR, 14, "gear rows of the status panel"),
+           (FIGHT_GEAR, 15, "gear lists in battle"), (FIGHT_BAG, 15, "bag lists in battle"),
+           (FIGHT_L1, 15, "L1 buttons in battle"), (FIGHT_R1, 15, "R1 buttons in battle"))
 
 
 STRLEN, MEASURE = 0x800418EC, 0x80049F90  # bank.asm's measure
@@ -334,6 +365,49 @@ def status_header(modules):
         for data in hits:
             at = data.find(old)
             data[at:at + len(new)] = new
+
+
+# BTL 0x800E0BDC (position, -, last position): shows or hides L1 and the up arrow, R1 and the down arrow, by bit 2 of
+# +0x24 of their sprites. 65 words; a shorter one has room to place the down arrow as well: x 276 of the window under the
+# bag's two columns, and the middle (148), between two columns, under the four of the spells.
+MARKS_START, MARKS_WORDS, MARKS_END = (0x00803821, 0x1CE0000F, 0x2405FFFB), 65, (0x03E00008, 0xAC620024)
+LIST_SIZE = 0x00C70018  # mult a2, a3 (columns, rows) where the list is set up; the next word stores the columns
+DOWN_ARROW_X = 404  # less 64 a column
+
+
+def page_mark_places(data):
+    """[(offset, new code)] of the routine that shows the bag's page buttons in battle."""
+    places, start = [], pack("<3I", *MARKS_START)
+    at = data.find(start)
+    while at >= 0:
+        old = unpack_from(f"<{MARKS_WORDS}I", data, at)
+        if old[-2:] != MARKS_END or old[3] >> 16 != 0x3C02 or old[7] & 0xFFFF != old[3] & 0xFFFF:
+            raise ValueError(f"page marks: unknown routine at {at:#x}")
+        columns = unpack_from("<I", data, data.rfind(pack("<I", LIST_SIZE), 0, at) + 4)[0]
+        if columns >> 16 != 0xAC46 or not 0 < (old[9] & 0xFFFF) - (columns & 0xFFFF) < 0x80:  # sw a2, x(v0), a neighbour
+            raise ValueError(f"page marks: no column count before {at:#x}")
+        code = [old[3], 0x00406021,  # lui v0, the two tables' upper half / move t4, v0
+                0x8C480000 | old[4] & 0xFFFF, 0x8C490000 | old[9] & 0xFFFF,  # lw t0 (L1, R1) / t1 (up, down)
+                0x0004502A, 0x0086582A, 0x000A5080, 0x000B5880]  # t2 = (0 < a0) << 2 / t3 = (a0 < a2) << 2
+        for table, sprite, shown in ((8, 0, 10), (9, 0, 10), (8, 4, 11), (9, 4, 11)):
+            code += [0x8C030000 | table << 21 | sprite, 0, 0x8C620024, 0,  # lw v1, sprite(table) / lw v0, 0x24(v1)
+                     0x34420004, 0x00401026 | shown << 16, 0xAC620024]  # ori v0, 4 / xor v0, shown / sw v0, 0x24(v1)
+        code += [0x8D820000 | columns & 0xFFFF, 0x24080000 | DOWN_ARROW_X, 0x00021180,  # lw v0, columns(t4) / li t0 / v0 *= 64
+                 0x01021023, 0x03E00008, 0xA462004C]  # v0 = t0 - v0 / jr ra / sh v0, 0x4C(v1)
+        places.append((at, pack(f"<{MARKS_WORDS}I", *code, *[0] * (MARKS_WORDS - len(code)))))
+        at = data.find(start, at + 4)
+    return places
+
+
+def page_marks(modules):
+    count = 0
+    for path, data in modules.items():
+        if path.suffix == ".BIN":
+            for at, new in page_mark_places(data):
+                data[at:at + len(new)] = new
+                count += 1
+    if count != 15:
+        raise ValueError(f"{count} page mark routines instead of 15")
 
 
 def name_rows(modules):
@@ -714,6 +788,8 @@ def stage(exe, dat, journal=None):
     did("market list")
     status_header(modules)
     did("status header")
+    page_marks(modules)
+    did("page marks")
     name_rows(modules)
     did("name rows")
     panel_window(modules)

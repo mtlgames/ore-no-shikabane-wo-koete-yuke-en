@@ -69,8 +69,8 @@ def test_battle_commands_stand_in_columns_in_every_module():
 
 def test_a_fighters_abilities_stand_in_columns():
     columns = {rid: re.findall(r"\{x:(\w\w)\}", composed(rid)) for rid in engtext.ABILITIES}
-    assert all(found == ["06", "0C", "15", "1E", "27"] for found in columns.values()), columns
-    ends = [(12 + 9 * i) * 4 + 20 for i in range(4)]  # four digits, 5 px each
+    assert all(found == ["06", "0E", "1A", "26", "32"] for found in columns.values()), columns
+    ends = [(14 + 12 * i) * 4 + 20 for i in range(4)]  # four digits, 5 px each
     for rid in ("DMAP1_001AE0", "GOZEN_001864"):
         words = re.findall(r"\{x:(\w\w)\}\{color:\w\w\}(\w+)", composed(rid))
         for (at, word), end in zip(words, ends, strict=True):
@@ -120,6 +120,24 @@ def test_equip_gears_list_has_rows_without_a_price():
     assert len(new) == len(insert.GEAR_LIST[1]) and 0xCD04 + (new[25] & 0xFFFF) == 0xCD30
     for text in ("In storehouse: ", "In travel bag: "):
         assert vwf.width(text) + 2 * vwf.width("0") <= 112
+
+
+def test_an_icon_in_a_battle_list_hides_no_letter():
+    # 131 px is the longest name, a spear: weapons stand on the left of the gear; the longest after it is 127
+    for (_, new), longest in ((insert.FIGHT_GEAR, 127), (insert.FIGHT_BAG, 131)):
+        first, second = new[:8], new[8:]  # the two strings of a row
+        assert first.startswith(b"\x06\xa0\x07") and first[3] * 4 >= 16  # mark at 0, name 16 px on
+        assert second[0] == second[3] == 7 and (second[4] - second[1]) * 4 >= 16
+        assert second[4] * 4 + longest <= 288
+
+
+def test_gear_in_the_battle_status_and_prizes_fit_their_columns():
+    row = insert.PANEL_GEAR[1]
+    assert (row[4] - row[1]) * 4 >= 131 and row[4] * 4 + 131 <= 288 - 8
+    old, new = next((old, new) for name, at, old, new in insert.PATCHES if (name, at) == ("GOZEN", 0x65C88))
+    assert len(old) == len(new) and new.count(b"\x14") == old.count(b"\x14") == 9
+    first, second = insert.PRIZE_ROW[1] * 4, insert.PRIZE_ROW[5] * 4
+    assert second - first == 144 and second + 131 <= 304 - 8
 
 
 def test_the_last_line_of_a_page_ends_before_the_advance_icon():

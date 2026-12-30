@@ -1,7 +1,7 @@
 # Visual-QA brief for the stress sheets - Ore no Shikabane wo Koete Yuke (PS1)
 
 These sheets come from a test disc, not the released one (`tools/tour.py --stress`): every weapon, armor, item and
-manual is called "Octagonal Side-Sickle Spear", the longest name there is, the family has the nine widest names the game
+manual is called "Octagonal Side-Sickle Spear" or "Mountain God Water Jar", the longest names there are, the family has the nine widest names the game
 can give (surname "Shichihonmatsu" or as wide), and money and Devotion are 9999999. The question is only whether the
 layout holds them.
 

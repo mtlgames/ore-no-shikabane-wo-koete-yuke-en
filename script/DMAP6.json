@@ -7662,7 +7662,7 @@
   "jp": "の {c14}を減少∥{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "'s <s> drops!!",
+  "en": ": <s> drops!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_00322C"
@@ -7675,7 +7675,7 @@
   "jp": "の {c14}を増加∥{wait}{end}",
   "max": 11,
   "kind": "text",
-  "en": "'s <s> rises!!",
+  "en": ": <s> rises!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003238"
@@ -7714,7 +7714,7 @@
   "jp": "の 体力回復∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "'s HP recovers!!",
+  "en": ": HP recovers!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003258"
@@ -7725,7 +7725,7 @@
   "jp": "の 技力回復∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "'s MP recovers!!",
+  "en": ": MP recovers!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003268"
@@ -7738,7 +7738,7 @@
   "jp": "の 技力奪取∥{wait}{end}",
   "max": 13,
   "kind": "text",
-  "en": "'s MP is stolen!!",
+  "en": ": MP stolen!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003278"
@@ -7915,7 +7915,7 @@
   "jp": "の 術を封印∥{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "'s spells are sealed!!",
+  "en": ": spells sealed!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_003304"
@@ -7961,7 +7961,7 @@
   "jp": "の 状態は正常に∥{wait}{end}",
   "max": 15,
   "kind": "text",
-  "en": "'s condition returns to normal!!",
+  "en": ": condition back to normal!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_00333C"
@@ -7974,7 +7974,7 @@
   "jp": "の 力を転写∥{wait}{end}",
   "max": 12,
   "kind": "text",
-  "en": "'s power is copied!!",
+  "en": ": power copied!!",
   "status": "done",
   "notes": "",
   "same": "DMAP1_00334C"
