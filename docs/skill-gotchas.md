@@ -79,3 +79,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/emulator-qa.md` §Text coverage: tour every sub-menu with entries in it. An empty list passes every check; poke the save's records or look for the game's own debug bit that fills them.
 - `references/pipeline.md` §Extract: a module can repeat another's strings with one word changed. Rows without a link to their twin miss every per-id layout table: sweep for equal Japanese with different English or layout.
 - `references/emulator-qa.md` §Visual QA: when reviewers keep reporting the same "missing options" on a screen, compare it with the original before ruling it a tour artefact: here it was a real bug.
+- `references/graphics.md` §Edit and re-import: the game shows a fixed slice of a picture (a sprite's u, v, w, h), so a redrawn word can lose its end although the picture is right; reviewers miss a missing 2 px. Compare each word's pixels with the frames (`tools/gfxcut.py`).
+- `references/emulator-qa.md` §Stress saves: run the widest names through the menus opened inside a dungeon or a match too: they are other copies of the home screens, and here a fix keyed to a module missed them.

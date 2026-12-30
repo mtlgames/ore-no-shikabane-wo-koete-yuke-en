@@ -743,7 +743,7 @@ list_print2:
 ; room the composer kept. At each space, measure the word after it (into what 14, 13, 18 and the stubs insert) and
 ; break there when it does not fit. Stands in for the interpreter's call of moji816_put; a0 = the character.
 ; s0 = read pointer, s1 = pixels, s2 = narrow offset, s3 = the next {c14} argument's slot, s4 = return stack depth.
-; The portrait labels of the family tree (KOSIN, module 8) and of MAIN (module 3) are 48 px: a name too long for one in
+; The portrait labels of the family tree, the camp's cards and MAIN (module 3) are 48 px: a name too long for one in
 ; the narrow font is drawn with every letter a pixel closer (a1 = TIGHT tells moji816_put), decided at its first letter.
 TIGHT equ 0x54490001
 space_wrap:
@@ -763,15 +763,18 @@ space_wrap:
     nop
     j @sw_enter
     li t7, 0
-@@label:                        ; a one-line label: KOSIN's 48 px, or the tournament bracket's (GOZEN) 100 and 104
+@@label:                        ; a one-line label: 48 px and its format chose the narrow font (KOSIN, the camp's cards
+    lui t0, hi(CURSOR)          ; of CMDMOD), MAIN's 48 px, or the tournament bracket's (GOZEN) 100 and 104
+    lbu t0, lo(CURSOR) + 0x51(t0)
+    li t1, 48 + 1
+    addu t0, t0, t6
+    beq t0, t1, @@ours
     lui t0, hi(MODULE)
     lw t0, lo(MODULE)(t0)
     nop
     srl t0, t0, 4
     sll t0, t0, 12
     addu t0, t0, t6             ; module and width in one
-    li t1, 8 << 12 | 48
-    beq t0, t1, @@ours
     li t1, 3 << 12 | 48         ; MAIN's name labels over the portraits (the sortie pop-up)
     beq t0, t1, @@ours
     li t1, 2 << 12 | 100
@@ -973,12 +976,10 @@ space_wrap:
     nop
 @@measured:                     ; s1 = the word's pixels
     beqz s5, @@space
-    nop
     slt t0, s5, s1              ; wider than the label
     lui t1, hi(label_tight)
-    move t2, zero
     beqz t0, @@keep
-    nop
+    move t2, zero
     li t2, TIGHT
 @@keep:
     sw t2, lo(label_tight)(t1)
@@ -1015,12 +1016,10 @@ space_wrap:
     lw s3, 0x28(sp)
     lw s4, 0x24(sp)
     lw s5, 0x20(sp)
-    move a1, t7
-    addiu sp, sp, 0x40
     beqz a0, @@skip
-    nop
+    addiu sp, sp, 0x40
     j 0x8001B2F4
-    nop
+    move a1, t7
 @@skip:
     jr ra
     nop

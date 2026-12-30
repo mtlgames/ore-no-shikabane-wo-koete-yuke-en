@@ -367,7 +367,7 @@
   "jp": "「{c14}」を{c14}{br}{x:06}よろしいですか？{br}{x:06}{c14}{end}",
   "max": 20,
   "kind": "text",
-  "en": "\"<s>\": <s>\\n{x:06}Is that all right?\\n{x:06}<s>",
+  "en": "\"<s>\": <s>\\n{x:0A}Is that all right?\\n{x:0A}<s>",
   "status": "done",
   "notes": ""
  },

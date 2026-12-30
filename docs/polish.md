@@ -425,3 +425,6 @@ turns down each one and ticks it; an id that stands here twice got a suggestion 
 - [x] BTL_01CF28 - Enemy front row - Same abbreviated label as BTL_01CF1C. - suggested EN: {c06}Enemy Front Row
 - [x] BTL_01CF34 - Enemy back row - Inconsistent with the full target label at BTL_01D87C. - suggested EN: {c06}Enemy Back Row
 - [x] BTL_01E3AC - Ability copying wears off - The possessive construction leaves it unclear whose copied abilities expire. - suggested EN: <s> loses the copied abilities
+- [x] CMDMOD_0004D0 - Vigor - “Vig” breaks the full-name ruling and differs from the other stat panels - suggested EN: <s>{x:0F}Vigor <s><n:3>{pop}
+- [x] CMDMOD_0004DC - Loyalty - “Loy” breaks the full-name ruling and differs from the other stat panels - suggested EN: <s>{x:0F}Loyalty <n:3>
+- [x] CMDMOD_001058 - Front and back formation rows - The shortened labels differ from the formation instructions in CMDMOD_0010B4 - suggested EN: <s>{x:12}Speed <n:3> Front Row Back Row

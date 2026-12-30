@@ -36,6 +36,10 @@ WINDOWS = [
     # the status screen's lower panel, 200 -> 210 px (bank.asm's panel_wrap knows it by this width)
     *((name, at, 0x240600C8, 0x240600D2) for name, at in
       (("MAIN", 0x3A19C), ("CMDMOD", 0x6254), ("CMDMOD2", 0x6298), ("KOSIN", 0xDDA0), ("YOSHI", 0x6324))),
+    # the camp's bag, '"<item>": Throw it away' (243 px with the longest name), centred: 192 -> 256 px, or the name wraps
+    # and scrolls off the top
+    ("CMDMOD", 0x3A08, 0x240600C0, 0x24060100),
+    ("CMDMOD2", 0x3A4C, 0x240600C0, 0x24060100),
     # headers with the family name, up to "Shichihonmatsu" (82 px):
     ("KOSIN", 0x335C, 0x24060050, 0x24060080),  # family list "<clan> Clan": 80 -> 128 px
     ("YOSHI", 0x20B0, 0x24060050, 0x24060080),  # its copy at the adoption
@@ -155,6 +159,10 @@ PATCHES = [
     ("KOSIN", 0x3A8, b"\x14\0\0\0", b"\x04\x14\0\0"),
     # the "！" appended to each name there: a full-width glyph starts on a 4 px word and cuts the letter before it
     ("MAIN", 0x17294, b"\x81\x49\0", b"!\0\0"),
+    # a god's gene page: no reading under the name, as it is the same in English (engtext.GENE_PAGES). `move a2, s3`
+    # becomes `addiu a2, a0, n`: the 00 at the end of the format's own place, an empty string
+    ("KOSIN", 0xCDE0, pack("<I", 0x02603021), pack("<I", 0x24860000 | 35)),
+    ("YOSHI", 0x5364, pack("<I", 0x02603021), pack("<I", 0x24860000 | 31)),
     # god list rows: the narrow font (code 04) from the name on, and the cost column x 112 -> 128, past the longest
     # names filled into "Tajikaranushi %s" (124 px)
     ("KOSIN", 0x78C, b"\x20\x14\x06\x14\x07\x1c\x04\x13\x05", b"\x20\x14\x06\x04\x14\x07\x20\x13\x05"),

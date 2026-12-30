@@ -61,6 +61,9 @@ earlier or later than the English ones: compare layout, not order. Here these ar
   a row touching the line above it, and the gold frame round a portrait touching the name under it;
 - "detail view not toured" when the walk's other sheet or another walk opens it: item texts (`save_items`, `camp_items`,
   `menu_items_01`), a member's page (`save_status`, `camp_status`, `family_list_01`); the photo album has no photo to open;
+- "Ayanokoji Goki's Bloodline" when saving over the old test save: a save keeps the title it was made with, and that one is
+  older than the rule "given name first";
+- "Top Heart: Fire" and the like left of the middle of their plate on the clan records;
 - a line of the talk before staying in the lower window while a menu is open;
 - the Sanskrit seed letters on battle banners, seals and the game-over screen; the "Alfa System" watermark; the game's own logo;
 - a sentence still appearing letter by letter when the shot was taken; a black or half-faded shot; a screen that stays
@@ -94,7 +97,13 @@ a misspelt word. Here these are `ok`:
 - a window's frame, colour and height, and parts of the neighbouring windows at the edge of a crop;
 - 源太 in "Void 源太 Cut" and "源太 Cleaver": the test family's name again;
 - a word printed over a "Yoshimitsu" or "12" in a row with columns (ids FIELD_000774, FIELD_0008B0, CMDMOD2_00010C,
-  CMDMOD2_000128, CMDMOD2_000148, KOSIN_00075C, YOSHI_0013C0, MAIN_017D94, BTL_00023C): the game's values are shorter;
+  CMDMOD2_000128, CMDMOD2_000148, KOSIN_00075C, YOSHI_0013C0, MAIN_017D94, BTL_00023C, GOZEN_000730, CMDMOD2_0000A8,
+  MAIN_00914C): the game's values are shorter;
+- the disclaimer TITLE_004E60 cut at the top: the game centres it on the whole screen, seen whole after the logos;
+- anything about MAIN_017D94, labels that touch included: the developers' panel (DNA0, GRAW, LIMIT), no player can open it;
+- a second, empty window under GOZEN_002C94; the developers' "Revive gods in dmap" (GOZEN_0034A4);
+- Hayatori in a list of people's names (SCPS_100_046A38): only the spell 速鳥 is "Swift Bird"; and every romaji word on
+  the `wall_reading` sheets (ids SCPS_100_05....): the game shows these readings in brackets after the English name;
 - an empty window for GOZEN_000BDC, TITLE_00500C, DMAP7_087E64, DMAP9_087E84 and DMAP2_0888A0: they end by clearing it;
 - ids starting with CMDMOD or BTL that list "Gunner Fire", "Boss Defeat", "Maiden 2" and the like: the developers' menus.
 

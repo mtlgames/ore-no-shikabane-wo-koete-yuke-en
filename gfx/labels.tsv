@@ -2,7 +2,7 @@ name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
 headings	0,0,32,48	#000000		bold	13	#e8e0a0		cm	1	0
 headings	0,0,32,16	none	Status	bold		#e8e0a0		cm	0.8	0
 headings	0,16,32,16	none	Ability	bold		#e8e0a0		cm	0.8	0
-headings	0,32,32,16	none	Aptitude	bold	11	#e8e0a0		cm	0.75	0
+headings	0,32,32,16	none	Aptitude	hand	11	#e8e0a0		cm	1	0
 new	2,2,12,12	#000000	New	bold	8	#f8f800		cm	0.7	0
 doors	17,6,30,54	inpaint		bold	13	#282410		cm	1	0
 doors	81,6,30,54	inpaint		bold	13	#282410		cm	1	0

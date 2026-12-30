@@ -101,6 +101,10 @@ the Japanese kanji search offered; the unit table lies at the head of every modu
 `bank_base`), so a module without a bank cannot spell a name. `textbank.names` packs the pools' strings and repoints
 their tables.
 
+**Portrait labels, 48 px:** `space_wrap` draws a pool name wider than 48 px (26 of 955) with its letters a pixel closer.
+It knows a label by its width and the narrow font its format has chosen (code `04`), in any module; `MAIN`'s sortie
+pop-up prints bare names, so there the module is asked. A 48 px menu in the regular font is left alone.
+
 **Typed names wider than their cell** (D25): five units spell up to 25 letters (127 px in the narrow font), past every
 cell. `tiny_fit` compares the name's narrow width with the window it prints in (48 px labels: more than 48 after the
 1 px tightening; 96, 184, 232 px: 58; others: 72, so no pool name is ever affected) and `tiny_draw` prints it in two

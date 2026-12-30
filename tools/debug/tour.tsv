@@ -21,7 +21,7 @@ menu_rest	menu_rest	circle*17
 menu_config	menu_config	down right down right down right down right down right circle
 menu_save	menu_save	circle*3
 family_list	family_list	triangle triangle triangle cross down circle triangle triangle cross down circle triangle
-god_list	god_list	down circle circle cross right down circle triangle
+god_list	god_list	down triangle right cross down circle circle cross right down circle triangle
 family_tree	family_tree	triangle triangle triangle cross square triangle cross right down cross
 photo_shop	photo_shop	circle*11
 portrait_shop	portrait_shop	circle*11

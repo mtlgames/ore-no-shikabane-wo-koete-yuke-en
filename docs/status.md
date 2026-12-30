@@ -2,15 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress. Phases 0-6 passed on 2026-12-29, phase 7 on 2026-12-30.
+- **Phase:** 9. Release, not started. Phases 0-6 passed on 2026-12-29, phases 7 and 8 on 2026-12-30.
+- **Next:** agent playtest of every chapter on the release candidate, `tools/release.py` (from the skill's
+  `assets/release.py`), four screenshots in `docs/screenshots/`, the README, then the zip. Never publish it. A playtest
+  fix that changes the disc makes phase 8's reports stale: see below.
 - **Phase 8, done:** windows as wide as their English, menus and number tables in columns, run-time wrap, spell lettering,
   painted area cards, credits, the notice after the logos (all in git, Phase 8 commits). Every string was printed on a
   text wall; the scene tour, its Japanese twin and the stress tour (longest item names, widest family names, seven-digit
   money) are walked by `tools/tour.py`.
-- **Phase 8, to finish:** on the build being checked: `tools/tour.py` (`--jp`, `--stress`), `tools/textwall.py run|sheets|
-  cover`, `tools/visual.py wall|scene|stress`, `tools/gfxseen.py`; fix what they find; then `tools/phase8_check.py` must
-  exit 0. Any change to the disc makes all of them stale. A walk that ends with exit 124 was starved by other projects on
-  the machine: run the tour again, it repeats only the missing walks.
+- **After any change to the disc** every phase 8 report is stale. Again: `tools/tour.py` (`--jp`, `--stress`),
+  `tools/textwall.py run|sheets|cover`, `tools/visual.py wall|scene|stress`, `tools/gfxseen.py`, then
+  `tools/phase8_check.py`. A walk that ends with exit 124 was starved by other projects on the machine: run the tour
+  again, it repeats only the missing walks. Never build into `build/` while a tour runs (the disc is open).
+  `visual.py KIND --issues` also sends back sheets whose verdict is an issue, once the brief says why it is none.
+- **Words cut inside a picture:** `tools/gfxcut.py` lists redrawn words no frame shows whole. What is left on its list was
+  looked at on 2026-12-30: covered by a window, see-through or a false match; "Arts" and "Begin!" were real and are fixed.
+- **Screens a width check can't judge:** panels put together from several prints and pages behind left/right or triangle.
+  `tools/windowseen.py run|report` follows windows in the running game; the flags `oni`, `treasures` and `month_end` of
+  `tools/debug/flags.lua` fill the world map's records and end a month in a dungeon.
 - **Seen by hand, not by a gate:** the pictures of `docs/gfx-seen.tsv`.
 - **Build:** `tools/build.py` makes the English disc in `build/` (smoke passes; all 56 warps boot). The whole script
   goes in through stubs and per-module text banks (`docs/re/english.md` §Room, `tools/textbank.py`,
@@ -53,9 +62,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open for later phases:** the title logo's source is not located. Most module bases are inferred (DUEL uses
   0x800B5908 in the extractor, MAIN's base is confirmed by the string viewer's pointers); sprite palettes in the sweep
   are often wrong. The warp patches use fixed addresses and words in `TITLE.BIN` and `MAIN.BIN`, so a build that moves
-  them needs `warp.lua` updated. Phase 8 still needs a save editor for stress saves, and the warps run on a first-month
-  family (later-game scenes and lists are empty).
+  them needs `warp.lua` updated. The warps run on a first-month family: later-game lists need the flags above.
 - **Open bugs:** none.
-- **Not checked:** Keyboard input in the PCSX-Redux window (`tools/pcsx/pcsx-redux.exe`). Its window ignores posted keys
+- **Not checked:** The gene page of the adoption (`YOSHI`): it needs two memory cards with saves; its code and text are a
+  copy of the family's (`KOSIN`, seen) and a test compares them. Keyboard input in the PCSX-Redux window (`tools/pcsx/pcsx-redux.exe`). Its window ignores posted keys
   while unfocused, and an unattended run must not take the desktop's focus. Headless input works.
 - **Waiting on the user:** nothing.

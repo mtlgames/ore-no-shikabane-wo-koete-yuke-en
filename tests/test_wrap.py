@@ -34,8 +34,8 @@ def exe():
     return bytes(image)
 
 
-def run(exe, text, x, right=272, args=(), left=0, save=None, narrow=False):
-    """The space before `text` printed at x: ("wrap" | "space")."""
+def run(exe, text, x, right=272, args=(), left=0, save=None, narrow=False, letter=" "):
+    """The space (or `letter`) before `text` printed at x: ("wrap" | "space" | "tight", a letter drawn a pixel closer)."""
     mu = unicorn.Uc(unicorn.UC_ARCH_MIPS, unicorn.UC_MODE_MIPS32 | unicorn.UC_MODE_LITTLE_ENDIAN)
     mu.mem_map(0, 0x200000)  # kseg0 addresses reach the same memory
 
@@ -69,11 +69,13 @@ def run(exe, text, x, right=272, args=(), left=0, save=None, narrow=False):
         mu.hook_add(unicorn.UC_HOOK_CODE, lambda *a, s=stub: called.append(s), begin=stub, end=stub)
     mu.reg_write(mips.UC_MIPS_REG_GP, gp)
     mu.reg_write(mips.UC_MIPS_REG_SP, 0x801F0000)
-    mu.reg_write(mips.UC_MIPS_REG_A0, 0x20)
+    mu.reg_write(mips.UC_MIPS_REG_A0, ord(letter))
     mu.reg_write(mips.UC_MIPS_REG_RA, STOP)
     mu.emu_start(textbank.SYMBOLS["panel_wrap"], STOP, count=20000)  # it hands other windows to space_wrap
     assert len(called) == 1
     assert mu.reg_read(mips.UC_MIPS_REG_PC) == STOP and mu.reg_read(mips.UC_MIPS_REG_SP) == 0x801F0000
+    if called[0] == PUT and mu.reg_read(mips.UC_MIPS_REG_A1):
+        return "tight"
     return "wrap" if called[0] == NEWLINE else "space"
 
 
@@ -133,6 +135,15 @@ def test_a_narrow_row_that_just_fits_stays_whole(exe):
     at = 272 - width(" ") - width("Back", True)  # the blank is still in the font before the word's own code
     assert run(exe, b"\x04Back", at) == "space"
     assert run(exe, b"\x04Back", at + 1) == "wrap"
+
+
+def test_a_name_too_wide_for_a_portrait_label_is_drawn_tighter(exe):
+    """The camp's cards showed only "u" of Todoromaru: the label's one row wrapped. Whatever module prints it, a 48 px
+    label in the narrow font draws a wide name with its letters a pixel closer, and leaves a short one alone."""
+    assert run(exe, b"odoromaru", 0, right=48, narrow=True, letter="T") == "tight"
+    assert run(exe, b"enta", 0, right=48, narrow=True, letter="G") == "space"
+    assert run(exe, b"odoromaru", 0, right=48, letter="T") == "space"  # a menu 48 px wide, in the regular font
+    assert run(exe, b"odoromaru", 0, right=96, narrow=True, letter="T") == "space"
 
 
 def test_a_colour_pop_takes_no_argument(exe):

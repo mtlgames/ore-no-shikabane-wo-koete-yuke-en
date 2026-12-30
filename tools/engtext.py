@@ -468,6 +468,9 @@ FLUSH = {"GOZEN_065864", "GOZEN_065AB4", "MAIN_0095AC",
          "CMDMOD_00010C", "CMDMOD2_00010C",  # "Now→Continued" has the first 108 px of its row
          "DEVMOD_000000",  # Life, Treasure, No Way: the Japanese centres the first with a blank
          "FIELD_0008B0"}  # a place's totals: a wide blank before some labels, a narrow one before the others
+# A god's genes: the name, then its reading, which in English is the same words. insert.PATCHES sends an empty reading and
+# the name gets both rows: "Naeba no Shirayukihime" needs them.
+GENE_PAGES = {"KOSIN_000B98", "YOSHI_001414"}
 STRESS = "Octagonal Side-Sickle Spear"  # the widest item name, in the narrow font
 STRESS_WIDE = "Mountain God Water Jar"  # the widest of the Shift-JIS rows, which keep the wide font
 
@@ -519,6 +522,8 @@ def compose(row, boxes, en):
         text = place_stops(text, stops_of(row, NUMBERS), numbers=True)
     elif "{c06}" in text and "{wait}" not in jp:
         text = columns(mark_room(text, clean, narrow), clean, narrow)
+    if row["id"] in GENE_PAGES:
+        text = text.replace("<s>\0<s>", "<s><s>", 1)
     marks = list(syncs(body))
     pieces_jp = re.split("|".join(map(re.escape, sorted(set(marks), key=len, reverse=True))), clean) if marks else [clean]
     pieces_en = text.split("|")

@@ -25,6 +25,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("kind", choices=["wall", "scene", "stress"])
     parser.add_argument("--jobs", type=int, default=5)
+    parser.add_argument("--issues", action="store_true",
+                        help="also the sheets whose verdict is an issue: after the brief learnt what the original does too")
     args = parser.parse_args()
     stress = args.kind == "stress"
     home = ROOT / "work/qa" / ("stress" if stress else "")
@@ -40,6 +42,11 @@ def main():
     wanted = "scene_" if stress else args.kind + "_"
     lines = [line for path in sorted(todo.glob("*.txt")) for line in path.read_text(encoding="utf8").splitlines()
              if line.startswith(wanted)]
+    if args.issues:
+        paths = {line.split("\t")[0]: line.split("\t")[1] for line in manifest.read_text(encoding="utf8").splitlines()}
+        found = [line.split()[1] for line in run("qa_gate.py", "check", manifest, verdicts).stdout.splitlines()
+                 if line.startswith("ISSUE")]
+        lines += [f"{name}\t{paths[name]}" for name in found if name.startswith(wanted)]
     stamp = subprocess.run(["git", "hash-object", "--stdin"], input="\n".join(lines), capture_output=True, text=True).stdout[:8]
     chunks = []
     for at in range(0, len(lines), SIZE):

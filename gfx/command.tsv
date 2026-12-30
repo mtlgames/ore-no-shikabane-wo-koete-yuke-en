@@ -30,8 +30,8 @@ atlas	1,217,101,22	none	Equip Items	bold	19	#e7e7e7	#424242	cm		0
 atlas	112,0,72,16	#000000								0
 atlas	113,0,70,16	none	Status	bold	15	#e7de9c	#080808	cm		0
 atlas	112,40,72,16	#000000								0
-atlas	112,40,36,16	none	Gear	bold	14	#e7de9c	#080808	cm		0
-atlas	148,40,36,16	none	Arts	bold	14	#e7de9c	#080808	cm		0
+atlas	112,40,32,16	none	Gear	bold	14	#e7de9c	#080808	cm		0
+atlas	144,40,32,16	none	Arts	bold	14	#e7de9c	#080808	cm		0
 buttons	0,0,32,16	tab	Training							0
 buttons	0,16,32,16	tab	Teaching							0
 buttons	0,32,32,16	tab	Captain							0

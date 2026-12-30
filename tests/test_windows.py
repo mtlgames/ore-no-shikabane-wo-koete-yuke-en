@@ -122,6 +122,19 @@ def test_equip_gears_list_has_rows_without_a_price():
         assert vwf.width(text) + 2 * vwf.width("0") <= 112
 
 
+def test_a_gods_gene_page_names_it_once():
+    """The page prints name and reading, the same words in English: "Nikkoten Toki" stood there twice."""
+    rows = {(name, at): new for name, at, _, new in insert.PATCHES}
+    for module, at, text in (("KOSIN", 0xCDE0, 0xB98), ("YOSHI", 0x5364, 0x1414)):
+        assert "{c14}{c14}{br}" in composed(f"{module}_{text:06X}")
+        data = next((ROOT / "work/dat").glob(f"*/{module}.BIN"), None)
+        if data is None:
+            pytest.skip("needs the unpacked disc (work/dat)")
+        data, reading = data.read_bytes(), int.from_bytes(rows[module, at][:2], "little")
+        end = data.index(0, text)  # the reading sent is the last byte of the format's place, 00 whatever is written there
+        assert text + reading == end | 3 and not any(data[end:(end | 3) + 1])
+
+
 def test_an_icon_in_a_battle_list_hides_no_letter():
     # 131 px is the longest name, a spear: weapons stand on the left of the gear; the longest after it is 127
     for (_, new), longest in ((insert.FIGHT_GEAR, 127), (insert.FIGHT_BAG, 131)):

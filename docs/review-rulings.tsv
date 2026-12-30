@@ -41,3 +41,4 @@ DUEL_062C00	declined	the English spells the kana reading the Japanese data holds
 DUEL_062BF0	declined	the English spells the kana reading the Japanese data holds for this team (it reads the team name, not the place beside it); the pairing is the game's own
 END_0002BC	declined	an art is named after its maker ("Genta Cleaver"), so a life's entry with the art's name already tells who created it; a wrapped second line would push the person's name out of the entry
 MAIN_00781C	wrong	the glossary gives both names, Hakkotsu Castle and Hakkotsu alone; the same words stand in every list of the four old labyrinths
+CMDMOD_00010C	declined	the page opens from "Health Changes if Raid Continues", which says what the second column predicts; the Japanese heading is as terse (now, continued) and stands over every member's row

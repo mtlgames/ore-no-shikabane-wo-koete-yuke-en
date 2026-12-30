@@ -15,7 +15,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 tools/skill.py emu.py build/oreshika_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 6600 --sheet` (scenes and frames: `tools/debug/scenes.tsv`; never ask the user to play to a scene; `docs/re/debug.md`)
 - Scenes:   `python -X utf8 tools/debug/check_debug.py [build/oreshika_en.cue]` (every scene from a cold boot plus a save load; ~5 min)
 - Look:     `python -X utf8 tools/debug/explore.py JOBS.tsv OUT` (scene + keys, a shot a press), `tools/debug/maps.py`, `tools/debug/spells.py`; what a scene name can carry: `docs/re/debug.md` §Scene tour
-- Tour:     `python -X utf8 tools/tour.py --jobs 4` (`--jp`, `--stress`), `tools/textwall.py run|sheets|cover`, then `tools/visual.py wall|scene|stress` (codex verdicts) and `tools/gfxseen.py`
+- Tour:     `python -X utf8 tools/tour.py --jobs 4` (`--jp`, `--stress`), `tools/textwall.py run|sheets|cover`, then `tools/visual.py wall|scene|stress` (codex verdicts), `tools/gfxseen.py` and `tools/gfxcut.py` (redrawn words cut by their sprite)
 - Phase 8:  `python -X utf8 tools/phase8_check.py` (smoke, windows, text wall, verdicts, pictures; needs the reports in `work/qa/`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

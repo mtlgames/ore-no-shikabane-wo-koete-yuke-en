@@ -15,7 +15,7 @@ gfx/<group>.tsv, one drawing step per row, applied top to bottom (empty cell = d
   box     x,y,w,h: where the text goes (and what is cleared)
   clear   how the Japanese goes first: `#rrggbb` fill, `inpaint` (from the surroundings), `none`; default #000000
   text    English; \\n breaks lines; empty = only clear
-  font    brush, bold (condensed sans), ark12, ark10 (pixel fonts, never smoothed); default bold
+  font    brush, bold (condensed sans), ark12, ark10 (pixel fonts, never smoothed), hand (HAND's letters); default bold
   size    pixels; empty = the largest that fits the box
   fill, stroke   #rrggbb; stroke empty = none, else 1 px (`2:#rrggbb` for 2 px)
   align   l c r + t m b, e.g. `lt`; default `cm`
@@ -180,10 +180,37 @@ def ark(text, narrow):
     return mask.crop((0, 0, mask.width, 16))
 
 
+# Letters drawn by hand for a word that a smoothed font smears in its box: "Aptitude" in 32 px (rows top to bottom).
+HAND = {
+    "A": "..#.. ..#.. .#.#. .#.#. .#.#. .###. #...# #...# #...# ..... .....",
+    "p": "... ... ... ##. #.# #.# #.# #.# ##. #.. #..",
+    "t": "... .#. .#. ### .#. .#. .#. .#. .## ... ...",
+    "i": ". # . # # # # # # . .",
+    "u": "... ... ... #.# #.# #.# #.# #.# .## ... ...",
+    "d": "..# ..# ..# .## #.# #.# #.# #.# .## ... ...",
+    "e": "... ... ... .#. #.# ### #.. #.# .#. ... ...",
+}
+
+
+def hand(text):
+    glyphs = [HAND[c].split() for c in text]
+    mask = Image.new("L", (sum(len(g[0]) + 1 for g in glyphs) - 1, len(glyphs[0])))
+    x = 0
+    for rows in glyphs:
+        for r, row in enumerate(rows):
+            for k, dot in enumerate(row):
+                mask.putpixel((x + k, r), 255 * (dot == "#"))
+        x += len(rows[0]) + 1
+    return mask
+
+
 def text_mask(text, font, size, xscale, stroke, gap=0):
     """(fill mask, stroke mask), both L and the same size, trimmed to the ink with room for the stroke."""
     parts = []
     for line in text.split("\\n"):
+        if font == "hand":
+            parts.append(hand(line))
+            continue
         if font in ("ark12", "ark10"):
             parts.append(ark(line, font == "ark10"))
             continue
