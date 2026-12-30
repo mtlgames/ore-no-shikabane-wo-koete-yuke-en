@@ -34,7 +34,7 @@ def exe():
     return bytes(image)
 
 
-def run(exe, text, x, right=272, args=(), left=0, save=None):
+def run(exe, text, x, right=272, args=(), left=0, save=None, narrow=False):
     """The space before `text` printed at x: ("wrap" | "space")."""
     mu = unicorn.Uc(unicorn.UC_ARCH_MIPS, unicorn.UC_MODE_MIPS32 | unicorn.UC_MODE_LITTLE_ENDIAN)
     mu.mem_map(0, 0x200000)  # kseg0 addresses reach the same memory
@@ -58,6 +58,7 @@ def run(exe, text, x, right=272, args=(), left=0, save=None):
         put(ARGS + 4 + 4 * i, struct.pack("<I", ITEM + 64 * i))
     put(CURSOR, struct.pack("<I", TEXT))
     put(CURSOR + 0x48, struct.pack("<I", ARGS))
+    put(CURSOR + 0x51, bytes([narrow]))
     gp = 0x80061000
     put(gp + 0x11B0, struct.pack("<I", WINDOW))
     put(gp + 0x11E0, struct.pack("<I", SAVE))
@@ -120,6 +121,18 @@ def test_plain_words(exe):
     assert run(exe, b"Kyoto", 0) == "space"  # the line's start: nowhere better to go
     assert run(exe, b" Kyoto", 270) == "space"  # no word follows
     assert run(exe, b"\x0dKyoto", 270) == "space"
+
+
+def test_a_narrow_row_that_just_fits_stays_whole(exe):
+    """The world map's "Charge Oni Records Treasures Back" is as wide as its window: with the wide font's blank before
+    "Back" the row broke there, and its one-row window scrolled the other three commands away."""
+    at = 160 - width(" Back", True)
+    assert (width(" "), width(" ", True)) == (4, 3)  # what the routine adds for the blank
+    assert run(exe, b"Back", at, right=160, narrow=True) == "space"
+    assert run(exe, b"Back", at + 1, right=160, narrow=True) == "wrap"
+    at = 272 - width(" ") - width("Back", True)  # the blank is still in the font before the word's own code
+    assert run(exe, b"\x04Back", at) == "space"
+    assert run(exe, b"\x04Back", at + 1) == "wrap"
 
 
 def test_a_colour_pop_takes_no_argument(exe):

@@ -362,6 +362,7 @@ MARKS = {
     "MAIN_009908": (4,), "MAIN_009928": (4,), "MAIN_009974": (4,),  # shops, armor
     "MAIN_009934": (4, 19), "MAIN_009944": (4, 19), "MAIN_009954": (4, 19), "MAIN_009964": (4, 19),  # weapons
     "MAIN_00999C": (8, 27),  # Travel Bag, Storehouse
+    "FIELD_000054": (1, 10, 24, 37),  # a place on the world map: Charge, Oni Records, Treasures, Back
     "TITLE_000004": (4, 25, 43),  # the three pickles
     # battle commands: Attack, Spell / Item, Defend / Retreat, Other (and the 12 modules that repeat them)
     "DMAP1_0009AC": (0, 10), "GOZEN_000730": (0, 10), "DUEL_0007E4": (0, 10),
@@ -376,7 +377,8 @@ STOPS = {
     "CMDMOD_0000A8": (5, 17, 29, 35, 47), "CMDMOD_0000C4": (5, 17, 29, 35, 47),
     "MAIN_016928": (5, 17, 29, 35, 47), "MAIN_016944": (5, 17, 29, 35, 47),
     "GOZEN_001808": (16, 36, 52), "GOZEN_001824": (16, 36, 52), "GOZEN_001838": (16, 36, 52), "GOZEN_00184C": (16, 36, 52),
-    "CMDMOD_001030": (4, 18, 29), "CMDMOD_001044": (4, 18, 29), "MAIN_0177EC": (4, 18, 29), "MAIN_017800": (4, 18, 29),
+    **dict.fromkeys(("CMDMOD_001030", "CMDMOD_001044", "CMDMOD2_001054", "CMDMOD2_001068", "MAIN_0177EC", "MAIN_017800"),
+                    (5, 18, 30)),  # the formation, a member a row
     # "Heart Fire 41 Water 46 ...": what follows the first word is as wide in each row
     "CMDMOD_000168": (8,), "CMDMOD_000194": (8,), "CMDMOD_0001C0": (8,),
     "MAIN_016988": (8,), "MAIN_0169B4": (8,), "MAIN_0169E0": (8,),
@@ -388,7 +390,10 @@ STOPS = {
 WHOLE = {"MAIN_00914C"}
 NUMBERS = {  # the same, for the blanks before a number only
     "CMDMOD_00010C": (41,), "CMDMOD_000128": (9, 41), "CMDMOD_000148": (9, 41),
-    "CMDMOD_000610": (9,), "MAIN_017474": (9,), "CMDMOD_001058": (29,), "MAIN_017814": (29,),
+    "CMDMOD_001058": (30,), "CMDMOD2_00107C": (30,), "MAIN_017814": (30,),  # the formation's Speed
+    "CMDMOD_000104": (47,), "MAIN_016980": (47,),  # Speed, under Attack and Defense
+    "CMDMOD_000254": ((20,), (26,), (20,)),  # a tuple a line: 8 digits, 4 and 8 that end at the same place
+    "CMDMOD_000610": (9,), "MAIN_017474": (9,),
     "MAIN_00C0D4": (16, 52),  # the town's overview: people and shares of each trade
     "MAIN_00CCB4": tuple(range(10, 70, 6)),  # the months under the market's price chart, 24 px apart
     **dict.fromkeys(ABILITIES, (14, 26, 38, 50)),
@@ -400,13 +405,14 @@ def stops_of(row, table):
 
 
 def place_stops(text, stops, numbers=False):
-    """Each line's blanks become the next stops; past the last one they stay."""
+    """Each line's blanks become the next stops (the same for every line, or a tuple a line); past the last one they stay."""
     blank = r"(?<=[^ ]) +(?=(?:<s>|\{color:\w\w\})*<n:)" if numbers else r"(?<=[^ ]) +(?=[^ ])"
 
-    def line(source):
-        column = iter(stops)
+    def line(source, places):
+        column = iter(places)
         return re.sub(blank, lambda m: next(("{x:%02X}" % x for x in column), m[0]), source)
-    return "\0".join(map(line, text.split("\0")))
+    lines = text.split("\0")
+    return "\0".join(map(line, lines, stops if isinstance(stops[0], tuple) else [stops] * len(lines)))
 
 
 def marks_of(row):
@@ -447,7 +453,8 @@ def centre(text, narrow, width=0):
 
 
 # The tournament results' scrolls: indented by the Japanese 32 px, a long team name wrapped and pushed the title out.
-FLUSH = {"GOZEN_065864", "GOZEN_065AB4", "MAIN_0095AC"}
+FLUSH = {"GOZEN_065864", "GOZEN_065AB4", "MAIN_0095AC",
+         "DEVMOD_000000"}  # Life, Treasure, No Way: the Japanese centres the first with a blank
 STRESS = "Octagonal Side-Sickle Spear"  # the widest item name, in the narrow font
 STRESS_WIDE = "Mountain God Water Jar"  # the widest of the Shift-JIS rows, which keep the wide font
 

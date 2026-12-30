@@ -608,7 +608,7 @@
   "jp": "{br}奥義{narrow}”{wide}{c14}{narrow}”{wide}を創作{end}",
   "max": 17,
   "kind": "text",
-  "en": "Created Secret Art \"<s>\"",
+  "en": "Secret Art: \"<s>\"",
   "status": "done",
   "notes": ""
  },

@@ -1,7 +1,10 @@
 """Warp to scenes, press further buttons and shoot after every wait, to look at screens no warp's last shot shows.
 
     python -X utf8 tools/debug/explore.py JOBS.tsv [OUTDIR]        env DISC: another disc (the original, to compare)
-                                                              env LONG=1: warps with the widest family names
+                                                              env LONG=1: warps with the widest family names the game
+                                                              gives, LONG=custom: the widest a player can type
+                                                              env WHO=1: log who makes each window and print
+                                                              (whomakes.lua; read by tools/windowseen.py)
 
 A job line: name<TAB>scene<TAB>keys. Keys are space-separated button names, one press each (cross circle triangle
 square up down left right l1 r1 start select), "-" just waits, circle*8 is eight presses. Every press is followed by a wait and a shot.
@@ -77,6 +80,8 @@ def run(job, out, frames):
         how += ["--script", "tools/debug/flags.lua", "--var", f"FLAGS='{flags}'"]
     if os.environ.get("LONG") and not lead:  # the widest names the game can give, LONG=custom: that a player can type
         how += ["--var", f"POKE='{poke(os.environ['LONG'] == 'custom')}'"]
+    if os.environ.get("WHO"):
+        how += ["--debugger", "--script", "tools/debug/whomakes.lua"]
     with (folder / "run.txt").open("w", encoding="utf8") as log:
         code = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "emu.py",
                                os.environ.get("DISC", "build/oreshika_en.cue"), "--out", str(folder), *how, "--frames",

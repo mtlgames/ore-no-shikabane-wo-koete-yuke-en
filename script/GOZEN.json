@@ -9048,7 +9048,7 @@
   "jp": "{clear}{pause:E0}次の試合に向け 準備はよろしいか{narrow}、{br}体力回復、棄権{wide}の申請など行うかな？{br}{c14}{end}",
   "max": 57,
   "kind": "text",
-  "en": "Are you ready for the next match? Do you wish to restore your HP, or perhaps apply to withdraw? <s>",
+  "en": "Are you ready for the next match? Do you wish to restore HP, or to withdraw? <s>",
   "status": "done",
   "notes": ""
  },

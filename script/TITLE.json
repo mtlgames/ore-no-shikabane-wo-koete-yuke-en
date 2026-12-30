@@ -2487,7 +2487,7 @@
   "jp": "%s%sの　逆襲{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "%s %s Strikes Back",
+  "en": "%s: %s's Revenge",
   "status": "done",
   "notes": ""
  },
@@ -2499,7 +2499,7 @@
   "jp": "愛{sj}、%s%s戦記{end}",
   "max": 12,
   "kind": "text",
-  "en": "Love: %s %s's War",
+  "en": "%s: %s's Love War",
   "status": "done",
   "notes": ""
  },
@@ -2523,7 +2523,7 @@
   "jp": "戦え、%s%s{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "Fight, %s %s!",
+  "en": "%s: Fight, %s!",
   "status": "done",
   "notes": ""
  },
@@ -2547,7 +2547,7 @@
   "jp": "目覚めよ、%s%s{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "Awaken, %s %s!",
+  "en": "%s: Awaken, %s!",
   "status": "done",
   "notes": ""
  },
@@ -2571,7 +2571,7 @@
   "jp": "%s{sj}　%s{sj}　大戦{end}",
   "max": 12,
   "kind": "text",
-  "en": "%s %s at War",
+  "en": "%s: %s at War",
   "status": "done",
   "notes": ""
  },
@@ -2607,7 +2607,7 @@
   "jp": "転生%s%s伝{end}",
   "max": 10,
   "kind": "text",
-  "en": "%s %s Reborn",
+  "en": "%s: %s Reborn",
   "status": "done",
   "notes": ""
  },
@@ -2655,7 +2655,7 @@
   "jp": "%s%sは　死なず{end}",
   "max": 14,
   "kind": "sjis",
-  "en": "%s %s Won't Die",
+  "en": "%s: %s Won't Die",
   "status": "done",
   "notes": ""
  },
@@ -2667,7 +2667,7 @@
   "jp": "%s{sj}　%s{sj}　伝説{end}",
   "max": 12,
   "kind": "text",
-  "en": "%s %s's Legend",
+  "en": "%s: Legend of %s",
   "status": "done",
   "notes": ""
  },
@@ -2703,7 +2703,7 @@
   "jp": "%s%sの　奇跡{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "%s %s's Miracle",
+  "en": "%s: %s's Miracle",
   "status": "done",
   "notes": ""
  },
@@ -2883,7 +2883,7 @@
   "jp": "%s%sの血脈{end}",
   "max": 10,
   "kind": "sjis",
-  "en": "%s %s's Bloodline",
+  "en": "%s: %s's Blood",
   "status": "done",
   "notes": ""
  },
@@ -3015,7 +3015,7 @@
   "jp": "復讐の　%s%s{end}",
   "max": 12,
   "kind": "sjis",
-  "en": "Avenger %s %s",
+  "en": "%s: Avenger %s",
   "status": "done",
   "notes": ""
  },
@@ -20203,7 +20203,7 @@
   "jp": "{clear}{narrow}すろっと１{wide}の {narrow}めもりーかーど{wide}には{br}{narrow}{c13:00}年{narrow}{c13:00}月、{narrow}{c13:00}代目{c14}様{wide}の{br}{narrow}げーむでーた{wide}が 保存されています{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "The Memory Card in Slot 1 has game data saved on it: year <n:0>, month <n:0>, Generation <n:0>, <s>-sama.",
+  "en": "The Memory Card in Slot 1 has a saved game:\\nyear <n:0>, month <n:0>,\\nGeneration <n:0>, <s>-sama.",
   "status": "done",
   "notes": ""
  },

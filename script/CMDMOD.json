@@ -115,7 +115,7 @@
   "jp": "{x:28}└{narrow}{c13:03}{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:24}Speed <n:3>",
+  "en": "{x:23}Speed <n:3>",
   "status": "done",
   "notes": ""
  },
@@ -223,7 +223,7 @@
   "jp": "討伐は ここで切り上げ{narrow}、{br}{x:08}京{wide}へ帰還します{br}{x:06}よろしいですか？{br}{x:06}{c14}{end}",
   "max": 46,
   "kind": "text",
-  "en": "End the raid here and\\n{x:08}return to the capital.\\n{x:06}Is that all right?\\n{x:06}<s>",
+  "en": "        End the raid here and\\n{x:08}return to the capital.\\n{x:0B}Is that all right?\\n{x:0C}<s>",
   "status": "done",
   "notes": ""
  },
@@ -295,7 +295,7 @@
   "jp": "奉納点{narrow}{c13:08}{wide}　{br}携帯袋空き{narrow}{c13:04}個{br}所持金{narrow}{c13:08}両{end}",
   "max": 38,
   "kind": "text",
-  "en": "Devotion <n:8> Travel bag space <n:4> Money <n:8> ryo",
+  "en": "Devotion <n:8>\\nTravel bag space <n:4>\\nMoney <n:8> ryo",
   "status": "done",
   "notes": ""
  },

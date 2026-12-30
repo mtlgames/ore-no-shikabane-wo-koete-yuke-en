@@ -991,10 +991,12 @@ space_wrap:
     lh t5, 0x1C(t2)             ; right edge
     beqz s1, @@done             ; no word follows
     addu t4, t4, s1
-    lui t0, hi(0x80048F48 + 15) ; plus the space itself
-    lbu t0, lo(0x80048F48 + 15)(t0)
-    nop
-    addu t4, t4, t0
+    lui t0, hi(CURSOR)          ; plus the space itself: 3 px in the narrow font, else 4
+    lbu t1, lo(CURSOR) + 0x51(t0)
+    addiu t4, t4, 3
+    xori t1, t1, 1
+    sltu t1, zero, t1
+    addu t4, t4, t1
     slt t0, t5, t4
     beqz t0, @@done
     nop

@@ -48,7 +48,20 @@ Two kinds of sheet, told apart by the id:
 number and the button pressed before it. The Japanese twin walked the same buttons, so its screens can be a few steps
 earlier or later than the English ones: compare layout, not order. Here these are `ok`:
 - 桝田, 省治, 五郎, すみれ and other names of the family in kanji or kana, with "-sama" after them: the test start uses the
-  developers' own family, whose names are not text of the game. Any other Japanese is an issue;
+  developers' own family, whose names are not text of the game. Its founder is 源太 (also inside technique names, "Void
+  源太 Cut"), its other technique makers are ○○○, its clan gods 氏神 with a number: a real game has "Genta" and the names
+  the player gave (checked in a real save). Any other Japanese is an issue;
+- lettering in the pictures that is English but turned on its side, in brush letters or partly covered: "Nothing I
+  Cannot Cut" in the weapon shop, "Itsuka" on her banner, "Human Body" and "Medicine is the Art of Compassion" at the
+  apothecary, the sale banner behind the prices. Zoom in and turn it before you call it Japanese;
+- a place on the world map: the brush name down the side is the whole name with the Japanese reading under the picture
+  ("Oblivion Waterway", Bogaryusuido), or its first part with the rest there ("Soyokuin", Temple);
+- menus, choices and Yes/No that start at the left of their window, and the photo studio's frame name at the left of its
+  strip; the green highlight running on under the next word or ending inside a long one; the helper's head that points at
+  a row touching the line above it, and the gold frame round a portrait touching the name under it;
+- "detail view not toured" when the walk's other sheet or another walk opens it: item texts (`save_items`, `camp_items`,
+  `menu_items_01`), a member's page (`save_status`, `camp_status`, `family_list_01`); the photo album has no photo to open;
+- a line of the talk before staying in the lower window while a menu is open;
 - the Sanskrit seed letters on battle banners, seals and the game-over screen; the "Alfa System" watermark; the game's own logo;
 - a sentence still appearing letter by letter when the shot was taken; a black or half-faded shot; a screen that stays
   the same after a press;

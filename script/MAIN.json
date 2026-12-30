@@ -10628,7 +10628,7 @@
   "jp": "{clear}{narrow}すろっと１{wide}の {narrow}めもりーかーど{wide}には{br}{narrow}{c13:00}年{narrow}{c13:00}月、{narrow}{c13:00}代目{c14}様{wide}の{br}{narrow}げーむでーた{wide}が 保存されています{wait}{end}",
   "max": 67,
   "kind": "text",
-  "en": "The Memory Card in Slot 1 has game data saved on it: year <n:0>, month <n:0>, Generation <n:0>, <s>-sama.",
+  "en": "The Memory Card in Slot 1 has a saved game:\\nyear <n:0>, month <n:0>,\\nGeneration <n:0>, <s>-sama.",
   "status": "done",
   "notes": ""
  },
@@ -13070,7 +13070,7 @@
   "jp": "{narrow}{c13:04}年{narrow}{c13:03}月{wide}　復興概況{end}",
   "max": 20,
   "kind": "text",
-  "en": "Year<n:4>, Month<n:3> Restoration Overview",
+  "en": "Year <n:4>, Month<n:3> Restoration Overview",
   "status": "done",
   "notes": ""
  },
@@ -36203,7 +36203,7 @@
   "jp": "{x:28}└{narrow}{c13:03}{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:24}Speed <n:3>",
+  "en": "{x:23}Speed <n:3>",
   "status": "done",
   "notes": ""
  },

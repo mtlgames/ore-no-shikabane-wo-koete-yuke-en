@@ -140,6 +140,23 @@ def test_gear_in_the_battle_status_and_prizes_fit_their_columns():
     assert second - first == 144 and second + 131 <= 304 - 8
 
 
+def test_repeats_of_a_row_in_another_module_get_the_same_columns():
+    """The tournament's camp menu (CMDMOD2) repeats the dungeon's (CMDMOD); its rows had no stops and stood ragged."""
+    by_text = {}
+    for rid, row in ROWS.items():
+        if row["en"] and rid.startswith(("CMDMOD", "MAIN_", "KOSIN", "YOSHI")) and engtext.stops_of(
+                row, {**engtext.STOPS, **engtext.NUMBERS}):
+            by_text[row["jp"], row["en"]] = composed(rid)
+    ragged = [rid for rid, row in ROWS.items() if rid.startswith(("CMDMOD", "MAIN_", "KOSIN", "YOSHI"))
+              and by_text.get((row["jp"], row["en"]), composed(rid) if row["en"] else None) != (composed(rid) if row["en"] else None)]
+    assert len(by_text) > 15 and not ragged
+
+
+def test_the_camps_purse_ends_its_numbers_at_one_column():
+    ends = [4 * int(x, 16) + 6 * int(n, 16) for x, n in re.findall(r"\{x:(\w\w)\}\{c13:(\w\w)\}", composed("CMDMOD_000254"))]
+    assert ends == [128] * 3
+
+
 def test_the_last_line_of_a_page_ends_before_the_advance_icon():
     for rid, row in ROWS.items():
         if row["en"] and "{wait}" in row["jp"]:

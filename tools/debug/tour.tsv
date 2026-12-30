@@ -20,9 +20,9 @@ menu_help	menu_help	circle down circle circle circle cross down down circle circ
 menu_rest	menu_rest	circle*17
 menu_config	menu_config	down right down right down right down right down right circle
 menu_save	menu_save	circle*3
-family_list	family_list	down circle triangle triangle cross down circle triangle
+family_list	family_list	triangle triangle triangle cross down circle triangle triangle cross down circle triangle
 god_list	god_list	down circle circle cross right down circle triangle
-family_tree	family_tree	down right circle circle cross down
+family_tree	family_tree	triangle triangle triangle cross square triangle cross right down cross
 photo_shop	photo_shop	circle*11
 portrait_shop	portrait_shop	circle*11
 albums	albums	circle circle cross down circle circle cross down circle
@@ -112,6 +112,16 @@ map_summer	world_map+1653,1676,1677,16-16=6	right circle cross up circle cross u
 battle_items	battle_zako	circle circle down circle circle right down down down down circle cross
 battle_gear	battle_zako	circle circle down circle down circle right down left cross
 battle_spells	battle_setup	up right circle down circle up right right circle circle cross right circle circle -*4 circle cross circle cross circle down down right down circle cross
+camp_status	dungeon4	circle square circle circle circle triangle triangle circle right cross
+camp_equip	dungeon4	circle square circle right circle circle circle down circle cross right circle
+camp_spells	dungeon4	circle square circle down circle circle circle down cross
+camp_items	dungeon4	circle square circle down right circle circle down circle circle cross right circle
+camp_formation	dungeon4	circle square circle down down circle circle right circle down circle cross
+camp_schedule	dungeon4	circle square circle down down right circle circle down circle cross
+camp_settings	dungeon4	circle square circle down down down circle down right down right cross
+camp_return	dungeon4	circle square circle down down down right circle circle circle circle
+camp_match	tournament+F8-10F=35,350-367=35,5A8-5BF=35,800-817=35	circle*45 - circle down down circle circle right circle cross
+camp_withdraw	tournament+F8-10F=35,350-367=35,5A8-5BF=35,800-817=35	circle*45 - circle down down down right circle right left circle - circle*4
 map_summer2	world_map+1653,1676,1677,16-16=6	up right circle cross right circle cross down circle cross
 map_autumn	world_map+1653,1676,1677,16-16=9	right circle cross up circle cross up circle cross
 map_winter	world_map+1653,1676,1677,16-16=0	right circle cross up circle cross up circle cross

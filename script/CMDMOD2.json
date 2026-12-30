@@ -44,7 +44,7 @@
   "jp": "{color:0D}{c06}状態　{c06}装備{br}{c06} 術 　{c06}道具{br}{c06}陣形　{c06}予定{br}{c06}設定　{c06}棄権{end}",
   "max": 49,
   "kind": "text",
-  "en": "{color:0D}{c06}Status {c06}Equip\\n{c06} Spells {c06}Items\\n{c06}Formation {c06}Schedule\\n{c06}Settings {c06}Withdraw",
+  "en": "{color:0D}{c06}Status {c06}Equip\\n{c06}Spells {c06}Items\\n{c06}Formation {c06}Schedule\\n{c06}Settings {c06}Withdraw",
   "status": "done",
   "notes": ""
  },
@@ -120,7 +120,7 @@
   "jp": "{x:28}└{narrow}{c13:03}{end}",
   "max": 7,
   "kind": "text",
-  "en": "{x:24}Speed <n:3>",
+  "en": "{x:23}Speed <n:3>",
   "status": "done",
   "notes": "",
   "same": "CMDMOD_000104"
@@ -312,7 +312,7 @@
   "jp": "奉納点{narrow}{c13:08}{wide}　{br}携帯袋空き{narrow}{c13:04}個{br}所持金{narrow}{c13:08}両{end}",
   "max": 38,
   "kind": "text",
-  "en": "Devotion <n:8> Travel bag space <n:4> Money <n:8> ryo",
+  "en": "Devotion <n:8>\\nTravel bag space <n:4>\\nMoney <n:8> ryo",
   "status": "done",
   "notes": "",
   "same": "CMDMOD_000254"

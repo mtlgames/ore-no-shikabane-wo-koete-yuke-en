@@ -120,8 +120,8 @@ PATCHES = [
         (0x21032, b"\x90\xff", b"\x11\x00", 0x30, b"\x88\xff", 42))),
     # medicine row: the name in the narrow font (code 04 moved before it), so both columns hold the longest names
     ("MAIN", 0xC264, b"\x14\x14\x06\x14\x14\x04\x13\x06", b"\x14\x14\x06\x04\x14\x14\x13\x06"),
-    ("MAIN", 0xC274, b"\x0d\x07\x26\0", b"\x0d\x07\x27\0"),  # second column: x 152 -> 156
-    ("MAIN", 0xC278, b"\x07\x16\0", b"\x07\x20\0"),  # first column's price: x 88 -> 128
+    ("MAIN", 0xC274, b"\x0d\x07\x26\0", b"\x0d\x07\x28\0"),  # second column: x 152 -> 160
+    ("MAIN", 0xC278, b"\x07\x16\0", b"\x07\x1f\0"),  # first column's price: x 88 -> 124
     ("MAIN", 0xC27C, b"\x07\x3c\0", b"\x07\x46\0"),  # second column's price: x 240 -> 280
     # price chart: the legend's lines (32 px, 16 px into a name) become 12 px behind the names; Charcoal needs a wider box
     ("MAIN", 0xAA9CC, b"\x06\x0d\x14\x1b\x14\x4c\x84\xbc", b"\x06\x0d\x14\x1d\x29\x61\x99\xdc"),  # widths / 8, x
