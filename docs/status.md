@@ -3,10 +3,16 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release, done. All phases 0-9 passed on 2026-12-30.
-- **Next:** ready for user playtest and publishing (`gh release create` is left to the owner). Playable disc:
-  `build/oreshika_en.bin` + `.cue` (SHA-1 `7117b751746e7e90f96d5a367dddec6a7ef9264a`). Verified release archive:
-  `release/Oreshika_EN_v1.0.zip` (`Oreshika_EN_v1.0.xdelta` 2.7 MB, SHA-1 `4782fd3b1b97b8f5a7159318e8d13e5ffd6f0bd2`, +
-  `README.md`; re-applied to clean original and byte-compared; `patchaudit.py` clean).
+- **Next:** player bug reports (`gh issue list --label bug`). v1.0 was published on 2026-12-31 at the user's word
+  (D26, D27): https://github.com/mtlgames/ore-no-shikabane-wo-koete-yuke-en/releases/tag/v1.0. Disc
+  `oreshika_en.bin` SHA-1 `0d43a50f22dbf36b2b8222a33af63228b578f9f2`; `release/Oreshika_EN_v1.0.zip` SHA-1
+  `464e9b5f5375499bcfa3717f061d0296711639fe` (`Oreshika_EN_v1.0.xdelta` SHA-1
+  `1d4e87ea157ebc9040ab7420a0b1345eb9acf4da`). `clean.py` ran afterwards: rebuild `build/` and refetch the emulator and
+  tools (AGENTS.md §Paths) before any work.
+- **Human QA, 2026-12-31:** one report (title menu labels hard to read), fixed and accepted. The session needs
+  `humanqa.py serve --orca --rom build/oreshika_en.cue`. A replay that starts on the title screen keeps the old
+  picture in VRAM: judge title graphics from a cold boot. humanqa hashes the `.cue`, which is the same for every
+  build, so add a `REM` line to a new build's `.cue` or `repro` takes it for the reported one.
 - **Phase 9, done:** six agent playtester sessions covered the whole game (`pt_newgame` cold-boot new game + Latin name
   entry + Clan/Status, `pt_prologue` Prologue on Mt. Oe, `pt_home_town` Home menus/shops/Union/Settings, `pt_dungeon`
   World Map/Soyokuin/battle/reward reel/camp menu, `pt_tournament` Emperor's Tournament, `pt_ending` Memorial
@@ -68,8 +74,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Traps:** a boot crash at `pc 80000098` came from writing English over an EXE word that is a variable
   (`textbank.NOT_TEXT`). `tools/debug/heap.lua` measures the room a bank has. Emulator runs can starve (exit 124)
   when other agents load the machine: rerun with `--timeout 1500`.
-- **Don't run `clean.py` yet:** the review reports, verdicts and chapter files that phase 6's check and the release gate
-  read are in `work/review/` and `work/qa/story/`, which git ignores. After any text change run `tools/batches.py chapters`,
+- **Never delete `work/review/`, `work/qa/story/` or the verdicts by hand:** phase 6's check and the release gate read
+  them and git ignores them (the skill's `clean.py` keeps them). After any text change run `tools/batches.py chapters`,
   `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `tools/review.py story`,
   fix what it finds, and `tools/review.py verdicts`. Never write a verdict by hand.
 - **Open for later phases:** the title logo's source is not located. Most module bases are inferred (DUEL uses
