@@ -1,30 +1,30 @@
 name	box	clear	text	font	size	fill	stroke	align	xscale	rotate
 scroll	0,0,176,72	#000000		bold	13	#a58473		cm	1	0
-scroll	0,2,16,50	none	Start	bold	14	#a58473		cm	1	90
-scroll	16,2,16,50	none	New	bold	14	#a58473		cm	1	90
-scroll	32,2,16,50	none	Continue	bold	14	#a58473		cm	0.85	90
-scroll	48,2,16,50	none	Prologue	bold	14	#a58473		cm	0.85	90
-scroll	64,2,16,50	none	History	bold	14	#a58473		cm	1	90
-scroll	80,2,16,50	none	Versus	bold	14	#a58473		cm	1	90
-scroll	96,2,16,50	none	Adoption	bold	14	#a58473		cm	0.85	90
-scroll	112,2,16,50	none	Shrine	bold	14	#a58473		cm	1	90
-scroll	128,2,16,68	none	Heroes	bold	14	#a58473		cm	1	90
-scroll	144,2,16,68	none	Photos	bold	14	#a58473		cm	1	90
-scroll	160,2,16,68	none	Beauties	bold	14	#a58473		cm	1	90
+scroll	0,2,16,50	none	Start	bold	15	#080808		cm	1	90
+scroll	16,2,16,50	none	New	bold	15	#080808		cm	1	90
+scroll	32,2,16,50	none	Continue	bold	15	#080808		cm	0.85	90
+scroll	48,2,16,50	none	Prologue	bold	15	#080808		cm	0.85	90
+scroll	64,2,16,50	none	History	bold	15	#080808		cm	1	90
+scroll	80,2,16,50	none	Versus	bold	15	#080808		cm	1	90
+scroll	96,2,16,50	none	Adoption	bold	15	#080808		cm	0.85	90
+scroll	112,2,16,50	none	Shrine	bold	15	#080808		cm	1	90
+scroll	128,2,16,68	none	Heroes	bold	15	#080808		cm	1	90
+scroll	144,2,16,68	none	Photos	bold	15	#080808		cm	1	90
+scroll	160,2,16,68	none	Beauties	bold	15	#080808		cm	1	90
 scroll2	0,0,208,72	#000000		bold	13	#a58473		cm	1	0
-scroll2	0,2,16,50	none	Start	bold	14	#a58473		cm	1	90
-scroll2	16,2,16,50	none	New	bold	14	#a58473		cm	1	90
-scroll2	32,2,16,50	none	Continue	bold	14	#a58473		cm	0.85	90
-scroll2	48,2,16,50	none	Prologue	bold	14	#a58473		cm	0.85	90
-scroll2	64,2,16,50	none	History	bold	14	#a58473		cm	1	90
-scroll2	80,2,16,50	none	Versus	bold	14	#a58473		cm	1	90
-scroll2	96,2,16,50	none	Adoption	bold	14	#a58473		cm	0.85	90
-scroll2	112,2,16,50	none	Shrine	bold	14	#a58473		cm	1	90
-scroll2	128,2,16,68	none	Heroes	bold	14	#a58473		cm	1	90
-scroll2	144,2,16,68	none	Photos	bold	14	#a58473		cm	1	90
-scroll2	160,2,16,68	none	Beauties	bold	14	#a58473		cm	1	90
-scroll2	176,2,16,68	none	Theme Song	bold	14	#a58473		cm	0.75	90
-scroll2	192,2,16,68	none	You Did It!	bold	14	#a58473		cm	0.85	90
+scroll2	0,2,16,50	none	Start	bold	15	#080808		cm	1	90
+scroll2	16,2,16,50	none	New	bold	15	#080808		cm	1	90
+scroll2	32,2,16,50	none	Continue	bold	15	#080808		cm	0.85	90
+scroll2	48,2,16,50	none	Prologue	bold	15	#080808		cm	0.85	90
+scroll2	64,2,16,50	none	History	bold	15	#080808		cm	1	90
+scroll2	80,2,16,50	none	Versus	bold	15	#080808		cm	1	90
+scroll2	96,2,16,50	none	Adoption	bold	15	#080808		cm	0.85	90
+scroll2	112,2,16,50	none	Shrine	bold	15	#080808		cm	1	90
+scroll2	128,2,16,68	none	Heroes	bold	15	#080808		cm	1	90
+scroll2	144,2,16,68	none	Photos	bold	15	#080808		cm	1	90
+scroll2	160,2,16,68	none	Beauties	bold	15	#080808		cm	1	90
+scroll2	176,2,16,68	none	Theme Song	bold	15	#080808		cm	0.75	90
+scroll2	192,2,16,68	none	You Did It!	bold	15	#080808		cm	0.85	90
 mars	120,88,190,22	#ffffff	Game Design & Scenario	bold	16	#525252		lm	1	0
 mars	120,114,190,24	#ffffff		bold	19	#525252		lm	1	0
 mars	123,114,180,24	none	Shoji Masuda	bold	19	#525252		lm	1	0
